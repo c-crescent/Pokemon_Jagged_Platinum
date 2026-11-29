@@ -7,6 +7,7 @@
 
 #include "field/field_system.h"
 #include "overlay006/dual_slot_encounters.h"
+// Retained for reference / easy reversion of the removed Great Marsh daily rotation.
 #include "overlay006/great_marsh_daily_encounters.h"
 #include "overlay006/wild_encounters.h"
 
@@ -20,6 +21,7 @@
 #include "narc.h"
 #include "player_avatar.h"
 #include "pokedex.h"
+// Retained for reference / easy reversion of the removed Great Marsh daily rotation.
 #include "special_encounter.h"
 
 int GreatMarshBinoculars_GetMonSpecies(FieldSystem *fieldSystem)
@@ -34,7 +36,9 @@ int GreatMarshBinoculars_GetMonSpecies(FieldSystem *fieldSystem)
 
     BOOL natDexObtained = Pokedex_IsNationalDexObtained(SaveData_GetPokedex(FieldSystem_GetSaveData(fieldSystem)));
 
-    ReplaceGreatMarshDailyEncounters(SpecialEncounter_GetDailyMon(SaveData_GetSpecialEncounters(fieldSystem->saveData), DAILY_MARSH), natDexObtained, fieldSystem->location->mapHeaderID, &encounterTable[6], &encounterTable[7]);
+    // Great Marsh daily rotation removed; kept for reference / easy reversion:
+    // ReplaceGreatMarshDailyEncounters(SpecialEncounter_GetDailyMon(SaveData_GetSpecialEncounters(fieldSystem->saveData), DAILY_MARSH), natDexObtained, fieldSystem->location->mapHeaderID, &encounterTable[6], &encounterTable[7]);
+
     WildEncounters_ReplaceTimedEncounters(encounterData, &encounterTable[2], &encounterTable[3]);
     WildEncounters_ReplaceDualSlotEncounters(encounterData, natDexObtained, &encounterTable[8], &encounterTable[9]);
 

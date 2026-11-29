@@ -47,7 +47,7 @@ typedef struct PlayerRecentRoutes {
 } PlayerRecentRoutes;
 
 typedef struct SpecialEncounter {
-    int marshDaily; // random number, index of the mon is derived from this in ReplaceGreatMarshDailyEncounters
+    int marshDaily; // random number, index of the mon is derived from this in ReplaceGreatMarshDailyEncounters (rotation currently removed; field retained)
     int swarmDaily; // random number, % NUM_SWARMS to get swarm ID
     TrophyGardenMons trophyGarden;
     PlayerHoneyTreeStates treeStates;
