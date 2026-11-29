@@ -31,23 +31,23 @@
         },
         {
             "level": 10,
-            "species": "SPECIES_SHINX"
+            "species": "SPECIES_SEEDOT"
         },
         {
             "level": 10,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_LOTAD"
         },
         {
             "level": 10,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_PINECO"
         },
         {
             "level": 11,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_WEEDLE"
         },
         {
             "level": 11,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_CATERPIE"
         }
     ],
     "swarms": [

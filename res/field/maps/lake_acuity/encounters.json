@@ -39,15 +39,15 @@
         },
         {
             "level": 40,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_SOLROCK"
         },
         {
             "level": 41,
-            "species": "SPECIES_SNOVER"
+            "species": "SPECIES_LUNATONE"
         },
         {
             "level": 40,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_TEDDIURSA"
         }
     ],
     "swarms": [

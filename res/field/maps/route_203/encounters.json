@@ -39,15 +39,15 @@
         },
         {
             "level": 6,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SEEDOT"
         },
         {
             "level": 7,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_LOTAD"
         },
         {
             "level": 7,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_PINECO"
         }
     ],
     "swarms": [

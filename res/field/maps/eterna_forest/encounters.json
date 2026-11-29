@@ -11,15 +11,15 @@
         },
         {
             "level": 10,
-            "species": "SPECIES_WURMPLE"
+            "species": "SPECIES_SEEDOT"
         },
         {
             "level": 12,
-            "species": "SPECIES_KRICKETOT"
+            "species": "SPECIES_PINECO"
         },
         {
             "level": 11,
-            "species": "SPECIES_BUDEW"
+            "species": "SPECIES_WEEDLE"
         },
         {
             "level": 12,
@@ -35,7 +35,7 @@
         },
         {
             "level": 13,
-            "species": "SPECIES_BUNEARY"
+            "species": "SPECIES_CATERPIE"
         },
         {
             "level": 13,

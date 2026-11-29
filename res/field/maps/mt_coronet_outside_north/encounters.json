@@ -43,11 +43,11 @@
         },
         {
             "level": 40,
-            "species": "SPECIES_ABSOL"
+            "species": "SPECIES_SOLROCK"
         },
         {
             "level": 39,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_LUNATONE"
         }
     ],
     "swarms": [
