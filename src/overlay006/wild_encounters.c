@@ -380,40 +380,42 @@ BOOL WildEncounters_TryFishingEncounter(FieldSystem *fieldSystem, enum Encounter
     FieldBattleDTO_Init(*battleParams, fieldSystem);
     FieldBattleDTO_SetWaterTerrain(*battleParams);
 
-    if (MapHeader_HasFeebasTiles(fieldSystem->location->mapHeaderID) && PlayerAvatar_IsFacingFeebasTile(fieldSystem)) {
-        int species;
-        u8 maxLevel, minLevel;
+    // Special Feebas tile logic removed; Feebas is now a normal static rod encounter.
+    // Kept for reference / easy reversion:
+    // if (MapHeader_HasFeebasTiles(fieldSystem->location->mapHeaderID) && PlayerAvatar_IsFacingFeebasTile(fieldSystem)) {
+    //     int species;
+    //     u8 maxLevel, minLevel;
+    //
+    //     LoadFeebasLevelRange(&maxLevel, &minLevel); // 10-20
+    //     LoadFeebasFromNARC(&species);
+    //
+    //     for (u8 i = 0; i < MAX_WATER_ENCOUNTERS; i++) { // guaranteed to find Feebas if the above checks pass.
+    //         encounterTable[i].species = species;
+    //         encounterTable[i].maxLevel = maxLevel;
+    //         encounterTable[i].minLevel = minLevel;
+    //     }
+    // } else {
+    WaterEncounter *fishingEncounters;
+    WildEncounters *encounterData = MapHeaderData_GetWildEncounters(fieldSystem);
 
-        LoadFeebasLevelRange(&maxLevel, &minLevel); // 10-20
-        LoadFeebasFromNARC(&species);
-
-        for (u8 i = 0; i < MAX_WATER_ENCOUNTERS; i++) { // guaranteed to find Feebas if the above checks pass.
-            encounterTable[i].species = species;
-            encounterTable[i].maxLevel = maxLevel;
-            encounterTable[i].minLevel = minLevel;
-        }
-    } else {
-        WaterEncounter *fishingEncounters;
-        WildEncounters *encounterData = MapHeaderData_GetWildEncounters(fieldSystem);
-
-        switch (fishingRodType) {
-        case FISHING_TYPE_OLD_ROD:
-            fishingEncounters = encounterData->oldRodEncounters.encounters;
-            break;
-        case FISHING_TYPE_GOOD_ROD:
-            fishingEncounters = encounterData->goodRodEncounters.encounters;
-            break;
-        case FISHING_TYPE_SUPER_ROD:
-            fishingEncounters = encounterData->superRodEncounters.encounters;
-            break;
-        }
-
-        for (u8 i = 0; i < MAX_WATER_ENCOUNTERS; i++) {
-            encounterTable[i].species = fishingEncounters[i].species;
-            encounterTable[i].maxLevel = fishingEncounters[i].maxLevel;
-            encounterTable[i].minLevel = fishingEncounters[i].minLevel;
-        }
+    switch (fishingRodType) {
+    case FISHING_TYPE_OLD_ROD:
+        fishingEncounters = encounterData->oldRodEncounters.encounters;
+        break;
+    case FISHING_TYPE_GOOD_ROD:
+        fishingEncounters = encounterData->goodRodEncounters.encounters;
+        break;
+    case FISHING_TYPE_SUPER_ROD:
+        fishingEncounters = encounterData->superRodEncounters.encounters;
+        break;
     }
+
+    for (u8 i = 0; i < MAX_WATER_ENCOUNTERS; i++) {
+        encounterTable[i].species = fishingEncounters[i].species;
+        encounterTable[i].maxLevel = fishingEncounters[i].maxLevel;
+        encounterTable[i].minLevel = fishingEncounters[i].minLevel;
+    }
+    // }
 
     if (!TryGenerateFishingEncounter(fieldSystem, firstPartyMon, *battleParams, encounterTable, &encounterFieldParams, fishingRodType)) {
         return FALSE;
