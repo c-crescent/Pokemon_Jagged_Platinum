@@ -124,4 +124,4 @@ compile_commands.json
 /src/meson.build
 
 # Command Code local preferences
-/.commandcode/taste/taste.md
+/.commandcode/taste/
