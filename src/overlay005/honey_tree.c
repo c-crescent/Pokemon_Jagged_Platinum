@@ -20,16 +20,14 @@
 #include "save_player.h"
 #include "special_encounter.h"
 #include "terrain_collision_manager.h"
-#include "trainer_info.h"
 
 #include "res/field/props/models/prop_models.naix"
 
-#define TREE_GROUP_NO_ENCOUNTER 0
-#define TREE_GROUP_A            1
-#define TREE_GROUP_B            2
-#define TREE_GROUP_C            3
+#define TREE_GROUP_A 1
+#define TREE_GROUP_B 2
+#define TREE_GROUP_C 3
 
-static void GetTreeEncounterGroup(const BOOL isMunchlaxTree, u8 *param1);
+static void GetTreeEncounterGroup(u8 *param1);
 static void GetTreeEncounterSlot(u8 *slot);
 static void DoTreeShakingAnimation(FieldSystem *fieldSystem, MapPropManager *param1, const int param2);
 static u8 GetTreeIDFromMapHeaderID(const enum MapHeaderID mapHeaderID);
@@ -37,7 +35,6 @@ static const int GetEncounterTableFromGroup(const u8 param0);
 static const int GetShakesFromGroup(const u8 param0);
 static const BOOL GetShakingValue(const int numShakes, u8 *value);
 static const BOOL SixHoursSinceSlathered(const int param0);
-static BOOL IsMunchlaxTree(const u32 param0, const u8 param1);
 
 static const int sHoneyTreeMapHeaderIDs[NUM_HONEY_TREES] = {
     MAP_HEADER_ROUTE_205_SOUTH,
@@ -143,9 +140,6 @@ void HoneyTree_SlatherTree(FieldSystem *fieldSystem)
 
     tree->minutesRemaining = (24 * 60); // slathering lasts for one day
 
-    TrainerInfo *trainer = SaveData_GetTrainerInfo(fieldSystem->saveData);
-    BOOL munchlaxTree = IsMunchlaxTree(TrainerInfo_ID(trainer), treeId);
-
     // Slathering the same tree twice in succession has a 90% chance to give the same group again.
     if (SpecialEncounter_GetLastSlatheredTreeId(treeDat) == treeId) {
         if ((LCRNG_RandMod(100)) < 90) {
@@ -155,18 +149,9 @@ void HoneyTree_SlatherTree(FieldSystem *fieldSystem)
         }
     }
 
-    GetTreeEncounterGroup(munchlaxTree, &tree->encounterGroup);
-
-    if (tree->encounterGroup != TREE_GROUP_NO_ENCOUNTER) {
-        GetTreeEncounterSlot(&tree->encounterSlot);
-
-        tree->encounterTableIndex = GetEncounterTableFromGroup(tree->encounterGroup);
-    } else {
-        tree->encounterTableIndex = 0;
-        tree->encounterSlot = 0;
-        tree->minutesRemaining = 0;
-    }
-
+    GetTreeEncounterGroup(&tree->encounterGroup);
+    GetTreeEncounterSlot(&tree->encounterSlot);
+    tree->encounterTableIndex = GetEncounterTableFromGroup(tree->encounterGroup);
     tree->numShakes = GetShakesFromGroup(tree->encounterGroup);
 
     SpecialEncounter_SetLastSlatheredTreeId(treeId, treeDat);
@@ -195,52 +180,25 @@ void HoneyTree_StopShaking(FieldSystem *fieldSystem)
     }
 }
 
-// Group 0 is no encounter. Group 3 is Munchlax.
-// For munchlax trees the rates are 9/20/70/1.
-// For normal trees the rates are 10/70/20/0.
-static void GetTreeEncounterGroup(const BOOL isMunchlaxTree, u8 *group)
+// Group A is common (60%), group B is uncommon (30%), group C is rare (10%).
+// There is no "no encounter" group: every slathered tree produces a Pokemon.
+static void GetTreeEncounterGroup(u8 *group)
 {
     int roll = LCRNG_RandMod(100);
 
-    if (isMunchlaxTree) {
-        if (roll < 1) {
-            *group = TREE_GROUP_C;
-        } else if (roll < 10) {
-            *group = TREE_GROUP_NO_ENCOUNTER;
-        } else if (roll < 30) {
-            *group = TREE_GROUP_A;
-        } else {
-            *group = TREE_GROUP_B;
-        }
+    if (roll < 60) {
+        *group = TREE_GROUP_A;
+    } else if (roll < 90) {
+        *group = TREE_GROUP_B;
     } else {
-        if (roll < 10) {
-            *group = TREE_GROUP_NO_ENCOUNTER;
-        } else if (roll < 30) {
-            *group = TREE_GROUP_B;
-        } else {
-            *group = TREE_GROUP_A;
-        }
+        *group = TREE_GROUP_C;
     }
 }
 
-// Rates per slot are 40, 20, 20, 10, 5, 5
+// All slots in a tier share the same rate.
 static void GetTreeEncounterSlot(u8 *slot)
 {
-    int roll = LCRNG_RandMod(100);
-
-    if (roll < 5) {
-        *slot = 5;
-    } else if (roll < 10) {
-        *slot = 4;
-    } else if (roll < 20) {
-        *slot = 3;
-    } else if (roll < 40) {
-        *slot = 2;
-    } else if (roll < 60) {
-        *slot = 1;
-    } else {
-        *slot = 0;
-    }
+    *slot = LCRNG_RandMod(6);
 }
 
 // Return value is used to read from the encounter table NARC. This is effectively group - 1.
@@ -380,43 +338,6 @@ static const BOOL SixHoursSinceSlathered(const int minutesLeft)
     } else {
         return FALSE;
     }
-}
-
-static BOOL IsMunchlaxTree(const u32 trainerId, const u8 treeId)
-{
-    u8 i, j;
-    u8 munchlaxTreeIds[4];
-
-    munchlaxTreeIds[0] = (trainerId >> 24) & 0xff;
-    munchlaxTreeIds[1] = (trainerId >> 16) & 0xff;
-    munchlaxTreeIds[2] = (trainerId >> 8) & 0xff;
-    munchlaxTreeIds[3] = trainerId & 0xff;
-
-    munchlaxTreeIds[0] %= NUM_HONEY_TREES;
-    munchlaxTreeIds[1] %= NUM_HONEY_TREES;
-    munchlaxTreeIds[2] %= NUM_HONEY_TREES;
-    munchlaxTreeIds[3] %= NUM_HONEY_TREES;
-
-    // Increments tree IDs if they are equal, so the player will always have 4 possible Munchlax trees.
-    for (i = 1; i < 4; i++) {
-        for (j = 0; j < i; j++) {
-            if (munchlaxTreeIds[j] == munchlaxTreeIds[i]) {
-                munchlaxTreeIds[i]++;
-
-                if (munchlaxTreeIds[i] >= NUM_HONEY_TREES) {
-                    munchlaxTreeIds[i] = 0;
-                }
-            }
-        }
-    }
-
-    for (i = 0; i < 4; i++) {
-        if (treeId == munchlaxTreeIds[i]) {
-            return TRUE;
-        }
-    }
-
-    return FALSE;
 }
 
 int HoneyTree_GetSpecies(FieldSystem *fieldSystem)

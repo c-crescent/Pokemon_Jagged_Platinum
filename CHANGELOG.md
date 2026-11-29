@@ -24,6 +24,7 @@ are listed here.
 - Nidorina and Nidoqueen can now breed normally.
 - Learnsets are now fully normalised, non-Legendary / Mythical / Unown Pokemon now caps out their learnset at level 60.
 - Evolutions should now learns the level-up moves their pre-evolutions learn unless it exceeds the 20 move limit.
+- Honey Trees no longer fail to produce an encounter once slathered. Munchlax can now be encountered normally under any tree.
 
 #### Moves
 - All changed moves might have learnsets updates to accommodate.
