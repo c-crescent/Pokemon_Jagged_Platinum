@@ -9,7 +9,7 @@
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_BUG",
-    "power": 90,
+    "power": 95,
     "accuracy": 100,
     "pp": 10,
     "effect": {

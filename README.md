@@ -88,6 +88,10 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
   - Acc: 100(+20)
   - PP: 20(+10)
 
+- Bug Buzz
+  - BP: 95(+5)
+  - Now a standard late game special Bug move.
+
 - Bullet Seed
   - BP: 25(+15)
   - PP: 20(-10)
