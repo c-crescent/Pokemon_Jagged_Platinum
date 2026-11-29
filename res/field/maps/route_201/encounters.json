@@ -43,11 +43,11 @@
         },
         {
             "level": 2,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_NIDORAN_M"
         },
         {
             "level": 2,
-            "species": "SPECIES_GROWLITHE"
+            "species": "SPECIES_NIDORAN_F"
         }
     ],
     "swarms": [
