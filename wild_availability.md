@@ -21,9 +21,9 @@ at all.
   and Honey Trees. Evolutions, gifts, starter/fossil/egg/trade, and static or
   scripted (non-table) battles are **not** counted.
 
-## 1. Catchable before the post-game (127)
+## 1. Catchable before the post-game (137)
 
-Nidoran♀, Nidoran♂, Zubat, Oddish, Paras, Meowth, Psyduck, Abra, Machop, Bellsprout, Tentacool, Geodude, Ponyta, Slowpoke, Magnemite, Farfetch'd, Doduo, Grimer, Shellder, Gastly, Onix, Drowzee, Voltorb, Exeggcute, Cubone, Lickitung, Rhyhorn, Tangela, Kangaskhan, Goldeen, Staryu, Scyther, Tauros, Magikarp, Lapras, Ditto, Eevee, Dratini, Sentret, Hoothoot, Chinchou, Pichu, Cleffa, Igglybuff, Natu, Mareep, Hoppip, Aipom, Sunkern, Yanma, Wooper, Girafarig, Dunsparce, Gligar, Snubbull, Qwilfish, Heracross, Sneasel, Swinub, Delibird, Houndour, Phanpy, Stantler, Smeargle, Tyrogue, Miltank, Larvitar, Poochyena, Zigzagoon, Wurmple, Wingull, Ralts, Shroomish, Slakoth, Nincada, Azurill, Nosepass, Skitty, Aron, Meditite, Electrike, Plusle, Minun, Gulpin, Carvanha, Wailmer, Spoink, Swablu, Barboach, Corphish, Baltoy, Feebas, Castform, Kecleon, Duskull, Tropius, Absol, Snorunt, Luvdisc, Bagon, Starly, Bidoof, Kricketot, Shinx, Budew, Burmy, Combee, Pachirisu, Buizel, Cherubi, Shellos, Buneary, Chingling, Bronzor, Bonsly, Mime Jr, Happiny, Chatot, Gible, Munchlax, Hippopotas, Skorupi, Croagunk, Carnivine, Finneon, Mantyke, Snover
+Nidoran♀, Nidoran♂, Zubat, Oddish, Paras, Meowth, Psyduck, Abra, Machop, Bellsprout, Tentacool, Geodude, Ponyta, Slowpoke, Magnemite, Farfetch'd, Doduo, Grimer, Shellder, Gastly, Onix, Drowzee, Voltorb, Exeggcute, Cubone, Lickitung, Rhyhorn, Tangela, Kangaskhan, Goldeen, Staryu, Scyther, Tauros, Magikarp, Lapras, Ditto, Eevee, Dratini, Sentret, Hoothoot, Chinchou, Pichu, Cleffa, Igglybuff, Natu, Mareep, Hoppip, Aipom, Sunkern, Yanma, Wooper, Girafarig, Dunsparce, Gligar, Snubbull, Qwilfish, Heracross, Sneasel, Swinub, Delibird, Houndour, Phanpy, Stantler, Smeargle, Tyrogue, Miltank, Larvitar, Poochyena, Zigzagoon, Wurmple, Wingull, Ralts, Shroomish, Slakoth, Nincada, Azurill, Nosepass, Skitty, Aron, Meditite, Electrike, Plusle, Minun, Gulpin, Carvanha, Wailmer, Spoink, Swablu, Barboach, Corphish, Baltoy, Feebas, Castform, Kecleon, Duskull, Tropius, Absol, Snorunt, Luvdisc, Bagon, Starly, Bidoof, Kricketot, Shinx, Budew, Burmy, Combee, Pachirisu, Buizel, Cherubi, Shellos, Buneary, Chingling, Bronzor, Bonsly, Mime Jr, Happiny, Chatot, Gible, Munchlax, Hippopotas, Skorupi, Croagunk, Carnivine, Finneon, Mantyke, Snover, Seel, Ledyba, Spinarak, Elekid, Magby, Taillow, Whismur, Shuppet, Wynaut, Spheal
 
 ## 2. First catchable only during the post-game (26)
 
@@ -56,13 +56,20 @@ encountered in the wild at all.
 
 Caterpie, Weedle, Ekans, Sandshrew, Vulpix, Growlithe, Pineco, Shuckle, Teddiursa, Lotad, Seedot, Sableye, Mawile, Zangoose, Seviper, Lunatone, Solrock
 
-## 4. Not wild-obtainable at all (40)
+## 4. Not wild-obtainable at all (30)
 
-No encounter table of any kind lists these as a wild species (including dual-slot).
-They are obtainable only through gifts, starters, fossils, eggs, trades, or static /
-scripted encounters — outside the scope of wild encounters.
+No encounter table of any kind lists these as a wild species (including dual-slot),
+and neither do their evolutions — so there is no evolution bearing to place them
+alongside. They are obtainable only through gifts, starters, fossils, eggs, trades,
+or static / scripted encounters.
 
-Bulbasaur, Charmander, Squirtle, Seel, Porygon, Omanyte, Kabuto, Aerodactyl, Chikorita, Cyndaquil, Totodile, Ledyba, Spinarak, Murkrow, Misdreavus, Elekid, Magby, Treecko, Torchic, Mudkip, Taillow, Whismur, Trapinch, Lileep, Anorith, Shuppet, Wynaut, Spheal, Clamperl, Turtwig, Chimchar, Piplup, Cranidos, Shieldon, Drifloon, Glameow, Stunky, Spiritomb, Riolu, Rotom
+Bulbasaur, Charmander, Squirtle, Porygon, Omanyte, Kabuto, Aerodactyl, Chikorita, Cyndaquil, Totodile, Murkrow, Misdreavus, Treecko, Torchic, Mudkip, Trapinch, Lileep, Anorith, Clamperl, Turtwig, Chimchar, Piplup, Cranidos, Shieldon, Drifloon, Glameow, Stunky, Spiritomb, Riolu, Rotom
+
+> Ten species moved from this bucket into section 1: Seel, Ledyba, Spinarak, Elekid,
+> Magby, Taillow, Whismur, Shuppet, Wynaut and Spheal. Each was placed in a land slot
+> **alongside its wild evolution** (Dewgong, Ledian, Ariados, Electabuzz, Magmar,
+> Swellow, Loudred, Banette, Wobbuffet, Sealeo), by replacing a duplicate slot so the
+> displaced species still appears in that location.
 
 ---
 
@@ -70,8 +77,8 @@ Bulbasaur, Charmander, Squirtle, Seel, Porygon, Omanyte, Kabuto, Aerodactyl, Chi
 
 | Bucket | Count |
 |--------|------:|
-| Catchable before post-game | 127 |
+| Catchable before post-game | 137 |
 | Post-game only | 26 |
 | Dual-slot only (needs GBA cart) | 17 |
-| Not wild at all | 40 |
+| Not wild at all | 30 |
 | **Total first forms** | **210** |
