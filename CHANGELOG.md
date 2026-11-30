@@ -13,6 +13,7 @@ are listed here.
 
 ### Added
 - The summary screen colors stats raised by the Pokémon's nature red and stats lowered by it blue.
+- EVs and IVs are shown in Summary Screen
 
 ### Updated
 
