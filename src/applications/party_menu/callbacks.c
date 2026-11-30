@@ -55,6 +55,9 @@ static enum PartyMenuState PartyMenuCB_RareCandy_SelectCount(PartyMenuApplicatio
 static enum PartyMenuState PartyMenuCB_RareCandy_Start(PartyMenuApplication *application);
 static void RareCandy_PrintCount(PartyMenuApplication *application, BOOL drawBox);
 static void RareCandy_SaveStats(PartyMenuApplication *application);
+static u16 CountUsefulItemUses(PartyMenuApplication *application, u16 available);
+static enum PartyMenuState PartyMenuCB_EVItem_SelectCount(PartyMenuApplication *application);
+static enum PartyMenuState PartyMenuCB_EVItem_Start(PartyMenuApplication *application);
 static enum PartyMenuState PartyMenuCB_TeachMove_ForgetMove(PartyMenuApplication *application);
 static enum PartyMenuState PartyMenuCB_TeachMove_PromptStopTrying(PartyMenuApplication *application);
 static enum PartyMenuState PartyMenuCB_TeachMove_StopTrying(PartyMenuApplication *application);
@@ -352,6 +355,10 @@ static void BufferUsedItemMessage(PartyMenuApplication *application, u16 itemID,
 
 void PartyMenu_SetItemUseCallback(PartyMenuApplication *application)
 {
+    // Number of items to use at once. Only Rare Candies, vitamins and
+    // EV-reducing berries let the player pick more than one.
+    application->rareCandySelection = 1;
+
     switch (NormalizeItemEffect(application->partyMenu->usedItemID)) {
     case ITEMEFFECT_NONE:
     case ITEMEFFECT_INVALID:
@@ -384,26 +391,37 @@ void PartyMenu_SetItemUseCallback(PartyMenuApplication *application)
     case ITEMEFFECT_CURE_CONFUSION:
     case ITEMEFFECT_CURE_ALL_STATUS:
     case ITEMEFFECT_CURE_INFATUATION:
-    case ITEMEFFECT_ADD_HP_EVS:
-    case ITEMEFFECT_ADD_ATK_EVS:
-    case ITEMEFFECT_ADD_DEF_EVS:
-    case ITEMEFFECT_ADD_SPEED_EVS:
-    case ITEMEFFECT_ADD_SPATK_EVS:
-    case ITEMEFFECT_ADD_SPDEF_EVS:
     case ITEMEFFECT_INCREASE_PP:
     case ITEMEFFECT_MAXIMIZE_PP:
     case ITEMEFFECT_RESTORE_PP:
         application->callback = PartyMenuCB_UseItem_Basic;
         break;
 
+    case ITEMEFFECT_ADD_HP_EVS:
+    case ITEMEFFECT_ADD_ATK_EVS:
+    case ITEMEFFECT_ADD_DEF_EVS:
+    case ITEMEFFECT_ADD_SPEED_EVS:
+    case ITEMEFFECT_ADD_SPATK_EVS:
+    case ITEMEFFECT_ADD_SPDEF_EVS:
     case ITEMEFFECT_SUB_HP_EVS:
     case ITEMEFFECT_SUB_ATK_EVS:
     case ITEMEFFECT_SUB_DEF_EVS:
     case ITEMEFFECT_SUB_SPEED_EVS:
     case ITEMEFFECT_SUB_SPATK_EVS:
-    case ITEMEFFECT_SUB_SPDEF_EVS:
-        application->callback = PartyMenuCB_UseItem_SubtractEVs;
-        break;
+    case ITEMEFFECT_SUB_SPDEF_EVS: {
+        // Vitamins and EV-reducing berries: up to as many as would still have
+        // an effect. The first one has already been taken from the bag.
+        u16 available = Bag_GetItemQuantity(application->partyMenu->bag, application->partyMenu->usedItemID, HEAP_ID_PARTY_MENU) + 1;
+
+        application->rareCandySelectionMax = CountUsefulItemUses(application, available);
+
+        if (application->rareCandySelectionMax > 1) {
+            RareCandy_PrintCount(application, TRUE);
+            application->callback = PartyMenuCB_EVItem_SelectCount;
+        } else {
+            application->callback = PartyMenuCB_EVItem_Start;
+        }
+    } break;
 
     case ITEMEFFECT_RESTORE_HP:
         application->callback = PartyMenuCB_UseItem_RestoreHP;
@@ -427,13 +445,15 @@ enum PartyMenuState PartyMenuCB_PrintThenWaitABPress(PartyMenuApplication *appli
 
 static enum PartyMenuState PartyMenuCB_UseItem_Basic(PartyMenuApplication *application)
 {
-    Party_ApplyItemEffectsToMember(
-        application->partyMenu->party,
-        application->partyMenu->usedItemID,
-        application->currPartySlot,
-        0,
-        GetCurrentMapLabel(application),
-        HEAP_ID_PARTY_MENU);
+    for (int i = 0; i < application->rareCandySelection; i++) {
+        Party_ApplyItemEffectsToMember(
+            application->partyMenu->party,
+            application->partyMenu->usedItemID,
+            application->currPartySlot,
+            0,
+            GetCurrentMapLabel(application),
+            HEAP_ID_PARTY_MENU);
+    }
 
     PartyMenu_LoadMember(application, application->currPartySlot);
     PartyMenu_DrawMemberPanelData(application, application->currPartySlot);
@@ -461,13 +481,15 @@ static enum PartyMenuState PartyMenuCB_UseItem_SubtractEVs(PartyMenuApplication 
         Pokemon_GetValue(mon, MON_DATA_FRIENDSHIP, NULL),
     };
 
-    Party_ApplyItemEffectsToMember(
-        application->partyMenu->party,
-        application->partyMenu->usedItemID,
-        application->currPartySlot,
-        0,
-        GetCurrentMapLabel(application),
-        HEAP_ID_PARTY_MENU);
+    for (int i = 0; i < application->rareCandySelection; i++) {
+        Party_ApplyItemEffectsToMember(
+            application->partyMenu->party,
+            application->partyMenu->usedItemID,
+            application->currPartySlot,
+            0,
+            GetCurrentMapLabel(application),
+            HEAP_ID_PARTY_MENU);
+    }
 
     PartyMenu_LoadMember(application, application->currPartySlot);
     PartyMenu_DrawMemberPanelData(application, application->currPartySlot);
@@ -727,6 +749,70 @@ static enum PartyMenuState PartyMenuCB_RareCandy_SelectCount(PartyMenuApplicatio
     }
 
     return PARTY_MENU_STATE_EXEC_CALLBACK;
+}
+
+// How many of the used item would still have an effect on the Pokemon, up to
+// `available`. Simulated on a copy so the EV caps and friendship gains follow
+// the normal item rules exactly.
+static u16 CountUsefulItemUses(PartyMenuApplication *application, u16 available)
+{
+    Pokemon *mon = Party_GetPokemonBySlotIndex(application->partyMenu->party, application->currPartySlot);
+    Pokemon *copy = Pokemon_New(HEAP_ID_PARTY_MENU);
+    u16 uses = 0;
+
+    Pokemon_Copy(mon, copy);
+
+    while (uses < available && Pokemon_CheckItemEffects(copy, application->partyMenu->usedItemID, 0, HEAP_ID_PARTY_MENU) == TRUE) {
+        Pokemon_ApplyItemEffects(copy, application->partyMenu->usedItemID, 0, GetCurrentMapLabel(application), HEAP_ID_PARTY_MENU);
+        uses++;
+    }
+
+    Heap_Free(copy);
+
+    // The item was already checked as usable once.
+    return uses > 0 ? uses : 1;
+}
+
+static enum PartyMenuState PartyMenuCB_EVItem_SelectCount(PartyMenuApplication *application)
+{
+    if (Text_IsPrinterActive(application->textPrinterID)) {
+        return PARTY_MENU_STATE_EXEC_CALLBACK;
+    }
+
+    if (sub_0208C15C(&application->rareCandySelection, application->rareCandySelectionMax) != FALSE) {
+        Sound_PlayEffect(SEQ_SE_DP_BAG_004_sseq);
+        RareCandy_PrintCount(application, FALSE);
+    } else if (JOY_NEW(PAD_BUTTON_A)) {
+        Sound_PlayEffect(SE_CONFIRM_sseq_3);
+        return PartyMenuCB_EVItem_Start(application);
+    } else if (JOY_NEW(PAD_BUTTON_B)) {
+        // Cancelled: give back the item taken when it was checked.
+        Sound_PlayEffect(SE_CONFIRM_sseq_3);
+        Bag_TryAddItem(application->partyMenu->bag, application->partyMenu->usedItemID, 1, HEAP_ID_PARTY_MENU);
+        application->partyMenu->menuSelectionResult = PARTY_MENU_EXIT_CODE_DONE;
+        return PARTY_MENU_STATE_FADE_OUT;
+    }
+
+    return PARTY_MENU_STATE_EXEC_CALLBACK;
+}
+
+static enum PartyMenuState PartyMenuCB_EVItem_Start(PartyMenuApplication *application)
+{
+    if (application->rareCandySelection > 1) {
+        Bag_TryRemoveItem(application->partyMenu->bag, application->partyMenu->usedItemID, application->rareCandySelection - 1, HEAP_ID_PARTY_MENU);
+    }
+
+    switch (NormalizeItemEffect(application->partyMenu->usedItemID)) {
+    case ITEMEFFECT_SUB_HP_EVS:
+    case ITEMEFFECT_SUB_ATK_EVS:
+    case ITEMEFFECT_SUB_DEF_EVS:
+    case ITEMEFFECT_SUB_SPEED_EVS:
+    case ITEMEFFECT_SUB_SPATK_EVS:
+    case ITEMEFFECT_SUB_SPDEF_EVS:
+        return PartyMenuCB_UseItem_SubtractEVs(application);
+    default:
+        return PartyMenuCB_UseItem_Basic(application);
+    }
 }
 
 static enum PartyMenuState PartyMenuCB_RareCandy_Start(PartyMenuApplication *application)

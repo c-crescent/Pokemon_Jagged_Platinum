@@ -20,7 +20,10 @@
 
 #define PP_UP_REQUIREMENT 5 // Moves with fewer max PP can't benefit from PP Ups (e.g. Sketch)
 
-#define MAX_EV_VITAMIN 100
+// Vitamins (Protein, Iron, ...) can raise a stat's EVs up to 252 instead of
+// stopping at 100. 252 is the highest multiple of 4 below the 255 per-stat
+// maximum, so no EVs are wasted (every 4 EVs give 1 stat point).
+#define MAX_EV_VITAMIN 252
 #define EV_UNCHANGED   -1
 
 #define HEAL_FULL_HP    255
