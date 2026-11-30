@@ -12,6 +12,7 @@ are listed here.
 ## [0.2.0]
 
 ### Added
+- The summary screen colors stats raised by the Pokémon's nature red and stats lowered by it blue.
 
 ### Updated
 
