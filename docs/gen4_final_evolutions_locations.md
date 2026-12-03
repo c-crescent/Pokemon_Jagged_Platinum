@@ -6,7 +6,8 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - Land Lv/% = slot level and slot chance; water Lv = level range and slot chance.
 - Swarm / Day / Night / Radar / GBA-slot entries replace slots under those conditions only.
-- Generated from `res/field/maps/*/encounters.json`. Honey trees are covered in their own section below.
+- Generated from `res/field/maps/*/encounters.json`. Honey trees, gifts and evolution requirements are covered in their own sections below.
+- Radar / GBA-slot entries are conditional: GBA slots need the matching GBA cartridge inserted in the DS and the National Dex.
 
 ## Summary
 
@@ -60,11 +61,11 @@ Post-game maps follow `docs/encounters_by_level.md`.
 | 471 | Glaceon | Eevee → Glaceon | Yes |
 | 472 | Gliscor | Gligar → Gliscor | Yes |
 | 473 | Mamoswine | Swinub → Piloswine → Mamoswine | Yes |
-| 474 | Porygon-Z | Porygon → Porygon2 → Porygon-Z | Yes |
+| 474 | Porygon-Z | Porygon → Porygon2 → Porygon-Z | Yes (day only) / gift |
 | 475 | Gallade | Ralts → Kirlia → Gallade | Yes |
 | 476 | Probopass | Nosepass → Probopass | Yes |
 | 477 | Dusknoir | Duskull → Dusclops → Dusknoir | Yes |
-| 478 | Froslass | Snorunt → Froslass | Yes |
+| 478 | Froslass | Snorunt → Froslass | Yes (night only) |
 | 479 | Rotom | Rotom | No |
 
 ## #389 Torterra
@@ -542,13 +543,13 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Leafeon**: no wild encounters
 - **Eevee**
-  - Trophy Garden: Land Lv22 5%, daily_encounters
+  - Trophy Garden: Land Lv22 5%
 
 ## #471 Glaceon
 
 - **Glaceon**: no wild encounters
 - **Eevee**
-  - Trophy Garden: Land Lv22 5%, daily_encounters
+  - Trophy Garden: Land Lv22 5%
 
 ## #472 Gliscor
 
@@ -702,3 +703,48 @@ chance to repeat the previous group. Level 5–15 (Hustle/Vital Spirit/Pressure 
 Gen 4 final evolutions obtainable this way: Wormadam, Mothim (Burmy), Vespiquen (female
 Combee only), Cherrim (Cherubi), Ambipom (Aipom). Munchlax → Snorlax, Wurmple, Heracross
 and Shuckle are not Gen 4 final evolutions.
+
+## Great Marsh and Trophy Garden Daily Rotations (removed)
+
+The random daily rotations are disabled in this repo: the call sites in
+`src/overlay006/wild_encounters.c` and `great_marsh_binoculars.c` are commented out ("Great Marsh daily
+rotation removed; kept for reference"), and commit `b603ab9e` rolled the marsh's random encounters into
+the static tables. The Great Marsh areas therefore use only their normal `great_marsh_*/encounters.json`
+tables, which are already included above. `encounters_great_marsh_lookout.json` and the Trophy Garden
+`daily_encounters` list are unused data and are not counted.
+
+## Gifts
+
+| Pokémon | Source | Level | Leads to |
+|---|---|---|---|
+| Eevee | Hearthome City NW house (`hearthome_city_northwest_house/scripts.s`) | 20 | Leafeon, Glaceon |
+| Porygon | Veilstone City NE house (`veilstone_city_northeast_house/scripts.s`) | 25 | Porygon-Z |
+| Togepi (egg) | Eterna City | – | Togekiss |
+| Riolu (egg) | Iron Island B2F | – | Lucario |
+
+Porygon's only wild source is the Trophy Garden day slot, so the Veilstone gift is the reliable route to Porygon-Z.
+
+## Evolution Requirements for Non-Level Evolutions
+
+Items and where this repo places them (events, hidden items, Pickup). Post-game follows `docs/encounters_by_level.md`.
+
+| Final | Evolves from | Requirement | Item location(s) |
+|---|---|---|---|
+| Roserade | Roselia | Shiny Stone | Iron Island B3F; Route 228 *(post-game)*; hidden items, Pickup |
+| Togekiss | Togetic | Shiny Stone | as above |
+| Mismagius | Misdreavus | Dusk Stone | Veilstone Galactic Warehouse; Victory Road 1F Room 2 *(post-game)*; hidden items, Pickup |
+| Honchkrow | Murkrow | Dusk Stone | as above |
+| Gallade | Kirlia (male) | Dawn Stone | Mt. Coronet 1F South; Route 225 *(post-game)*; hidden items, Pickup |
+| Froslass | Snorunt (female) | Dawn Stone | as above |
+| Leafeon | Eevee | Leaf Stone | Floaroma Meadow; hidden items, Underground |
+| Glaceon | Eevee | Hold Nevermeltice, level up (day/night) | Mt. Coronet Iceberg Ruins |
+| Rhyperior | Rhydon | Hold Protector, level up | Iron Island B1F; Route 228 *(post-game)* |
+| Electivire | Electabuzz | Hold Electirizer, level up | Valley Windworks outside |
+| Magmortar | Magmar | Hold Magmarizer, level up | Route 214 |
+| Porygon-Z | Porygon2 | Hold Dubious Disc, level up | Galactic HQ 1F; Route 225 *(post-game)* |
+| (Porygon2) | Porygon | Hold Upgrade, level up | Eterna City South house; Team Galactic Eterna Building 4F; Route 224 *(post-game)* |
+| Dusknoir | Dusclops | Hold Reaper Cloth, level up | Acuity Lakefront; Turnback Cave Giratina room; Route 229 *(post-game)* |
+
+Gender-locked level evolutions: Wormadam (female Burmy) / Mothim (male Burmy) at 20, Vespiquen (female Combee) at 21.
+
+Every one of these items has at least one source on a map not marked post-game, so none of these evolutions looks blocked behind the post-game. Reachability of one-time story locations (Galactic HQ, Warehouse, Eterna Building) was not checked.
