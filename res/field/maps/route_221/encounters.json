@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 29,
-            "species": "SPECIES_FLOATZEL"
+            "species": "SPECIES_STUNKY"
         },
         {
             "level": 28,
@@ -183,7 +183,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_CLAMPERL"
         },
         {
             "level_max": 40,
