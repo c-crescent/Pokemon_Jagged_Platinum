@@ -15,6 +15,13 @@ are listed here.
 - The summary screen colors stats raised by the Pokémon's nature red and stats lowered by it blue.
 - EVs and IVs are shown in Summary Screen
 - Added the ability to use Vitamins & EV-reduction Berry in bulk. Vitamins no longer have a 100 EV Cap.
+- Canalave Mart now sells every fossil: Helix Fossil, Dome Fossil, Old Amber, Root Fossil, Claw Fossil, Skull Fossil and Armor Fossil.
+- Pokémon exclusive to Diamond / Pearl are now available in the wild:
+  - Murkrow and Misdreavus: Eterna Forest (night) and Lost Tower.
+  - Stunky: Routes 206, 214 and 221.
+  - Glameow: Routes 218 and 222.
+  - Trapinch: Route 228.
+  - Clamperl: Route 221 (Super Rod).
 
 ### Updated
 
