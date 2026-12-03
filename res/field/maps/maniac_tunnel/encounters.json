@@ -63,10 +63,10 @@
         "SPECIES_GEODUDE"
     ],
     "radar": [
-        "SPECIES_GEODUDE",
-        "SPECIES_HIPPOPOTAS",
-        "SPECIES_GEODUDE",
-        "SPECIES_HIPPOPOTAS"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 100,
     "rate_form1": 100,

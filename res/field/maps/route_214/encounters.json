@@ -63,10 +63,10 @@
         "SPECIES_ZUBAT"
     ],
     "radar": [
-        "SPECIES_POOCHYENA",
-        "SPECIES_POOCHYENA",
-        "SPECIES_POOCHYENA",
-        "SPECIES_POOCHYENA"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 100,
     "rate_form1": 100,

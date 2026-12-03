@@ -63,10 +63,10 @@
         "SPECIES_GRAVELER"
     ],
     "radar": [
-        "SPECIES_GOLBAT",
-        "SPECIES_WEEZING",
-        "SPECIES_SLUGMA",
-        "SPECIES_RHYHORN"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 100,
     "rate_form1": 100,

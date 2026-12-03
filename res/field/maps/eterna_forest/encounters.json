@@ -63,10 +63,10 @@
         "SPECIES_MISDREAVUS"
     ],
     "radar": [
-        "SPECIES_NINCADA",
-        "SPECIES_NINCADA",
-        "SPECIES_NINCADA",
-        "SPECIES_NINCADA"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 0,
     "rate_form1": 0,

@@ -63,10 +63,10 @@
         "SPECIES_BUIZEL"
     ],
     "radar": [
-        "SPECIES_SWELLOW",
-        "SPECIES_SWELLOW",
-        "SPECIES_SWELLOW",
-        "SPECIES_SWELLOW"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 100,
     "rate_form1": 100,

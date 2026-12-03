@@ -63,10 +63,10 @@
         "SPECIES_SNORUNT"
     ],
     "radar": [
-        "SPECIES_MEDITITE",
-        "SPECIES_SNEASEL",
-        "SPECIES_GRAVELER",
-        "SPECIES_SNOVER"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 0,
     "rate_form1": 0,

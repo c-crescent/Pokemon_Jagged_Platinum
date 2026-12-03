@@ -63,10 +63,10 @@
         "SPECIES_ODDISH"
     ],
     "radar": [
-        "SPECIES_PELIPPER",
-        "SPECIES_GASTRODON",
-        "SPECIES_BEAUTIFLY",
-        "SPECIES_DUSTOX"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 100,
     "rate_form1": 100,

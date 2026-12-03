@@ -286,8 +286,8 @@
     {
       "id": "PoketchCo3F_Text_DescriptionTrainerCounter",
       "en_US": [
-        "The Trainer Counter tracks the\n",
-        "performance of the Poké Radar.\r",
+        "The Trainer Counter tracks your\n",
+        "encounter streaks.\r",
         "It shows how often you have met\n",
         "the same kind of Pokémon in a row.\r"
       ]

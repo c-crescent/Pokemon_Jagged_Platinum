@@ -63,10 +63,10 @@
         "SPECIES_NOCTOWL"
     ],
     "radar": [
-        "SPECIES_LOUDRED",
-        "SPECIES_LOUDRED",
-        "SPECIES_LOUDRED",
-        "SPECIES_LOUDRED"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 0,
     "rate_form1": 0,
