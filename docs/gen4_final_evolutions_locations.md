@@ -5,9 +5,8 @@ with every wild encounter of it **and its pre-evolutions** (any generation).
 Post-game maps follow `docs/encounters_by_level.md`.
 
 - Land / Surf / rod entries give the level range found on that map.
-- Swarm / Day / Night / GBA-slot entries replace slots under those conditions only.
+- Swarm / Day / Night entries replace slots under those conditions only.
 - Generated from `res/field/maps/*/encounters.json`. Honey trees, gifts and evolution requirements are covered in their own sections below.
-- GBA-slot entries are conditional: they need the matching GBA cartridge inserted in the DS and the National Dex.
 
 ## Summary
 
@@ -90,7 +89,7 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Staraptor**: no wild encounters
 - **Staravia**
-  - Lake Valor: Land Lv38–40, Swarm, Day, Night, Emerald slot, FireRed slot, LeafGreen slot
+  - Lake Valor: Land Lv38–40, Swarm, Day, Night
   - Route 209: Land Lv18–19, Day
   - Route 210 South: Land Lv19, Swarm
   - Route 212 North: Land Lv21–23, Day
@@ -98,11 +97,11 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Sendoff Spring: Land Lv38–40, Day
   - Valor Lakefront: Land Lv26–28, Day
 - **Starly**
-  - Lake Verity: Land Lv2–4, Swarm, Day, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Lake Verity Low Water: Land Lv2–4, Swarm, Day, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 201: Land Lv2–3, Day, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Route 202: Land Lv2–4, Day, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Route 203: Land Lv4–5, Day, FireRed slot, LeafGreen slot
+  - Lake Verity: Land Lv2–4, Swarm, Day, Night
+  - Lake Verity Low Water: Land Lv2–4, Swarm, Day
+  - Route 201: Land Lv2–3, Day
+  - Route 202: Land Lv2–4, Day
+  - Route 203: Land Lv4–5, Day
   - Route 204 North: Land Lv9, Swarm
   - Route 204 South: Land Lv4, Swarm
 
@@ -115,20 +114,20 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Great Marsh 4: Land Lv27–28, Swarm, Day
   - Great Marsh 5: Land Lv26–27, Swarm, Day
   - Great Marsh 6: Land Lv26–27, Swarm, Day
-  - Lake Acuity: Land Lv39, Swarm, FireRed slot, LeafGreen slot
-  - Lake Valor: Land Lv39–41, Swarm, Day, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 208: Land Lv18–19, Emerald slot, FireRed slot, LeafGreen slot
+  - Lake Acuity: Land Lv39, Swarm
+  - Lake Valor: Land Lv39–41, Swarm, Day, Night
+  - Route 208: Land Lv18–19
   - Route 209: Land Lv18–19
   - Route 210 North: Land Lv28, Swarm
   - Sendoff Spring: Land Lv37–38, Swarm
-  - Valor Lakefront: Land Lv25–27, Swarm, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Valor Lakefront: Land Lv25–27, Swarm
 - **Bidoof**
   - Eterna Forest: Land Lv12
-  - Lake Verity: Land Lv2–4, Swarm, Day, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Lake Verity Low Water: Land Lv2–4, Swarm, Day, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 201: Land Lv2–3, Day, Night, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Route 202: Land Lv3–4, Day, Night, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Route 203: Land Lv5, Day, FireRed slot, LeafGreen slot
+  - Lake Verity: Land Lv2–4, Swarm, Day, Night
+  - Lake Verity Low Water: Land Lv2–4, Swarm, Day, Night
+  - Route 201: Land Lv2–3, Day, Night
+  - Route 202: Land Lv3–4, Day, Night
+  - Route 203: Land Lv5, Day
   - Route 204 North: Land Lv9, Swarm
   - Route 204 South: Land Lv4, Swarm
   - Route 205 North: Land Lv12–14, Swarm
@@ -167,11 +166,11 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Roserade**: no wild encounters
 - **Roselia**
-  - Route 208: Land Lv19, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 208: Land Lv19
   - Route 209: Land Lv19–20
   - Route 210 South: Land Lv20–21
-  - Route 212 North: Land Lv22–24, Swarm, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 221: Land Lv28–29, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 212 North: Land Lv22–24, Swarm
+  - Route 221: Land Lv28–29, Day, Night
   - Route 224 *(post-game)*: Land Lv50
   - Route 229 *(post-game)*: Land Lv48–49
   - Route 230 *(post-game)*: Land Lv49
@@ -180,7 +179,7 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Eterna Forest: Day
   - Route 204 North: Land Lv9–10, Day
   - Route 204 South: Land Lv4–5, Day
-  - Route 205 North: Land Lv12–13, Swarm, Day, Ruby slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 205 North: Land Lv12–13, Swarm, Day
   - Route 208: Land Lv18–19, Day
 
 ## #409 Rampardos
@@ -217,21 +216,21 @@ Post-game maps follow `docs/encounters_by_level.md`.
 ## #419 Floatzel
 
 - **Floatzel**
-  - Fuego Ironworks Outside: Land Lv29–31, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 218: Land Lv29–31, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 221: Land Lv31, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Fuego Ironworks Outside: Land Lv29–31, Day, Night
+  - Route 218: Land Lv29–31, Night
+  - Route 221: Land Lv31, Night
   - Route 222: Land Lv40, Night
   - Route 224 *(post-game)*: Land Lv50
-  - Route 230 *(post-game)*: Land Lv48, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 230 *(post-game)*: Land Lv48
   - Victory Road 1F Room 1 *(post-game)*: Land Lv47–49, Swarm
   - Victory Road 1F Room 2 *(post-game)*: Land Lv48–50, Swarm, Surf Lv35–55
   - Victory Road 1F Room 3 *(post-game)*: Land Lv47–49, Swarm
   - Victory Road B1F: Land Lv42–44, Swarm, Surf Lv30–50
 - **Buizel**
-  - Route 205 South: Land Lv10–11, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 212 South: Land Lv23–25, Day, Night, Ruby slot, Emerald slot, LeafGreen slot
-  - Route 213: Land Lv23–25, Swarm, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Valley Windworks Outside: Land Lv9–11, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 205 South: Land Lv10–11, Day, Night
+  - Route 212 South: Land Lv23–25, Day, Night
+  - Route 213: Land Lv23–25, Swarm, Night
+  - Valley Windworks Outside: Land Lv9–11, Day, Night
 
 ## #421 Cherrim
 
@@ -242,23 +241,23 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Gastrodon**
   - Canalave City: Surf Lv20–40
-  - Fuego Ironworks Outside: Land Lv30–31, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot, Surf Lv20–40
+  - Fuego Ironworks Outside: Land Lv30–31, Night, Surf Lv20–40
   - Pastoria City: Surf Lv20–40
   - Route 205 South: Surf Lv20–40
   - Route 212 South: Surf Lv20–40
   - Route 213: Surf Lv20–40
-  - Route 218: Land Lv30, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot, Surf Lv20–40
+  - Route 218: Land Lv30, Night, Surf Lv20–40
   - Route 224 *(post-game)*: Land Lv49, Surf Lv35–55
   - Valley Windworks Outside: Surf Lv20–40
 - **Shellos**
   - Canalave City: Surf Lv20–30
   - Fuego Ironworks Outside: Surf Lv20–30
   - Pastoria City: Surf Lv20–30
-  - Route 205 South: Land Lv9–12, Swarm, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot, Surf Lv20–30
-  - Route 212 South: Land Lv23–25, Swarm, Day, Night, Ruby slot, Emerald slot, LeafGreen slot, Surf Lv20–30
-  - Route 213: Land Lv24–26, Swarm, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot, Surf Lv20–30
+  - Route 205 South: Land Lv9–12, Swarm, Day, Night, Surf Lv20–30
+  - Route 212 South: Land Lv23–25, Swarm, Day, Night, Surf Lv20–30
+  - Route 213: Land Lv24–26, Swarm, Night, Surf Lv20–30
   - Route 218: Surf Lv20–30
-  - Valley Windworks Outside: Land Lv9–12, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot, Surf Lv20–30
+  - Valley Windworks Outside: Land Lv9–12, Day, Night, Surf Lv20–30
 
 ## #424 Ambipom
 
@@ -274,7 +273,7 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Lopunny**: no wild encounters
 - **Buneary**
-  - Eterna Forest: Land Lv11, Sapphire slot
+  - Eterna Forest: Land Lv11
 
 ## #429 Mismagius
 
@@ -335,8 +334,8 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Mt Coronet 1F North Room 2: Land Lv33, Swarm
   - Mt Coronet 1F South: Land Lv18, Swarm
   - Mt Coronet B1F: Land Lv33, Swarm
-  - Route 211 East: Land Lv29, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Route 211 West: Land Lv14–16, Ruby slot, Sapphire slot, FireRed slot, LeafGreen slot
+  - Route 211 East: Land Lv29
+  - Route 211 West: Land Lv14–16
   - Turnback Cave Entrance: Land Lv15, Swarm
   - Turnback Cave Pillar 1 Room 1: Land Lv15, Swarm
   - Turnback Cave Pillar 1 Room 2: Land Lv15, Swarm
@@ -368,14 +367,14 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Garchomp**: no wild encounters
 - **Gabite**
-  - Victory Road 1F: Land Lv41, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Victory Road 1F Room 1 *(post-game)*: Land Lv50, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Victory Road 1F Room 2 *(post-game)*: Land Lv49, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Victory Road 1F Room 3 *(post-game)*: Land Lv50, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Victory Road 2F: Land Lv43, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Victory Road B1F: Land Lv43, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Victory Road 1F: Land Lv41
+  - Victory Road 1F Room 1 *(post-game)*: Land Lv50
+  - Victory Road 1F Room 2 *(post-game)*: Land Lv49
+  - Victory Road 1F Room 3 *(post-game)*: Land Lv50
+  - Victory Road 2F: Land Lv43
+  - Victory Road B1F: Land Lv43
 - **Gible**
-  - Wayward Cave B1F: Land Lv17–20, Day, Night, Ruby slot, Sapphire slot, Emerald slot, FireRed slot
+  - Wayward Cave B1F: Land Lv17–20, Day, Night
 
 ## #448 Lucario
 
@@ -387,9 +386,9 @@ Post-game maps follow `docs/encounters_by_level.md`.
 - **Hippowdon**
   - Route 228 *(post-game)*: Land Lv50–51, Day
 - **Hippopotas**
-  - Maniac Tunnel: Land Lv24–26, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Ruin Maniac Cave Long: Land Lv23–25, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Ruin Maniac Cave Short: Land Lv22–24, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Maniac Tunnel: Land Lv24–26
+  - Ruin Maniac Cave Long: Land Lv23–25
+  - Ruin Maniac Cave Short: Land Lv22–24
 
 ## #452 Drapion
 
@@ -438,21 +437,21 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Mt Coronet Outside North: Land Lv38–39, Swarm, Day
   - Mt Coronet Outside South: Land Lv38–39, Swarm, Day
 - **Snover**
-  - Acuity Lakefront: Land Lv32–35, Swarm, Day, Ruby slot, Sapphire slot, FireRed slot, LeafGreen slot
-  - Lake Acuity: Land Lv38–41, Swarm, Day, FireRed slot, LeafGreen slot
+  - Acuity Lakefront: Land Lv32–35, Swarm, Day
+  - Lake Acuity: Land Lv38–41, Swarm, Day
   - Mt Coronet Outside North: Land Lv36, Swarm
   - Mt Coronet Outside South: Land Lv36, Swarm
-  - Route 216: Land Lv32–35, Swarm, Day, Ruby slot, Sapphire slot, FireRed slot, LeafGreen slot
-  - Route 217: Land Lv32–35, Day, Ruby slot, Sapphire slot, FireRed slot, LeafGreen slot
+  - Route 216: Land Lv32–35, Swarm, Day
+  - Route 217: Land Lv32–35, Day
 
 ## #461 Weavile
 
 - **Weavile**: no wild encounters
 - **Sneasel**
-  - Acuity Lakefront: Land Lv33–35, Day, Ruby slot, Sapphire slot, FireRed slot, LeafGreen slot
+  - Acuity Lakefront: Land Lv33–35, Day
   - Lake Acuity: Land Lv41
   - Route 216: Land Lv33–35, Swarm
-  - Route 217: Land Lv33–35, Day, Ruby slot, Sapphire slot, FireRed slot, LeafGreen slot
+  - Route 217: Land Lv33–35, Day
   - Snowpoint Temple 1F *(post-game)*: Land Lv49
   - Snowpoint Temple B1F *(post-game)*: Land Lv49
   - Snowpoint Temple B2F *(post-game)*: Land Lv50
@@ -464,7 +463,7 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Magnezone**: no wild encounters
 - **Magneton**
-  - Route 222: Land Lv41, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 222: Land Lv41
   - Victory Road 2F: Land Lv41–43, Swarm
 - **Magnemite**
   - Fuego Ironworks Outside: Land Lv28–30, Swarm
@@ -487,22 +486,22 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Stark Mountain Room 2 *(post-game)*: Land Lv55
   - Victory Road 1F: Land Lv41–43
 - **Rhyhorn**
-  - Route 214: Land Lv21–24, Day, Ruby slot, Sapphire slot, Emerald slot, FireRed slot
-  - Route 227 *(post-game)*: Land Lv52, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Stark Mountain Outside *(post-game)*: Land Lv52, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
-  - Stark Mountain Room 1 *(post-game)*: Land Lv52, Ruby slot, Sapphire slot, Emerald slot, FireRed slot, LeafGreen slot
+  - Route 214: Land Lv21–24, Day
+  - Route 227 *(post-game)*: Land Lv52
+  - Stark Mountain Outside *(post-game)*: Land Lv52
+  - Stark Mountain Room 1 *(post-game)*: Land Lv52
   - Victory Road 1F: Land Lv41, Swarm
 
 ## #465 Tangrowth
 
 - **Tangrowth**: no wild encounters
 - **Tangela**
-  - Great Marsh 1: Land Lv30, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 2: Land Lv30, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 3: Land Lv27–29, Day, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 4: Land Lv27–29, Day, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 5: Land Lv28, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 6: Land Lv28, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
+  - Great Marsh 1: Land Lv30
+  - Great Marsh 2: Land Lv30
+  - Great Marsh 3: Land Lv27–29, Day
+  - Great Marsh 4: Land Lv27–29, Day
+  - Great Marsh 5: Land Lv28
+  - Great Marsh 6: Land Lv28
 
 ## #466 Electivire
 
@@ -531,12 +530,12 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Yanmega**: no wild encounters
 - **Yanma**
-  - Great Marsh 1: Land Lv30, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 2: Land Lv30, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 3: Land Lv29, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 4: Land Lv29–30, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 5: Land Lv26–29, Day, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
-  - Great Marsh 6: Land Lv26–29, Day, Ruby slot, Sapphire slot, Emerald slot, LeafGreen slot
+  - Great Marsh 1: Land Lv30
+  - Great Marsh 2: Land Lv30
+  - Great Marsh 3: Land Lv29
+  - Great Marsh 4: Land Lv29–30
+  - Great Marsh 5: Land Lv26–29, Day
+  - Great Marsh 6: Land Lv26–29, Day
 
 ## #470 Leafeon
 
@@ -579,7 +578,7 @@ Post-game maps follow `docs/encounters_by_level.md`.
   - Route 212 North: Land Lv22–24
 - **Ralts**
   - Route 208: Land Lv17–18, Day, Night
-  - Route 209: Land Lv17–19, Day, Ruby slot, Sapphire slot, Emerald slot, FireRed slot
+  - Route 209: Land Lv17–19, Day
   - Route 212 North: Day
 
 ## #476 Probopass
@@ -604,28 +603,28 @@ Post-game maps follow `docs/encounters_by_level.md`.
 
 - **Dusknoir**: no wild encounters
 - **Dusclops**
-  - Sendoff Spring: Land Lv40, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Entrance: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Giratina Room: Land Lv37, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 1 Room 1: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 1 Room 2: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 1 Room 3: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 1 Room 4: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 1 Room 5: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 1 Room 6: Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 2 Room 1: Land Lv28, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 2 Room 2: Land Lv28, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 2 Room 3: Land Lv28, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 2 Room 4: Land Lv28, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 2 Room 5: Land Lv28, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 2 Room 6: Land Lv28, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 3 Room 1: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 3 Room 2: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 3 Room 3: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 3 Room 4: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 3 Room 5: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar 3 Room 6: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
-  - Turnback Cave Pillar Room: Land Lv38, Night, Emerald slot, FireRed slot, LeafGreen slot
+  - Sendoff Spring: Land Lv40, Night
+  - Turnback Cave Entrance: Night
+  - Turnback Cave Giratina Room: Land Lv37, Night
+  - Turnback Cave Pillar 1 Room 1: Night
+  - Turnback Cave Pillar 1 Room 2: Night
+  - Turnback Cave Pillar 1 Room 3: Night
+  - Turnback Cave Pillar 1 Room 4: Night
+  - Turnback Cave Pillar 1 Room 5: Night
+  - Turnback Cave Pillar 1 Room 6: Night
+  - Turnback Cave Pillar 2 Room 1: Land Lv28, Night
+  - Turnback Cave Pillar 2 Room 2: Land Lv28, Night
+  - Turnback Cave Pillar 2 Room 3: Land Lv28, Night
+  - Turnback Cave Pillar 2 Room 4: Land Lv28, Night
+  - Turnback Cave Pillar 2 Room 5: Land Lv28, Night
+  - Turnback Cave Pillar 2 Room 6: Land Lv28, Night
+  - Turnback Cave Pillar 3 Room 1: Land Lv38, Night
+  - Turnback Cave Pillar 3 Room 2: Land Lv38, Night
+  - Turnback Cave Pillar 3 Room 3: Land Lv38, Night
+  - Turnback Cave Pillar 3 Room 4: Land Lv38, Night
+  - Turnback Cave Pillar 3 Room 5: Land Lv38, Night
+  - Turnback Cave Pillar 3 Room 6: Land Lv38, Night
+  - Turnback Cave Pillar Room: Land Lv38, Night
 - **Duskull**
   - Route 209: Night
   - Route 209 Lost Tower 1F: Night

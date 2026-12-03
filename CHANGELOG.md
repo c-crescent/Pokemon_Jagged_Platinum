@@ -47,6 +47,7 @@ are listed here.
 ### Removed
 
 - Poké Radar has been removed, along with the Radar-only encounters.
+- GBA cartridge (Dual-slot) encounters have been removed.
 
 ## [0.1.0]
 
