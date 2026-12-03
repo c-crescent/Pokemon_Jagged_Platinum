@@ -5,7 +5,7 @@ Every map whose `encounters.json` has wild Pokémon, sorted by average level.
 - **Basis:** land (grass/cave) encounters; if a map has none, surfing; if none, Super Rod → Good Rod → Old Rod.
 - **Average:** weighted by slot encounter chance (land slots 20/20/10/10/10/10/5/5/4/4/1/1 %;
   water slots 60/30/5/4/1 %). Water slot level = midpoint of its min/max range.
-- Generated from `res/field/maps/*/encounters.json`; swarm/time-of-day/radar/dual-slot replacements are not counted.
+- Generated from `res/field/maps/*/encounters.json`; swarm/time-of-day/dual-slot replacements are not counted.
 
 158 maps.
 

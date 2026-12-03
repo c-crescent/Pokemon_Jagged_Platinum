@@ -42,6 +42,8 @@ are listed here.
 
 ### Removed
 
+- Poké Radar has been removed, along with the Radar-only encounters.
+
 ## [0.1.0]
 
 ### Added
