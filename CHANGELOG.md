@@ -35,6 +35,10 @@ are listed here.
 - Learnsets are now fully normalised, non-Legendary / Mythical / Unown Pokemon now caps out their learnset at level 60.
 - Evolutions should now learns the level-up moves their pre-evolutions learn unless it exceeds the 20 move limit.
 - Honey Trees no longer fail to produce an encounter once slathered. Munchlax can now be encountered normally under any tree.
+- Feebas is now a normal Old Rod encounter in Twinleaf Town. The special Feebas tile mechanic is removed.
+- The Great Marsh no longer has a random daily encounter rotation; its encounters are fixed.
+- The Trophy Garden no longer rotates its Pokémon daily; the former daily Pokémon are now in its regular encounter table.
+- Swarm encounters were rolled into the regular encounter tables.
 
 #### Moves
 - All changed moves might have learnsets updates to accommodate.
