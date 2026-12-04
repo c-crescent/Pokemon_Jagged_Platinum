@@ -71,13 +71,6 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
   - BP: 35(+5)
   - Improve physical ghost moves.
 
-- Avalanche
-  * BP: 85(+25)
-  * Acc: 90(-10)
-  * Priority: 0(+4)
-  * Now has a 30% flinch chance and no other special effects.
-  * A clone of Icicle Crash since a stronger physical Ice move was needed.
- 
 - Barrage
   - BP: 30(+15)
   - Acc: 100(+15)
@@ -156,6 +149,13 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 
 - Ice Fang
   - BP: 70(+5)
+ 
+- Icicle Crash (formerly Avalanche)
+  * BP: 85(+25)
+  * Acc: 90(-10)
+  * Priority: 0(+4)
+  * Now has a 30% flinch chance and no other special effects.
+  * Renamed from Avalanche: a stronger physical Ice move was needed, so it now plays the part of Icicle Crash.
  
 - Icicle Spear
   - BP: 25(+15)

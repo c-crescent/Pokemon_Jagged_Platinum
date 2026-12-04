@@ -14,6 +14,7 @@ are listed here.
 ### Updated
 
 - Vitamins (HP Up, Protein, Iron, Calcium, Zinc, Carbos) now set the stat's EVs to the number currently shown on the Poketch Calculator instead of adding 10. Their descriptions and the "base stat rose!" message now say "modify" / "was modified!". The value is capped at 252 for the stat and 510 across all stats. The number is not saved, so it is 0 until the Calculator has been used since the game was started.
+- Avalanche is now named Icicle Crash.
 - Gym Leaders now limit how many Pokémon you can bring: Roark, Gardenia and Maylene allow 4; Crasher Wake, Fantina, Byron and Candice allow 5. They refuse the battle until you deposit the extra Pokémon.
 
 ## [0.2.0]
