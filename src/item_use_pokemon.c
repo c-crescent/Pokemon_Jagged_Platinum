@@ -17,6 +17,7 @@
 #include "move_table.h"
 #include "party.h"
 #include "pokemon.h"
+#include "poketch.h"
 
 #define PP_UP_REQUIREMENT 5 // Moves with fewer max PP can't benefit from PP Ups (e.g. Sketch)
 
@@ -60,7 +61,7 @@
         if (Item_Get(item, __itemParamGivesEVs)) {                                              \
             vCheckEVChange = Item_Get(item, __itemParamEVsGiven);                               \
             if (vCheckEVChange > 0) {                                                           \
-                if (__currentEV < MAX_EV_VITAMIN && CHECK_EFFECTS_EV_SUM < MAX_EVS_ALL_STATS) { \
+                if (CalculateVitaminEVUpdate(__currentEV, CHECK_EFFECTS_EV_SUM - __currentEV) != EV_UNCHANGED) { \
                     Heap_Free(item);                                                            \
                     return TRUE;                                                                \
                 }                                                                               \
@@ -114,7 +115,8 @@
     do {                                                                                                      \
         if (Item_Get(item, __itemParamGivesEVs)) {                                                            \
             vApplyEVChange = Item_Get(item, __itemParamEVsGiven);                                             \
-            vApplyUpdatedEV = CalculateEVUpdate(__currentEV, __otherEVsSum, vApplyEVChange);                  \
+            vApplyUpdatedEV = vApplyEVChange > 0 ? CalculateVitaminEVUpdate(__currentEV, __otherEVsSum)       \
+                                                 : CalculateEVUpdate(__currentEV, __otherEVsSum, vApplyEVChange); \
             if (vApplyUpdatedEV != EV_UNCHANGED) {                                                            \
                 __currentEV = vApplyUpdatedEV;                                                                \
                 Pokemon_SetValue(mon, __monDataParam, &__currentEV);                                          \
@@ -132,6 +134,7 @@ static u8 RestorePokemonMovePP(Pokemon *mon, u32 moveSlot, u32 amount);
 static u8 IncreaseMovePPUps(Pokemon *mon, u32 moveSlot, u32 amount);
 static void RestorePokemonHP(Pokemon *mon, u32 currentHp, u32 maxHp, u32 amount);
 static s32 CalculateEVUpdate(s32 current, s32 sumOthers, s32 change);
+static s32 CalculateVitaminEVUpdate(s32 current, s32 sumOthers);
 static u8 CheckFriendshipItemEffect(Pokemon *mon, ItemData *item);
 static u8 UpdatePokemonFriendship(Pokemon *mon, s32 current, s32 change, u16 location, enum HeapID heapID);
 
@@ -527,6 +530,19 @@ static s32 CalculateEVUpdate(s32 current, s32 sumOthers, s32 change)
     }
 
     return current;
+}
+
+// Vitamins set the stat's EVs to the number shown on the Poketch Calculator instead of
+// adding to them, still limited to MAX_EV_VITAMIN for the stat and MAX_EVS_ALL_STATS overall.
+static s32 CalculateVitaminEVUpdate(s32 current, s32 sumOthers)
+{
+    s32 target = Poketch_GetCalculatorValue() > MAX_EV_VITAMIN ? MAX_EV_VITAMIN : Poketch_GetCalculatorValue();
+
+    if ((target + sumOthers) > MAX_EVS_ALL_STATS) {
+        target = MAX_EVS_ALL_STATS - sumOthers;
+    }
+
+    return target == current ? EV_UNCHANGED : target;
 }
 
 static u8 CheckFriendshipItemEffect(Pokemon *mon, ItemData *item)

@@ -108,6 +108,13 @@ u32 Poketch_StepCount(const Poketch *poketch);
  */
 void Poketch_SetStepCount(Poketch *poketch, u32 value);
 
+/**
+ * @brief Number currently shown on the Calculator app (0 if negative, invalid or never opened).
+ * Kept in RAM only, so it is not saved and resets when the game boots.
+ */
+u32 Poketch_GetCalculatorValue(void);
+void Poketch_SetCalculatorValue(u32 value);
+
 BOOL Poketch_IsAlarmSet(const Poketch *poketch);
 
 void Poketch_AlarmTime(const Poketch *poketch, u32 *hour, u32 *minute);

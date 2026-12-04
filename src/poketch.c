@@ -9,6 +9,18 @@
 #include "pokemon_icon.h"
 #include "savedata.h"
 
+static u32 sCalculatorValue = 0;
+
+u32 Poketch_GetCalculatorValue(void)
+{
+    return sCalculatorValue;
+}
+
+void Poketch_SetCalculatorValue(u32 value)
+{
+    sCalculatorValue = value;
+}
+
 int Poketch_SaveSize(void)
 {
     return sizeof(Poketch);

@@ -9,6 +9,7 @@
 #include "bg_window.h"
 #include "heap.h"
 #include "pokedex.h"
+#include "poketch.h"
 #include "pokemon.h"
 #include "sys_task.h"
 #include "sys_task_manager.h"
@@ -60,6 +61,7 @@ static BOOL State_ShowValueError(PoketchCalculator *appData);
 static BOOL State_UnloadApp(PoketchCalculator *appData);
 
 static void ResetCalculatorState(PoketchCalculator *appData);
+static void PublishDisplayedValue(const PoketchCalculator *appData);
 static BOOL EvaluateResult(PoketchCalculator *appData, u32 operator);
 static void PlayResultSpeciesCry(PoketchCalculator *appData, const CalculatorValue *result);
 
@@ -176,6 +178,7 @@ static void Task_Main(SysTask *task, void *appData)
     }
 
     if (calculator->state < NELEMS(stateFuncs)) {
+        PublishDisplayedValue(calculator);
         calculator->pressedButton = CALC_BUTTON_NULL;
         PoketechSystem_UpdateButtonManager(calculator->poketchSys, calculator->buttonManager);
 
@@ -582,6 +585,32 @@ static BOOL State_ShowValueError(PoketchCalculator *appData)
     }
 
     return FALSE;
+}
+
+// Shares the number on screen with the rest of the game (see Poketch_GetCalculatorValue).
+static void PublishDisplayedValue(const PoketchCalculator *appData)
+{
+    const CalculatorValue *shown;
+
+    switch (appData->state) {
+    case STATE_ENTER_OPERAND_1:
+    case STATE_ENTER_OPERATOR:
+        shown = appData->calcData.operand1;
+        break;
+    case STATE_ENTER_OPERAND_2:
+        shown = appData->calcData.operand2;
+        break;
+    case STATE_SHOW_RESULT:
+        shown = appData->calcData.result;
+        break;
+    default:
+        Poketch_SetCalculatorValue(0);
+        return;
+    }
+
+    s64 value = CalculatorValue_GetSignedInt(shown);
+
+    Poketch_SetCalculatorValue((shown->invalid || value < 0) ? 0 : (u32)value);
 }
 
 static void ResetCalculatorState(PoketchCalculator *appData)
