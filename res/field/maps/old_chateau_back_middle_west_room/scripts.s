@@ -8,8 +8,10 @@
 OldChateauBackMiddleWestRoom_TV:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
+    GoToIfSet FLAG_GAME_COMPLETED, OldChateauBackMiddleWestRoom_CheckNight
     GoToIfSet FLAG_CAUGHT_OLD_CHATEAU_ROTOM, OldChateauBackMiddleWestRoom_TVHasMalevolentFeel
     GoToIfSet FLAG_DAILY_BATTLED_OLD_CHATEAU_ROTOM, OldChateauBackMiddleWestRoom_TVHasMalevolentFeel
+OldChateauBackMiddleWestRoom_CheckNight:
     GetTimeOfDay VAR_RESULT
     GoToIfLt VAR_RESULT, TIMEOFDAY_NIGHT, OldChateauBackMiddleWestRoom_TVHasMalevolentFeel
     Message OldChateauBackMiddleWestRoom_Text_WantToThumpTheTV

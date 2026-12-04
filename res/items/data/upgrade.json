@@ -12,7 +12,7 @@
     "palette": "upgrade_NCLR"
   },
   "gbaID": "GBA_ITEM_UP_GRADE",
-  "price": 2100,
+  "price": 2000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_EVOLVE_PORYGON",
   "pluckEffect": "PLUCK_EFFECT_NONE",

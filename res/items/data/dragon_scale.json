@@ -12,7 +12,7 @@
     "palette": "dragon_scale_NCLR"
   },
   "gbaID": "GBA_ITEM_DRAGON_SCALE",
-  "price": 2100,
+  "price": 2000,
   "effectParam": 10,
   "holdEffect": "HOLD_EFFECT_EVOLVE_SEADRA",
   "pluckEffect": "PLUCK_EFFECT_NONE",

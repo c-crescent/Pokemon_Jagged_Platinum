@@ -12,7 +12,7 @@
     "palette": "kings_rock_NCLR"
   },
   "gbaID": "GBA_ITEM_KINGS_ROCK",
-  "price": 100,
+  "price": 2000,
   "effectParam": 10,
   "holdEffect": "HOLD_EFFECT_SOMETIMES_FLINCH",
   "pluckEffect": "PLUCK_EFFECT_NONE",

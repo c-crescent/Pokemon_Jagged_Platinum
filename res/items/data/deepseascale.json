@@ -12,7 +12,7 @@
     "palette": "deepseascale_NCLR"
   },
   "gbaID": "GBA_ITEM_DEEP_SEA_SCALE",
-  "price": 200,
+  "price": 2000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_CLAMPERL_SPDEF",
   "pluckEffect": "PLUCK_EFFECT_NONE",

@@ -38,16 +38,16 @@
             "species": "SPECIES_STARLY"
         },
         {
-            "level": 4,
-            "species": "SPECIES_BIDOOF"
+            "level": 5,
+            "species": "SPECIES_CHIMCHAR"
         },
         {
-            "level": 4,
-            "species": "SPECIES_SOLROCK"
+            "level": 5,
+            "species": "SPECIES_TURTWIG"
         },
         {
-            "level": 4,
-            "species": "SPECIES_LUNATONE"
+            "level": 5,
+            "species": "SPECIES_PIPLUP"
         }
     ],
     "swarms": [
