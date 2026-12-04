@@ -135,19 +135,19 @@
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 10,
+            "level_max": 5,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SQUIRTLE"
         },
         {
-            "level_max": 10,
+            "level_max": 5,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_MUDKIP"
         },
         {
-            "level_max": 15,
+            "level_max": 5,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_TOTODILE"
         }
     ],
     "good_rod_rate": 50,

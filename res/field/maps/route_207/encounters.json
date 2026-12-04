@@ -38,16 +38,16 @@
             "species": "SPECIES_PONYTA"
         },
         {
-            "level": 7,
-            "species": "SPECIES_GEODUDE"
+            "level": 5,
+            "species": "SPECIES_BULBASAUR"
         },
         {
-            "level": 7,
-            "species": "SPECIES_PHANPY"
+            "level": 5,
+            "species": "SPECIES_CHIKORITA"
         },
         {
-            "level": 7,
-            "species": "SPECIES_STANTLER"
+            "level": 5,
+            "species": "SPECIES_TREECKO"
         }
     ],
     "swarms": [

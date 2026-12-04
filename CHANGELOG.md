@@ -48,6 +48,11 @@ are listed here.
 - The Trophy Garden no longer rotates its Pokémon daily; the former daily Pokémon are now in its regular encounter table.
 - Swarm encounters were rolled into the regular encounter tables.
 - Turtwig, Chimchar and Piplup can now be encountered at Lake Verity (Lv5), replacing Bidoof, Solrock and Lunatone in its rarest grass slots.
+- Charmander, Torchic and Cyndaquil can now be encountered in Oreburgh Mine B2F (Lv5), replacing Zubat, Geodude and Zubat in its rarest slots.
+- Squirtle, Totodile and Mudkip can now be fished with the Old Rod on Route 218 (Lv5), replacing Magikarp in its rarest slots.
+- Old Rod slot rates changed from 40/20/25/5/10% to 50/35/5/5/5%.
+- Bulbasaur, Chikorita and Treecko can now be encountered on Route 207 (Lv5), replacing Geodude, Phanpy and Stantler in its rarest slots.
+- Stantler moved to Route 203 (Lv5, replacing a Shinx slot) and Phanpy moved to Oreburgh Mine B1F (Lv8, replacing a Geodude slot).
 - Riolu can now be encountered on Iron Island B3F (Lv5, rare).
 - Drifloon now appears at night outside the Valley Windworks.
 - Using the Odd Keystone on the Hallowed Tower (Route 209) now starts the Spiritomb encounter right away. Talking to 32 people in the Underground is no longer required.

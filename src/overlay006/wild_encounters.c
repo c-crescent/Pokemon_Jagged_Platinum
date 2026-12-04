@@ -851,13 +851,13 @@ static u8 GetRodEncounterSlot(const int fishingRodType)
 
     switch (fishingRodType) {
     case FISHING_TYPE_OLD_ROD:
-        if (roll < 40) {
+        if (roll < 50) {
             encSlot = 0;
-        } else if (roll < 60) {
-            encSlot = 1;
         } else if (roll < 85) {
-            encSlot = 2;
+            encSlot = 1;
         } else if (roll < 90) {
+            encSlot = 2;
+        } else if (roll < 95) {
             encSlot = 3;
         } else {
             encSlot = 4;
