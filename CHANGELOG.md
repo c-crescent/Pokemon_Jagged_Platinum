@@ -21,7 +21,7 @@ are listed here.
 ### Added
 - The summary screen colors stats raised by the Pokémon's nature red and stats lowered by it blue.
 - EVs and IVs are shown in Summary Screen
-- Added the ability to use Vitamins & EV-reduction Berry in bulk. Vitamins no longer have a 100 EV Cap.
+- Vitamins no longer have a 100 EV Cap.
 - Floaroma Mart now sells the status-curing Berries: Cheri, Chesto, Pecha, Rawst, Aspear, Persim and Lum.
 - The Eterna City Herb Shop now sells the 17 damage-reducing Berries: the 16 that weaken a super-effective hit (Occa, Passho, Wacan, Rindo, Yache, Chople, Kebia, Shuca, Coba, Payapa, Tanga, Charti, Kasib, Haban, Colbur and Babiri) and Chilan, which weakens a Normal-type hit.
 - Hearthome Mart now sells the Berries that activate at low HP: Liechi, Ganlon, Salac, Petaya, Apicot, Lansat, Starf, Micle and Custap.
