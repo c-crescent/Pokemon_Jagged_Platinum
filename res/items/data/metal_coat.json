@@ -12,7 +12,7 @@
     "palette": "metal_coat_NCLR"
   },
   "gbaID": "GBA_ITEM_METAL_COAT",
-  "price": 100,
+  "price": 2000,
   "effectParam": 20,
   "holdEffect": "HOLD_EFFECT_STRENGTHEN_STEEL",
   "pluckEffect": "PLUCK_EFFECT_NONE",

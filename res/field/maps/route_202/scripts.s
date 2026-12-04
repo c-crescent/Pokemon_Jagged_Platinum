@@ -13,7 +13,6 @@
     ScriptEntryEnd
 
 Route202_OnTransition:
-    CallIfGe VAR_ROUTE_202_STATE, 2, Route202_SetCounterpartPokeRadarPosition
     GetPlayerGender VAR_MAP_LOCAL_0x00
     GoToIfEq VAR_MAP_LOCAL_0x00, GENDER_MALE, Route202_SetCounterpartGraphicsDawn
     GoToIfEq VAR_MAP_LOCAL_0x00, GENDER_FEMALE, Route202_SetCounterpartGraphicsLucas
@@ -26,12 +25,6 @@ Route202_SetCounterpartGraphicsDawn:
 Route202_SetCounterpartGraphicsLucas:
     SetVar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_PLAYER_M
     End
-
-Route202_SetCounterpartPokeRadarPosition:
-    SetObjectEventPos LOCALID_COUNTERPART, 186, 817
-    SetObjectEventDir LOCALID_COUNTERPART, DIR_SOUTH
-    SetObjectEventMovementType LOCALID_COUNTERPART, MOVEMENT_TYPE_LOOK_SOUTH
-    Return
 
 Route202_Youngster:
     NPCMessage Route202_Text_SomePokemonOnlyInTheMorning
@@ -373,151 +366,11 @@ Route202_Movement_PlayerWalkWestIntoTallGrass:
     EndMovement
 
 Route202_Counterpart:
-    PlaySE SE_CONFIRM_sseq_3
-    LockAll
-    FacePlayer
-    BufferPlayerName 0
-    GetPlayerDir VAR_0x8002
-    GetPlayerGender VAR_0x8000
-    CallIfEq VAR_0x8000, GENDER_MALE, Route202_DawnLetMeShowPokeRadar
-    CallIfEq VAR_0x8000, GENDER_FEMALE, Route202_LucasLetMeExplainPokeRadar
-    CloseMessage
-    PlayMusic SEQ_KUSAGASA_sseq
-    AddCameraOverrideObject 189, 818
-    ApplyFreeCameraMovement Route202_Movement_CameraMoveEast
-    WaitMovement
-    RemoveCameraOverrideObject
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartFaceGrassPatchEast
-    ApplyMovement LOCALID_PLAYER, Route202_Movement_PlayerFaceGrassPatchEast
-    WaitMovement
-    WaitTime 15, VAR_RESULT
-    CallIfEq VAR_0x8000, 0, Route202_DawnPokemonInPatchOfGrass
-    CallIfEq VAR_0x8000, 1, Route202_LucasPokemonInPatchOfGrass
-    CloseMessage
-    WaitTime 15, VAR_RESULT
-    PlayDefaultMusic
-    CallIfEq VAR_0x8002, DIR_NORTH, Route202_PlayerCounterpartFaceEachOtherNorth
-    CallIfEq VAR_0x8002, DIR_SOUTH, Route202_PlayerCounterpartFaceEachOtherSouth
-    CallIfEq VAR_0x8002, DIR_WEST, Route202_PlayerCounterpartFaceEachOtherWest
-    CallIfEq VAR_0x8002, DIR_EAST, Route202_PlayerCounterpartFaceEachOtherEast
-    CallIfEq VAR_0x8000, GENDER_MALE, Route202_DawnItGetsInteresting
-    CallIfEq VAR_0x8000, GENDER_FEMALE, Route202_LucasHeresTheStrangePart
-    CloseMessage
-    CallIfEq VAR_0x8002, DIR_NORTH, Route202_CounterpartLeavePokeRadarNorth
-    CallIfEq VAR_0x8002, DIR_SOUTH, Route202_CounterpartLeavePokeRadarSouth
-    CallIfEq VAR_0x8002, DIR_WEST, Route202_CounterpartLeavePokeRadarWest
-    CallIfEq VAR_0x8002, DIR_EAST, Route202_CounterpartLeavePokeRadarEast
-    GoTo Route202_CounterpartPokeRadarEnd
     End
 
-Route202_PlayerCounterpartFaceEachOtherNorth:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartWalkOnSpotSouth
-    ApplyMovement LOCALID_PLAYER, Route202_Movement_PlayerWalkOnSpotNorth
-    WaitMovement
-    Return
-
-Route202_PlayerCounterpartFaceEachOtherSouth:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartWalkOnSpotNorth
-    ApplyMovement LOCALID_PLAYER, Route202_Movement_PlayerWalkOnSpotSouth
-    WaitMovement
-    Return
-
-Route202_PlayerCounterpartFaceEachOtherWest:
-    ApplyMovement LOCALID_PLAYER, Route202_Movement_PlayerWalkOnSpotWest
-    WaitMovement
-    Return
-
-Route202_PlayerCounterpartFaceEachOtherEast:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartWalkOnSpotWest
-    WaitMovement
-    Return
-
-Route202_CounterpartLeavePokeRadarNorth:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartLeavePokeRadarNorth
-    WaitMovement
-    Return
-
-Route202_CounterpartLeavePokeRadarSouth:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartLeavePokeRadarSouthWestEast
-    WaitMovement
-    Return
-
-Route202_CounterpartLeavePokeRadarWest:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartLeavePokeRadarSouthWestEast
-    WaitMovement
-    Return
-
-Route202_CounterpartLeavePokeRadarEast:
-    ApplyMovement LOCALID_COUNTERPART, Route202_Movement_CounterpartLeavePokeRadarSouthWestEast
-    WaitMovement
-    Return
-
-Route202_CounterpartPokeRadarEnd:
-    RemoveObject LOCALID_COUNTERPART
-    ClearFlag FLAG_HIDE_SANDGEM_TOWN_COUNTERPART
-    SetVar VAR_ROUTE_202_STATE, 3
-    ReleaseAll
-    End
-
-Route202_DawnLetMeShowPokeRadar:
-    Message Route202_Text_DawnLetMeShowPokeRadar
-    Return
-
-Route202_LucasLetMeExplainPokeRadar:
-    Message Route202_Text_LucasLetMeExplainPokeRadar
-    Return
-
-Route202_DawnPokemonInPatchOfGrass:
-    Message Route202_Text_DawnPokemonInPatchOfGrass
-    Return
-
-Route202_LucasPokemonInPatchOfGrass:
-    Message Route202_Text_LucasPokemonInPatchOfGrass
-    Return
-
-Route202_DawnItGetsInteresting:
-    Message Route202_Text_DawnItGetsInteresting
-    Return
-
-Route202_LucasHeresTheStrangePart:
-    Message Route202_Text_LucasHeresTheStrangePart
-    Return
-
     .balign 4, 0
-Route202_Movement_CounterpartLeavePokeRadarNorth:
-    WalkNormalWest
-    WalkNormalSouth 3
-    WalkNormalWest 10
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_CounterpartLeavePokeRadarSouthWestEast:
-    WalkNormalSouth 3
-    WalkNormalWest 10
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_CounterpartFaceGrassPatchEast:
-    FaceEast
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_CounterpartWalkOnSpotSouth:
-    WalkOnSpotNormalSouth
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_CounterpartWalkOnSpotNorth:
-    WalkOnSpotNormalNorth
-    EndMovement
-
 Route202_Movement_Unused:
     WalkOnSpotNormalEast
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_CounterpartWalkOnSpotWest:
-    WalkOnSpotNormalWest
     EndMovement
 
 Route202_Movement_Unused2:
@@ -530,31 +383,6 @@ Route202_Movement_Unused3:
     WalkOnSpotNormalSouth
     EndMovement
 
-    .balign 4, 0
-Route202_Movement_PlayerFaceGrassPatchEast:
-    FaceEast
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_PlayerWalkOnSpotNorth:
-    WalkOnSpotNormalNorth
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_PlayerWalkOnSpotSouth:
-    WalkOnSpotNormalSouth
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_PlayerWalkOnSpotWest:
-    WalkOnSpotNormalWest
-    EndMovement
-
 Route202_Movement_Unused4:
     WalkOnSpotNormalEast
-    EndMovement
-
-    .balign 4, 0
-Route202_Movement_CameraMoveEast:
-    WalkNormalEast
     EndMovement

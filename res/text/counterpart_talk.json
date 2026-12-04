@@ -53,39 +53,6 @@
       ]
     },
     {
-      "id": "CounterpartTalk_Text_DawnIllShowUsePokeRadar",
-      "en_US": [
-        "Dawn: Hey! {STRVAR_1 3, 0, 0}, you’ve got\n",
-        "a Poké Radar?\r",
-        "I’ve got one, too!\r",
-        "I’ll show you how to use it.\n",
-        "Come with me to Rt. 202!\r"
-      ]
-    },
-    {
-      "id": "CounterpartTalk_Text_DawnHowsYourPokeRadar",
-      "en_US": [
-        "Dawn: Hi, {STRVAR_1 3, 0, 0}!\n",
-        "How’s your Poké Radar?\r",
-        "When you use it, do you sometimes\n",
-        "see more than one patch of tall\f",
-        "grass rustling?\r",
-        "I’ve heard that patches farther away\n",
-        "give you a better chance of seeing\f",
-        "the same kind of Pokémon in a row."
-      ]
-    },
-    {
-      "id": "CounterpartTalk_Text_DawnSometimesPatchOfGrassSparkles",
-      "en_US": [
-        "Dawn: Sometimes a patch of grass\n",
-        "sparkles when a Poké Radar is used.\r",
-        "People say a different-colored\n",
-        "Pokémon is hiding there!\r",
-        "Could that be true?"
-      ]
-    },
-    {
       "id": "CounterpartTalk_Text_DawnHelpingWithNationalPokedex",
       "en_US": [
         "Dawn: So, {STRVAR_1 3, 0, 0}.\r",
@@ -185,40 +152,6 @@
         "yourself to visit her.\r",
         "After all, she’s the administrator of\n",
         "the Pokémon Storage System."
-      ]
-    },
-    {
-      "id": "CounterpartTalk_Text_LucasIllTeachUsePokeRadar",
-      "en_US": [
-        "Lucas: Hey! {STRVAR_1 3, 0, 0}, you’ve got\n",
-        "yourself a Poké Radar, too?\r",
-        "Cool!\n",
-        "I’ll teach you how to use it!\f",
-        "Come out to Rt. 202!\r"
-      ]
-    },
-    {
-      "id": "CounterpartTalk_Text_LucasHowsYourPokeRadar",
-      "en_US": [
-        "Lucas: Hi, {STRVAR_1 3, 0, 0}!\n",
-        "How’s your Poké Radar working out?\r",
-        "When you use it, do you sometimes\n",
-        "see more than one patch of tall\f",
-        "grass rustling?\r",
-        "Did you notice that patches farther\n",
-        "away give you a better chance\f",
-        "of seeing the same kind of Pokémon\r",
-        "in a row?"
-      ]
-    },
-    {
-      "id": "CounterpartTalk_Text_LucasSometimesPatchOfGrassSparkles",
-      "en_US": [
-        "Lucas: Sometimes a patch of grass\n",
-        "sparkles when a Poké Radar is used.\r",
-        "They say a different-colored\n",
-        "Pokémon is hiding there!\r",
-        "I wonder if that’s true?"
       ]
     },
     {

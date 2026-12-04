@@ -21,6 +21,21 @@ are listed here.
 - The summary screen colors stats raised by the Pokémon's nature red and stats lowered by it blue.
 - EVs and IVs are shown in Summary Screen
 - Added the ability to use Vitamins & EV-reduction Berry in bulk. Vitamins no longer have a 100 EV Cap.
+- Floaroma Mart now sells the status-curing Berries: Cheri, Chesto, Pecha, Rawst, Aspear, Persim and Lum.
+- The Eterna City Herb Shop now sells the 17 damage-reducing Berries: the 16 that weaken a super-effective hit (Occa, Passho, Wacan, Rindo, Yache, Chople, Kebia, Shuca, Coba, Payapa, Tanga, Charti, Kasib, Haban, Colbur and Babiri) and Chilan, which weakens a Normal-type hit.
+- Hearthome Mart now sells the Berries that activate at low HP: Liechi, Ganlon, Salac, Petaya, Apicot, Lansat, Starf, Micle and Custap.
+- Canalave Mart now sells every fossil: Helix Fossil, Dome Fossil, Old Amber, Root Fossil, Claw Fossil, Skull Fossil and Armor Fossil.
+- Eterna City Mart now sells every evolution item: all nine evolution stones, King's Rock, Metal Coat, Dragon Scale, Up-Grade, Dubious Disc, Protector, Electirizer, Magmarizer, Reaper Cloth, DeepSeaTooth, DeepSeaScale and NeverMeltIce. Every evolution item now costs ₽2000.
+- The Veilstone Department Store 2F counter that sold X items now sells held battle items: Leftovers, Life Orb, Choice items, Focus Sash, weather rocks and more.
+- The Veilstone Department Store 1F left counter now sells all 17 type-boosting held items (Silk Scarf, Charcoal, Mystic Water, etc.). Its Poké Balls, Repels, Escape Rope, Poké Doll and Mail moved to the right counter, alongside the medicine.
+- Veilstone Department Store B1F now also sells Jaboca, Rowap, Enigma and Leppa Berries.
+- Sunyshore Mart now sells the Odd Keystone, so Spiritomb can be encountered more than once.
+- Pokémon exclusive to Diamond / Pearl are now available in the wild:
+  - Murkrow and Misdreavus: Eterna Forest (night) and Lost Tower.
+  - Stunky: Routes 206, 214 and 221.
+  - Glameow: Routes 218 and 222.
+  - Trapinch: Route 228.
+  - Clamperl: Route 221 (Super Rod).
 
 ### Updated
 
@@ -34,12 +49,29 @@ are listed here.
 - Learnsets are now fully normalised, non-Legendary / Mythical / Unown Pokemon now caps out their learnset at level 60.
 - Evolutions should now learns the level-up moves their pre-evolutions learn unless it exceeds the 20 move limit.
 - Honey Trees no longer fail to produce an encounter once slathered. Munchlax can now be encountered normally under any tree.
+- Feebas is now a normal Old Rod encounter in Twinleaf Town. The special Feebas tile mechanic is removed.
+- The Great Marsh no longer has a random daily encounter rotation; its encounters are fixed.
+- The Trophy Garden no longer rotates its Pokémon daily; the former daily Pokémon are now in its regular encounter table.
+- Swarm encounters were rolled into the regular encounter tables.
+- Turtwig, Chimchar and Piplup can now be encountered at Lake Verity (Lv5), replacing Bidoof, Solrock and Lunatone in its rarest grass slots.
+- Charmander, Torchic and Cyndaquil can now be encountered in Oreburgh Mine B2F (Lv5), replacing Zubat, Geodude and Zubat in its rarest slots.
+- Squirtle, Totodile and Mudkip can now be fished with the Old Rod on Route 218 (Lv5), replacing Magikarp in its rarest slots.
+- Old Rod slot rates changed from 40/20/25/5/10% to 50/35/5/5/5%.
+- Bulbasaur, Chikorita and Treecko can now be encountered on Route 207 (Lv5), replacing Geodude, Phanpy and Stantler in its rarest slots.
+- Stantler moved to Route 203 (Lv5, replacing a Shinx slot) and Phanpy moved to Oreburgh Mine B1F (Lv8, replacing a Geodude slot).
+- Riolu can now be encountered on Iron Island B3F (Lv5, rare).
+- Drifloon now appears at night outside the Valley Windworks.
+- Using the Odd Keystone on the Hallowed Tower (Route 209) now starts the Spiritomb encounter right away. Talking to 32 people in the Underground is no longer required.
+- After the first Hall of Fame entry, the Old Chateau TV can be thumped for a Rotom as many times as you like (still at night only).
 
 #### Moves
 - All changed moves might have learnsets updates to accommodate.
 - Implemented changes for a great number of moves. See README for more details.
 
 ### Removed
+
+- Poké Radar has been removed, along with the Radar-only encounters.
+- GBA cartridge (Dual-slot) encounters have been removed.
 
 ## [0.1.0]
 

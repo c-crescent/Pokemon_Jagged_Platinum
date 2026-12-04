@@ -55,16 +55,7 @@ CounterpartTalk_CompletedLocalDex:
     GoToIfUnset FLAG_RECEIVED_HEARTHOME_CITY_NORTHWEST_HOUSE_EEVEE, CounterpartTalk_HaveYouMetBebe
     CheckNationalDexCompleted VAR_RESULT
     GoToIfEq VAR_RESULT, TRUE, CounterpartTalk_CompletedNationalDex
-    GoTo CounterpartTalk_PlayerHasPokeRadar
-    End
-
-CounterpartTalk_PlayerHasPokeRadar:
-    GoToIfUnset FLAG_STARTED_COUNTERPART_POKE_RADAR_TUTORIAL, CounterpartTalk_StartPokeRadarTutorial
-    GetRandom VAR_RESULT, 3
-    SetVar VAR_0x8008, VAR_RESULT
-    GoToIfEq VAR_0x8008, 0, CounterpartTalk_HowsYourPokeRadar
-    GoToIfEq VAR_0x8008, 1, CounterpartTalk_SometimesPatchOfGrassSparkles
-    GoToIfEq VAR_0x8008, 2, CounterpartTalk_HelpingWithNationalPokedex
+    GoTo CounterpartTalk_HelpingWithNationalPokedex
     End
 
 CounterpartTalk_PlayerBirthday:
@@ -86,69 +77,6 @@ CounterpartTalk_HelpingWithNationalPokedex:
     CallIfEq VAR_0x8004, GENDER_MALE, CounterpartTalk_DawnHelpingWithNationalPokedex
     CallIfEq VAR_0x8004, GENDER_FEMALE, CounterpartTalk_LucasHelpingWithNationalPokedex
     GoTo CounterpartTalk_CounterpartEnd
-    End
-
-CounterpartTalk_SometimesPatchOfGrassSparkles:
-    SetFlag FLAG_DUMMY_0x0148
-    BufferPlayerName 0
-    CallIfEq VAR_0x8004, GENDER_MALE, CounterpartTalk_DawnSometimesPatchOfGrassSparkles
-    CallIfEq VAR_0x8004, GENDER_FEMALE, CounterpartTalk_LucasSometimesPatchOfGrassSparkles
-    GoTo CounterpartTalk_CounterpartEnd
-    End
-
-CounterpartTalk_HowsYourPokeRadar:
-    SetFlag FLAG_DUMMY_0x0147
-    BufferPlayerName 0
-    CallIfEq VAR_0x8004, GENDER_MALE, CounterpartTalk_DawnHowsYourPokeRadar
-    CallIfEq VAR_0x8004, GENDER_FEMALE, CounterpartTalk_LucasHowsYourPokeRadar
-    GoTo CounterpartTalk_CounterpartEnd
-    End
-
-CounterpartTalk_StartPokeRadarTutorial:
-    SetFlag FLAG_STARTED_COUNTERPART_POKE_RADAR_TUTORIAL
-    BufferPlayerName 0
-    CallIfEq VAR_0x8004, GENDER_MALE, CounterpartTalk_DawnIllShowUsePokeRadar
-    CallIfEq VAR_0x8004, GENDER_FEMALE, CounterpartTalk_LucasIllTeachUsePokeRadar
-    CloseMessage
-    GetPlayerDir VAR_RESULT
-    GoToIfEq VAR_RESULT, DIR_NORTH, CounterpartTalk_CounterpartLeaveNorth
-    GoToIfEq VAR_RESULT, DIR_SOUTH, CounterpartTalk_CounterpartLeaveSouth
-    GoToIfEq VAR_RESULT, DIR_WEST, CounterpartTalk_CounterpartLeaveWest
-    GoToIfEq VAR_RESULT, DIR_EAST, CounterpartTalk_CounterpartLeaveEast
-    End
-
-CounterpartTalk_CounterpartLeaveNorth:
-    ApplyMovement LOCALID_COUNTERPART, CounterpartTalk_Movement_CounterpartLeaveNorthSouthEast
-    ApplyMovement LOCALID_PLAYER, CounterpartTalk_Movement_PlayerWatchCounterpartLeaveNorthSouth
-    WaitMovement
-    GoTo CounterpartTalk_RemoveCounterpart
-    End
-
-CounterpartTalk_CounterpartLeaveSouth:
-    ApplyMovement LOCALID_COUNTERPART, CounterpartTalk_Movement_CounterpartLeaveNorthSouthEast
-    ApplyMovement LOCALID_PLAYER, CounterpartTalk_Movement_PlayerWatchCounterpartLeaveNorthSouth
-    WaitMovement
-    GoTo CounterpartTalk_RemoveCounterpart
-    End
-
-CounterpartTalk_CounterpartLeaveWest:
-    ApplyMovement LOCALID_COUNTERPART, CounterpartTalk_Movement_CounterpartLeaveWest
-    ApplyMovement LOCALID_PLAYER, CounterpartTalk_Movement_PlayerWatchCounterpartLeaveWest
-    WaitMovement
-    GoTo CounterpartTalk_RemoveCounterpart
-    End
-
-CounterpartTalk_CounterpartLeaveEast:
-    ApplyMovement LOCALID_COUNTERPART, CounterpartTalk_Movement_CounterpartLeaveNorthSouthEast
-    WaitMovement
-    GoTo CounterpartTalk_RemoveCounterpart
-    End
-
-CounterpartTalk_RemoveCounterpart:
-    RemoveObject LOCALID_COUNTERPART
-    ClearFlag FLAG_HIDE_ROUTE_202_COUNTERPART
-    SetVar VAR_ROUTE_202_STATE, 2
-    ReleaseAll
     End
 
 CounterpartTalk_HaveYouMetBebe:
@@ -277,30 +205,6 @@ CounterpartTalk_LucasHaveYouMetBebe:
     Message CounterpartTalk_Text_LucasHaveYouMetBebe
     Return
 
-CounterpartTalk_DawnIllShowUsePokeRadar:
-    Message CounterpartTalk_Text_DawnIllShowUsePokeRadar
-    Return
-
-CounterpartTalk_LucasIllTeachUsePokeRadar:
-    Message CounterpartTalk_Text_LucasIllTeachUsePokeRadar
-    Return
-
-CounterpartTalk_DawnHowsYourPokeRadar:
-    Message CounterpartTalk_Text_DawnHowsYourPokeRadar
-    Return
-
-CounterpartTalk_LucasHowsYourPokeRadar:
-    Message CounterpartTalk_Text_LucasHowsYourPokeRadar
-    Return
-
-CounterpartTalk_DawnSometimesPatchOfGrassSparkles:
-    Message CounterpartTalk_Text_DawnSometimesPatchOfGrassSparkles
-    Return
-
-CounterpartTalk_LucasSometimesPatchOfGrassSparkles:
-    Message CounterpartTalk_Text_LucasSometimesPatchOfGrassSparkles
-    Return
-
 CounterpartTalk_DawnHelpingWithNationalPokedex:
     Message CounterpartTalk_Text_DawnHelpingWithNationalPokedex
     Return
@@ -316,30 +220,6 @@ CounterpartTalk_DawnCompletedNationalDex:
 CounterpartTalk_LucasCompletedNationalDex:
     Message CounterpartTalk_Text_LucasCompletedNationalDex
     Return
-
-    .balign 4, 0
-CounterpartTalk_Movement_CounterpartLeaveNorthSouthEast:
-    WalkNormalEast 10
-    EndMovement
-
-    .balign 4, 0
-CounterpartTalk_Movement_CounterpartLeaveWest:
-    WalkNormalNorth
-    WalkNormalEast 10
-    EndMovement
-
-    .balign 4, 0
-CounterpartTalk_Movement_PlayerWatchCounterpartLeaveNorthSouth:
-    Delay8
-    WalkOnSpotNormalEast
-    EndMovement
-
-    .balign 4, 0
-CounterpartTalk_Movement_PlayerWatchCounterpartLeaveWest:
-    Delay8
-    WalkOnSpotNormalNorth
-    WalkOnSpotNormalEast
-    EndMovement
 
 CounterpartTalk_CheckDialgaOrPalkiaAtSpearPillar:
     GoToIfEq VAR_SPEAR_PILLAR_DIALGA_STATE, 1, CounterpartTalk_DialgaOrPalkiaNotAtSpearPillar

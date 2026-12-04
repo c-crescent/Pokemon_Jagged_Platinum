@@ -581,11 +581,7 @@ SandgemTownLab_EnableNationalDex:
     ApplyMovement LOCALID_PLAYER, SandgemTownLab_Movement_PlayerWalkBackToProfRowan
     WaitMovement
     BufferPlayerName 0
-    Message SandgemTownLab_Text_GiftForCompletingSinnohPokedex
-    SetVar VAR_0x8004, ITEM_POKE_RADAR
-    SetVar VAR_0x8005, 1
-    CallCommonScript CommonScript_AddItemQuantity
-    Message SandgemTownLab_Text_ThatsThePokemonRadar
+    Message SandgemTownLab_Text_GoodLuckFillingNationalPokedex
     WaitButton
     CloseMessage
     ReleaseAll

@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 23,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_STUNKY"
         },
         {
             "level": 21,
@@ -63,10 +63,10 @@
         "SPECIES_ZUBAT"
     ],
     "radar": [
-        "SPECIES_POOCHYENA",
-        "SPECIES_POOCHYENA",
-        "SPECIES_POOCHYENA",
-        "SPECIES_POOCHYENA"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 100,
     "rate_form1": 100,
@@ -75,24 +75,24 @@
     "rate_form4": 0,
     "unown_table": 0,
     "ruby": [
-        "SPECIES_HOUNDOUR",
-        "SPECIES_RHYHORN"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "sapphire": [
-        "SPECIES_HOUNDOUR",
-        "SPECIES_RHYHORN"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "emerald": [
-        "SPECIES_HOUNDOUR",
-        "SPECIES_RHYHORN"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "firered": [
-        "SPECIES_HOUNDOUR",
-        "SPECIES_RHYHORN"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "leafgreen": [
-        "SPECIES_VULPIX",
-        "SPECIES_VULPIX"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "surf_rate": 10,
     "surf_encounters": [

@@ -38,16 +38,16 @@
             "species": "SPECIES_PONYTA"
         },
         {
-            "level": 7,
-            "species": "SPECIES_GEODUDE"
+            "level": 5,
+            "species": "SPECIES_BULBASAUR"
         },
         {
-            "level": 7,
-            "species": "SPECIES_PHANPY"
+            "level": 5,
+            "species": "SPECIES_CHIKORITA"
         },
         {
-            "level": 7,
-            "species": "SPECIES_STANTLER"
+            "level": 5,
+            "species": "SPECIES_TREECKO"
         }
     ],
     "swarms": [
@@ -63,10 +63,10 @@
         "SPECIES_ZUBAT"
     ],
     "radar": [
-        "SPECIES_STANTLER",
-        "SPECIES_STANTLER",
-        "SPECIES_STANTLER",
-        "SPECIES_STANTLER"
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "rate_form0": 0,
     "rate_form1": 0,
@@ -75,24 +75,24 @@
     "rate_form4": 0,
     "unown_table": 0,
     "ruby": [
-        "SPECIES_PONYTA",
-        "SPECIES_GEODUDE"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "sapphire": [
-        "SPECIES_PONYTA",
-        "SPECIES_GEODUDE"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "emerald": [
-        "SPECIES_PONYTA",
-        "SPECIES_GEODUDE"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "firered": [
-        "SPECIES_PONYTA",
-        "SPECIES_GEODUDE"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "leafgreen": [
-        "SPECIES_PONYTA",
-        "SPECIES_GEODUDE"
+        "SPECIES_NONE",
+        "SPECIES_NONE"
     ],
     "surf_rate": 0,
     "surf_encounters": [

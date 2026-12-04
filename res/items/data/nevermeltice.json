@@ -12,7 +12,7 @@
     "palette": "nevermeltice_NCLR"
   },
   "gbaID": "GBA_ITEM_NEVER_MELT_ICE",
-  "price": 100,
+  "price": 2000,
   "effectParam": 20,
   "holdEffect": "HOLD_EFFECT_STRENGTHEN_ICE",
   "pluckEffect": "PLUCK_EFFECT_NONE",
