@@ -17,6 +17,8 @@ CanalaveGym_Byron:
     LockAll
     FacePlayer
     GoToIfBadgeAcquired BADGE_ID_MINE, CanalaveGym_ByronAfterBadge
+    GetPartyCount VAR_RESULT
+    GoToIfGt VAR_RESULT, 5, CanalaveGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_CANALAVE_CITY_GYM
     Message CanalaveGym_Text_ByronIntro
     CloseMessage
@@ -118,6 +120,13 @@ CanalaveGym_GymStatueAfterBadge:
     BufferPlayerName 1
     BufferRivalName 2
     Message CanalaveGym_Text_GymStatueAfterBadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+CanalaveGym_PartyTooLarge:
+    Message CanalaveGym_Text_PartyTooLarge
     WaitButton
     CloseMessage
     ReleaseAll

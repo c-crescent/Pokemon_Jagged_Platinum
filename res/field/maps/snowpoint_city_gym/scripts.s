@@ -21,6 +21,8 @@ SnowpointGym_Candice:
     LockAll
     FacePlayer
     GoToIfBadgeAcquired BADGE_ID_ICICLE, SnowpointGym_CandiceAfterBadge
+    GetPartyCount VAR_RESULT
+    GoToIfGt VAR_RESULT, 5, SnowpointGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_SNOWPOINT_CITY_GYM
     Message SnowpointGym_Text_CandiceIntro
     CloseMessage
@@ -120,3 +122,10 @@ SnowpointGym_GymStatueAfterBadge:
     End
 
     .balign 4, 0
+
+SnowpointGym_PartyTooLarge:
+    Message SnowpointGym_Text_PartyTooLarge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End

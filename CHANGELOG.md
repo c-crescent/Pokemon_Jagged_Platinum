@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.1]
+
+### Updated
+
+- Gym Leaders now limit how many Pokémon you can bring: Roark, Gardenia and Maylene allow 4; Crasher Wake, Fantina, Byron and Candice allow 5. They refuse the battle until you deposit the extra Pokémon.
+
 ## [0.2.0]
 
 ### Added

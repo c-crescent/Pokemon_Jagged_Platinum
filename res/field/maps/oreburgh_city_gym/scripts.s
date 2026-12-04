@@ -12,6 +12,8 @@ OreburghGym_Roark:
     LockAll
     FacePlayer
     GoToIfBadgeAcquired BADGE_ID_COAL, OreburghGym_AlreadyHaveCoalBadge
+    GetPartyCount VAR_RESULT
+    GoToIfGt VAR_RESULT, 4, OreburghGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_OREBURGH_CITY_GYM
     Message OreburghGym_Text_RoarkIntro
     CloseMessage
@@ -118,3 +120,10 @@ OreburghGym_GymStatueAfterBadge:
     End
 
     .balign 4, 0
+
+OreburghGym_PartyTooLarge:
+    Message OreburghGym_Text_PartyTooLarge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
