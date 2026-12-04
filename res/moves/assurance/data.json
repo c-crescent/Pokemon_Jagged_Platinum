@@ -1,28 +1,26 @@
 {
-    "name": "Assurance",
+    "name": "Snarl",
     "description": [
-        "If the foe has\n",
-        "already taken some\n",
-        "damage in the same\n",
-        "turn, this attack’s\n",
-        "power is doubled."
+        "The user yells\n",
+        "and rants at the\n",
+        "foes. It lowers\n",
+        "their Sp. Atk\n",
+        "stat."
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_DARK",
-    "power": 50,
-    "accuracy": 100,
-    "pp": 10,
+    "power": 55,
+    "accuracy": 95,
+    "pp": 15,
     "effect": {
-        "type": "BATTLE_EFFECT_DOUBLE_POWER_IF_TARGET_HIT",
-        "chance": 0
+        "type": "BATTLE_EFFECT_LOWER_SP_ATK_HIT",
+        "chance": 100
     },
-    "range": "RANGE_SINGLE_TARGET",
+    "range": "RANGE_ADJACENT_OPPONENTS",
     "priority": 0,
     "flags": [
-        "MOVE_FLAG_MAKES_CONTACT",
         "MOVE_FLAG_CAN_PROTECT",
-        "MOVE_FLAG_CAN_MIRROR_MOVE",
-        "MOVE_FLAG_TRIGGERS_KINGS_ROCK"
+        "MOVE_FLAG_CAN_MIRROR_MOVE"
     ],
     "contest": {
         "effect": "CONTEST_EFFECT_DOUBLE_FINAL_ACT",

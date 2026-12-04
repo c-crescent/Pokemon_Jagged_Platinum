@@ -63,10 +63,6 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
   - BP: 25(+10)
   - Normalised all 2-5 multihit moves to be viable.
 
-- Assurance
-  - Class: Special
-  - Now an early-mid game Special Dark move.
-
 - Astonish
   - BP: 35(+5)
   - Improve physical ghost moves.
@@ -251,6 +247,14 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Smog:
   - BP: 45(+25)
   - Now a viable early game move.
+
+- Snarl (formerly Assurance)
+  - BP: 55(+5)
+  - Acc: 95(-5)
+  - PP: 15(+5)
+  - Class: Special
+  - Replaces Assurance with Snarl: hits all adjacent opponents and lowers their Special Attack by 1 stage.
+  - Now a viable early-mid game move.
 
 - Spark
   - BP: 55(-10)

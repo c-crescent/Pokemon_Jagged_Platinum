@@ -1775,7 +1775,6 @@ Expert_Main:
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SWITCH_HIT, Expert_UTurn
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_DEF_SPD_DOWN_HIT, Expert_CloseCombat
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_DOUBLE_POWER_IF_MOVING_SECOND, Expert_Payback
-    IfCurrentMoveEffectEqualTo BATTLE_EFFECT_DOUBLE_POWER_IF_TARGET_HIT, Expert_Assurance
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_PREVENT_ITEM_USE, Expert_Embargo
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_FLING, Expert_Fling
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_TRANSFER_STATUS, Expert_PsychoShift
@@ -5033,7 +5032,7 @@ Expert_Acupressure_End:
 Expert_MetalBurst:
     // If the opponent is asleep, infatuated, or confused or they know any of the following move
     // effects, score -1 and terminate:
-    // - Avalanche / Revenge
+    // - Revenge
     // - Focus Punch
     // - Vital Throw
     //
@@ -5189,40 +5188,6 @@ Expert_Payback_ScoreMinus1:
 
 Expert_Payback_End:
     PopOrEnd 
-
-Expert_Assurance:
-    // If the opponent resists or is immune to the move, score -1.
-    //
-    // If the attacker is slower than its opponent:
-    // - If the attacker's ability is Rough Skin, 50% chance of score +1.
-    // - If the attacker is holding a Jaboca Berry or Rowap Berry, 50% chance of score +1.
-    // - Otherwise, 25% chance of score +1.
-    IfMoveEffectivenessEquals TYPE_MULTI_IMMUNE, Expert_Assurance_ScoreMinus1
-    IfMoveEffectivenessEquals TYPE_MULTI_HALF_DAMAGE, Expert_Assurance_ScoreMinus1
-    IfMoveEffectivenessEquals TYPE_MULTI_QUARTER_DAMAGE, Expert_Assurance_ScoreMinus1
-    IfSpeedCompareEqualTo COMPARE_SPEED_FASTER, Expert_Assurance_End
-    LoadBattlerAbility AI_BATTLER_ATTACKER
-    IfLoadedEqualTo ABILITY_ROUGH_SKIN, Expert_Assurance_TryScorePlus1
-    LoadHeldItemEffect AI_BATTLER_ATTACKER
-    IfLoadedInTable Expert_Assurance_RecoilBerries, Expert_Assurance_TryScorePlus1
-    IfRandomLessThan 128, Expert_Assurance_TryScorePlus1
-    GoTo Expert_Assurance_End
-
-Expert_Assurance_ScoreMinus1:
-    AddToMoveScore -1
-    GoTo Expert_Assurance_End
-
-Expert_Assurance_TryScorePlus1:
-    IfRandomLessThan 128, Expert_Assurance_End
-    AddToMoveScore 1
-
-Expert_Assurance_End:
-    PopOrEnd 
-
-Expert_Assurance_RecoilBerries:
-    TableEntry ITEM_JABOCA_BERRY
-    TableEntry ITEM_ROWAP_BERRY
-    TableEntry TABLE_END
 
 Expert_Embargo:
     // 50% chance of score +1.
