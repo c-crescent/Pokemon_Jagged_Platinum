@@ -1,0 +1,87 @@
+# Pokémon balance pass: design decisions
+
+Goal: bring the power of fully-evolved, non-legendary Pokémon closer together. Read this before
+changing any base stats or abilities. The current ranking is in `docs/balance_pass.md`.
+
+## Hard rules
+
+- **Buffs only. Never nerf.** No base stat or ability may get worse. That includes Pokémon already
+  at the top, like Slaking and the pseudo-legendaries.
+- **Scope:** final evolutions only (species with no `evolutions` in `res/pokemon/<name>/data.json`),
+  excluding legendaries and mythicals. That is 229 species. The excluded list is `LEG` in
+  `tools/balance/1_extract.py`.
+- **Case by case.** The user decides each Pokémon's buff together with the agent. Don't apply bulk
+  formula-driven changes. Propose a change and get approval before editing data.
+- **One Pokémon at a time.** Never batch several Pokémon into one proposal.
+- **For each Pokémon, analyse what it lacks**: stats, ability, movepool (level-up, TM, tutor, egg)
+  and typing. Then propose possible solutions as options, which can be stat buffs, ability changes
+  or learnset additions, with a recommendation. The user picks.
+- **Judge strength by eBST, not raw BST.** Abilities are part of a Pokémon's power.
+
+## Classification (from the user's spec)
+
+- **Attacker:** Physical if Atk ≥ 90, Special if SpA ≥ 90, Mixed if both; otherwise weak offense.
+  Huge Power and Pure Power users count as physical attackers.
+- **Speed:** fast if Spe ≥ 85.
+- **Bulk:** Physical if HP+Def > 150, Special if HP+SpD > 150, Mixed if both; otherwise frail.
+- Group by type. A dual-type Pokémon belongs to both of its types.
+
+## Ability valuation (eBST = BST + value of the Pokémon's best ability)
+
+- **Stat multipliers** are converted to equivalent base stats at Lv100 with 31 IV and 252 EV.
+  A stat there is 2B+99, so a ×m multiplier is worth B′ = m·B + 49.5·(m−1). EVs and IVs get
+  multiplied too, so Huge Power is worth more than a doubled base stat (Azumarill's Atk 50 is
+  worth about 150).
+- A multiplier counts only on the attacking stat the Pokémon actually uses. Hustle on Togekiss
+  is worth 0.
+- **Truant is seriously detrimental:** it halves both attacking stats, so Slaking's BST of 670
+  becomes an eBST of 493. Slaking is therefore a buff candidate, but its Truant and stats must
+  not be nerfed.
+- Utility abilities get small flat values: Intimidate +15, Levitate +10, Shadow Tag +20,
+  Normalize −10, Klutz −15, and so on. All values are in `tools/balance/2_ability_adjust.py`.
+- **Special cases decided by hand, not by eBST:** Shedinja (Wonder Guard), Smeargle, Ditto and
+  Wobbuffet.
+
+## Weather
+
+- **Automatic weather setters are planned:**
+  - Sun (Drought): Torkoal and Ninetales.
+  - Rain (Drizzle): Politoed and Pelipper.
+
+  These abilities are **not yet applied** in the data. The `ABILITY_DROUGHT` and `ABILITY_DRIZZLE`
+  constants already exist.
+- **Setters get a huge bonus.** Each is valued at 1.5× on its attacking stat (permanent
+  weather-boosted STAB), plus +25 for the team.
+- Swift Swim and Chlorophyll count as 1.5× speed. The real effect is 2× in weather, discounted
+  because it needs a setter on the team.
+- Solar Power counts as 1.35×. Rain Dish, Hydration and Dry Skin are +10 each, Flower Gift +20,
+  Forecast +15.
+- Fire and Water attackers with no weather ability get no credit for a teammate's weather.
+
+## Working targets (not final, still to be decided)
+
+- Tiers by eBST: A ≥ 535, B 490–534, C 440–489, D < 440. Candidates are those below the floor
+  (about 470–490, not yet chosen).
+- Buffs should reinforce the Pokémon's existing role. For example, push a weak attacker's main
+  attacking stat past 90, or add speed or bulk.
+- Keep each buff to roughly +60–80 BST, so nothing jumps more than one tier at once.
+- Starters and pseudo-legendaries should stay on top.
+- Gimmick Pokémon like Delibird, Luvdisc, Unown and Spinda should get a role, not a full climb to
+  the floor.
+
+## Regenerating the report
+
+```
+python3 tools/balance/1_extract.py && python3 tools/balance/2_ability_adjust.py && python3 tools/balance/3_report.py
+```
+
+Run this from the repo root. Build the ROM with `make`, not bare `ninja -C build`, which fails on the NitroSDK PCH. It writes `docs/balance_pass.md`. When an ability is applied to the
+data, remove it from `PLANNED` in `2_ability_adjust.py`. If the hack changes how an ability works,
+update its value.
+
+## Decisions log
+
+- **Delibird** (Iron Bundle-inspired): stats 45/55/45/65/45/75 → 45/55/45/**105**/45/**110**
+  (BST 330 → 405). Type Ice/Flying → **Ice/Water**. Added Brine (TM55), Surf (HM03) and Waterfall (HM07)
+  so TMs cover Water STAB. The level-up learnset stays as it is (user: TM coverage is enough).
+  Ability is unchanged (Vital Spirit/Hustle).
