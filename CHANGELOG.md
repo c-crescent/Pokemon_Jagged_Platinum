@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.8]
+
+### Updated
+
+- Enemy trainers no longer use items such as Potions and Full Restores in battle. Held items still work.
+
 ## [0.2.7]
 
 ### Added

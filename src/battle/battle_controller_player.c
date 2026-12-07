@@ -4799,7 +4799,8 @@ static void BattleControllerPlayer_InitAI(BattleSystem *battleSys, BattleContext
     u32 battleType = BattleSystem_GetBattleType(battleSys);
     MI_CpuClear32(&battleCtx->aiContext, sizeof(AIContext));
 
-    if ((battleType & BATTLE_TYPE_TRAINER) && (battleType & BATTLE_TYPE_NO_AI_ITEMS) == FALSE) {
+    // Jagged Platinum: enemy trainers never use items from their bag. Held items are unaffected.
+    if (FALSE && (battleType & BATTLE_TYPE_TRAINER) && (battleType & BATTLE_TYPE_NO_AI_ITEMS) == FALSE) {
         for (int battler = 0; battler < MAX_BATTLERS; battler++) {
             if (battler & BATTLER_THEM) {
                 // Only enemy AI can use items
