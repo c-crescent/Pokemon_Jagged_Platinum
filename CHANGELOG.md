@@ -9,6 +9,47 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.3.0]
+
+### Updated
+
+- Every regular (non-legendary, non-mythical) evolution line can now be caught in the wild before the post-game. 35 lines that used to appear only in post-game areas now each take one non-unique encounter slot on an earlier map. Weaker lines appear in lower-level areas, and each one mostly replaces a Pokémon of the same type. No Pokémon lost its last location on any map.
+  - Rattata: Route 202 (grass/cave, Lv3)
+  - Ledyba: Lake Verity / Lake Verity Low Water (grass/cave, Lv3)
+  - Spinarak: Route 204 South (grass/cave, Lv4)
+  - Slugma: Route 207 (grass/cave, Lv5)
+  - Diglett: Oreburgh Mine B2F (grass/cave, Lv5)
+  - Surskit: Route 204 North (Old Rod, Lv3–7)
+  - Spearow: Route 205 North (grass/cave, Lv13)
+  - Makuhita: Route 211 West (grass/cave, Lv14)
+  - Mankey: Route 206 (grass/cave, Lv17)
+  - Pidgey: Route 209 (grass/cave, Lv19)
+  - Shuppet: Route 209 Lost Tower 1F / Route 209 Lost Tower 2F (grass/cave, Lv17)
+  - Spinda: Route 208 (grass/cave, Lv18)
+  - Venonat: Route 210 South (grass/cave, Lv20)
+  - Smoochum: Route 212 North (grass/cave, Lv24)
+  - Bellsprout: Route 212 North (grass/cave, Lv22)
+  - Numel: Route 214 (grass/cave, Lv23)
+  - Trapinch: Route 214 (grass/cave, Lv23)
+  - Corsola: Route 213 (grass/cave, Lv25)
+  - Natu: Valor Lakefront (grass/cave, Lv27)
+  - Illumise: Great Marsh 6 (grass/cave, Lv27)
+  - Krabby: Great Marsh 3 (grass/cave, Lv28)
+  - Volbeat: Great Marsh 4 (grass/cave, Lv29)
+  - Pinsir: Route 210 North (grass/cave, Lv28)
+  - Cacnea: Route 221 (grass/cave, Lv31)
+  - Torkoal: Fuego Ironworks Outside (grass/cave, Lv28)
+  - Seel: Route 218 (grass/cave, Lv30)
+  - Spheal: Acuity Lakefront (grass/cave, Lv34)
+  - Koffing: Mt Coronet 1F North Room 2 / Mt Coronet B1F (grass/cave, Lv34)
+  - Oddish: Route 216 (grass/cave, Lv34)
+  - Horsea: Sunyshore City (Super Rod, Lv30–40)
+  - Beldum: Mt Coronet 1F Tunnel Room (grass/cave, Lv36)
+  - Poliwag: Sendoff Spring (surfing, Lv20–40)
+  - Relicanth: Route 222 (Super Rod, Lv30–40)
+  - Skarmory: Lake Valor (grass/cave, Lv40)
+  - Lapras: Victory Road B1F (surfing, Lv30–50)
+
 ## [0.2.8]
 
 ### Updated

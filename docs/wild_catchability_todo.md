@@ -1,4 +1,4 @@
-# TODO: Wild Catchability (Regular Pokémon)
+# Wild Catchability (Regular Pokémon): Done
 
 **Goal:** every Regular evolution line has a member catchable in the wild before the post-game.
 Check off a line once a member of it is catchable in the wild before the post-game.
@@ -23,145 +23,15 @@ later stages are left out because they can be evolved.
 - Generated from `res/field/maps/*/encounters.json`; evolution lines from `res/pokemon/*/data.json`
   (evolutions + baby/offspring links).
 
-## Remaining first stages
+## Status
 
-| Generation | Post-game only | Not catchable | Total |
-|---|---|---|---|
-| I | 15 | 0 | 15 |
-| II | 7 | 0 | 7 |
-| III | 13 | 0 | 13 |
-| IV | 0 | 0 | 0 |
-| **All** | **35** | **0** | **35** |
-
-## Evolution lines
-
-35 of 212 Regular evolution lines remain. A line is done once any member is catchable in the wild before the post-game, its fossil can be bought, it has a repeatable special encounter, or it comes from a gift egg.
+All 212 Regular evolution lines are done. The last 35 (previously only catchable in the post-game) were placed on pre-post-game maps
+in 0.3.0; see [wild_catchability_plan.md](wild_catchability_plan.md) for where each one went.
 
 | Status | Lines |
 |---|---|
-| ✅ Done: catchable before post-game (removed from this list) | 167 |
-| ✅ Done: fossil bought at Canalave (removed from this list) | 7 |
-| ✅ Done: repeatable special encounter: Spiritomb, Rotom (removed from this list) | 2 |
-| ✅ Done: gift egg: Togepi from Cynthia (removed from this list) | 1 |
-| TODO: only catchable in post-game | 35 |
-| TODO: no member catchable | 0 |
-
-### TODO: lines with no wild member
-
-None.
-
-### TODO: lines only catchable in the post-game
-
-- [ ] #016 Pidgey
-- [ ] #019 Rattata
-- [ ] #021 Spearow
-- [ ] #043 Oddish
-- [ ] #048 Venonat
-- [ ] #050 Diglett
-- [ ] #056 Mankey
-- [ ] #060 Poliwag
-- [ ] #069 Bellsprout
-- [ ] #086 Seel
-- [ ] #098 Krabby
-- [ ] #109 Koffing
-- [ ] #116 Horsea
-- [ ] #127 Pinsir
-- [ ] #131 Lapras
-- [ ] #165 Ledyba
-- [ ] #167 Spinarak
-- [ ] #177 Natu
-- [ ] #218 Slugma
-- [ ] #222 Corsola
-- [ ] #227 Skarmory
-- [ ] #238 Smoochum
-- [ ] #283 Surskit
-- [ ] #296 Makuhita
-- [ ] #313 Volbeat
-- [ ] #314 Illumise
-- [ ] #322 Numel
-- [ ] #324 Torkoal
-- [ ] #327 Spinda
-- [ ] #328 Trapinch
-- [ ] #331 Cacnea
-- [ ] #353 Shuppet
-- [ ] #363 Spheal
-- [ ] #369 Relicanth
-- [ ] #374 Beldum
-
-## Catchable only in post-game
-
-Not found on any pre-post-game map or honey tree. Locations are sorted by the map's average level (lowest first); at most three are shown.
-
-### Generation I (15)
-
-| # | Pokémon | Earliest locations |
-|---|---|---|
-| #016 | Pidgey | Route 229 (day, land) |
-| #019 | Rattata | Route 226 (land) |
-| #021 | Spearow | Route 225 (land) |
-| #043 | Oddish | Route 230 (night); Route 224 (night) |
-| #048 | Venonat | Route 229 (land) |
-| #050 | Diglett | Route 228 (land) |
-| #056 | Mankey | Route 225 (land) |
-| #060 | Poliwag | Route 228 (surf); Route 227 (surf) |
-| #069 | Bellsprout | Route 230 (day, land); Route 224 (day, land) |
-| #086 | Seel | Victory Road 1F Room 2 (land) |
-| #098 | Krabby | Route 226 (land, swarm) |
-| #109 | Koffing | Stark Mountain Room 2 (land) |
-| #116 | Horsea | Route 226 (Good Rod) |
-| #127 | Pinsir | Route 229 (land, swarm) |
-| #131 | Lapras | Victory Road 1F Room 2 (surf) |
-
-### Generation II (7)
-
-| # | Pokémon | Earliest locations |
-|---|---|---|
-| #165 | Ledyba | Route 229 (land) |
-| #167 | Spinarak | Route 229 (land) |
-| #177 | Natu | Route 224 (land, swarm) |
-| #218 | Slugma | Stark Mountain Room 1 (land); Stark Mountain Room 2 (land) |
-| #222 | Corsola | Route 230 (land, swarm) |
-| #227 | Skarmory | Route 227 (land); Stark Mountain Outside (land) |
-| #238 | Smoochum | Snowpoint Temple 1F (land) |
-
-### Generation III (13)
-
-| # | Pokémon | Earliest locations |
-|---|---|---|
-| #283 | Surskit | Route 229 (surf) |
-| #296 | Makuhita | Route 225 (land, swarm) |
-| #313 | Volbeat | Route 229 (land) |
-| #314 | Illumise | Route 229 (land) |
-| #322 | Numel | Route 227 (land); Stark Mountain Outside (land) |
-| #324 | Torkoal | Route 227 (land) |
-| #327 | Spinda | Route 227 (land, swarm) |
-| #328 | Trapinch | Route 228 (land) |
-| #331 | Cacnea | Route 228 (land) |
-| #353 | Shuppet | Route 225 (land) |
-| #363 | Spheal | Route 230 (land) |
-| #369 | Relicanth | Route 226 (Super Rod) |
-| #374 | Beldum | Route 228 (land, swarm) |
-
-### Generation IV (0)
-
-None.
-
-## Not catchable in the wild
-
-Not found on any wild encounter table.
-
-### Generation I (0)
-
-None.
-
-### Generation II (0)
-
-None.
-
-### Generation III (0)
-
-None.
-
-### Generation IV (0)
-
-None.
+| ✅ Catchable in the wild before post-game | 202 |
+| ✅ Fossil bought at Canalave | 7 |
+| ✅ Repeatable special encounter: Spiritomb, Rotom | 2 |
+| ✅ Gift egg: Togepi from Cynthia | 1 |
+| TODO | 0 |
