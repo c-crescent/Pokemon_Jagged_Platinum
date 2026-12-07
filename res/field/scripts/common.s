@@ -90,6 +90,7 @@
     ScriptEntry CommonScript_SetLookerBGM
     ScriptEntry CommonScript_FadeToDefaultMusic_4
     ScriptEntry CommonScript_GriseousOrbCouldNotBeRemoved
+    ScriptEntry CommonScript_PocketPC
     ScriptEntryEnd
 
 CommonScript_Dummy2010:
@@ -1129,6 +1130,57 @@ CommonScript_PCFadeIn:
     FadeScreenIn
     WaitFadeScreen
     Return
+
+CommonScript_PocketPC:
+    LockAll
+    PlaySE SEQ_SE_DP_PC_LOGIN_sseq
+    BufferPlayerName 0
+    Message CommonStrings_Text_AccessedPokemonStorage
+CommonScript_PocketPCMenu:
+    Call CommonScript_InitStorageSystemMenu
+    ShowListMenu
+    SetVar VAR_0x8008, VAR_RESULT
+    GoToIfGt VAR_0x8008, 4, CommonScript_PocketPCExit
+    CloseMessage
+    FadeScreenOut
+    WaitFadeScreen
+    CallIfEq VAR_0x8008, 0, CommonScript_PocketPCOpen0
+    CallIfEq VAR_0x8008, 1, CommonScript_PocketPCOpen1
+    CallIfEq VAR_0x8008, 2, CommonScript_PocketPCOpen2
+    CallIfEq VAR_0x8008, 3, CommonScript_PocketPCOpen3
+    CallIfEq VAR_0x8008, 4, CommonScript_PocketPCOpen4
+    ReturnToField
+    FadeScreenIn
+    WaitFadeScreen
+    BufferPlayerName 0
+    MessageInstant CommonStrings_Text_AccessedPokemonStorage
+    GoTo CommonScript_PocketPCMenu
+
+CommonScript_PocketPCOpen0:
+    OpenPokemonStorage 0
+    Return
+
+CommonScript_PocketPCOpen1:
+    OpenPokemonStorage 1
+    Return
+
+CommonScript_PocketPCOpen2:
+    OpenPokemonStorage 2
+    Return
+
+CommonScript_PocketPCOpen3:
+    OpenPokemonStorage 3
+    Return
+
+CommonScript_PocketPCOpen4:
+    OpenPokemonStorage 4
+    Return
+
+CommonScript_PocketPCExit:
+    CloseMessage
+    PlaySE SEQ_SE_DP_PC_LOGOFF_sseq
+    ReleaseAll
+    End
 
 CommonScript_PCFadeOut:
     FadeScreenOut

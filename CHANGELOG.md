@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.3]
+
+### Added
+
+- New key item, the Pocket PC, received along with the Pokédex in Professor Rowan's lab. Using it from the bag or a registered button opens the Pokémon Storage System menu (Deposit, Withdraw, Move Pokémon, Move Items, Compare) from anywhere except the Mystery Zone and while a partner is following you. Saves past the Pokédex event don't receive it.
+
 ## [0.2.2]
 
 ### Updated

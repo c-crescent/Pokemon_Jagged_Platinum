@@ -253,6 +253,9 @@ SandgemTownLab_ObtainPokedex:
     Message SandgemTownLab_Text_PlayerObtainedThePokedex
     PlayFanfare SEQ_FANFA4_sseq
     WaitFanfare
+    SetVar VAR_0x8004, ITEM_POCKET_PC
+    SetVar VAR_0x8005, 1
+    CallCommonScript CommonScript_AddItemQuantity
     BufferPlayerName 0
     Message SandgemTownLab_Text_MeetEveryKindOfPokemon
     CloseMessage

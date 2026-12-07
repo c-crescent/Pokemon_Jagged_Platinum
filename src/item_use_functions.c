@@ -95,6 +95,7 @@ static void UseSuperRodFromMenu(ItemMenuUseContext *usageContext, const ItemUseC
 static void UseEvoStoneFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
 static void UseEscapeRopeFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
 static void UseAzureFluteFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
+static void UsePocketPCFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
 static void UseVsRecorderFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
 static void UseGracideaFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
 static BOOL UseBicycleInField(ItemFieldUseContext *usageContext);
@@ -111,6 +112,7 @@ static BOOL UsePokeRadarInField(ItemFieldUseContext *usageContext);
 static BOOL UseSprayDuckInField(ItemFieldUseContext *usageContext);
 static BOOL UseVsSeekerInField(ItemFieldUseContext *usageContext);
 static BOOL UseAzureFluteInField(ItemFieldUseContext *usageContext);
+static BOOL UsePocketPCInField(ItemFieldUseContext *usageContext);
 static BOOL UseVsRecorderInField(ItemFieldUseContext *usageContext);
 static BOOL UseGracideaInField(ItemFieldUseContext *usageContext);
 static void *sub_02068BEC(void *some_param);
@@ -129,6 +131,7 @@ static enum ItemUseCheckResult CanUseVsSeeker(const ItemUseContext *usageContext
 static enum ItemUseCheckResult CanUseFishingRod(const ItemUseContext *usageContext);
 static enum ItemUseCheckResult CanUseEscapeRope(const ItemUseContext *usageContext);
 static enum ItemUseCheckResult CanUseAzureFlute(const ItemUseContext *usageContext);
+static enum ItemUseCheckResult CanUsePocketPC(const ItemUseContext *usageContext);
 static BOOL MountOrUnmountBicycle(FieldTask *task);
 static BOOL PrintRegisteredKeyItemUseMessage(FieldTask *task);
 static void RegisteredItem_CreateGoToAppTask(ItemFieldUseContext *usageContext, void *param1);
@@ -164,6 +167,7 @@ static const ItemUseFuncDat sItemUseFuncs[] = {
     [ITEM_USE_FUNC_AZURE_FLUTE]  = { UseAzureFluteFromMenu,  UseAzureFluteInField,  CanUseAzureFlute  },
     [ITEM_USE_FUNC_VS_RECORDER]  = { UseVsRecorderFromMenu,  UseVsRecorderInField,  NULL              },
     [ITEM_USE_FUNC_GRACIDEA]     = { UseGracideaFromMenu,    UseGracideaInField,    NULL              },
+    [ITEM_USE_FUNC_POCKET_PC]    = { UsePocketPCFromMenu,    UsePocketPCInField,    CanUsePocketPC    },
 };
 // clang-format on
 
@@ -989,6 +993,30 @@ static enum ItemUseCheckResult CanUseAzureFlute(const ItemUseContext *usageConte
     }
 
     if (!MapHeader_IsAzureFluteAllowed(usageContext->mapHeaderID)) {
+        return ITEM_USE_CANNOT_USE_GENERIC;
+    }
+
+    return ITEM_USE_CAN_USE;
+}
+
+static void UsePocketPCFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext)
+{
+    sub_02068540(usageContext, additionalContext, SCRIPT_ID(COMMON_SCRIPTS, 58));
+}
+
+static BOOL UsePocketPCInField(ItemFieldUseContext *usageContext)
+{
+    sub_02068584(usageContext, SCRIPT_ID(COMMON_SCRIPTS, 58));
+    return FALSE;
+}
+
+static enum ItemUseCheckResult CanUsePocketPC(const ItemUseContext *usageContext)
+{
+    if (usageContext->hasPartner == TRUE) {
+        return ITEM_USE_CANNOT_USE_WITH_PARTNER;
+    }
+
+    if (MapHeader_GetMapLabelTextID(usageContext->mapHeaderID) == LocationNames_Text_MysteryZone) {
         return ITEM_USE_CANNOT_USE_GENERIC;
     }
 
