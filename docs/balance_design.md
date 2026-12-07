@@ -133,3 +133,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   → 65/**120**/40/45/80/**115** (BST 385 → 465). Swarm/None → Swarm/**Technician**, which makes
   Twineedle its strongest move. X-Scissor added at 28, Poison Jab
   moved from 37 to 31 (16 entries). Megahorn deliberately left out so it doesn't outclass Twineedle.
+- **Butterfree** (bulky status attacker, set apart from Beautifly): 60/45/50/80/80/70 →
+  **75**/45/**65/100/100**/70 (BST 385 → 455). Air Slash added at 23, Bug Buzz moved from 40 to
+  28, Captivate dropped from level-up (still TM78), Fly (HM02) added. 19 entries. Compound
+  Eyes/None → Compound Eyes/**Tinted Lens**.

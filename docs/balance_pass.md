@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 43
 - B (490–534): 87
-- C (440–489): 63
-- D (<440): 36
+- C (440–489): 64
+- D (<440): 35
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 385 | 385 | +0 Compound Eyes | Butterfree | Bug/Flying | Weak offense |  | Frail | Compound Eyes |
 | 385 | 380 | +5 Natural Cure | Corsola | Water/Rock | Weak offense |  | Frail | Hustle, Natural Cure |
 | 385 | 385 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Frail | Shield Dust |
 | 390 | 390 | +0 Swarm | Ariados | Bug/Poison | Physical |  | Frail | Swarm, Insomnia |
@@ -90,6 +89,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 468 | 468 | +0 Oblivious | Whiscash | Water/Ground | Weak offense |  | Mixed | Oblivious, Anticipation |
 | 469 | 469 | +0 Tangled Feet | Pidgeot | Normal/Flying | Weak offense | Y | Mixed | Keen Eye, Tangled Feet |
 | 470 | 465 | +5 Super Luck | Absol | Dark | Physical |  | Frail | Pressure, Super Luck |
+| 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
 | 470 | 460 | +10 Solid Rock | Camerupt | Fire/Ground | Mixed |  | Frail | Magma Armor, Solid Rock |
 | 470 | 450 | +20 Flower Gift | Cherrim | Grass | Weak offense | Y | Frail | Flower Gift |
 | 470 | 465 | +5 Sturdy | Forretress | Bug/Steel | Physical |  | Physical | Sturdy |
@@ -140,6 +140,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 482 | 465 | +17 | Beautifly | Bug/Flying | 60/70/60/125/60/90 | Special | Y | Frail | C | Swarm, Tinted Lens |
 | 480 | 455 | +25 | Kricketune | Bug | 80/115/70/55/70/65 | Physical |  | Frail | C | Swarm, Technician |
 | 474 | 474 | +0 | Vespiquen | Bug/Flying | 70/80/102/80/102/40 | Weak offense |  | Mixed | C | Pressure |
+| 470 | 455 | +15 | Butterfree | Bug/Flying | 75/45/65/100/100/70 | Special |  | Special | C | Compound Eyes, Tinted Lens |
 | 470 | 465 | +5 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
 | 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
@@ -150,7 +151,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 400 | 400 | +0 | Volbeat | Bug | 65/73/55/47/75/85 | Weak offense | Y | Frail | D | Illuminate, Swarm |
 | 390 | 390 | +0 | Ariados | Bug/Poison | 70/90/70/60/60/40 | Physical |  | Frail | D | Swarm, Insomnia |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
-| 385 | 385 | +0 | Butterfree | Bug/Flying | 60/45/50/80/80/70 | Weak offense |  | Frail | D | Compound Eyes |
 | 385 | 385 | +0 | Dustox | Bug/Poison | 60/50/70/50/90/65 | Weak offense |  | Frail | D | Shield Dust |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
@@ -266,6 +266,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 490 | 475 | +15 | Staraptor | Normal/Flying | 85/120/70/50/50/100 | Physical | Y | Physical | B | Intimidate |
 | 482 | 465 | +17 | Beautifly | Bug/Flying | 60/70/60/125/60/90 | Special | Y | Frail | C | Swarm, Tinted Lens |
 | 474 | 474 | +0 | Vespiquen | Bug/Flying | 70/80/102/80/102/40 | Weak offense |  | Mixed | C | Pressure |
+| 470 | 455 | +15 | Butterfree | Bug/Flying | 75/45/65/100/100/70 | Special |  | Special | C | Compound Eyes, Tinted Lens |
 | 470 | 465 | +5 | Skarmory | Steel/Flying | 65/80/140/40/70/70 | Weak offense |  | Physical | C | Keen Eye, Sturdy |
 | 470 | 470 | +0 | Xatu | Psychic/Flying | 65/75/70/95/70/95 | Special | Y | Frail | C | Synchronize, Early Bird |
 | 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
@@ -278,7 +279,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
 | 411 | 411 | +0 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Keen Eye, Tangled Feet |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
-| 385 | 385 | +0 | Butterfree | Bug/Flying | 60/45/50/80/80/70 | Weak offense |  | Frail | D | Compound Eyes |
 
 ### Ghost (10)
 
