@@ -15,9 +15,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 43
-- B (490–534): 84
+- B (490–534): 85
 - C (440–489): 61
-- D (<440): 41
+- D (<440): 40
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 380 | 380 | +0 Cute Charm | Delcatty | Normal | Weak offense |  | Frail | Cute Charm, Normalize |
 | 380 | 380 | +0 Keen Eye | Sableye | Dark/Ghost | Weak offense |  | Frail | Keen Eye, Stall |
 | 384 | 384 | +0 Swarm | Kricketune | Bug | Weak offense |  | Frail | Swarm |
 | 385 | 385 | +0 Swarm | Beautifly | Bug/Flying | Special |  | Frail | Swarm |
@@ -380,6 +379,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 550 | 540 | +10 | Snorlax | Normal | 160/110/65/65/110/30 | Physical |  | Mixed | A | Immunity, Thick Fat |
 | 545 | 500 | +45 | Ursaring | Normal | 90/130/75/75/75/55 | Physical |  | Mixed | A | Guts, Quick Feet |
 | 515 | 515 | +0 | Lickilicky | Normal | 110/85/95/80/95/50 | Weak offense |  | Mixed | B | Own Tempo, Oblivious |
+| 512 | 465 | +47 | Delcatty | Normal | 70/95/65/85/55/95 | Physical | Y | Frail | B | Cute Charm, Normalize |
 | 505 | 490 | +15 | Tauros | Normal | 75/100/95/40/70/110 | Physical | Y | Physical | B | Intimidate, Anger Point |
 | 504 | 482 | +22 | Ambipom | Normal | 75/100/66/60/66/115 | Physical | Y | Frail | B | Technician, Pickup |
 | 500 | 490 | +10 | Miltank | Normal | 95/80/105/40/70/100 | Weak offense | Y | Mixed | B | Thick Fat, Scrappy |
@@ -410,7 +410,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 420 | 420 | +0 | Linoone | Normal | 78/70/61/50/61/100 | Weak offense | Y | Frail | D | Pickup, Gluttony |
 | 415 | 415 | +0 | Furret | Normal | 85/76/64/45/55/90 | Weak offense | Y | Frail | D | Run Away, Keen Eye |
 | 411 | 411 | +0 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Keen Eye, Tangled Feet |
-| 380 | 380 | +0 | Delcatty | Normal | 70/65/65/55/55/70 | Weak offense |  | Frail | D | Cute Charm, Normalize |
 | 288 | 288 | +0 | Ditto ⚑ | Normal | 48/48/48/48/48/48 | Weak offense |  | Frail | D | Limber |
 | 260 | 250 | +10 | Smeargle ⚑ | Normal | 55/20/35/20/45/75 | Weak offense |  | Frail | D | Own Tempo, Technician |
 

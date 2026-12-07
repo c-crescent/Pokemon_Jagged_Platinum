@@ -37,6 +37,9 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 - **Truant is seriously detrimental:** it halves both attacking stats, so Slaking's BST of 670
   becomes an eBST of 493. Slaking is therefore a buff candidate, but its Truant and stats must
   not be nerfed.
+- **Normalize (changed in this hack):** all moves become Normal and get 1.5× power
+  (`battle_lib.c`, power calculation). It's valued as 1.5× on the best attacking stat, minus 25
+  for losing type coverage.
 - Utility abilities get small flat values: Intimidate +15, Levitate +10, Shadow Tag +20,
   Normalize −10, Klutz −15, and so on. All values are in `tools/balance/2_ability_adjust.py`.
 - **Special cases decided by hand, not by eBST:** Shedinja (Wonder Guard), Smeargle, Ditto and
@@ -109,3 +112,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Tangled Feet → **Iron Fist** (Own Tempo kept). Level-up learnset follows Renegade's: adds Psycho
   Boost and Superpower (Lv1), Fake Out, Zen Headbutt, Wish, Trick Room and Hyper Voice. Every
   existing move is kept, most at earlier levels. Renegade's Disable was left out to stay at 20 entries.
+- **Delcatty** (after Renegade Platinum): 70/65/65/55/55/70 → 70/**95**/65/**85**/55/**95** (BST 380 → 465).
+  Adds Last Resort and Hyper Voice at Lv1 (19 entries). Abilities stay Cute Charm/Normalize.
+- **Normalize** changed for every user: it now also gives moves 1.5× power (Struggle excluded),
+  stacking with STAB. The description text is updated.

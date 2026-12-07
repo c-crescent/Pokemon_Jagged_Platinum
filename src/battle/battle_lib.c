@@ -6715,6 +6715,13 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         movePower = movePower * 15 / 10;
     }
 
+    // Normalize turns every move Normal-type and powers it up by 50%
+    if (attackerParams.ability == ABILITY_NORMALIZE
+        && moveType == TYPE_NORMAL
+        && move != MOVE_STRUGGLE) {
+        movePower = movePower * 15 / 10;
+    }
+
     moveClass = MOVE_DATA(move).class;
 
     if (attackerParams.ability == ABILITY_HUGE_POWER || attackerParams.ability == ABILITY_PURE_POWER) {

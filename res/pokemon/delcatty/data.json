@@ -1,10 +1,10 @@
 {
     "base_stats": {
         "hp": 70,
-        "attack": 65,
+        "attack": 95,
         "defense": 65,
-        "speed": 70,
-        "special_attack": 55,
+        "speed": 95,
+        "special_attack": 85,
         "special_defense": 55
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
@@ -34,6 +34,8 @@
     "icon_palette": 2,
     "learnset": {
         "by_level": [
+            [ 1, "MOVE_LAST_RESORT" ],
+            [ 1, "MOVE_HYPER_VOICE" ],
             [ 1, "MOVE_FAKE_OUT" ],
             [ 1, "MOVE_ATTRACT" ],
             [ 1, "MOVE_SING" ],
