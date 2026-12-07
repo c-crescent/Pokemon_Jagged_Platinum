@@ -1109,6 +1109,20 @@ void PokemonSummaryScreen_UpdateStatusIcon(PokemonSummaryScreen *summaryScreen)
     }
 }
 
+static u32 GetMoveDisplayType(PokemonSummaryScreen *summaryScreen, u16 move)
+{
+    if (move == MOVE_HIDDEN_POWER) {
+        return HiddenPower_CalcType(summaryScreen->monData.ivHP,
+            summaryScreen->monData.ivAttack,
+            summaryScreen->monData.ivDefense,
+            summaryScreen->monData.ivSpeed,
+            summaryScreen->monData.ivSpAttack,
+            summaryScreen->monData.ivSpDefense);
+    }
+
+    return MoveTable_LoadParam(move, MOVEATTRIBUTE_TYPE);
+}
+
 static void SetMonAndTypeIcons(PokemonSummaryScreen *summaryScreen)
 {
     PokemonSummaryScreen_SetMonTypeIcons(summaryScreen);
@@ -1118,7 +1132,7 @@ static void SetMonAndTypeIcons(PokemonSummaryScreen *summaryScreen)
             continue;
         }
 
-        SetTypeIcon(summaryScreen, SUMMARY_MOVE_TYPE_ICON_SPRITE_START + i, 5 + i, MoveTable_LoadParam(summaryScreen->monData.moves[i], MOVEATTRIBUTE_TYPE));
+        SetTypeIcon(summaryScreen, SUMMARY_MOVE_TYPE_ICON_SPRITE_START + i, 5 + i, GetMoveDisplayType(summaryScreen, summaryScreen->monData.moves[i]));
     }
 
     PokemonSummaryScreen_SetMonIcon(summaryScreen);
@@ -1149,13 +1163,13 @@ void PokemonSummaryScreen_UpdateTypeIcons(PokemonSummaryScreen *summaryScreen)
                 continue;
             }
 
-            SetTypeIcon(summaryScreen, SUMMARY_MOVE_TYPE_ICON_SPRITE_START + i, 5 + i, MoveTable_LoadParam(summaryScreen->monData.moves[i], MOVEATTRIBUTE_TYPE));
+            SetTypeIcon(summaryScreen, SUMMARY_MOVE_TYPE_ICON_SPRITE_START + i, 5 + i, GetMoveDisplayType(summaryScreen, summaryScreen->monData.moves[i]));
             Sprite_SetDrawFlag2(summaryScreen->sprites[SUMMARY_MOVE_TYPE_ICON_SPRITE_START + i], TRUE);
             Sprite_SetPositionXY(summaryScreen->sprites[SUMMARY_MOVE_TYPE_ICON_SPRITE_START + i], MOVE_TYPE_ICON_X, MOVE_TYPE_ICON_BASE_Y + i * PIXELS_BETWEEN_MOVES);
         }
 
         if (summaryScreen->data->move != MOVE_NONE) {
-            SetTypeIcon(summaryScreen, SUMMARY_SPRITE_MOVE_TYPE_ICON_5, 5 + 4, MoveTable_LoadParam(summaryScreen->data->move, MOVEATTRIBUTE_TYPE));
+            SetTypeIcon(summaryScreen, SUMMARY_SPRITE_MOVE_TYPE_ICON_5, 5 + 4, GetMoveDisplayType(summaryScreen, summaryScreen->data->move));
             Sprite_SetDrawFlag2(summaryScreen->sprites[SUMMARY_SPRITE_MOVE_TYPE_ICON_5], TRUE);
             Sprite_SetPositionXY(summaryScreen->sprites[SUMMARY_SPRITE_MOVE_TYPE_ICON_5], MOVE_TYPE_ICON_X, MOVE_TYPE_ICON_BASE_Y + LEARNED_MOVES_MAX * PIXELS_BETWEEN_MOVES);
         }

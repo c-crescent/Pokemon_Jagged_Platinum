@@ -761,6 +761,25 @@ void BattleDisplay_InitTaskSetCommandSelection(BattleSystem *battleSys, BattlerD
     SysTask_Start(battlerData->taskFuncs.setCommandSelection, commandSetData, 0);
 }
 
+/**
+ * @brief Gets the type to display for a battler's move. Hidden Power shows its IV-based type.
+ */
+static u8 GetMoveDisplayType(BattleSystem *battleSys, int battler, u16 move)
+{
+    if (move == MOVE_HIDDEN_POWER) {
+        BattleContext *battleCtx = BattleSystem_GetBattleContext(battleSys);
+
+        return HiddenPower_CalcType(BattleMon_Get(battleCtx, battler, BATTLEMON_HP_IV, NULL),
+            BattleMon_Get(battleCtx, battler, BATTLEMON_ATTACK_IV, NULL),
+            BattleMon_Get(battleCtx, battler, BATTLEMON_DEFENSE_IV, NULL),
+            BattleMon_Get(battleCtx, battler, BATTLEMON_SPEED_IV, NULL),
+            BattleMon_Get(battleCtx, battler, BATTLEMON_SP_ATTACK_IV, NULL),
+            BattleMon_Get(battleCtx, battler, BATTLEMON_SP_DEFENSE_IV, NULL));
+    }
+
+    return MoveTable_LoadParam(move, MOVEATTRIBUTE_TYPE);
+}
+
 typedef struct MoveSelectMenuData {
     BattleSystem *battleSys;
     void *healthbox;
@@ -3182,6 +3201,7 @@ static void Task_PlayerSetCommandSelection(SysTask *task, void *data)
             moveDisplayInfo.move[i] = commandSetData->moves[i];
             moveDisplayInfo.curPP[i] = commandSetData->curPP[i];
             moveDisplayInfo.maxPP[i] = commandSetData->maxPP[i];
+            moveDisplayInfo.type[i] = GetMoveDisplayType(commandSetData->battleSys, commandSetData->battler, commandSetData->moves[i]);
         }
 
         BattleSubscreen_UpdateMoveDisplay(BattleSystem_GetBattleSubscreen(commandSetData->battleSys), commandSetData->battlerType, &moveDisplayInfo);
@@ -3527,6 +3547,7 @@ static void Task_PlayerShowMoveSelectMenu(SysTask *task, void *data)
             moveSelectData.moveIDs[i] = moveSelectMenuData->moves[i];
             moveSelectData.currPP[i] = moveSelectMenuData->ppCur[i];
             moveSelectData.maxPP[i] = moveSelectMenuData->ppMax[i];
+            moveSelectData.moveTypes[i] = GetMoveDisplayType(moveSelectMenuData->battleSys, moveSelectMenuData->battler, moveSelectMenuData->moves[i]);
         }
 
         moveSelectData.battlerType = moveSelectMenuData->battlerType;

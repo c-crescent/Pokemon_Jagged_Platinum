@@ -121,6 +121,7 @@ typedef struct MoveSelectData {
     u16 moveIDs[4];
     u8 currPP[4];
     u8 maxPP[4];
+    u8 moveTypes[4];
     u8 battlerType;
 } MoveSelectData;
 
@@ -163,6 +164,7 @@ typedef struct MoveDisplayInfo {
     u16 move[LEARNED_MOVES_MAX];
     u16 curPP[LEARNED_MOVES_MAX];
     u16 maxPP[LEARNED_MOVES_MAX];
+    u16 type[LEARNED_MOVES_MAX];
 } MoveDisplayInfo;
 
 typedef struct MoveDisplayData {

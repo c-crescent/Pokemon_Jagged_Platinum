@@ -9,6 +9,13 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.6]
+
+### Updated
+
+- Hidden Power now always has 70 power. Its type still depends on the Pokémon's IVs.
+- Hidden Power's real type is now shown on the summary screen, the in-battle summary, the move-learning screens and the fight menu buttons. Its power shows as 70 instead of "---".
+
 ## [0.2.5]
 
 ### Updated

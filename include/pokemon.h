@@ -919,4 +919,14 @@ BOOL Pokemon_SetBallSeal(int param0, Pokemon *mon, enum HeapID heapID);
 void sub_02078B40(Pokemon *mon, UnkStruct_02078B40 *param1);
 void sub_02078E0C(UnkStruct_02078B40 *param0, Pokemon *mon);
 
+/**
+ * @brief Calculates Hidden Power's type from a Pokemon's six IVs.
+ */
+int HiddenPower_CalcType(int hpIV, int atkIV, int defIV, int speedIV, int spAtkIV, int spDefIV);
+
+/**
+ * @brief Gets the type of Hidden Power for the given Pokemon, based on its IVs.
+ */
+int Pokemon_GetHiddenPowerType(Pokemon *mon);
+
 #endif // POKEPLATINUM_POKEMON_H

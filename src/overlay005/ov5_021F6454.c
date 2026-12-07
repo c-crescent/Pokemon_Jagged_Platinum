@@ -105,7 +105,6 @@ static void BattleHallRecordSelector_InitListMenuTemplate(BattleHallRecordSelect
 static void UpdateItemColor(ListMenu *menu, u32 item, u8 yOffset);
 static void UpdateListPosition(ListMenu *listMenu, u32 item, u8 onInit);
 
-static void CalcHiddenPowerTypeAndPower(Pokemon *mon, int *outPower, int *outType);
 
 // TODO Create zukan_data.naix and populate constants here
 static u16 sAlphabeticalSpeciesLists[] = {
@@ -632,7 +631,6 @@ BOOL ScrCmd_SetRotomForm(ScriptContext *ctx)
 
 BOOL ScrCmd_CalcHiddenPowerType(ScriptContext *ctx)
 {
-    int power, type;
     FieldSystem *fieldSystem = ctx->fieldSystem;
     u16 partySlot = ScriptContext_GetVar(ctx);
     u16 *destVar = ScriptContext_GetVarPointer(ctx);
@@ -663,34 +661,9 @@ BOOL ScrCmd_CalcHiddenPowerType(ScriptContext *ctx)
         }
     }
 
-    CalcHiddenPowerTypeAndPower(mon, &power, &type);
-    *destVar = type;
+    *destVar = Pokemon_GetHiddenPowerType(mon);
 
     return FALSE;
-}
-
-static void CalcHiddenPowerTypeAndPower(Pokemon *mon, int *outPower, int *outType)
-{
-    int hpIV = Pokemon_GetValue(mon, MON_DATA_HP_IV, NULL);
-    int atkIV = Pokemon_GetValue(mon, MON_DATA_ATK_IV, NULL);
-    int defIV = Pokemon_GetValue(mon, MON_DATA_DEF_IV, NULL);
-    int speedIV = Pokemon_GetValue(mon, MON_DATA_SPEED_IV, NULL);
-    int spatkIV = Pokemon_GetValue(mon, MON_DATA_SPATK_IV, NULL);
-    int spdefIV = Pokemon_GetValue(mon, MON_DATA_SPDEF_IV, NULL);
-
-    if (outPower != NULL) {
-        *outPower = (hpIV & 2) >> 1 | atkIV & 2 | (defIV & 2) << 1 | (speedIV & 2) << 2 | (spatkIV & 2) << 3 | (spdefIV & 2) << 4;
-        *outPower = *outPower * 40 / 63 + 30;
-    }
-
-    if (outType != NULL) {
-        *outType = hpIV & 1 | (atkIV & 1) << 1 | (defIV & 1) << 2 | (speedIV & 1) << 3 | (spatkIV & 1) << 4 | (spdefIV & 1) << 5;
-        *outType = *outType * 15 / 63 + 1;
-
-        if (*outType >= TYPE_MYSTERY) {
-            *outType = *outType + 1;
-        }
-    }
 }
 
 BOOL ScrCmd_SetFavoriteMon(ScriptContext *ctx)

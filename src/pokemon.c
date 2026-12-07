@@ -5357,3 +5357,32 @@ void sub_02078E0C(UnkStruct_02078B40 *param0, Pokemon *mon)
     mon->box.checksum = Pokemon_GetDataChecksum(&mon->box.dataBlocks, sizeof(PokemonDataBlock) * 4);
     Pokemon_EncryptData(&mon->box.dataBlocks, sizeof(PokemonDataBlock) * 4, mon->box.checksum);
 }
+
+int HiddenPower_CalcType(int hpIV, int atkIV, int defIV, int speedIV, int spAtkIV, int spDefIV)
+{
+    int type = (hpIV & 1)
+        | ((atkIV & 1) << 1)
+        | ((defIV & 1) << 2)
+        | ((speedIV & 1) << 3)
+        | ((spAtkIV & 1) << 4)
+        | ((spDefIV & 1) << 5);
+
+    type = type * 15 / 63 + 1;
+
+    if (type >= TYPE_MYSTERY) {
+        type++;
+    }
+
+    return type;
+}
+
+int Pokemon_GetHiddenPowerType(Pokemon *mon)
+{
+    return HiddenPower_CalcType(
+        Pokemon_GetValue(mon, MON_DATA_HP_IV, NULL),
+        Pokemon_GetValue(mon, MON_DATA_ATK_IV, NULL),
+        Pokemon_GetValue(mon, MON_DATA_DEF_IV, NULL),
+        Pokemon_GetValue(mon, MON_DATA_SPEED_IV, NULL),
+        Pokemon_GetValue(mon, MON_DATA_SPATK_IV, NULL),
+        Pokemon_GetValue(mon, MON_DATA_SPDEF_IV, NULL));
+}

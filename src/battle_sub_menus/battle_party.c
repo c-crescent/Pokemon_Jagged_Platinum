@@ -1277,6 +1277,11 @@ static void InitialisePartyPokemon(BattleParty *battleParty)
             move->maxPP = Pokemon_GetValue(battleParty->partyPokemon[i].mon, MON_DATA_MOVE1_PP_UPS + l, NULL);
             move->maxPP = MoveTable_CalcMaxPP(move->move, move->maxPP);
             move->type = MoveTable_LoadParam(move->move, MOVEATTRIBUTE_TYPE);
+
+            if (move->move == MOVE_HIDDEN_POWER) {
+                move->type = Pokemon_GetHiddenPowerType(battleParty->partyPokemon[i].mon);
+            }
+
             move->class = MoveTable_LoadParam(move->move, MOVEATTRIBUTE_CLASS);
             move->accuracy = MoveTable_LoadParam(move->move, MOVEATTRIBUTE_ACCURACY);
             move->power = MoveTable_LoadParam(move->move, MOVEATTRIBUTE_POWER);
