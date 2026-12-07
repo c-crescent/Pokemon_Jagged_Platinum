@@ -14,10 +14,10 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 ## Tier counts
 
-- A (≥535): 43
+- A (≥535): 44
 - B (490–534): 87
 - C (440–489): 67
-- D (<440): 32
+- D (<440): 31
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -27,7 +27,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
 | 390 | 390 | +0 Swarm | Ledian | Bug/Flying | Weak offense | Y | Special | Swarm, Early Bird |
-| 395 | 380 | +15 Intimidate | Mawile | Steel | Weak offense |  | Frail | Hyper Cutter, Intimidate |
 | 400 | 400 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Frail | Illuminate, Swarm |
 | 403 | 330 | +73 Swift Swim | Luvdisc | Water | Weak offense | Y | Frail | Swift Swim |
 | 405 | 405 | +0 Vital Spirit | Delibird | Ice/Water | Special | Y | Frail | Vital Spirit, Hustle |
@@ -154,11 +153,12 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
-### Dark (15)
+### Dark (16)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 610 | 600 | +10 | Tyranitar | Rock/Dark | 100/134/110/95/100/61 | Mixed |  | Mixed | A | Sand Stream |
+| 594 | 450 | +144 | Mawile | Steel/Dark | 50/95/115/55/85/50 | Physical (via ability) |  | Physical | A | Huge Power, Intimidate |
 | 545 | 480 | +65 | Shiftry | Grass/Dark | 90/100/60/90/60/80 | Mixed |  | Frail | A | Chlorophyll, Early Bird |
 | 525 | 525 | +0 | Umbreon | Dark | 95/65/110/60/130/65 | Weak offense |  | Mixed | B | Synchronize |
 | 510 | 505 | +5 | Honchkrow | Dark/Flying | 100/125/52/105/52/71 | Mixed |  | Mixed | B | Insomnia, Super Luck |
@@ -495,6 +495,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 600 | 600 | +0 | Metagross | Steel/Psychic | 80/135/130/95/90/70 | Mixed |  | Mixed | A | Clear Body |
+| 594 | 450 | +144 | Mawile | Steel/Dark | 50/95/115/55/85/50 | Physical (via ability) |  | Physical | A | Huge Power, Intimidate |
 | 540 | 535 | +5 | Magnezone | Electric/Steel | 70/70/115/130/90/60 | Special |  | Mixed | A | Magnet Pull, Sturdy |
 | 535 | 530 | +5 | Aggron | Steel/Rock | 70/110/180/60/60/50 | Physical |  | Physical | A | Sturdy, Rock Head |
 | 530 | 530 | +0 | Empoleon | Water/Steel | 84/86/88/111/101/60 | Special |  | Mixed | B | Torrent |
@@ -506,7 +507,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 500 | 495 | +5 | Bastiodon | Rock/Steel | 60/52/168/47/138/30 | Weak offense |  | Mixed | B | Sturdy |
 | 470 | 465 | +5 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
 | 470 | 465 | +5 | Skarmory | Steel/Flying | 65/80/140/40/70/70 | Weak offense |  | Physical | C | Keen Eye, Sturdy |
-| 395 | 380 | +15 | Mawile | Steel | 50/85/85/55/55/50 | Weak offense |  | Frail | D | Hyper Cutter, Intimidate |
 
 ### Water (45)
 

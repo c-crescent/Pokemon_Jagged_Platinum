@@ -148,3 +148,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   added at 22 (it had no evolution move). Poison Jab moved from 50 to 33. X-Scissor (36), Cross
   Poison (45) and Megahorn (55) added. Spinarak-only leftovers Scary Face (5) and Constrict (8)
   dropped; both are still learned at level 1. 19 entries.
+- **Mawile** (Mega Mawile-inspired): 50/85/85/55/55/50 → 50/**95/115**/55/**85**/50 (BST 380 → 450).
+  Steel → **Steel/Dark** (the only Steel/Dark Pokémon in the dex; Fighting hits it 4×). Fire, Ice
+  and Thunder Fang added at 22. Iron Head moved from 56 to 25 and Crunch from 36 to 28. Swords
+  Dance (34) and Metal Burst (43) added. 19 entries. Hyper Cutter → **Huge Power**
+  (Intimidate kept; the roll is random).
