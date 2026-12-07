@@ -2,11 +2,12 @@
   "key": 54295,
   "messages": [
     {
-      "id": "SurvivalAreaNorthHouse_Text_WantToTeachMove",
+      "id": "SurvivalAreaNorthHouse_Text_TeachingInSnowpoint",
       "en_US": [
-        "If you’d share your Shards with me,\n",
-        "I can teach some moves.\r",
-        "Would you like me to teach a move?"
+        "I used to teach moves here, but I’ve\n",
+        "moved my lessons to Snowpoint City.\r",
+        "Visit me there if you want your\n",
+        "Pokémon to learn something new!"
       ]
     },
     {
@@ -116,12 +117,11 @@
       ]
     },
     {
-      "id": "SurvivalAreaNorthHouse_Text_ShardColorsEmphasize",
+      "id": "SurvivalAreaNorthHouse_Text_MoveNotes",
       "en_US": [
-        "Red Shards emphasize power.\n",
-        "Blue Shards are for special effects.\f",
-        "Yellow Shards are for status problems.\r",
-        "Red Shards are what I like!"
+        "It’s a notebook full of notes on\n",
+        "powerful moves.\rThe last page says, “Moved to\n",
+        "Snowpoint City.”"
       ]
     }
   ]

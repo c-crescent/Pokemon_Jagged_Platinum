@@ -854,8 +854,8 @@
     {
       "id": "CommonStrings_Text_CheckShardsNeededForMove",
       "en_US": [
-        "Check the move you want taught to\n",
-        "see what Shards are needed."
+        "These are the moves that can be\n",
+        "taught here."
       ]
     },
     {

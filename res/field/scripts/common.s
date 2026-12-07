@@ -1720,9 +1720,6 @@ CommonScript_ShardCostWindow:
     ShowMoveTutorMoveSelectionMenu PARTY_SLOT_NONE, VAR_0x8004, VAR_RESULT
     SetVar VAR_0x8003, VAR_RESULT
     GoToIfEq VAR_0x8003, -2, CommonScript_NoMoveSelected
-    ShowShardCost 21, 1, VAR_0x8003, VAR_RESULT
-    WaitABPress
-    CloseShardCostWindow
     GoTo CommonScript_NoMoveSelected
     End
 

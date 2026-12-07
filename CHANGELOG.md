@@ -9,6 +9,16 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.5]
+
+### Updated
+
+- Move tutors are now free. They no longer ask for or take Shards, and their dialogue was rewritten to match. The move list signs in their houses no longer show Shard costs.
+- The Route 212 tutor now also teaches the moves the Snowpoint City tutor used to teach (Snore, Spite, Helping Hand, Synthesis, Magnet Rise, Last Resort, Swift, Uproar), for 21 moves in total.
+- The Snowpoint City tutor now teaches the 17 moves the Survival Area tutor used to teach (Superpower, Outrage, Earth Power, Iron Head, Aqua Tail, Heat Wave and more).
+- The Survival Area tutor no longer teaches moves. He now points you to Snowpoint City.
+- Red, Blue, Yellow and Green Shards now sell for 500 each.
+
 ## [0.2.4]
 
 ### Updated

@@ -77,8 +77,6 @@ SnowpointCityEastHouse_TryTeachMove:
     ShowMoveTutorMoveSelectionMenu VAR_0x8000, TUTOR_LOCATION_SNOWPOINT_CITY, VAR_RESULT
     SetVar VAR_0x8003, VAR_RESULT
     GoToIfEq VAR_0x8003, MENU_CANCEL, SnowpointCityEastHouse_BeSeeingYou
-    CheckCanAffordMove VAR_0x8003, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, SnowpointCityEastHouse_NotEnoughShards
     GetPartyMonMoveCount VAR_RESULT, VAR_0x8000
     SetVar VAR_0x8002, VAR_RESULT
     GoToIfEq VAR_RESULT, LEARNED_MOVES_MAX, SnowpointCityEastHouse_TryReplaceMove
@@ -119,7 +117,7 @@ SnowpointCityEastHouse_TryReplaceMove:
     Message SnowpointCityEastHouse_Text_PokemonLearnedMove2
     WaitFanfare
     WaitTime 16, VAR_RESULT
-    GoTo SnowpointCityEastHouse_PayShards
+    GoTo SnowpointCityEastHouse_SetLearnedMove
     End
 
 SnowpointCityEastHouse_StopTryingToTeachMove:
@@ -145,11 +143,10 @@ SnowpointCityEastHouse_TeachMove:
     PlayFanfare SEQ_FANFA1_sseq
     WaitFanfare
     WaitTime 16, VAR_RESULT
-    GoTo SnowpointCityEastHouse_PayShards
+    GoTo SnowpointCityEastHouse_SetLearnedMove
     End
 
-SnowpointCityEastHouse_PayShards:
-    PayShardCost VAR_0x8003
+SnowpointCityEastHouse_SetLearnedMove:
     ResetMoveSlot VAR_0x8000, VAR_0x8002, VAR_0x8003
     GoTo SnowpointCityEastHouse_BeSeeingYou
     End
@@ -170,13 +167,6 @@ SnowpointCityEastHouse_BeSeeingYou:
 
 SnowpointCityEastHouse_NoMovesToTeach:
     Message SnowpointCityEastHouse_Text_NoMovesToTeach
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End
-
-SnowpointCityEastHouse_NotEnoughShards:
-    Message SnowpointCityEastHouse_Text_NotEnoughShards
     WaitButton
     CloseMessage
     ReleaseAll

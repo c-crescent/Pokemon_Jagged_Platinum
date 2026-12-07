@@ -15,15 +15,15 @@ Route212House_OnTransition:
     End
 
 Route212House_Twin:
-    NPCMessage Route212House_Text_DaddyCollectsShards
+    NPCMessage Route212House_Text_DaddyTeachesMoves
     End
 
 Route212House_Beauty:
-    NPCMessage Route212House_Text_DaddyLikesBlueShards
+    NPCMessage Route212House_Text_OtherTutors
     End
 
 Route212House_Diary:
-    EventMessage Route212House_Text_BlueShardsForMe
+    EventMessage Route212House_Text_MoveDiary
     End
 
 Route212House_Hiker:
@@ -56,8 +56,6 @@ Route212House_TryTeachMove:
     ShowMoveTutorMoveSelectionMenu VAR_0x8000, TUTOR_LOCATION_ROUTE_212, VAR_RESULT
     SetVar VAR_0x8003, VAR_RESULT
     GoToIfEq VAR_0x8003, MENU_CANCEL, Route212House_SeeYouThen
-    CheckCanAffordMove VAR_0x8003, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, Route212House_NotEnoughShards
     GetPartyMonMoveCount VAR_RESULT, VAR_0x8000
     SetVar VAR_0x8002, VAR_RESULT
     GoToIfEq VAR_RESULT, LEARNED_MOVES_MAX, Route212House_TryReplaceMove
@@ -98,7 +96,7 @@ Route212House_TryReplaceMove:
     Message Route212House_Text_PokemonLearnedMove2
     WaitFanfare
     WaitTime 16, VAR_RESULT
-    GoTo Route212House_PayShards
+    GoTo Route212House_SetLearnedMove
     End
 
 Route212House_StopTryingToTeachMove:
@@ -124,11 +122,10 @@ Route212House_TeachMove:
     PlayFanfare SEQ_FANFA1_sseq
     WaitFanfare
     WaitTime 16, VAR_RESULT
-    GoTo Route212House_PayShards
+    GoTo Route212House_SetLearnedMove
     End
 
-Route212House_PayShards:
-    PayShardCost VAR_0x8003
+Route212House_SetLearnedMove:
     ResetMoveSlot VAR_0x8000, VAR_0x8002, VAR_0x8003
     GoTo Route212House_SeeYouThen
     End
@@ -149,13 +146,6 @@ Route212House_SeeYouThen:
 
 Route212House_NoMovesToTeach:
     Message Route212House_Text_NoMovesToTeach
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End
-
-Route212House_NotEnoughShards:
-    Message Route212House_Text_NotEnoughShards
     WaitButton
     CloseMessage
     ReleaseAll

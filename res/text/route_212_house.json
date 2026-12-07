@@ -4,9 +4,8 @@
     {
       "id": "Route212House_Text_WantToTeachMove",
       "en_US": [
-        "If you’d share your shards with me,\n",
-        "I can teach your Pokémon some moves.\r",
-        "Would you like me to teach a move?"
+        "I can teach your Pokémon some moves,\n",
+        "free of charge.\rWould you like me to teach a move?"
       ]
     },
     {
@@ -103,30 +102,24 @@
       ]
     },
     {
-      "id": "Route212House_Text_DaddyCollectsShards",
+      "id": "Route212House_Text_DaddyTeachesMoves",
       "en_US": [
-        "My daddy collects shards.\r",
-        "If you find any, like in the\n",
-        "Underground, please bring them to us."
+        "My daddy teaches moves to\n",
+        "Pokémon for free.\rHe knows lots of them!"
       ]
     },
     {
-      "id": "Route212House_Text_DaddyLikesBlueShards",
+      "id": "Route212House_Text_OtherTutors",
       "en_US": [
-        "My daddy likes Blue Shards.\r",
-        "There are other people who like shards\n",
-        "in Sinnoh.\r",
-        "One person likes Red Shards.\n",
-        "Another collects Yellow Shards."
+        "There are other people who teach\n",
+        "moves in Sinnoh.\rOne of them lives in Snowpoint City."
       ]
     },
     {
-      "id": "Route212House_Text_BlueShardsForMe",
+      "id": "Route212House_Text_MoveDiary",
       "en_US": [
-        "Red Shards emphasize power.\n",
-        "Blue Shards are for special effects.\f",
-        "Yellow Shards are for status problems.\r",
-        "Blue Shards are the ones for me!"
+        "Today I taught a Pokémon Thunder\n",
+        "Punch. It was so happy!\rTeaching moves is the best!"
       ]
     }
   ]
