@@ -2829,6 +2829,13 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
         statOffset = battleCtx->sideEffectParam - MOVE_SUBSCRIPT_PTR_ATTACK_UP_2_STAGES;
         stageChange = 2;
         battleCtx->scriptTemp = BATTLE_ANIMATION_STAT_BOOST;
+
+        // Tail Glow raises Sp. Atk by 3 stages, as in Gen 5 onwards
+        if (battleCtx->moveCur == MOVE_TAIL_GLOW
+            && battleCtx->sideEffectMon == battleCtx->attacker
+            && battleCtx->sideEffectType == SIDE_EFFECT_TYPE_DIRECT) {
+            stageChange = 3;
+        }
     } else if (battleCtx->sideEffectParam >= MOVE_SUBSCRIPT_PTR_ATTACK_DOWN_1_STAGE) {
         statOffset = battleCtx->sideEffectParam - MOVE_SUBSCRIPT_PTR_ATTACK_DOWN_1_STAGE;
         stageChange = -1;

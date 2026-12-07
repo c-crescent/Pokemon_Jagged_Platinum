@@ -153,3 +153,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   and Thunder Fang added at 22. Iron Head moved from 56 to 25 and Crunch from 36 to 28. Swords
   Dance (34) and Metal Burst (43) added. 19 entries. Hyper Cutter → **Huge Power**
   (Intimidate kept; the roll is random).
+- **Tail Glow** now raises SpA by **+3** (Gen 5+). Special-cased in `BtlCmd_ChangeStatStage`
+  (`battle_script.c`) for the user's own Tail Glow. Description updated.
+- **Volbeat** (dedicated Tail Glow Baton Passer; its own SpA is deliberately left at 47): 65/73/55/47/75/85
+  → **80**/73/**75**/47/**85/100** (BST 400 → 460). Adds Encore (25), Thunder Wave (29), Substitute
+  (33) and Baton Pass (45); 17 entries. Abilities unchanged (Illuminate/Swarm) by user choice.

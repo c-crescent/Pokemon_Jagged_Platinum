@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 44
 - B (490–534): 87
-- C (440–489): 67
-- D (<440): 31
+- C (440–489): 68
+- D (<440): 30
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -27,7 +27,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
 | 390 | 390 | +0 Swarm | Ledian | Bug/Flying | Weak offense | Y | Special | Swarm, Early Bird |
-| 400 | 400 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Frail | Illuminate, Swarm |
 | 403 | 330 | +73 Swift Swim | Luvdisc | Water | Weak offense | Y | Frail | Swift Swim |
 | 405 | 405 | +0 Vital Spirit | Delibird | Ice/Water | Special | Y | Frail | Vital Spirit, Hustle |
 | 405 | 405 | +0 Minus | Minun | Electric | Weak offense | Y | Frail | Minus |
@@ -72,6 +71,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 Run Away | Dodrio | Normal/Flying | Physical | Y | Frail | Run Away, Early Bird |
 | 460 | 460 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Mixed | Shield Dust |
 | 460 | 460 | +0 Rough Skin | Sharpedo | Water/Dark | Mixed | Y | Frail | Rough Skin |
+| 460 | 460 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Mixed | Illuminate, Swarm |
 | 462 | 452 | +10 Thick Fat | Purugly | Normal | Weak offense | Y | Frail | Thick Fat, Own Tempo |
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
 | 463 | 458 | +5 Shed Skin | Seviper | Poison | Mixed |  | Frail | Shed Skin |
@@ -144,12 +144,12 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 465 | +5 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
 | 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
 | 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
+| 460 | 460 | +0 | Volbeat | Bug | 80/73/75/47/85/100 | Weak offense | Y | Mixed | C | Illuminate, Swarm |
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
 | 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
 | 424 | 424 | +0 | Wormadam | Bug/Grass | 60/59/85/79/105/36 | Weak offense |  | Special | D | Anticipation |
 | 415 | 405 | +10 | Parasect | Bug/Grass | 60/95/80/60/80/30 | Physical |  | Frail | D | Effect Spore, Dry Skin |
 | 412 | 400 | +12 | Illumise | Bug | 65/47/55/73/75/85 | Weak offense | Y | Frail | D | Oblivious, Tinted Lens |
-| 400 | 400 | +0 | Volbeat | Bug | 65/73/55/47/75/85 | Weak offense | Y | Frail | D | Illuminate, Swarm |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
