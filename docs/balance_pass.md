@@ -15,9 +15,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 43
-- B (490–534): 86
+- B (490–534): 87
 - C (440–489): 63
-- D (<440): 37
+- D (<440): 36
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 385 | 385 | +0 Swarm | Beedrill | Bug/Poison | Weak offense |  | Frail | Swarm |
 | 385 | 385 | +0 Compound Eyes | Butterfree | Bug/Flying | Weak offense |  | Frail | Compound Eyes |
 | 385 | 380 | +5 Natural Cure | Corsola | Water/Rock | Weak offense |  | Frail | Hustle, Natural Cure |
 | 385 | 385 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Frail | Shield Dust |
@@ -137,6 +136,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 508 | 456 | +52 | Ninjask | Bug/Flying | 61/90/45/50/50/160 | Physical | Y | Frail | B | Speed Boost |
 | 505 | 500 | +5 | Pinsir | Bug | 65/125/100/55/70/85 | Physical | Y | Physical | B | Hyper Cutter, Mold Breaker |
 | 495 | 495 | +0 | Armaldo | Rock/Bug | 75/125/100/70/80/45 | Physical |  | Mixed | B | Battle Armor |
+| 490 | 465 | +25 | Beedrill | Bug/Poison | 65/120/40/45/80/115 | Physical | Y | Frail | B | Swarm, Technician |
 | 482 | 465 | +17 | Beautifly | Bug/Flying | 60/70/60/125/60/90 | Special | Y | Frail | C | Swarm, Tinted Lens |
 | 480 | 455 | +25 | Kricketune | Bug | 80/115/70/55/70/65 | Physical |  | Frail | C | Swarm, Technician |
 | 474 | 474 | +0 | Vespiquen | Bug/Flying | 70/80/102/80/102/40 | Weak offense |  | Mixed | C | Pressure |
@@ -150,7 +150,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 400 | 400 | +0 | Volbeat | Bug | 65/73/55/47/75/85 | Weak offense | Y | Frail | D | Illuminate, Swarm |
 | 390 | 390 | +0 | Ariados | Bug/Poison | 70/90/70/60/60/40 | Physical |  | Frail | D | Swarm, Insomnia |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
-| 385 | 385 | +0 | Beedrill | Bug/Poison | 65/80/40/45/80/75 | Weak offense |  | Frail | D | Swarm |
 | 385 | 385 | +0 | Butterfree | Bug/Flying | 60/45/50/80/80/70 | Weak offense |  | Frail | D | Compound Eyes |
 | 385 | 385 | +0 | Dustox | Bug/Poison | 60/50/70/50/90/65 | Weak offense |  | Frail | D | Shield Dust |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
@@ -430,13 +429,13 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Poison Point, Swift Swim |
 | 495 | 495 | +0 | Nidoking | Poison/Ground | 81/92/77/85/75/85 | Physical | Y | Mixed | B | Poison Point, Rivalry |
 | 495 | 495 | +0 | Nidoqueen | Poison/Ground | 90/82/87/75/85/76 | Weak offense |  | Mixed | B | Poison Point, Rivalry |
+| 490 | 465 | +25 | Beedrill | Bug/Poison | 65/120/40/45/80/115 | Physical | Y | Frail | B | Swarm, Technician |
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
 | 467 | 467 | +0 | Swalot | Poison | 100/73/83/73/83/55 | Weak offense |  | Mixed | C | Liquid Ooze, Sticky Hold |
 | 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
 | 463 | 458 | +5 | Seviper | Poison | 73/100/60/100/60/65 | Mixed |  | Frail | C | Shed Skin |
 | 453 | 438 | +15 | Arbok | Poison | 60/85/69/65/79/80 | Weak offense |  | Frail | C | Intimidate, Shed Skin |
 | 390 | 390 | +0 | Ariados | Bug/Poison | 70/90/70/60/60/40 | Physical |  | Frail | D | Swarm, Insomnia |
-| 385 | 385 | +0 | Beedrill | Bug/Poison | 65/80/40/45/80/75 | Weak offense |  | Frail | D | Swarm |
 | 385 | 385 | +0 | Dustox | Bug/Poison | 60/50/70/50/90/65 | Weak offense |  | Frail | D | Shield Dust |
 
 ### Psychic (23)
