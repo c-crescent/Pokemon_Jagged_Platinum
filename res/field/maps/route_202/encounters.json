@@ -7,7 +7,7 @@
         },
         {
             "level": 3,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_STANTLER"
         },
         {
             "level": 4,
@@ -27,15 +27,15 @@
         },
         {
             "level": 4,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_LEDYBA"
         },
         {
             "level": 4,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SLAKOTH"
         },
         {
             "level": 2,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_ZIGZAGOON"
         },
         {
             "level": 2,
@@ -55,11 +55,11 @@
         "SPECIES_ZIGZAGOON"
     ],
     "day": [
-        "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_BUNEARY",
+        "SPECIES_DODUO"
     ],
     "night": [
-        "SPECIES_KRICKETOT",
+        "SPECIES_SPINARAK",
         "SPECIES_BIDOOF"
     ],
     "radar": [

@@ -19,7 +19,7 @@
         },
         {
             "level": 25,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_TRAPINCH"
         },
         {
             "level": 25,
@@ -27,7 +27,7 @@
         },
         {
             "level": 25,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_BALTOY"
         },
         {
             "level": 25,
@@ -35,7 +35,7 @@
         },
         {
             "level": 25,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_HOUNDOOM"
         },
         {
             "level": 24,
@@ -43,7 +43,7 @@
         },
         {
             "level": 25,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_MANKEY"
         },
         {
             "level": 26,
@@ -55,8 +55,8 @@
         "SPECIES_GEODUDE"
     ],
     "day": [
-        "SPECIES_GEODUDE",
-        "SPECIES_GEODUDE"
+        "SPECIES_SUDOWOODO",
+        "SPECIES_NUMEL"
     ],
     "night": [
         "SPECIES_GEODUDE",

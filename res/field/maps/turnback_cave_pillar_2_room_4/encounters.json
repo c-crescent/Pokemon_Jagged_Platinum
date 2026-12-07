@@ -19,19 +19,19 @@
         },
         {
             "level": 27,
-            "species": "SPECIES_HAUNTER"
+            "species": "SPECIES_SWALOT"
         },
         {
             "level": 27,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_CROAGUNK"
         },
         {
             "level": 28,
-            "species": "SPECIES_SOLROCK"
+            "species": "SPECIES_SPOINK"
         },
         {
             "level": 26,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_GIRAFARIG"
         },
         {
             "level": 28,
@@ -47,7 +47,7 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_CHIMECHO"
+            "species": "SPECIES_SMOOCHUM"
         }
     ],
     "swarms": [
@@ -56,11 +56,11 @@
     ],
     "day": [
         "SPECIES_HAUNTER",
-        "SPECIES_GOLBAT"
+        "SPECIES_GRIMER"
     ],
     "night": [
         "SPECIES_DUSCLOPS",
-        "SPECIES_GOLBAT"
+        "SPECIES_SEVIPER"
     ],
     "radar": [
         "SPECIES_NONE",

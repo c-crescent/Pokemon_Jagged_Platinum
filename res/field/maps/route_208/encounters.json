@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 18,
-            "species": "SPECIES_BUDEW"
+            "species": "SPECIES_SNUBBULL"
         },
         {
             "level": 18,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_LICKITUNG"
         },
         {
             "level": 19,
@@ -31,7 +31,7 @@
         },
         {
             "level": 19,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_PIDGEOTTO"
         },
         {
             "level": 20,
@@ -55,11 +55,11 @@
         "SPECIES_DUNSPARCE"
     ],
     "day": [
-        "SPECIES_BUDEW",
+        "SPECIES_VENONAT",
         "SPECIES_RALTS"
     ],
     "night": [
-        "SPECIES_ZUBAT",
+        "SPECIES_BELLSPROUT",
         "SPECIES_RALTS"
     ],
     "radar": [
@@ -109,12 +109,12 @@
         {
             "level_max": 40,
             "level_min": 20,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_DRAGONAIR"
         },
         {
             "level_max": 40,
             "level_min": 20,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_MILOTIC"
         },
         {
             "level_max": 40,
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SURSKIT"
         }
     ],
     "good_rod_rate": 50,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SLOWPOKE"
         },
         {
             "level_max": 20,

@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 4,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_STANTLER"
         },
         {
             "level": 4,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SENTRET"
         },
         {
             "level": 4,
@@ -55,12 +55,12 @@
         "SPECIES_BIDOOF"
     ],
     "day": [
-        "SPECIES_WURMPLE",
-        "SPECIES_BUDEW"
+        "SPECIES_SPINARAK",
+        "SPECIES_HOPPIP"
     ],
     "night": [
         "SPECIES_KRICKETOT",
-        "SPECIES_ZUBAT"
+        "SPECIES_DODUO"
     ],
     "radar": [
         "SPECIES_NONE",
@@ -137,7 +137,7 @@
         {
             "level_max": 10,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SURSKIT"
         },
         {
             "level_max": 10,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SLOWPOKE"
         },
         {
             "level_max": 20,

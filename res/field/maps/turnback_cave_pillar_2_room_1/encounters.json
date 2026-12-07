@@ -19,15 +19,15 @@
         },
         {
             "level": 27,
-            "species": "SPECIES_HAUNTER"
+            "species": "SPECIES_GRIMER"
         },
         {
             "level": 27,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_SEVIPER"
         },
         {
             "level": 25,
-            "species": "SPECIES_SOLROCK"
+            "species": "SPECIES_SMOOCHUM"
         },
         {
             "level": 26,
@@ -56,11 +56,11 @@
     ],
     "day": [
         "SPECIES_HAUNTER",
-        "SPECIES_GOLBAT"
+        "SPECIES_CROAGUNK"
     ],
     "night": [
         "SPECIES_DUSCLOPS",
-        "SPECIES_GOLBAT"
+        "SPECIES_MIGHTYENA"
     ],
     "radar": [
         "SPECIES_NONE",

@@ -23,11 +23,11 @@
         },
         {
             "level": 12,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SPEAROW"
         },
         {
             "level": 12,
-            "species": "SPECIES_SILCOON"
+            "species": "SPECIES_PACHIRISU"
         },
         {
             "level": 12,
@@ -43,11 +43,11 @@
         },
         {
             "level": 14,
-            "species": "SPECIES_BEAUTIFLY"
+            "species": "SPECIES_DODUO"
         },
         {
             "level": 14,
-            "species": "SPECIES_DUSTOX"
+            "species": "SPECIES_BELLSPROUT"
         }
     ],
     "swarms": [
@@ -55,7 +55,7 @@
         "SPECIES_SLAKOTH"
     ],
     "day": [
-        "SPECIES_WURMPLE",
+        "SPECIES_ELECTRIKE",
         "SPECIES_BUDEW"
     ],
     "night": [

@@ -23,11 +23,11 @@
         },
         {
             "level": 37,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_SWALOT"
         },
         {
             "level": 38,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_WEEZING"
         },
         {
             "level": 36,
@@ -55,7 +55,7 @@
         "SPECIES_BRONZONG"
     ],
     "day": [
-        "SPECIES_HAUNTER",
+        "SPECIES_SABLEYE",
         "SPECIES_GOLBAT"
     ],
     "night": [

@@ -19,7 +19,7 @@
         },
         {
             "level": 20,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_NATU"
         },
         {
             "level": 19,
@@ -27,11 +27,11 @@
         },
         {
             "level": 21,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_EXEGGCUTE"
         },
         {
             "level": 22,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_SKORUPI"
         },
         {
             "level": 22,
@@ -39,7 +39,7 @@
         },
         {
             "level": 22,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_NATU"
         },
         {
             "level": 22,
@@ -55,7 +55,7 @@
         "SPECIES_ZUBAT"
     ],
     "day": [
-        "SPECIES_GASTLY",
+        "SPECIES_SHUPPET",
         "SPECIES_GASTLY"
     ],
     "night": [

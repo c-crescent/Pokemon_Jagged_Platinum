@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 10,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_RATTATA"
         },
         {
             "level": 11,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_SLAKOTH"
         },
         {
             "level": 10,
@@ -19,7 +19,7 @@
         },
         {
             "level": 10,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SNUBBULL"
         },
         {
             "level": 11,
@@ -27,7 +27,7 @@
         },
         {
             "level": 9,
-            "species": "SPECIES_PACHIRISU"
+            "species": "SPECIES_ELECTRIKE"
         },
         {
             "level": 11,
@@ -39,7 +39,7 @@
         },
         {
             "level": 12,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_SUNKERN"
         },
         {
             "level": 11,
@@ -55,8 +55,8 @@
         "SPECIES_SHELLOS"
     ],
     "day": [
-        "SPECIES_BUIZEL",
-        "SPECIES_SHELLOS"
+        "SPECIES_ELECTRIKE",
+        "SPECIES_SUNKERN"
     ],
     "night": [
         "SPECIES_BUIZEL",
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CORSOLA"
         },
         {
             "level_max": 20,

@@ -7,7 +7,7 @@
         },
         {
             "level": 21,
-            "species": "SPECIES_MARILL"
+            "species": "SPECIES_VULPIX"
         },
         {
             "level": 23,
@@ -23,7 +23,7 @@
         },
         {
             "level": 21,
-            "species": "SPECIES_STARAVIA"
+            "species": "SPECIES_DUNSPARCE"
         },
         {
             "level": 24,
@@ -35,19 +35,19 @@
         },
         {
             "level": 24,
-            "species": "SPECIES_ROSELIA"
+            "species": "SPECIES_CACNEA"
         },
         {
             "level": 23,
-            "species": "SPECIES_MARILL"
+            "species": "SPECIES_CHANSEY"
         },
         {
             "level": 24,
-            "species": "SPECIES_ROSELIA"
+            "species": "SPECIES_PARASECT"
         },
         {
             "level": 23,
-            "species": "SPECIES_MARILL"
+            "species": "SPECIES_SMEARGLE"
         }
     ],
     "swarms": [
@@ -55,7 +55,7 @@
         "SPECIES_MARILL"
     ],
     "day": [
-        "SPECIES_STARAVIA",
+        "SPECIES_MILTANK",
         "SPECIES_RALTS"
     ],
     "night": [
@@ -99,7 +99,7 @@
         {
             "level_max": 30,
             "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
+            "species": "SPECIES_BUIZEL"
         },
         {
             "level_max": 30,
@@ -109,7 +109,7 @@
         {
             "level_max": 40,
             "level_min": 20,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_LAPRAS"
         },
         {
             "level_max": 40,
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SLOWPOKE"
         }
     ],
     "good_rod_rate": 50,
@@ -183,7 +183,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_POLIWHIRL"
         },
         {
             "level_max": 40,

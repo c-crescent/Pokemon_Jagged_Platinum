@@ -7,7 +7,7 @@
         },
         {
             "level": 40,
-            "species": "SPECIES_FLOATZEL"
+            "species": "SPECIES_URSARING"
         },
         {
             "level": 41,
@@ -19,7 +19,7 @@
         },
         {
             "level": 38,
-            "species": "SPECIES_WINGULL"
+            "species": "SPECIES_LOUDRED"
         },
         {
             "level": 39,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CLAMPERL"
         },
         {
             "level_max": 20,
@@ -183,7 +183,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_POLIWHIRL"
         },
         {
             "level_max": 40,
@@ -193,7 +193,7 @@
         {
             "level_max": 55,
             "level_min": 40,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_LUVDISC"
         },
         {
             "level_max": 55,

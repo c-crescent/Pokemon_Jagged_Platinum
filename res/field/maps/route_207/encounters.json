@@ -7,7 +7,7 @@
         },
         {
             "level": 5,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_BUNEARY"
         },
         {
             "level": 6,
@@ -23,7 +23,7 @@
         },
         {
             "level": 6,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_TYROGUE"
         },
         {
             "level": 8,
@@ -31,7 +31,7 @@
         },
         {
             "level": 6,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_CUBONE"
         },
         {
             "level": 7,
@@ -59,8 +59,8 @@
         "SPECIES_MACHOP"
     ],
     "night": [
-        "SPECIES_KRICKETOT",
-        "SPECIES_ZUBAT"
+        "SPECIES_LEDYBA",
+        "SPECIES_GROWLITHE"
     ],
     "radar": [
         "SPECIES_NONE",

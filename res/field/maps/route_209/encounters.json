@@ -7,7 +7,7 @@
         },
         {
             "level": 18,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_DUNSPARCE"
         },
         {
             "level": 19,
@@ -19,7 +19,7 @@
         },
         {
             "level": 18,
-            "species": "SPECIES_STARAVIA"
+            "species": "SPECIES_SPINDA"
         },
         {
             "level": 19,
@@ -27,11 +27,11 @@
         },
         {
             "level": 18,
-            "species": "SPECIES_RALTS"
+            "species": "SPECIES_LICKITUNG"
         },
         {
             "level": 20,
-            "species": "SPECIES_ROSELIA"
+            "species": "SPECIES_BELLSPROUT"
         },
         {
             "level": 19,
@@ -55,11 +55,11 @@
         "SPECIES_SNUBBULL"
     ],
     "day": [
-        "SPECIES_STARAVIA",
+        "SPECIES_SMEARGLE",
         "SPECIES_RALTS"
     ],
     "night": [
-        "SPECIES_ZUBAT",
+        "SPECIES_SPEAROW",
         "SPECIES_DUSKULL"
     ],
     "radar": [
@@ -99,7 +99,7 @@
         {
             "level_max": 30,
             "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
+            "species": "SPECIES_CORPHISH"
         },
         {
             "level_max": 30,
@@ -109,7 +109,7 @@
         {
             "level_max": 40,
             "level_min": 20,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_MILOTIC"
         },
         {
             "level_max": 40,
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_LOTAD"
         }
     ],
     "good_rod_rate": 50,

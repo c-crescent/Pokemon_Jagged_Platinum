@@ -19,23 +19,23 @@
         },
         {
             "level": 23,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_LARVITAR"
         },
         {
             "level": 23,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_NUMEL"
         },
         {
             "level": 23,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_MIGHTYENA"
         },
         {
             "level": 23,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_GLIGAR"
         },
         {
             "level": 23,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_MISDREAVUS"
         },
         {
             "level": 22,
@@ -55,8 +55,8 @@
         "SPECIES_GEODUDE"
     ],
     "day": [
-        "SPECIES_GEODUDE",
-        "SPECIES_GEODUDE"
+        "SPECIES_BALTOY",
+        "SPECIES_SANDSLASH"
     ],
     "night": [
         "SPECIES_GEODUDE",

@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 27,
-            "species": "SPECIES_WOOPER"
+            "species": "SPECIES_ILLUMISE"
         },
         {
             "level": 27,
@@ -19,11 +19,11 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_TANGELA"
+            "species": "SPECIES_GLOOM"
         },
         {
             "level": 29,
-            "species": "SPECIES_QUAGSIRE"
+            "species": "SPECIES_VOLBEAT"
         },
         {
             "level": 28,
@@ -55,11 +55,11 @@
         "SPECIES_BIBAREL"
     ],
     "day": [
-        "SPECIES_BIBAREL",
+        "SPECIES_KECLEON",
         "SPECIES_TANGELA"
     ],
     "night": [
-        "SPECIES_NOCTOWL",
+        "SPECIES_FARFETCHD",
         "SPECIES_HOOTHOOT"
     ],
     "radar": [

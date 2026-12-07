@@ -23,7 +23,7 @@
         },
         {
             "level": 30,
-            "species": "SPECIES_GASTRODON"
+            "species": "SPECIES_SHELGON"
         },
         {
             "level": 28,
@@ -31,7 +31,7 @@
         },
         {
             "level": 30,
-            "species": "SPECIES_MAGNEMITE"
+            "species": "SPECIES_ELECTRODE"
         },
         {
             "level": 31,
@@ -39,7 +39,7 @@
         },
         {
             "level": 31,
-            "species": "SPECIES_GASTRODON"
+            "species": "SPECIES_ILLUMISE"
         },
         {
             "level": 31,
@@ -56,10 +56,10 @@
     ],
     "day": [
         "SPECIES_MAGMAR",
-        "SPECIES_FLOATZEL"
+        "SPECIES_PINSIR"
     ],
     "night": [
-        "SPECIES_GASTRODON",
+        "SPECIES_VENONAT",
         "SPECIES_FLOATZEL"
     ],
     "radar": [
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CLAMPERL"
         },
         {
             "level_max": 20,

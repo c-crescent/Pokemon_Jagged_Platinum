@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 28,
-            "species": "SPECIES_WOOPER"
+            "species": "SPECIES_PARASECT"
         },
         {
             "level": 28,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_FARFETCHD"
         },
         {
             "level": 28,
@@ -19,11 +19,11 @@
         },
         {
             "level": 29,
-            "species": "SPECIES_WOOPER"
+            "species": "SPECIES_FARFETCHD"
         },
         {
             "level": 30,
-            "species": "SPECIES_QUAGSIRE"
+            "species": "SPECIES_ELECTRODE"
         },
         {
             "level": 28,
@@ -59,7 +59,7 @@
         "SPECIES_TROPIUS"
     ],
     "night": [
-        "SPECIES_NOCTOWL",
+        "SPECIES_KANGASKHAN",
         "SPECIES_NOCTOWL"
     ],
     "radar": [
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CLAMPERL"
         },
         {
             "level_max": 20,

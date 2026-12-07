@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 27,
-            "species": "SPECIES_WOOPER"
+            "species": "SPECIES_PINSIR"
         },
         {
             "level": 27,
@@ -19,15 +19,15 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_TANGELA"
+            "species": "SPECIES_CARNIVINE"
         },
         {
             "level": 29,
-            "species": "SPECIES_QUAGSIRE"
+            "species": "SPECIES_BAGON"
         },
         {
             "level": 28,
-            "species": "SPECIES_WOOPER"
+            "species": "SPECIES_SWELLOW"
         },
         {
             "level": 29,
@@ -59,7 +59,7 @@
         "SPECIES_TANGELA"
     ],
     "night": [
-        "SPECIES_NOCTOWL",
+        "SPECIES_KECLEON",
         "SPECIES_HOOTHOOT"
     ],
     "radar": [
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_KRABBY"
         },
         {
             "level_max": 20,

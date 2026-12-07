@@ -39,7 +39,7 @@
         },
         {
             "level": 35,
-            "species": "SPECIES_SNOVER"
+            "species": "SPECIES_DELIBIRD"
         },
         {
             "level": 35,
@@ -59,7 +59,7 @@
         "SPECIES_SNOVER"
     ],
     "night": [
-        "SPECIES_ZUBAT",
+        "SPECIES_DELIBIRD",
         "SPECIES_SNORUNT"
     ],
     "radar": [

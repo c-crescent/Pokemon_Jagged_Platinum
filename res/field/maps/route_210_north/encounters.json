@@ -19,7 +19,7 @@
         },
         {
             "level": 29,
-            "species": "SPECIES_MEDITITE"
+            "species": "SPECIES_MAGBY"
         },
         {
             "level": 28,
@@ -56,10 +56,10 @@
     ],
     "day": [
         "SPECIES_SWABLU",
-        "SPECIES_MEDITITE"
+        "SPECIES_BRELOOM"
     ],
     "night": [
-        "SPECIES_NOCTOWL",
+        "SPECIES_SPINDA",
         "SPECIES_HOOTHOOT"
     ],
     "radar": [
@@ -99,7 +99,7 @@
         {
             "level_max": 30,
             "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
+            "species": "SPECIES_MILOTIC"
         },
         {
             "level_max": 30,
@@ -170,7 +170,7 @@
         {
             "level_max": 35,
             "level_min": 25,
-            "species": "SPECIES_WHISCASH"
+            "species": "SPECIES_DRAGONAIR"
         },
         {
             "level_max": 35,
@@ -183,12 +183,12 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_DEWGONG"
         },
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_WHISCASH"
+            "species": "SPECIES_POLIWHIRL"
         },
         {
             "level_max": 55,

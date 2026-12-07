@@ -35,7 +35,7 @@
         },
         {
             "level": 38,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_SNORUNT"
         },
         {
             "level": 38,
@@ -55,7 +55,7 @@
         "SPECIES_GRAVELER"
     ],
     "day": [
-        "SPECIES_MEDICHAM",
+        "SPECIES_METANG",
         "SPECIES_GRAVELER"
     ],
     "night": [

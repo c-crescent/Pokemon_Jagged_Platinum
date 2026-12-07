@@ -23,15 +23,15 @@
         },
         {
             "level": 17,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_EKANS"
         },
         {
             "level": 18,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_NIDORINA"
         },
         {
             "level": 16,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_KADABRA"
         },
         {
             "level": 18,
@@ -47,7 +47,7 @@
         },
         {
             "level": 18,
-            "species": "SPECIES_LUNATONE"
+            "species": "SPECIES_DROWZEE"
         }
     ],
     "swarms": [
@@ -55,7 +55,7 @@
         "SPECIES_BRONZOR"
     ],
     "day": [
-        "SPECIES_GASTLY",
+        "SPECIES_SHUPPET",
         "SPECIES_GOLBAT"
     ],
     "night": [

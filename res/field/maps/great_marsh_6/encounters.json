@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 26,
-            "species": "SPECIES_WOOPER"
+            "species": "SPECIES_VOLBEAT"
         },
         {
             "level": 26,
@@ -23,7 +23,7 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_QUAGSIRE"
+            "species": "SPECIES_SWABLU"
         },
         {
             "level": 27,
@@ -35,7 +35,7 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_YANMA"
+            "species": "SPECIES_PINSIR"
         },
         {
             "level": 28,
@@ -55,11 +55,11 @@
         "SPECIES_BIBAREL"
     ],
     "day": [
-        "SPECIES_BIBAREL",
+        "SPECIES_KANGASKHAN",
         "SPECIES_YANMA"
     ],
     "night": [
-        "SPECIES_HOOTHOOT",
+        "SPECIES_SWELLOW",
         "SPECIES_HOOTHOOT"
     ],
     "radar": [
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_QWILFISH"
         },
         {
             "level_max": 20,

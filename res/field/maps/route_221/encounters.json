@@ -27,7 +27,7 @@
         },
         {
             "level": 30,
-            "species": "SPECIES_GIRAFARIG"
+            "species": "SPECIES_LOUDRED"
         },
         {
             "level": 29,
@@ -35,7 +35,7 @@
         },
         {
             "level": 31,
-            "species": "SPECIES_FLOATZEL"
+            "species": "SPECIES_TORKOAL"
         },
         {
             "level": 30,
@@ -55,12 +55,12 @@
         "SPECIES_FARFETCHD"
     ],
     "day": [
-        "SPECIES_ROSELIA",
-        "SPECIES_ROSELIA"
+        "SPECIES_CARNIVINE",
+        "SPECIES_PARASECT"
     ],
     "night": [
         "SPECIES_FLOATZEL",
-        "SPECIES_ROSELIA"
+        "SPECIES_BRELOOM"
     ],
     "radar": [
         "SPECIES_NONE",
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_QWILFISH"
         },
         {
             "level_max": 20,

@@ -19,11 +19,11 @@
         },
         {
             "level": 16,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_MAKUHITA"
         },
         {
             "level": 16,
-            "species": "SPECIES_MEDITITE"
+            "species": "SPECIES_TYROGUE"
         },
         {
             "level": 13,
@@ -35,7 +35,7 @@
         },
         {
             "level": 15,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_EKANS"
         },
         {
             "level": 15,
@@ -43,7 +43,7 @@
         },
         {
             "level": 15,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_NIDORAN_M"
         },
         {
             "level": 15,
@@ -55,11 +55,11 @@
         "SPECIES_GEODUDE"
     ],
     "day": [
-        "SPECIES_MEDITITE",
+        "SPECIES_TYROGUE",
         "SPECIES_GEODUDE"
     ],
     "night": [
-        "SPECIES_ZUBAT",
+        "SPECIES_NIDORAN_F",
         "SPECIES_CLEFFA"
     ],
     "radar": [

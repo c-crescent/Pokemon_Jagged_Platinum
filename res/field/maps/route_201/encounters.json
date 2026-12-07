@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 2,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_ZIGZAGOON"
         },
         {
             "level": 2,
@@ -19,19 +19,19 @@
         },
         {
             "level": 3,
+            "species": "SPECIES_HOPPIP"
+        },
+        {
+            "level": 3,
+            "species": "SPECIES_RATTATA"
+        },
+        {
+            "level": 3,
             "species": "SPECIES_STARLY"
         },
         {
             "level": 3,
-            "species": "SPECIES_BIDOOF"
-        },
-        {
-            "level": 3,
-            "species": "SPECIES_STARLY"
-        },
-        {
-            "level": 3,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_BUNEARY"
         },
         {
             "level": 2,
@@ -55,11 +55,11 @@
         "SPECIES_DODUO"
     ],
     "day": [
-        "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_LEDYBA",
+        "SPECIES_SENTRET"
     ],
     "night": [
-        "SPECIES_KRICKETOT",
+        "SPECIES_SPINARAK",
         "SPECIES_BIDOOF"
     ],
     "radar": [

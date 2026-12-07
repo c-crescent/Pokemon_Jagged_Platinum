@@ -19,15 +19,15 @@
         },
         {
             "level": 40,
-            "species": "SPECIES_MACHOKE"
+            "species": "SPECIES_URSARING"
         },
         {
             "level": 40,
-            "species": "SPECIES_MEDICHAM"
+            "species": "SPECIES_ELECTRODE"
         },
         {
             "level": 37,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_WOBBUFFET"
         },
         {
             "level": 38,
@@ -55,12 +55,12 @@
         "SPECIES_ABOMASNOW"
     ],
     "day": [
-        "SPECIES_MEDICHAM",
+        "SPECIES_BRELOOM",
         "SPECIES_ABOMASNOW"
     ],
     "night": [
-        "SPECIES_GOLBAT",
-        "SPECIES_NOCTOWL"
+        "SPECIES_GLOOM",
+        "SPECIES_PURUGLY"
     ],
     "radar": [
         "SPECIES_NONE",

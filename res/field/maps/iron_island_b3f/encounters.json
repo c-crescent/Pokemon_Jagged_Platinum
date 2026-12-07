@@ -7,7 +7,7 @@
         },
         {
             "level": 33,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_TRAPINCH"
         },
         {
             "level": 31,
@@ -19,11 +19,11 @@
         },
         {
             "level": 33,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_LAIRON"
         },
         {
             "level": 34,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_CAMERUPT"
         },
         {
             "level": 33,
@@ -35,11 +35,11 @@
         },
         {
             "level": 31,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_CROAGUNK"
         },
         {
             "level": 32,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_MIGHTYENA"
         },
         {
             "level": 31,
@@ -55,7 +55,7 @@
         "SPECIES_GRAVELER"
     ],
     "day": [
-        "SPECIES_GOLBAT",
+        "SPECIES_SWALOT",
         "SPECIES_GOLBAT"
     ],
     "night": [

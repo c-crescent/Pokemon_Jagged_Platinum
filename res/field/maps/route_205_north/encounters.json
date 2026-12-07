@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 12,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SNUBBULL"
         },
         {
             "level": 12,
@@ -31,11 +31,11 @@
         },
         {
             "level": 14,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SMEARGLE"
         },
         {
             "level": 13,
-            "species": "SPECIES_BUDEW"
+            "species": "SPECIES_SUNKERN"
         },
         {
             "level": 14,
@@ -43,7 +43,7 @@
         },
         {
             "level": 15,
-            "species": "SPECIES_BEAUTIFLY"
+            "species": "SPECIES_HOPPIP"
         },
         {
             "level": 15,
@@ -56,11 +56,11 @@
     ],
     "day": [
         "SPECIES_WURMPLE",
-        "SPECIES_BUDEW"
+        "SPECIES_BEEDRILL"
     ],
     "night": [
         "SPECIES_KRICKETOT",
-        "SPECIES_HOOTHOOT"
+        "SPECIES_BUTTERFREE"
     ],
     "radar": [
         "SPECIES_NONE",
@@ -99,7 +99,7 @@
         {
             "level_max": 30,
             "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
+            "species": "SPECIES_CORPHISH"
         },
         {
             "level_max": 30,
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_LOTAD"
         }
     ],
     "good_rod_rate": 50,

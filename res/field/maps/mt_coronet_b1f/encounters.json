@@ -43,7 +43,7 @@
         },
         {
             "level": 34,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_MAWILE"
         },
         {
             "level": 34,
@@ -55,7 +55,7 @@
         "SPECIES_GRAVELER"
     ],
     "day": [
-        "SPECIES_MEDITITE",
+        "SPECIES_LUCARIO",
         "SPECIES_GRAVELER"
     ],
     "night": [
@@ -183,12 +183,12 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_LUVDISC"
         },
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_WHISCASH"
+            "species": "SPECIES_DRAGONAIR"
         },
         {
             "level_max": 55,

@@ -35,11 +35,11 @@
         },
         {
             "level": 38,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_ABSOL"
         },
         {
             "level": 38,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_WOBBUFFET"
         },
         {
             "level": 38,
@@ -59,7 +59,7 @@
         "SPECIES_GRAVELER"
     ],
     "night": [
-        "SPECIES_GOLBAT",
+        "SPECIES_SKARMORY",
         "SPECIES_CLEFAIRY"
     ],
     "radar": [

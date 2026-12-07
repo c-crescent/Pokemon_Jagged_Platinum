@@ -19,11 +19,11 @@
         },
         {
             "level": 32,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_LAIRON"
         },
         {
             "level": 33,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_SUDOWOODO"
         },
         {
             "level": 31,
@@ -35,11 +35,11 @@
         },
         {
             "level": 30,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_HOUNDOOM"
         },
         {
             "level": 31,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_SEVIPER"
         },
         {
             "level": 30,
@@ -55,7 +55,7 @@
         "SPECIES_GRAVELER"
     ],
     "day": [
-        "SPECIES_GOLBAT",
+        "SPECIES_KOFFING",
         "SPECIES_GOLBAT"
     ],
     "night": [

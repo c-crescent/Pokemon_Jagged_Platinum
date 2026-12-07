@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 19,
-            "species": "SPECIES_STARAVIA"
+            "species": "SPECIES_LICKITUNG"
         },
         {
             "level": 18,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_BELLSPROUT"
         },
         {
             "level": 21,
@@ -23,7 +23,7 @@
         },
         {
             "level": 19,
-            "species": "SPECIES_PONYTA"
+            "species": "SPECIES_VULPIX"
         },
         {
             "level": 19,
@@ -56,10 +56,10 @@
     ],
     "day": [
         "SPECIES_PONYTA",
-        "SPECIES_PONYTA"
+        "SPECIES_VULPIX"
     ],
     "night": [
-        "SPECIES_NOCTOWL",
+        "SPECIES_DUNSPARCE",
         "SPECIES_HOOTHOOT"
     ],
     "radar": [

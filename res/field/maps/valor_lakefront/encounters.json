@@ -7,7 +7,7 @@
         },
         {
             "level": 25,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_ZANGOOSE"
         },
         {
             "level": 26,
@@ -27,11 +27,11 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_STARAVIA"
+            "species": "SPECIES_ZANGOOSE"
         },
         {
             "level": 26,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_KANGASKHAN"
         },
         {
             "level": 28,
@@ -39,7 +39,7 @@
         },
         {
             "level": 27,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_KECLEON"
         },
         {
             "level": 28,
@@ -47,7 +47,7 @@
         },
         {
             "level": 27,
-            "species": "SPECIES_BIBAREL"
+            "species": "SPECIES_MILTANK"
         }
     ],
     "swarms": [
@@ -55,11 +55,11 @@
         "SPECIES_BIBAREL"
     ],
     "day": [
-        "SPECIES_STARAVIA",
+        "SPECIES_SWABLU",
         "SPECIES_STARAVIA"
     ],
     "night": [
-        "SPECIES_KRICKETUNE",
+        "SPECIES_ILLUMISE",
         "SPECIES_HOUNDOUR"
     ],
     "radar": [

@@ -7,7 +7,7 @@
         },
         {
             "level": 2,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_ZIGZAGOON"
         },
         {
             "level": 3,
@@ -23,19 +23,19 @@
         },
         {
             "level": 3,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_DODUO"
         },
         {
             "level": 4,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_STANTLER"
         },
         {
             "level": 4,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SENTRET"
         },
         {
             "level": 4,
-            "species": "SPECIES_STARLY"
+            "species": "SPECIES_STANTLER"
         },
         {
             "level": 5,
@@ -55,8 +55,8 @@
         "SPECIES_BIDOOF"
     ],
     "day": [
-        "SPECIES_STARLY",
-        "SPECIES_BIDOOF"
+        "SPECIES_SLAKOTH",
+        "SPECIES_RATTATA"
     ],
     "night": [
         "SPECIES_STARLY",
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SLOWPOKE"
         }
     ],
     "good_rod_rate": 50,

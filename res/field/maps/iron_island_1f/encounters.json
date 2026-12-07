@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 31,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_ARON"
         },
         {
             "level": 32,
@@ -19,11 +19,11 @@
         },
         {
             "level": 32,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_TRAPINCH"
         },
         {
             "level": 33,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_SABLEYE"
         },
         {
             "level": 31,
@@ -35,15 +35,15 @@
         },
         {
             "level": 30,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_SWALOT"
         },
         {
             "level": 31,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_NUMEL"
         },
         {
             "level": 30,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_STUNKY"
         },
         {
             "level": 31,

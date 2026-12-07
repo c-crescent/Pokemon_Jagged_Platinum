@@ -27,19 +27,19 @@
         },
         {
             "level": 18,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_TYROGUE"
         },
         {
             "level": 18,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_VULPIX"
         },
         {
             "level": 19,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_MAKUHITA"
         },
         {
             "level": 18,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_LICKITUNG"
         },
         {
             "level": 19,
@@ -59,8 +59,8 @@
         "SPECIES_PONYTA"
     ],
     "night": [
-        "SPECIES_KRICKETUNE",
-        "SPECIES_ZUBAT"
+        "SPECIES_VENONAT",
+        "SPECIES_PIDGEY"
     ],
     "radar": [
         "SPECIES_NONE",

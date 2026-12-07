@@ -7,7 +7,7 @@
         },
         {
             "level": 21,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_DUNSPARCE"
         },
         {
             "level": 22,
@@ -27,11 +27,11 @@
         },
         {
             "level": 24,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_SWELLOW"
         },
         {
             "level": 21,
-            "species": "SPECIES_RHYHORN"
+            "species": "SPECIES_TAUROS"
         },
         {
             "level": 24,
@@ -55,12 +55,12 @@
         "SPECIES_SPOINK"
     ],
     "day": [
-        "SPECIES_GRAVELER",
+        "SPECIES_FLAAFFY",
         "SPECIES_RHYHORN"
     ],
     "night": [
         "SPECIES_HOUNDOUR",
-        "SPECIES_ZUBAT"
+        "SPECIES_CACNEA"
     ],
     "radar": [
         "SPECIES_NONE",
@@ -109,12 +109,12 @@
         {
             "level_max": 40,
             "level_min": 20,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_POLIWHIRL"
         },
         {
             "level_max": 40,
             "level_min": 20,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_AZUMARILL"
         },
         {
             "level_max": 40,
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_LOTAD"
         }
     ],
     "good_rod_rate": 50,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CORSOLA"
         },
         {
             "level_max": 20,
@@ -183,7 +183,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_DRAGONAIR"
         },
         {
             "level_max": 40,

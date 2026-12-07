@@ -27,7 +27,7 @@
         },
         {
             "level": 34,
-            "species": "SPECIES_SNOVER"
+            "species": "SPECIES_DELIBIRD"
         },
         {
             "level": 32,
@@ -56,7 +56,7 @@
     ],
     "day": [
         "SPECIES_SNEASEL",
-        "SPECIES_SNOVER"
+        "SPECIES_DELIBIRD"
     ],
     "night": [
         "SPECIES_SNORUNT",

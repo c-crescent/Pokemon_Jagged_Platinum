@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 38,
-            "species": "SPECIES_STARAVIA"
+            "species": "SPECIES_SKITTY"
         },
         {
             "level": 39,
@@ -19,7 +19,7 @@
         },
         {
             "level": 40,
-            "species": "SPECIES_GOLDUCK"
+            "species": "SPECIES_ELECTABUZZ"
         },
         {
             "level": 38,
@@ -55,7 +55,7 @@
         "SPECIES_BIBAREL"
     ],
     "day": [
-        "SPECIES_STARAVIA",
+        "SPECIES_SKITTY",
         "SPECIES_BIBAREL"
     ],
     "night": [
@@ -99,7 +99,7 @@
         {
             "level_max": 30,
             "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
+            "species": "SPECIES_MILOTIC"
         },
         {
             "level_max": 30,
@@ -183,7 +183,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_LAPRAS"
         },
         {
             "level_max": 40,

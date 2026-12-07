@@ -7,7 +7,7 @@
         },
         {
             "level": 4,
-            "species": "SPECIES_PSYDUCK"
+            "species": "SPECIES_SLUGMA"
         },
         {
             "level": 5,
@@ -19,11 +19,11 @@
         },
         {
             "level": 3,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_DRIFLOON"
         },
         {
             "level": 3,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_CUBONE"
         },
         {
             "level": 6,
@@ -31,11 +31,11 @@
         },
         {
             "level": 6,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_DIGLETT"
         },
         {
             "level": 6,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_PHANPY"
         },
         {
             "level": 6,
@@ -56,7 +56,7 @@
     ],
     "day": [
         "SPECIES_ZUBAT",
-        "SPECIES_PSYDUCK"
+        "SPECIES_PINECO"
     ],
     "night": [
         "SPECIES_ZUBAT",
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_LOTAD"
         }
     ],
     "good_rod_rate": 50,

@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 18,
-            "species": "SPECIES_BRONZOR"
+            "species": "SPECIES_SPOINK"
         },
         {
             "level": 18,
@@ -19,7 +19,7 @@
         },
         {
             "level": 20,
-            "species": "SPECIES_BRONZOR"
+            "species": "SPECIES_DROWZEE"
         },
         {
             "level": 20,
@@ -31,7 +31,7 @@
         },
         {
             "level": 20,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_LARVITAR"
         },
         {
             "level": 20,
@@ -56,11 +56,11 @@
     ],
     "day": [
         "SPECIES_GIBLE",
-        "SPECIES_ZUBAT"
+        "SPECIES_SKORUPI"
     ],
     "night": [
         "SPECIES_GIBLE",
-        "SPECIES_ZUBAT"
+        "SPECIES_MANKEY"
     ],
     "radar": [
         "SPECIES_NONE",

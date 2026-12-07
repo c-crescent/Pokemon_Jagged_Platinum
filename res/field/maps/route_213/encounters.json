@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 24,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_CACNEA"
         },
         {
             "level": 23,
-            "species": "SPECIES_BUIZEL"
+            "species": "SPECIES_FLAAFFY"
         },
         {
             "level": 23,
@@ -23,15 +23,15 @@
         },
         {
             "level": 25,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_SPINDA"
         },
         {
             "level": 24,
-            "species": "SPECIES_WINGULL"
+            "species": "SPECIES_SWABLU"
         },
         {
             "level": 26,
-            "species": "SPECIES_WINGULL"
+            "species": "SPECIES_PIDGEOTTO"
         },
         {
             "level": 25,
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SHELLDER"
         }
     ],
     "good_rod_rate": 50,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CLAMPERL"
         },
         {
             "level_max": 20,
@@ -183,7 +183,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_GYARADOS"
+            "species": "SPECIES_LANTURN"
         },
         {
             "level_max": 40,

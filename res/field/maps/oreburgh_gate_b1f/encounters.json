@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 6,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_NIDORAN_M"
         },
         {
             "level": 8,
@@ -19,11 +19,11 @@
         },
         {
             "level": 6,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_NINCADA"
         },
         {
             "level": 8,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_DRIFLOON"
         },
         {
             "level": 10,
@@ -31,7 +31,7 @@
         },
         {
             "level": 8,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_CUBONE"
         },
         {
             "level": 9,
@@ -55,7 +55,7 @@
         "SPECIES_PSYDUCK"
     ],
     "day": [
-        "SPECIES_ZUBAT",
+        "SPECIES_MAKUHITA",
         "SPECIES_PSYDUCK"
     ],
     "night": [
@@ -137,7 +137,7 @@
         {
             "level_max": 10,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SURSKIT"
         },
         {
             "level_max": 10,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CORPHISH"
         },
         {
             "level_max": 20,

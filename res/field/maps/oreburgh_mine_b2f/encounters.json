@@ -3,11 +3,11 @@
     "land_encounters": [
         {
             "level": 6,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_DIGLETT"
         },
         {
             "level": 7,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_NINCADA"
         },
         {
             "level": 6,
@@ -23,7 +23,7 @@
         },
         {
             "level": 8,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_PHANPY"
         },
         {
             "level": 7,
@@ -35,7 +35,7 @@
         },
         {
             "level": 9,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_NINCADA"
         },
         {
             "level": 5,

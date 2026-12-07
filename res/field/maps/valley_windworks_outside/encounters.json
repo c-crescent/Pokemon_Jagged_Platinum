@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 9,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_SUNKERN"
         },
         {
             "level": 10,
@@ -23,7 +23,7 @@
         },
         {
             "level": 11,
-            "species": "SPECIES_SHELLOS"
+            "species": "SPECIES_LEDYBA"
         },
         {
             "level": 9,
@@ -55,8 +55,8 @@
         "SPECIES_ELECTRIKE"
     ],
     "day": [
-        "SPECIES_BUIZEL",
-        "SPECIES_SHELLOS"
+        "SPECIES_SENTRET",
+        "SPECIES_GROWLITHE"
     ],
     "night": [
         "SPECIES_DRIFLOON",
@@ -147,7 +147,7 @@
         {
             "level_max": 15,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_CORSOLA"
         }
     ],
     "good_rod_rate": 50,
@@ -155,7 +155,7 @@
         {
             "level_max": 20,
             "level_min": 15,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SURSKIT"
         },
         {
             "level_max": 20,

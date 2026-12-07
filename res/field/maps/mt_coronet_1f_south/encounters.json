@@ -7,7 +7,7 @@
         },
         {
             "level": 19,
-            "species": "SPECIES_GEODUDE"
+            "species": "SPECIES_LARVITAR"
         },
         {
             "level": 18,
@@ -19,7 +19,7 @@
         },
         {
             "level": 20,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_MANKEY"
         },
         {
             "level": 20,
@@ -35,7 +35,7 @@
         },
         {
             "level": 19,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_GLIGAR"
         },
         {
             "level": 19,
@@ -43,7 +43,7 @@
         },
         {
             "level": 19,
-            "species": "SPECIES_ZUBAT"
+            "species": "SPECIES_EKANS"
         },
         {
             "level": 19,
@@ -55,8 +55,8 @@
         "SPECIES_GEODUDE"
     ],
     "day": [
-        "SPECIES_MEDITITE",
-        "SPECIES_GEODUDE"
+        "SPECIES_DROWZEE",
+        "SPECIES_SANDSHREW"
     ],
     "night": [
         "SPECIES_ZUBAT",
@@ -137,7 +137,7 @@
         {
             "level_max": 10,
             "level_min": 5,
-            "species": "SPECIES_MAGIKARP"
+            "species": "SPECIES_SURSKIT"
         },
         {
             "level_max": 10,
@@ -188,7 +188,7 @@
         {
             "level_max": 40,
             "level_min": 30,
-            "species": "SPECIES_WHISCASH"
+            "species": "SPECIES_AZUMARILL"
         },
         {
             "level_max": 55,

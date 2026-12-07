@@ -3,7 +3,7 @@
     "land_encounters": [
         {
             "level": 33,
-            "species": "SPECIES_BRONZOR"
+            "species": "SPECIES_MAWILE"
         },
         {
             "level": 34,
@@ -19,7 +19,7 @@
         },
         {
             "level": 35,
-            "species": "SPECIES_MACHOKE"
+            "species": "SPECIES_LUCARIO"
         },
         {
             "level": 35,
@@ -43,7 +43,7 @@
         },
         {
             "level": 34,
-            "species": "SPECIES_GOLBAT"
+            "species": "SPECIES_LAIRON"
         },
         {
             "level": 34,

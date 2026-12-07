@@ -7,7 +7,7 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_GRAVELER"
+            "species": "SPECIES_VOLTORB"
         },
         {
             "level": 28,
@@ -19,11 +19,11 @@
         },
         {
             "level": 28,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_EXEGGCUTE"
         },
         {
             "level": 29,
-            "species": "SPECIES_MACHOKE"
+            "species": "SPECIES_BRELOOM"
         },
         {
             "level": 30,
@@ -31,11 +31,11 @@
         },
         {
             "level": 29,
-            "species": "SPECIES_BRONZOR"
+            "species": "SPECIES_TORKOAL"
         },
         {
             "level": 30,
-            "species": "SPECIES_MACHOKE"
+            "species": "SPECIES_SHELGON"
         },
         {
             "level": 29,
@@ -55,11 +55,11 @@
         "SPECIES_GRAVELER"
     ],
     "day": [
-        "SPECIES_MEDITITE",
-        "SPECIES_MEDITITE"
+        "SPECIES_CARNIVINE",
+        "SPECIES_PINSIR"
     ],
     "night": [
-        "SPECIES_ZUBAT",
+        "SPECIES_BAGON",
         "SPECIES_NOCTOWL"
     ],
     "radar": [

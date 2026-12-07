@@ -9,6 +9,16 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.3.1]
+
+### Updated
+
+- Wild encounters were redistributed so Pokémon are spread more evenly before the post-game. Swarms were not changed.
+  - Lines that were found in only one place now appear in 2–3 places. Every catchable regular line, except the starters, the Trophy Garden-only lines and Unown, now has at least 5 encounter slots.
+  - Fishing spots and surfing have more variety: fewer Magikarp, Psyduck and Barboach, more of the rarer Water lines, and sea Pokémon only in the sea.
+  - Caves have fewer Zubat and Geodude and more cave-dwelling Pokémon, such as Sableye, Absol, Larvitar, Aron and Snorunt.
+  - New Pokémon mostly replace one of the same type, keep the slot's level, and appear in the evolution stage that fits that level. No Pokémon lost its last location.
+
 ## [0.3.0]
 
 ### Updated

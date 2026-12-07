@@ -7,7 +7,7 @@
         },
         {
             "level": 14,
-            "species": "SPECIES_BIDOOF"
+            "species": "SPECIES_SMEARGLE"
         },
         {
             "level": 14,
@@ -19,7 +19,7 @@
         },
         {
             "level": 14,
-            "species": "SPECIES_CHINGLING"
+            "species": "SPECIES_SPOINK"
         },
         {
             "level": 14,
@@ -35,7 +35,7 @@
         },
         {
             "level": 15,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_MANKEY"
         },
         {
             "level": 16,
@@ -55,11 +55,11 @@
         "SPECIES_BIDOOF"
     ],
     "day": [
-        "SPECIES_MEDITITE",
-        "SPECIES_MEDITITE"
+        "SPECIES_SPEAROW",
+        "SPECIES_PACHIRISU"
     ],
     "night": [
-        "SPECIES_ZUBAT",
+        "SPECIES_BUTTERFREE",
         "SPECIES_HOOTHOOT"
     ],
     "radar": [
