@@ -85,3 +85,6 @@ update its value.
   (BST 330 → 405). Type Ice/Flying → **Ice/Water**. Added Brine (TM55), Surf (HM03) and Waterfall (HM07)
   so TMs cover Water STAB. The level-up learnset stays as it is (user: TM coverage is enough).
   Ability is unchanged (Vital Spirit/Hustle).
+- **Unown** (after Platinum Kaizo): SpA 72 → **144** (doubled; BST 336 → 408). Abilities
+  Levitate/None → **Levitate/Wonder Guard**. The user wants the ability to stay a random roll, so
+  Wonder Guard is not guaranteed. The learnset stays Hidden Power only.

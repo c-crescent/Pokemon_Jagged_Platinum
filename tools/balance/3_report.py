@@ -7,7 +7,7 @@ o=["# Balance pass: fully-evolved non-legendary Pokémon","",
 "- **Speed**: Fast = Spe ≥ 85","- **Bulk**: Physical = HP+Def > 150, Special = HP+SpD > 150, Mixed = both, Frail = neither",
 "- **eBST** = BST + ability value (best of its abilities). Stat-multiplying abilities are converted to base-stat equivalents at Lv100 with 31 IV / 252 EV (stat = 2B+99, so a ×m boost is worth B′ = m·B + 49.5·(m−1)). They count only on the attacking stat the Pokémon actually uses, except Truant, which halves both. Utility abilities get small flat values (Intimidate +15, Levitate +10, etc.).",
 "- **Weather**: Torkoal and Ninetales get Drought, Politoed and Pelipper get Drizzle (planned; marked *(planned)*). Setters are valued as 1.5× on their attacking stat (permanent weather-boosted STAB) plus +25 team utility. Swift Swim and Chlorophyll count as 1.5× speed (2× in weather, discounted because it needs a setter on the team); Solar Power 1.35×; Rain Dish, Hydration and Dry Skin +10; Flower Gift +20; Forecast +15.","- **Tier** (eBST): A ≥ 535, B 490–534, C 440–489, D < 440","",
-"Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, Ditto, Wobbuffet), judged by hand rather than by eBST.",""]
+"Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, Ditto, Wobbuffet, Unown), judged by hand rather than by eBST.",""]
 c=collections.Counter(tier(r['ebst']) for r in R)
 o+=["## Tier counts",""]+[f"- {k}: {c[k]}" for k in sorted(c)]+[""]
 o+=["## Buff candidates (eBST < 490), lowest first","","| eBST | BST | Ability adj | Pokémon | Type | Offense | Fast | Bulk | Abilities |","|---|---|---|---|---|---|---|---|---|---|---|"]

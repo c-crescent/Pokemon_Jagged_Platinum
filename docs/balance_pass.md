@@ -10,7 +10,7 @@ Classification rules:
 - **Weather**: Torkoal and Ninetales get Drought, Politoed and Pelipper get Drizzle (planned; marked *(planned)*). Setters are valued as 1.5× on their attacking stat (permanent weather-boosted STAB) plus +25 team utility. Swift Swim and Chlorophyll count as 1.5× speed (2× in weather, discounted because it needs a setter on the team); Solar Power 1.35×; Rain Dish, Hydration and Dry Skin +10; Flower Gift +20; Forecast +15.
 - **Tier** (eBST): A ≥ 535, B 490–534, C 440–489, D < 440
 
-Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, Ditto, Wobbuffet), judged by hand rather than by eBST.
+Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, Ditto, Wobbuffet, Unown), judged by hand rather than by eBST.
 
 ## Tier counts
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 346 | 336 | +10 Levitate | Unown | Psychic | Weak offense |  | Frail | Levitate |
 | 352 | 352 | +0 Keen Eye | Farfetchd | Normal/Flying | Weak offense |  | Frail | Keen Eye, Inner Focus |
 | 360 | 360 | +0 Tangled Feet | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Tangled Feet |
 | 380 | 380 | +0 Cute Charm | Delcatty | Normal | Weak offense |  | Frail | Cute Charm, Normalize |
@@ -52,6 +51,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 415 | 415 | +0 Run Away | Furret | Normal | Weak offense | Y | Frail | Run Away, Keen Eye |
 | 415 | 405 | +10 Dry Skin | Parasect | Bug/Grass | Physical |  | Frail | Effect Spore, Dry Skin |
 | 415 | 410 | +5 Sturdy | Sudowoodo | Rock | Physical |  | Physical | Sturdy, Rock Head |
+| 418 | 408 | +10 Levitate | Unown ⚑ | Psychic | Special |  | Frail | Levitate, Wonder Guard |
 | 420 | 405 | +15 Arena Trap | Dugtrio | Ground | Weak offense | Y | Frail | Sand Veil, Arena Trap |
 | 420 | 420 | +0 Pickup | Linoone | Normal | Weak offense | Y | Frail | Pickup, Gluttony |
 | 424 | 424 | +0 Swarm | Mothim | Bug/Flying | Mixed |  | Frail | Swarm |
@@ -467,7 +467,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 450 | 440 | +10 | Solrock | Rock/Psychic | 70/95/85/55/65/70 | Physical |  | Physical | C | Levitate |
 | 435 | 425 | +10 | Chimecho | Psychic | 65/50/70/95/80/65 | Special |  | Frail | D | Levitate |
 | 425 | 405 | +20 | Wobbuffet ⚑ | Psychic | 190/33/58/33/58/33 | Weak offense |  | Mixed | D | Shadow Tag |
-| 346 | 336 | +10 | Unown | Psychic | 48/72/48/72/48/48 | Weak offense |  | Frail | D | Levitate |
+| 418 | 408 | +10 | Unown ⚑ | Psychic | 48/72/48/144/48/48 | Special |  | Frail | D | Levitate, Wonder Guard |
 
 ### Rock (19)
 

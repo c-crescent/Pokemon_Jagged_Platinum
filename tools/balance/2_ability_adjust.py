@@ -34,6 +34,6 @@ for r in R:
     if r['adj_src'] in('Huge Power','Pure Power'):
         r['role']='Physical (via ability)' if r['special_attack']<90 else 'Mixed (via ability)'
     if r['adj_src']=='Truant': r['role']+=' (halved by Truant)'
-    r['special_case']=r['name'] in('Shedinja','Smeargle','Ditto','Wobbuffet')
+    r['special_case']=r['name'] in('Shedinja','Smeargle','Ditto','Wobbuffet','Unown')
 json.dump(R,open('build/balance.json','w'))
 for r in sorted(R,key=lambda r:-abs(r['adj']))[:30]:print(r['adj'],r['adj_src'],r['name'],r['bst'],'->',r['ebst'])
