@@ -123,3 +123,6 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Kricketune** (after Renegade Platinum, but keeping its SpA): 77/85/51/55/51/65 → **80/115/70**/55/**70**/65
   (BST 384 → 455). Swarm/None → Swarm/**Technician**. Night Slash moved from 42 to 25, and Knock
   Off added at 34 (15 entries).
+- **Beautifly** (Renegade stats, Kaizo ability, extra Speed): 60/70/50/90/50/65 → 60/70/**60/125/60/90**
+  (BST 385 → 465). Swarm/None → Swarm/**Tinted Lens**. Duplicate Absorb removed, Air Cutter (21)
+  and Air Slash (36) added, Bug Buzz moved from 41 to 27, Fly (HM02) added.
