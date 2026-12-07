@@ -290,6 +290,118 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
   - BP: 100(+20)
   - Now an ultra-tier move.
 
+
+### Accuracy pass
+
+Later-generation power, PP and accuracy were applied to these moves, then accuracy was re-tuned:
+- Damaging moves under 110 BP hit 100% of the time, or 95% when they have a strong secondary effect (flinch, Defense drop, spread, HP halving).
+- Recharge moves, Sp. Atk-dropping nukes, delayed attacks and legendary signature moves hit 100% of the time.
+- Trapping moves (Wrap, Bind, Clamp, Fire Spin, Sand Tomb, Whirlpool, Magma Storm) are 90% accurate.
+- Moves at 110 BP or more keep some risk. One-hit KO moves, DynamicPunch, Zap Cannon and the sleep, confusion and powder status moves are unchanged so Spore stays unique.
+
+| Move | Change |
+|---|---|
+| Aeroblast | Acc 95 → 100 |
+| Air Cutter | BP 55 → 60, Acc 95 → 100 |
+| Aqua Tail | Acc 90 → 100 |
+| Bind | Acc 75 → 90 |
+| Blast Burn | Acc 90 → 100 |
+| Blaze Kick | Acc 90 → 100 |
+| Blizzard | BP 120 → 110, Acc 70 → 80 |
+| Bone Club | Acc 85 → 95 |
+| Bonemerang | Acc 90 → 100 |
+| Bounce | Acc 85 → 100 |
+| Charge Beam | Acc 90 → 100 |
+| Clamp | Acc 75 → 90, PP 10 → 15 |
+| Cotton Spore | Acc 85 → 100 |
+| Crabhammer | Acc 85 → 90 |
+| Cross Chop | Acc 80 → 100 |
+| Crush Claw | Acc 95 → 100 |
+| Cut | Acc 95 → 100 |
+| Disable | Acc 80 → 100 |
+| Doom Desire | BP 120 → 140, Acc 85 → 100 |
+| Double Hit | Acc 90 → 100 |
+| Draco Meteor | BP 140 → 130, Acc 90 → 100 |
+| Egg Bomb | Acc 75 → 100 |
+| Fire Blast | BP 120 → 110 |
+| Fire Fang | Acc 95 → 100 |
+| Fire Spin | BP 15 → 35, Acc 70 → 90 |
+| Fly | Acc 95 → 100 |
+| Focus Blast | Acc 70 → 75 |
+| Frenzy Plant | Acc 90 → 100 |
+| Fury Cutter | BP 10 → 40, Acc 95 → 100 |
+| Fury Swipes | Acc 90 → 100 |
+| Future Sight | BP 80 → 120, Acc 90 → 100, PP 15 → 10 |
+| Giga Impact | Acc 90 → 100 |
+| Glare | Acc 75 → 100 |
+| Gunk Shot | Acc 70 → 80 |
+| Hammer Arm | Acc 90 → 100 |
+| Head Smash | Acc 80 → 85 |
+| Heat Wave | BP 100 → 95, Acc 90 → 95 |
+| Hi Jump Kick | BP 100 → 130, PP 20 → 10 |
+| Hydro Cannon | Acc 90 → 100 |
+| Hydro Pump | BP 120 → 110, Acc 80 → 85 |
+| Hyper Beam | Acc 90 → 100 |
+| Hyper Fang | Acc 90 → 100 |
+| Ice Ball | Acc 90 → 100 |
+| Ice Fang | Acc 95 → 100 |
+| Icicle Crash | Acc 90 → 95 |
+| Icy Wind | Acc 95 → 100 |
+| Iron Tail | Acc 75 → 95 |
+| Jump Kick | BP 85 → 100, Acc 95 → 100, PP 25 → 10 |
+| Leaf Storm | BP 140 → 130, Acc 90 → 100 |
+| Magma Storm | BP 120 → 100, Acc 70 → 90 |
+| Mega Kick | Acc 75 → 85 |
+| Metal Claw | Acc 95 → 100 |
+| Metal Sound | Acc 85 → 100 |
+| Meteor Mash | BP 100 → 90, Acc 85 → 100 |
+| Mirror Shot | Acc 85 → 100 |
+| Mud Bomb | Acc 95 → 100 |
+| Mud Shot | Acc 95 → 100 |
+| Muddy Water | BP 95 → 90, Acc 85 → 100 |
+| Octazooka | Acc 85 → 100 |
+| Overheat | BP 140 → 130, Acc 90 → 100 |
+| Poison Fang | Acc 95 → 100 |
+| Poison Gas | Acc 55 → 100 |
+| Present | Acc 90 → 100 |
+| Psycho Boost | Acc 90 → 100 |
+| Psycho Shift | Acc 90 → 100 |
+| Psywave | Acc 80 → 100 |
+| Razor Leaf | Acc 95 → 100 |
+| Roar of Time | Acc 90 → 100 |
+| Rock Climb | Acc 85 → 100 |
+| Rock Throw | Acc 95 → 100 |
+| Rock Tomb | Acc 90 → 100 |
+| Rock Wrecker | Acc 90 → 100 |
+| Rolling Kick | Acc 85 → 95 |
+| Rollout | Acc 90 → 100 |
+| Sacred Fire | Acc 95 → 100 |
+| Sand Tomb | BP 15 → 35, Acc 70 → 90 |
+| Scary Face | Acc 90 → 100 |
+| Screech | Acc 85 → 100 |
+| Sky Attack | Acc 90 → 95 |
+| Sky Uppercut | Acc 90 → 100 |
+| Slam | Acc 75 → 100 |
+| Smog | Acc 70 → 100 |
+| Snarl | Acc 95 → 100 |
+| SonicBoom | Acc 90 → 100 |
+| Spacial Rend | Acc 95 → 100 |
+| Steel Wing | Acc 90 → 100 |
+| String Shot | Acc 95 → 100 |
+| Submission | Acc 80 → 100 |
+| Super Fang | Acc 90 → 95 |
+| Swagger | Acc 90 → 85 |
+| Tackle | BP 35 → 40, Acc 95 → 100 |
+| Take Down | Acc 85 → 100 |
+| Thunder | BP 120 → 110, Acc 70 → 80 |
+| Thunder Fang | Acc 95 → 100 |
+| Toxic | Acc 85 → 90 |
+| Triple Kick | Acc 90 → 100 |
+| Whirlpool | BP 15 → 35, Acc 70 → 90 |
+| Will-O-Wisp | Acc 75 → 85 |
+| Wrap | Acc 85 → 90 |
+| Zen Headbutt | Acc 90 → 95 |
+
 ## Living Dex
 
 - After entering the Hall of Fame, the player can encounter an infinite number of clones of the Pokémon in the lead slot in Sandgem Town Lab.

@@ -10,7 +10,7 @@
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_FIGHTING",
     "power": 20,
-    "accuracy": 90,
+    "accuracy": 100,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_HIT_THREE_TIMES",

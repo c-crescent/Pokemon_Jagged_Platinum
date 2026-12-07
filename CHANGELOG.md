@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.4.0]
+
+### Updated
+
+- 100 moves got later-generation power, PP and accuracy, then an accuracy pass. Most damaging moves under 110 BP now hit 100% of the time, and trapping moves are 90% accurate. Sleep, confusion, powder and one-hit KO moves keep their accuracy. See the README for the full table.
+
 ## [0.3.1]
 
 ### Updated

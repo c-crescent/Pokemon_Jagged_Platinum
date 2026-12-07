@@ -10,7 +10,7 @@
     "class": "CLASS_SPECIAL",
     "type": "TYPE_POISON",
     "power": 45,
-    "accuracy": 70,
+    "accuracy": 100,
     "pp": 20,
     "effect": {
         "type": "BATTLE_EFFECT_POISON_HIT",

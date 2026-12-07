@@ -9,8 +9,8 @@
     ],
     "class": "CLASS_SPECIAL",
     "type": "TYPE_ELECTRIC",
-    "power": 120,
-    "accuracy": 70,
+    "power": 110,
+    "accuracy": 80,
     "pp": 10,
     "effect": {
         "type": "BATTLE_EFFECT_THUNDER",
