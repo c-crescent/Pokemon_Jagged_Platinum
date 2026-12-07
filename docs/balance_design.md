@@ -143,3 +143,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Dustox** (poison staller, set apart from Beautifly and Butterfree): 60/50/70/50/90/65 →
   **80**/50/**85/70/110**/65 (BST 385 → 460). Adds Poison Powder (13), Toxic Spikes (30), Sludge
   Bomb (36), Earth Power (33, user's choice over Lava Plume) and Fly (HM02); 20 entries. Abilities unchanged (Shield Dust/None) by user choice.
+- **Ariados** (Renegade stats, keeping its SpA, with Kaizo's Intimidate): 70/90/70/60/60/40 →
+  70/**110**/70/60/**70/80** (BST 390 → 460). Swarm → **Intimidate** (Insomnia kept). Swords Dance
+  added at 22 (it had no evolution move). Poison Jab moved from 50 to 33. X-Scissor (36), Cross
+  Poison (45) and Megahorn (55) added. Spinarak-only leftovers Scary Face (5) and Constrict (8)
+  dropped; both are still learned at level 1. 19 entries.
