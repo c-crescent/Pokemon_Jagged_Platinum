@@ -116,3 +116,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Adds Last Resort and Hyper Voice at Lv1 (19 entries). Abilities stay Cute Charm/Normalize.
 - **Normalize** changed for every user: it now also gives moves 1.5× power (Struggle excluded),
   stacking with STAB. The description text is updated.
+- **Sableye** (Mega Sableye-inspired): 50/75/75/65/65/50 → 50/**85/115/85/105**/50 (BST 380 → 490).
+  Adds Nasty Plot (Lv45) and Recover (Lv47) by level-up and drops Foresight (20 entries). Abilities
+  are unchanged (Keen Eye/Stall); Magic Bounce or Magic Guard is still open. Foul Play doesn't
+  exist in this game.

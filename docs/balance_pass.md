@@ -15,9 +15,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 43
-- B (490–534): 85
+- B (490–534): 86
 - C (440–489): 61
-- D (<440): 40
+- D (<440): 39
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 380 | 380 | +0 Keen Eye | Sableye | Dark/Ghost | Weak offense |  | Frail | Keen Eye, Stall |
 | 384 | 384 | +0 Swarm | Kricketune | Bug | Weak offense |  | Frail | Swarm |
 | 385 | 385 | +0 Swarm | Beautifly | Bug/Flying | Special |  | Frail | Swarm |
 | 385 | 385 | +0 Swarm | Beedrill | Bug/Poison | Weak offense |  | Frail | Swarm |
@@ -167,6 +166,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 510 | 510 | +0 | Weavile | Dark/Ice | 70/120/65/45/85/125 | Physical | Y | Special | B | Pressure |
 | 505 | 500 | +5 | Drapion | Poison/Dark | 70/90/110/60/75/95 | Physical | Y | Physical | B | Battle Armor, Sniper |
 | 505 | 500 | +5 | Houndoom | Dark/Fire | 75/90/50/110/80/95 | Mixed | Y | Special | B | Early Bird, Flash Fire |
+| 490 | 490 | +0 | Sableye | Dark/Ghost | 50/85/115/85/105/50 | Weak offense |  | Mixed | B | Keen Eye, Stall |
 | 485 | 485 | +0 | Spiritomb | Ghost/Dark | 50/92/108/92/108/35 | Mixed |  | Mixed | C | Pressure |
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
 | 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
@@ -174,7 +174,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 468 | 468 | +0 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | C | Hyper Cutter, Shell Armor |
 | 460 | 460 | +0 | Sharpedo | Water/Dark | 70/120/40/95/40/95 | Mixed | Y | Frail | C | Rough Skin |
 | 435 | 420 | +15 | Mightyena | Dark | 70/90/70/60/60/70 | Physical |  | Frail | D | Intimidate, Quick Feet |
-| 380 | 380 | +0 | Sableye | Dark/Ghost | 50/75/75/65/65/50 | Weak offense |  | Frail | D | Keen Eye, Stall |
 
 ### Dragon (6)
 
@@ -290,11 +289,11 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 517 | 498 | +19 | Drifblim | Ghost/Flying | 150/80/44/90/54/80 | Special |  | Mixed | B | Aftermath, Unburden |
 | 510 | 500 | +10 | Gengar | Ghost/Poison | 60/65/60/130/75/110 | Special | Y | Frail | B | Levitate |
 | 505 | 495 | +10 | Mismagius | Ghost | 60/60/60/105/105/105 | Special | Y | Special | B | Levitate |
+| 490 | 490 | +0 | Sableye | Dark/Ghost | 50/85/115/85/105/50 | Weak offense |  | Mixed | B | Keen Eye, Stall |
 | 485 | 485 | +0 | Spiritomb | Ghost/Dark | 50/92/108/92/108/35 | Mixed |  | Mixed | C | Pressure |
 | 480 | 480 | +0 | Froslass | Ice/Ghost | 70/80/70/80/70/110 | Weak offense | Y | Frail | C | Snow Cloak |
 | 455 | 455 | +0 | Banette | Ghost | 64/115/65/83/63/65 | Physical |  | Frail | C | Insomnia, Frisk |
 | 450 | 440 | +10 | Rotom | Electric/Ghost | 50/50/77/95/77/91 | Special | Y | Frail | C | Levitate |
-| 380 | 380 | +0 | Sableye | Dark/Ghost | 50/75/75/65/65/50 | Weak offense |  | Frail | D | Keen Eye, Stall |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
 ### Grass (24)

@@ -1,11 +1,11 @@
 {
     "base_stats": {
         "hp": 50,
-        "attack": 75,
-        "defense": 75,
+        "attack": 85,
+        "defense": 115,
         "speed": 50,
-        "special_attack": 65,
-        "special_defense": 65
+        "special_attack": 85,
+        "special_defense": 105
     },
     "types": [ "TYPE_DARK", "TYPE_GHOST" ],
     "catch_rate": 45,
@@ -36,7 +36,6 @@
         "by_level": [
             [ 1, "MOVE_LEER" ],
             [ 1, "MOVE_SCRATCH" ],
-            [ 4, "MOVE_FORESIGHT" ],
             [ 8, "MOVE_NIGHT_SHADE" ],
             [ 11, "MOVE_ASTONISH" ],
             [ 15, "MOVE_FURY_SWIPES" ],
@@ -49,7 +48,9 @@
             [ 36, "MOVE_PUNISHMENT" ],
             [ 39, "MOVE_SHADOW_CLAW" ],
             [ 43, "MOVE_POWER_GEM" ],
+            [ 45, "MOVE_NASTY_PLOT" ],
             [ 46, "MOVE_CONFUSE_RAY" ],
+            [ 47, "MOVE_RECOVER" ],
             [ 50, "MOVE_ZEN_HEADBUTT" ],
             [ 53, "MOVE_SHADOW_BALL" ],
             [ 57, "MOVE_MEAN_LOOK" ]
