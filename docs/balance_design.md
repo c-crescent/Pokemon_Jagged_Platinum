@@ -88,3 +88,8 @@ update its value.
 - **Unown** (after Platinum Kaizo): SpA 72 → **144** (doubled; BST 336 → 408). Abilities
   Levitate/None → **Levitate/Wonder Guard**. The user wants the ability to stay a random roll, so
   Wonder Guard is not guaranteed. The learnset stays Hidden Power only.
+- **Farfetch'd** (after Sirfetch'd): 52/65/55/58/62/60 → **62/120/85**/58/**72/65** (BST 352 → 462).
+  Normal/Flying → **Fighting/Flying**. Keen Eye → **Super Luck** (Inner Focus kept). Level-up adds
+  Rock Smash and Detect (Lv1), Leaf Blade (29), Brave Bird (41) and Close Combat (49). Feint was
+  dropped to stay within the 20-entry level-up limit (`MAX_LEARNSET_ENTRIES`). TMs add Bulk Up
+  (TM08) and Brick Break (TM31).

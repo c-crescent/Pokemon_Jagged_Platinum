@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 43
 - B (490–534): 84
-- C (440–489): 59
-- D (<440): 43
+- C (440–489): 60
+- D (<440): 42
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 352 | 352 | +0 Keen Eye | Farfetchd | Normal/Flying | Weak offense |  | Frail | Keen Eye, Inner Focus |
 | 360 | 360 | +0 Tangled Feet | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Tangled Feet |
 | 380 | 380 | +0 Cute Charm | Delcatty | Normal | Weak offense |  | Frail | Cute Charm, Normalize |
 | 380 | 380 | +0 Keen Eye | Sableye | Dark/Ghost | Weak offense |  | Frail | Keen Eye, Stall |
@@ -90,6 +89,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 464 | 450 | +14 Tinted Lens | Venomoth | Bug/Poison | Special | Y | Frail | Shield Dust, Tinted Lens |
 | 465 | 450 | +15 Intimidate | Granbull | Normal | Physical |  | Physical | Intimidate, Quick Feet |
 | 465 | 460 | +5 Volt Absorb | Lanturn | Water/Electric | Weak offense |  | Mixed | Volt Absorb, Illuminate |
+| 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 467 | 467 | +0 Sticky Hold | Swalot | Poison | Weak offense |  | Mixed | Liquid Ooze, Sticky Hold |
 | 468 | 468 | +0 Shell Armor | Crawdaunt | Water/Dark | Mixed |  | Frail | Hyper Cutter, Shell Armor |
 | 468 | 468 | +0 Oblivious | Whiscash | Water/Ground | Weak offense |  | Mixed | Oblivious, Anticipation |
@@ -206,7 +206,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 405 | 405 | +0 | Pachirisu | Electric | 60/45/70/45/90/95 | Weak offense | Y | Frail | D | Run Away, Pickup |
 | 405 | 405 | +0 | Plusle | Electric | 60/50/40/85/75/95 | Weak offense | Y | Frail | D | Plus |
 
-### Fighting (15)
+### Fighting (16)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -224,6 +224,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 477 | 455 | +22 | Hitmontop | Fighting | 50/95/95/35/110/70 | Physical |  | Special | C | Intimidate, Technician |
 | 472 | 455 | +17 | Hitmonlee | Fighting | 50/120/53/35/110/87 | Physical | Y | Special | C | Limber, Reckless |
 | 470 | 455 | +15 | Hitmonchan | Fighting | 50/105/79/35/110/76 | Physical |  | Special | C | Keen Eye, Iron Fist |
+| 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 | 455 | 455 | +0 | Primeape | Fighting | 65/105/60/60/70/95 | Physical | Y | Frail | C | Vital Spirit, Anger Point |
 
 ### Fire (13)
@@ -270,6 +271,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 465 | +5 | Skarmory | Steel/Flying | 65/80/140/40/70/70 | Weak offense |  | Physical | C | Keen Eye, Sturdy |
 | 470 | 470 | +0 | Xatu | Psychic/Flying | 65/75/70/95/70/95 | Special | Y | Frail | C | Synchronize, Early Bird |
 | 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
+| 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 | 464 | 430 | +34 | Swellow | Normal/Flying | 60/85/60/50/50/125 | Weak offense | Y | Frail | C | Guts |
 | 460 | 460 | +0 | Dodrio | Normal/Flying | 60/110/70/60/60/100 | Physical | Y | Frail | C | Run Away, Early Bird |
 | 442 | 442 | +0 | Fearow | Normal/Flying | 65/90/65/61/61/100 | Physical | Y | Frail | C | Keen Eye |
@@ -280,7 +282,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 | 385 | 385 | +0 | Beautifly | Bug/Flying | 60/70/50/90/50/65 | Special |  | Frail | D | Swarm |
 | 385 | 385 | +0 | Butterfree | Bug/Flying | 60/45/50/80/80/70 | Weak offense |  | Frail | D | Compound Eyes |
-| 352 | 352 | +0 | Farfetchd | Normal/Flying | 52/65/55/58/62/60 | Weak offense |  | Frail | D | Keen Eye, Inner Focus |
 
 ### Ghost (10)
 
@@ -369,7 +370,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 455 | 455 | +0 | Jynx | Ice/Psychic | 65/50/35/115/95/95 | Special | Y | Special | C | Oblivious, Forewarn |
 | 405 | 405 | +0 | Delibird | Ice/Water | 45/55/45/105/45/110 | Special | Y | Frail | D | Vital Spirit, Hustle |
 
-### Normal (40)
+### Normal (39)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -410,7 +411,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 411 | 411 | +0 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Keen Eye, Tangled Feet |
 | 380 | 380 | +0 | Delcatty | Normal | 70/65/65/55/55/70 | Weak offense |  | Frail | D | Cute Charm, Normalize |
 | 360 | 360 | +0 | Spinda | Normal | 60/60/60/60/60/60 | Weak offense |  | Frail | D | Own Tempo, Tangled Feet |
-| 352 | 352 | +0 | Farfetchd | Normal/Flying | 52/65/55/58/62/60 | Weak offense |  | Frail | D | Keen Eye, Inner Focus |
 | 288 | 288 | +0 | Ditto ⚑ | Normal | 48/48/48/48/48/48 | Weak offense |  | Frail | D | Limber |
 | 260 | 250 | +10 | Smeargle ⚑ | Normal | 55/20/35/20/45/75 | Weak offense |  | Frail | D | Own Tempo, Technician |
 
