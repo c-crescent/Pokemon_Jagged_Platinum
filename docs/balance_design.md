@@ -137,3 +137,6 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   **75**/45/**65/100/100**/70 (BST 385 → 455). Air Slash added at 23, Bug Buzz moved from 40 to
   28, Captivate dropped from level-up (still TM78), Fly (HM02) added. 19 entries. Compound
   Eyes/None → Compound Eyes/**Tinted Lens**.
+- **Corsola** (Renegade special-wall stats with Kaizo's Solid Rock): 55/55/85/65/85/35 →
+  **65**/55/**115/90/115**/35 (BST 380 → 475). Hustle → **Solid Rock** (Natural Cure kept). Water Pulse
+  added at 16, and Iron Defense and Amnesia at 28 (17 entries).

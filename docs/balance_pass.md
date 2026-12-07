@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 43
 - B (490–534): 87
-- C (440–489): 64
-- D (<440): 35
+- C (440–489): 65
+- D (<440): 34
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 385 | 380 | +5 Natural Cure | Corsola | Water/Rock | Weak offense |  | Frail | Hustle, Natural Cure |
 | 385 | 385 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Frail | Shield Dust |
 | 390 | 390 | +0 Swarm | Ariados | Bug/Poison | Physical |  | Frail | Swarm, Insomnia |
 | 390 | 390 | +0 Swarm | Ledian | Bug/Flying | Weak offense | Y | Special | Swarm, Early Bird |
@@ -118,6 +117,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 465 | +15 Intimidate | Stantler | Normal | Physical | Y | Frail | Intimidate, Frisk |
 | 482 | 465 | +17 Tinted Lens | Beautifly | Bug/Flying | Special | Y | Frail | Swarm, Tinted Lens |
 | 483 | 483 | +0 Insomnia | Hypno | Psychic | Weak offense |  | Mixed | Insomnia, Forewarn |
+| 485 | 475 | +10 Solid Rock | Corsola | Water/Rock | Special |  | Mixed | Solid Rock, Natural Cure |
 | 485 | 475 | +10 Thick Fat | Dewgong | Water/Ice | Weak offense |  | Mixed | Thick Fat, Hydration |
 | 485 | 480 | +5 Sniper | Octillery | Water | Mixed |  | Frail | Suction Cups, Sniper |
 | 485 | 485 | +0 Pressure | Spiritomb | Ghost/Dark | Mixed |  | Mixed | Pressure |
@@ -484,11 +484,11 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 495 | 495 | +0 | Armaldo | Rock/Bug | 75/125/100/70/80/45 | Physical |  | Mixed | B | Battle Armor |
 | 495 | 495 | +0 | Cradily | Rock/Grass | 86/81/97/81/107/43 | Weak offense |  | Mixed | B | Suction Cups |
 | 490 | 485 | +5 | Golem | Rock/Ground | 80/110/130/55/65/45 | Physical |  | Physical | B | Rock Head, Sturdy |
+| 485 | 475 | +10 | Corsola | Water/Rock | 65/55/115/90/115/35 | Special |  | Mixed | C | Solid Rock, Natural Cure |
 | 450 | 440 | +10 | Lunatone | Rock/Psychic | 70/55/65/95/85/70 | Special |  | Special | C | Levitate |
 | 450 | 440 | +10 | Solrock | Rock/Psychic | 70/95/85/55/65/70 | Physical |  | Physical | C | Levitate |
 | 415 | 410 | +5 | Sudowoodo | Rock | 70/100/115/30/65/30 | Physical |  | Physical | D | Sturdy, Rock Head |
 | 410 | 410 | +0 | Magcargo | Fire/Rock | 50/50/120/80/80/30 | Weak offense |  | Physical | D | Magma Armor, Flame Body |
-| 385 | 380 | +5 | Corsola | Water/Rock | 55/55/85/65/85/35 | Weak offense |  | Frail | D | Hustle, Natural Cure |
 
 ### Steel (13)
 
@@ -544,6 +544,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Poison Point, Swift Swim |
 | 490 | 490 | +0 | Slowbro | Water/Psychic | 95/75/110/100/80/30 | Special |  | Mixed | B | Oblivious, Own Tempo |
 | 490 | 490 | +0 | Slowking | Water/Psychic | 95/75/80/100/110/30 | Special |  | Mixed | B | Oblivious, Own Tempo |
+| 485 | 475 | +10 | Corsola | Water/Rock | 65/55/115/90/115/35 | Special |  | Mixed | C | Solid Rock, Natural Cure |
 | 485 | 475 | +10 | Dewgong | Water/Ice | 90/70/80/70/95/70 | Weak offense |  | Mixed | C | Thick Fat, Hydration |
 | 485 | 480 | +5 | Octillery | Water | 75/105/75/105/75/45 | Mixed |  | Frail | C | Suction Cups, Sniper |
 | 480 | 475 | +5 | Gastrodon | Water/Ground | 111/83/68/92/82/39 | Special |  | Mixed | C | Sticky Hold, Storm Drain |
@@ -556,4 +557,3 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 430 | 410 | +20 | Bibarel | Normal/Water | 79/85/60/55/60/71 | Weak offense |  | Frail | D | Simple, Unaware |
 | 405 | 405 | +0 | Delibird | Ice/Water | 45/55/45/105/45/110 | Special | Y | Frail | D | Vital Spirit, Hustle |
 | 403 | 330 | +73 | Luvdisc | Water | 43/30/55/40/65/97 | Weak offense | Y | Frail | D | Swift Swim |
-| 385 | 380 | +5 | Corsola | Water/Rock | 55/55/85/65/85/35 | Weak offense |  | Frail | D | Hustle, Natural Cure |

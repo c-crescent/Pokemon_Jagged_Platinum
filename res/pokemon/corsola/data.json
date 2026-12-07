@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 55,
+        "hp": 65,
         "attack": 55,
-        "defense": 85,
+        "defense": 115,
         "speed": 35,
-        "special_attack": 65,
-        "special_defense": 85
+        "special_attack": 90,
+        "special_defense": 115
     },
     "types": [ "TYPE_WATER", "TYPE_ROCK" ],
     "catch_rate": 60,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_WATER_1", "EGG_GROUP_WATER_3" ],
-    "abilities": [ "ABILITY_HUSTLE", "ABILITY_NATURAL_CURE" ],
+    "abilities": [ "ABILITY_SOLID_ROCK", "ABILITY_NATURAL_CURE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,
@@ -39,9 +39,12 @@
             [ 8, "MOVE_BUBBLE" ],
             [ 13, "MOVE_RECOVER" ],
             [ 16, "MOVE_REFRESH" ],
+            [ 16, "MOVE_WATER_PULSE" ],
             [ 20, "MOVE_ROCK_BLAST" ],
             [ 25, "MOVE_BUBBLE_BEAM" ],
             [ 28, "MOVE_LUCKY_CHANT" ],
+            [ 28, "MOVE_IRON_DEFENSE" ],
+            [ 28, "MOVE_AMNESIA" ],
             [ 32, "MOVE_ANCIENT_POWER" ],
             [ 37, "MOVE_AQUA_RING" ],
             [ 40, "MOVE_SPIKE_CANNON" ],
