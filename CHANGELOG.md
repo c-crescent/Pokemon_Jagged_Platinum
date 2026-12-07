@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.7]
+
+### Added
+
+- Press START in the bag to sort the current pocket. The first press sorts by name (A to Z), the next by type (item number order), and further presses alternate. Works in the Items, Medicine, Poké Balls, Battle Items, Key Items and Mail pockets. Berries and TMs & HMs are already kept sorted.
+
 ## [0.2.6]
 
 ### Updated

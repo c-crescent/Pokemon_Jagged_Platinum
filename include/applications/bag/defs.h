@@ -134,7 +134,8 @@ struct BagController {
     u8 pocketSelectorIconsX;
     u8 pocketSelectorIconsSpacing;
     BagPocketSelector pocketSelector;
-    u8 padding_431[35];
+    u8 nextSortMode;
+    u8 padding_431[34];
     BagPocketHighlight pocketHighlight;
     u8 nextPocket;
     u8 hideDescription;

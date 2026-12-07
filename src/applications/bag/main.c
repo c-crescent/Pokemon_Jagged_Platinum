@@ -3,6 +3,7 @@
 #include <nitro.h>
 #include <string.h>
 
+#include "constants/charcode.h"
 #include "constants/field/map_load.h"
 #include "constants/heap.h"
 #include "constants/items.h"
@@ -70,6 +71,7 @@ enum ItemListInput {
     ITEM_LIST_INPUT_SELECT_ITEM,
     ITEM_LIST_INPUT_MOVE_ITEM,
     ITEM_LIST_INPUT_EXIT_BAG,
+    ITEM_LIST_INPUT_SORT_POCKET,
 };
 
 enum BagApplicationState {
@@ -135,6 +137,8 @@ static void StartMovingItem(BagController *controller);
 static u8 ProcessItemListInput_MovingItem(BagController *controller);
 static void MoveItemToCurrentPosition(BagController *controller);
 static void StopMovingItem(BagController *controller);
+static BOOL CanSortCurrentPocket(BagController *controller);
+static void SortCurrentPocket(BagController *controller);
 static void SwitchSpritesForSorting(BagController *interface);
 static void SetupPocketChangeFromDPad(BagController *controller);
 static void SetupPocketChangeFromTouch(BagController *controller);
@@ -1210,6 +1214,9 @@ static int ProcessItemListInput_Normal(BagController *controller)
     } else if (input == ITEM_LIST_INPUT_MOVE_ITEM) {
         StartMovingItem(controller);
         return BAG_APP_STATE_MOVING_ITEM;
+    } else if (input == ITEM_LIST_INPUT_SORT_POCKET) {
+        SortCurrentPocket(controller);
+        return BAG_APP_STATE_WAIT_SELECT_ITEM_GENERAL;
     } else if (input == ITEM_LIST_INPUT_EXIT_BAG) {
         return BAG_APP_STATE_EXIT;
     }
@@ -1227,6 +1234,13 @@ static u8 ProcessItemListMenuInput(BagController *interface)
         if (CanMoveSelectedEntry(interface) == TRUE) {
             Sound_PlayEffect(SE_CONFIRM_sseq_3);
             return ITEM_LIST_INPUT_MOVE_ITEM;
+        }
+    }
+
+    if (JOY_NEW(PAD_BUTTON_START)) {
+        if (CanSortCurrentPocket(interface) == TRUE) {
+            Sound_PlayEffect(SE_CONFIRM_sseq_3);
+            return ITEM_LIST_INPUT_SORT_POCKET;
         }
     }
 
@@ -1890,6 +1904,138 @@ static void MoveItemToCurrentPosition(BagController *controller)
     }
 
     StopMovingItem(controller);
+}
+
+enum BagSortMode {
+    BAG_SORT_MODE_NAME = 0,
+    BAG_SORT_MODE_TYPE,
+    BAG_SORT_MODE_COUNT,
+};
+
+static BOOL CanSortCurrentPocket(BagController *controller)
+{
+    BagApplicationPocket *pocket = &controller->bagCtx->accessiblePockets[controller->bagCtx->currPocketIdx];
+
+    if (controller->bagCtx->mode != BAG_MODE_NORMAL) {
+        return FALSE;
+    }
+
+    if (pocket->pocketType == POCKET_BERRIES || pocket->pocketType == POCKET_TMHMS) {
+        return FALSE;
+    }
+
+    return TRUE;
+}
+
+static charcode_t ToSortChar(charcode_t c)
+{
+    if (c >= CHAR_a && c <= CHAR_z) {
+        return c - CHAR_a + CHAR_A;
+    }
+
+    return c;
+}
+
+// Orders two strings alphabetically, ignoring case. Returns <0, 0 or >0.
+static int CompareItemNames(const String *str1, const String *str2)
+{
+    const charcode_t *a = String_GetData(str1);
+    const charcode_t *b = String_GetData(str2);
+
+    for (int i = 0;; i++) {
+        charcode_t ca = ToSortChar(a[i]);
+        charcode_t cb = ToSortChar(b[i]);
+
+        if (ca != cb) {
+            if (ca == CHAR_EOS) {
+                return -1;
+            }
+
+            if (cb == CHAR_EOS) {
+                return 1;
+            }
+
+            return (int)ca - (int)cb;
+        }
+
+        if (ca == CHAR_EOS) {
+            return 0;
+        }
+    }
+}
+
+static void SortPocketByName(BagController *controller, BagItem *items, u32 size)
+{
+    Pocket_SortEmpty(items, size);
+
+    u32 count;
+    for (count = 0; count < size; count++) {
+        if (items[count].item == ITEM_NONE || items[count].quantity == 0) {
+            break;
+        }
+    }
+
+    if (count < 2) {
+        return;
+    }
+
+    String **names = Heap_Alloc(HEAP_ID_BAG, sizeof(String *) * count);
+
+    for (u32 i = 0; i < count; i++) {
+        names[i] = MessageLoader_GetNewString(controller->itemNamesLoader, items[i].item);
+    }
+
+    // Insertion sort, keeping the item slots and their names together
+    for (u32 i = 1; i < count; i++) {
+        BagItem item = items[i];
+        String *name = names[i];
+        u32 j = i;
+
+        while (j > 0 && CompareItemNames(names[j - 1], name) > 0) {
+            items[j] = items[j - 1];
+            names[j] = names[j - 1];
+            j--;
+        }
+
+        items[j] = item;
+        names[j] = name;
+    }
+
+    for (u32 i = 0; i < count; i++) {
+        String_Free(names[i]);
+    }
+
+    Heap_Free(names);
+}
+
+static void SortCurrentPocket(BagController *controller)
+{
+    BagApplicationPocket *pocket = &controller->bagCtx->accessiblePockets[controller->bagCtx->currPocketIdx];
+    u32 size = sPocketSizes[pocket->pocketType];
+    u32 msgID;
+
+    if (controller->nextSortMode == BAG_SORT_MODE_NAME) {
+        SortPocketByName(controller, pocket->items, size);
+        msgID = Bag_Text_SortedByName;
+    } else {
+        Pocket_Sort(pocket->items, size);
+        msgID = Bag_Text_SortedByType;
+    }
+
+    controller->nextSortMode = (controller->nextSortMode + 1) % BAG_SORT_MODE_COUNT;
+
+    FreeItemListMenu(controller);
+    LoadCurrentPocketItemNames(controller);
+    pocket->cursorScroll = 0;
+    pocket->cursorPos = 1;
+    CreateItemListMenu(controller, pocket->cursorScroll, pocket->cursorPos);
+    ManagedSprite_SetPositionXY(controller->sprites[BAG_SPRITE_ITEM_HIGHLIGHT], 177, 24 + TEXT_LINES(pocket->cursorPos - 1));
+
+    Window_FillTilemap(&controller->windows[BAG_UI_WINDOW_ITEM_DESCRIPTION], 0);
+    String *msg = MessageLoader_GetNewString(controller->bagStringsLoader, msgID);
+    Text_AddPrinterWithParamsAndColor(&controller->windows[BAG_UI_WINDOW_ITEM_DESCRIPTION], FONT_SYSTEM, msg, 40, 0, TEXT_SPEED_NO_TRANSFER, TEXT_COLOR(15, 14, 0), NULL);
+    Window_ScheduleCopyToVRAM(&controller->windows[BAG_UI_WINDOW_ITEM_DESCRIPTION]);
+    String_Free(msg);
 }
 
 static void StopMovingItem(BagController *controller)

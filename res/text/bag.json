@@ -511,6 +511,14 @@
     {
       "id": "Bag_Text_CannotUseNoFishing",
       "en_US": "There’s nothing to be caught here..."
+    },
+    {
+      "id": "Bag_Text_SortedByName",
+      "en_US": "Sorted by name."
+    },
+    {
+      "id": "Bag_Text_SortedByType",
+      "en_US": "Sorted by type."
     }
   ]
 }
