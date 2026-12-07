@@ -9,6 +9,13 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.4]
+
+### Updated
+
+- The Move Maniac in Pastoria City now reminds Pokémon of moves for free. He no longer asks for or takes a Heart Scale, and his dialogue and the nearby boy's dialogue were rewritten to match.
+- Heart Scales now cost 50,000 and sell for 25,000.
+
 ## [0.2.3]
 
 ### Added
