@@ -120,3 +120,6 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Adds Nasty Plot (Lv45) and Recover (Lv47) by level-up and drops Foresight (20 entries). Abilities
   are unchanged (Keen Eye/Stall); Magic Bounce or Magic Guard is still open. Foul Play doesn't
   exist in this game.
+- **Kricketune** (after Renegade Platinum, but keeping its SpA): 77/85/51/55/51/65 → **80/115/70**/55/**70**/65
+  (BST 384 → 455). Swarm/None → Swarm/**Technician**. Night Slash moved from 42 to 25, and Knock
+  Off added at 34 (15 entries).

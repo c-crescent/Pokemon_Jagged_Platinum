@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 43
 - B (490–534): 86
-- C (440–489): 61
-- D (<440): 39
+- C (440–489): 62
+- D (<440): 38
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 384 | 384 | +0 Swarm | Kricketune | Bug | Weak offense |  | Frail | Swarm |
 | 385 | 385 | +0 Swarm | Beautifly | Bug/Flying | Special |  | Frail | Swarm |
 | 385 | 385 | +0 Swarm | Beedrill | Bug/Poison | Weak offense |  | Frail | Swarm |
 | 385 | 385 | +0 Compound Eyes | Butterfree | Bug/Flying | Weak offense |  | Frail | Compound Eyes |
@@ -115,6 +114,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 475 | +5 Storm Drain | Gastrodon | Water/Ground | Special |  | Mixed | Sticky Hold, Storm Drain |
 | 480 | 480 | +0 Inner Focus | Glalie | Ice | Weak offense |  | Mixed | Inner Focus, Ice Body |
 | 480 | 470 | +10 Thick Fat | Grumpig | Psychic | Special |  | Special | Thick Fat, Own Tempo |
+| 480 | 455 | +25 Technician | Kricketune | Bug | Physical |  | Frail | Swarm, Technician |
 | 480 | 480 | +0 Cute Charm | Lopunny | Normal | Weak offense | Y | Special | Cute Charm, Klutz |
 | 480 | 475 | +5 Lightning Rod | Manectric | Electric | Special | Y | Frail | Static, Lightning Rod |
 | 480 | 465 | +15 Intimidate | Stantler | Normal | Physical | Y | Frail | Intimidate, Frisk |
@@ -137,6 +137,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 508 | 456 | +52 | Ninjask | Bug/Flying | 61/90/45/50/50/160 | Physical | Y | Frail | B | Speed Boost |
 | 505 | 500 | +5 | Pinsir | Bug | 65/125/100/55/70/85 | Physical | Y | Physical | B | Hyper Cutter, Mold Breaker |
 | 495 | 495 | +0 | Armaldo | Rock/Bug | 75/125/100/70/80/45 | Physical |  | Mixed | B | Battle Armor |
+| 480 | 455 | +25 | Kricketune | Bug | 80/115/70/55/70/65 | Physical |  | Frail | C | Swarm, Technician |
 | 474 | 474 | +0 | Vespiquen | Bug/Flying | 70/80/102/80/102/40 | Weak offense |  | Mixed | C | Pressure |
 | 470 | 465 | +5 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
 | 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
@@ -152,7 +153,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 385 | 385 | +0 | Beedrill | Bug/Poison | 65/80/40/45/80/75 | Weak offense |  | Frail | D | Swarm |
 | 385 | 385 | +0 | Butterfree | Bug/Flying | 60/45/50/80/80/70 | Weak offense |  | Frail | D | Compound Eyes |
 | 385 | 385 | +0 | Dustox | Bug/Poison | 60/50/70/50/90/65 | Weak offense |  | Frail | D | Shield Dust |
-| 384 | 384 | +0 | Kricketune | Bug | 77/85/51/55/51/65 | Weak offense |  | Frail | D | Swarm |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
 ### Dark (15)
