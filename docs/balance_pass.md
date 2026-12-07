@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 43
 - B (490–534): 87
-- C (440–489): 65
-- D (<440): 34
+- C (440–489): 66
+- D (<440): 33
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 385 | 385 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Frail | Shield Dust |
 | 390 | 390 | +0 Swarm | Ariados | Bug/Poison | Physical |  | Frail | Swarm, Insomnia |
 | 390 | 390 | +0 Swarm | Ledian | Bug/Flying | Weak offense | Y | Special | Swarm, Early Bird |
 | 395 | 380 | +15 Intimidate | Mawile | Steel | Weak offense |  | Frail | Hyper Cutter, Intimidate |
@@ -73,6 +72,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 458 | 440 | +18 Technician | Persian | Normal | Weak offense | Y | Frail | Limber, Technician |
 | 458 | 458 | +0 Immunity | Zangoose | Normal | Physical | Y | Frail | Immunity |
 | 460 | 460 | +0 Run Away | Dodrio | Normal/Flying | Physical | Y | Frail | Run Away, Early Bird |
+| 460 | 460 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Mixed | Shield Dust |
 | 460 | 460 | +0 Rough Skin | Sharpedo | Water/Dark | Mixed | Y | Frail | Rough Skin |
 | 462 | 452 | +10 Thick Fat | Purugly | Normal | Weak offense | Y | Frail | Thick Fat, Own Tempo |
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
@@ -143,6 +143,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 455 | +15 | Butterfree | Bug/Flying | 75/45/65/100/100/70 | Special |  | Special | C | Compound Eyes, Tinted Lens |
 | 470 | 465 | +5 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
 | 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
+| 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
 | 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
 | 424 | 424 | +0 | Wormadam | Bug/Grass | 60/59/85/79/105/36 | Weak offense |  | Special | D | Anticipation |
@@ -151,7 +152,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 400 | 400 | +0 | Volbeat | Bug | 65/73/55/47/75/85 | Weak offense | Y | Frail | D | Illuminate, Swarm |
 | 390 | 390 | +0 | Ariados | Bug/Poison | 70/90/70/60/60/40 | Physical |  | Frail | D | Swarm, Insomnia |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
-| 385 | 385 | +0 | Dustox | Bug/Poison | 60/50/70/50/90/65 | Weak offense |  | Frail | D | Shield Dust |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
 ### Dark (15)
@@ -434,9 +434,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 467 | 467 | +0 | Swalot | Poison | 100/73/83/73/83/55 | Weak offense |  | Mixed | C | Liquid Ooze, Sticky Hold |
 | 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
 | 463 | 458 | +5 | Seviper | Poison | 73/100/60/100/60/65 | Mixed |  | Frail | C | Shed Skin |
+| 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 | 453 | 438 | +15 | Arbok | Poison | 60/85/69/65/79/80 | Weak offense |  | Frail | C | Intimidate, Shed Skin |
 | 390 | 390 | +0 | Ariados | Bug/Poison | 70/90/70/60/60/40 | Physical |  | Frail | D | Swarm, Insomnia |
-| 385 | 385 | +0 | Dustox | Bug/Poison | 60/50/70/50/90/65 | Weak offense |  | Frail | D | Shield Dust |
 
 ### Psychic (23)
 

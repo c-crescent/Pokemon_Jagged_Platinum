@@ -140,3 +140,6 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Corsola** (Renegade special-wall stats with Kaizo's Solid Rock): 55/55/85/65/85/35 →
   **65**/55/**115/90/115**/35 (BST 380 → 475). Hustle → **Solid Rock** (Natural Cure kept). Water Pulse
   added at 16, and Iron Defense and Amnesia at 28 (17 entries).
+- **Dustox** (poison staller, set apart from Beautifly and Butterfree): 60/50/70/50/90/65 →
+  **80**/50/**85/70/110**/65 (BST 385 → 460). Adds Poison Powder (13), Toxic Spikes (30), Sludge
+  Bomb (36), Earth Power (33, user's choice over Lava Plume) and Fly (HM02); 20 entries. Abilities unchanged (Shield Dust/None) by user choice.
