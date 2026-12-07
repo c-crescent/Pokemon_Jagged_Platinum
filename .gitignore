@@ -125,3 +125,6 @@ compile_commands.json
 
 # Command Code local preferences
 /.commandcode/taste/
+
+# Third-party reference docs (tools/balance/fetch_references.sh)
+docs/reference/

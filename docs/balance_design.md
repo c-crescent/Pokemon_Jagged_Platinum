@@ -79,6 +79,18 @@ Run this from the repo root. Build the ROM with `make`, not bare `ninja -C build
 data, remove it from `PLANNED` in `2_ability_adjust.py`. If the hack changes how an ability works,
 update its value.
 
+## Reference hacks
+
+Check how other Platinum hacks handled each Pokémon before proposing a buff, and include their
+approach as an option. Local copies are in `docs/reference/`, which is git-ignored. If it's
+missing, rebuild it with `tools/balance/fetch_references.sh`.
+- **Renegade Platinum** (Drayano): `docs/reference/renegade_platinum/Pokemon_Changes.txt` has stats,
+  abilities, types and full level-up/TM changes per species. Also Move, Type and Evolution changes.
+- **Platinum Kaizo** (SinisterHoodedFigure): `docs/reference/platinum_kaizo/*.tsv` has the Pokédex
+  (stats, types, abilities, catch rate), move changes and evolution changes. It has no learnsets.
+  Per-species learnsets are at romhackguides.com/hacks/platinum-kaizo/pokemon/<name>/.
+- Later-generation evolutions and forms (Sirfetch'd, Iron Bundle and so on) are also valid inspiration.
+
 ## Decisions log
 
 - **Delibird** (Iron Bundle-inspired): stats 45/55/45/65/45/75 → 45/55/45/**105**/45/**110**
@@ -93,3 +105,7 @@ update its value.
   Rock Smash and Detect (Lv1), Leaf Blade (29), Brave Bird (41) and Close Combat (49). Feint was
   dropped to stay within the 20-entry level-up limit (`MAX_LEARNSET_ENTRIES`). TMs add Bulk Up
   (TM08) and Brick Break (TM31).
+- **Spinda** (hybrid of Renegade Platinum and our own pass): 75 in every stat (BST 360 → 450).
+  Tangled Feet → **Iron Fist** (Own Tempo kept). Level-up learnset follows Renegade's: adds Psycho
+  Boost and Superpower (Lv1), Fake Out, Zen Headbutt, Wish, Trick Room and Hyper Voice. Every
+  existing move is kept, most at earlier levels. Renegade's Disable was left out to stay at 20 entries.

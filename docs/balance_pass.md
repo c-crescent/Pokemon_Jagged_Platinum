@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 43
 - B (490–534): 84
-- C (440–489): 60
-- D (<440): 42
+- C (440–489): 61
+- D (<440): 41
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -26,7 +26,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 236 | 236 | +0 Wonder Guard | Shedinja ⚑ | Bug/Ghost | Physical |  | Frail | Wonder Guard |
 | 260 | 250 | +10 Technician | Smeargle ⚑ | Normal | Weak offense |  | Frail | Own Tempo, Technician |
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
-| 360 | 360 | +0 Tangled Feet | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Tangled Feet |
 | 380 | 380 | +0 Cute Charm | Delcatty | Normal | Weak offense |  | Frail | Cute Charm, Normalize |
 | 380 | 380 | +0 Keen Eye | Sableye | Dark/Ghost | Weak offense |  | Frail | Keen Eye, Stall |
 | 384 | 384 | +0 Swarm | Kricketune | Bug | Weak offense |  | Frail | Swarm |
@@ -83,6 +82,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 Run Away | Dodrio | Normal/Flying | Physical | Y | Frail | Run Away, Early Bird |
 | 460 | 460 | +0 Rough Skin | Sharpedo | Water/Dark | Mixed | Y | Frail | Rough Skin |
 | 462 | 452 | +10 Thick Fat | Purugly | Normal | Weak offense | Y | Frail | Thick Fat, Own Tempo |
+| 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
 | 463 | 458 | +5 Shed Skin | Seviper | Poison | Mixed |  | Frail | Shed Skin |
 | 464 | 454 | +10 Levitate | Carnivine | Grass | Mixed |  | Frail | Levitate |
 | 464 | 430 | +34 Guts | Swellow | Normal/Flying | Weak offense | Y | Frail | Guts |
@@ -394,6 +394,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 465 | 450 | +15 | Granbull | Normal | 90/120/75/60/60/45 | Physical |  | Physical | C | Intimidate, Quick Feet |
 | 464 | 430 | +34 | Swellow | Normal/Flying | 60/85/60/50/50/125 | Weak offense | Y | Frail | C | Guts |
 | 462 | 452 | +10 | Purugly | Normal | 71/82/64/64/59/112 | Weak offense | Y | Frail | C | Thick Fat, Own Tempo |
+| 462 | 450 | +12 | Spinda | Normal | 75/75/75/75/75/75 | Weak offense |  | Frail | C | Own Tempo, Iron Fist |
 | 460 | 460 | +0 | Dodrio | Normal/Flying | 60/110/70/60/60/100 | Physical | Y | Frail | C | Run Away, Early Bird |
 | 458 | 440 | +18 | Persian | Normal | 65/70/60/65/65/115 | Weak offense | Y | Frail | C | Limber, Technician |
 | 458 | 458 | +0 | Zangoose | Normal | 73/115/60/60/60/90 | Physical | Y | Frail | C | Immunity |
@@ -410,7 +411,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 415 | 415 | +0 | Furret | Normal | 85/76/64/45/55/90 | Weak offense | Y | Frail | D | Run Away, Keen Eye |
 | 411 | 411 | +0 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Keen Eye, Tangled Feet |
 | 380 | 380 | +0 | Delcatty | Normal | 70/65/65/55/55/70 | Weak offense |  | Frail | D | Cute Charm, Normalize |
-| 360 | 360 | +0 | Spinda | Normal | 60/60/60/60/60/60 | Weak offense |  | Frail | D | Own Tempo, Tangled Feet |
 | 288 | 288 | +0 | Ditto ⚑ | Normal | 48/48/48/48/48/48 | Weak offense |  | Frail | D | Limber |
 | 260 | 250 | +10 | Smeargle ⚑ | Normal | 55/20/35/20/45/75 | Weak offense |  | Frail | D | Own Tempo, Technician |
 
