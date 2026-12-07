@@ -40,6 +40,7 @@
             [ 5, "MOVE_POISON_STING" ],
             [ 7, "MOVE_HARDEN" ],
             [ 8, "MOVE_LEECH_LIFE" ],
+            [ 10, "MOVE_ABSORB" ],
             [ 13, "MOVE_GUST" ],
             [ 15, "MOVE_BUG_BITE" ],
             [ 17, "MOVE_STUN_SPORE" ],

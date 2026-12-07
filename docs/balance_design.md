@@ -16,6 +16,9 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 - **For each Pokémon, analyse what it lacks**: stats, ability, movepool (level-up, TM, tutor, egg)
   and typing. Then propose possible solutions as options, which can be stat buffs, ability changes
   or learnset additions, with a recommendation. The user picks.
+- **Keep a move listed at the evolution level.** A move at the level a Pokémon evolves at (for
+  example Beedrill's Fury Attack at 10) is what it learns on evolving. It isn't a duplicate, so
+  don't remove it.
 - **Judge strength by eBST, not raw BST.** Abilities are part of a Pokémon's power.
 
 ## Classification (from the user's spec)
@@ -124,9 +127,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   (BST 384 → 455). Swarm/None → Swarm/**Technician**. Night Slash moved from 42 to 25, and Knock
   Off added at 34 (15 entries).
 - **Beautifly** (Renegade stats, Kaizo ability, extra Speed): 60/70/50/90/50/65 → 60/70/**60/125/60/90**
-  (BST 385 → 465). Swarm/None → Swarm/**Tinted Lens**. Duplicate Absorb removed, Air Cutter (21)
+  (BST 385 → 465). Swarm/None → Swarm/**Tinted Lens**. Air Cutter (21)
   and Air Slash (36) added, Bug Buzz moved from 41 to 27, Fly (HM02) added.
 - **Beedrill** (Mega Beedrill-inspired, built around the buffed Twineedle at 45×2): 65/80/40/45/80/75
   → 65/**120**/40/45/80/**115** (BST 385 → 465). Swarm/None → Swarm/**Technician**, which makes
-  Twineedle its strongest move. Duplicate Fury Attack removed, X-Scissor added at 28, Poison Jab
+  Twineedle its strongest move. X-Scissor added at 28, Poison Jab
   moved from 37 to 31 (16 entries). Megahorn deliberately left out so it doesn't outclass Twineedle.
