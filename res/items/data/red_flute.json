@@ -23,7 +23,7 @@
   "preventToss": false,
   "canRegister": false,
   "fieldPocket": "POCKET_BATTLE_ITEMS",
-  "battlePocket": "BATTLE_POCKET_MASK_RECOVER_STATUS",
+  "battlePocket": "BATTLE_POCKET_MASK_NONE",
   "fieldUseFunc": "ITEM_USE_FUNC_NONE",
   "battleUseCategory": "BATTLE_USE_CATEGORY_NONE",
   "itemUseParams": {

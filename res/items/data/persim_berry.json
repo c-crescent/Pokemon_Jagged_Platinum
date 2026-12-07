@@ -23,7 +23,7 @@
   "preventToss": false,
   "canRegister": false,
   "fieldPocket": "POCKET_BERRIES",
-  "battlePocket": "BATTLE_POCKET_MASK_RECOVER_STATUS",
+  "battlePocket": "BATTLE_POCKET_MASK_NONE",
   "fieldUseFunc": "ITEM_USE_FUNC_BERRY",
   "battleUseCategory": "BATTLE_USE_CATEGORY_NONE",
   "itemUseParams": {

@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.2.2]
+
+### Updated
+
+- Only Poké Balls, the Poké Doll and the Fluffy Tail can be used from the bag in battle. Healing, status, revive and PP items, berries and X items no longer appear in the battle bag. They still work outside battle, and held berries still activate on their own.
+
 ## [0.2.1]
 
 ### Updated
