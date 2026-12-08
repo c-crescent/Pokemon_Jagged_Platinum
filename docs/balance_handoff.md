@@ -10,8 +10,8 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
   session, so the user pushes: `git push origin balance-pass`.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
-- **Done:** 50 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
-- **Next:** Zangoose.
+- **Done:** 55 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
+- **Next:** Carnivine.
 
 ## How to work with the user
 
@@ -38,8 +38,7 @@ The user's preferences so far:
 
 The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
 
-- **Below 470 (14):** Zangoose, Dodrio, Sharpedo,
-  Purugly, Seviper, Carnivine, Swellow, Venomoth, Granbull, Lanturn, Swalot, Crawdaunt, Whiscash,
+- **Below 470 (9):** Carnivine, Swellow, Venomoth, Granbull, Lanturn, Swalot, Crawdaunt, Whiscash,
   Pidgeot.
 - **470 to 489 (31):** Absol, Camerupt, Cherrim, Forretress, Hitmonchan, Mr. Mime, Skarmory, Xatu,
   Hitmonlee, Vespiquen, Cacturne, Kingler, Raichu, Hitmontop, Skuntank, Sunflora, Breloom, Electrode,
@@ -49,6 +48,7 @@ The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
 
 ## Open items
 
+- **Toxic Orb:** only found as a Battle Frontier item; Zangoose wants an earlier source.
 - **Thick Club:** the user will add a guaranteed way to get one. Marowak's stats assume it.
 - **Weather setters:** Drought (Torkoal, Ninetales) and Drizzle (Politoed, Pelipper) are still only
   planned, not applied.
@@ -64,8 +64,10 @@ The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
 - **Plus/Minus:** 2x SpA when paired in a double battle.
 - **Normalize:** 1.5x power.
 - **Tail Glow:** +3 SpA.
+- **Toxic Boost:** 2x physical damage when poisoned or badly poisoned (try Toxic Orb), none otherwise;
+  check the name and description on the summary screen and the in-battle party screen.
 - **Extreme Speed:** priority +2, for every user.
-- **Retyped Pokémon:** check effectiveness and the summary screen, for example Mothim (Bug/Fire),
+- **Retyped Pokémon:** check effectiveness and the summary screen, for example Mothim (Bug/Fire), Seviper (Poison/Dragon),
   Marowak (Ground/Ghost), Chimecho (Psychic/Steel) and Noctowl (Psychic/Flying).
 
 ## Tools
@@ -74,6 +76,7 @@ The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
 tools/balance/fetch_references.sh      # rebuilds docs/reference/ (git-ignored)
 python3 tools/balance/1_extract.py && python3 tools/balance/2_ability_adjust.py && python3 tools/balance/3_report.py
 make                                   # not bare ninja
+                                       # after adding a constant, the AI script can assemble too early: run make again
 ```
 
 - Renegade: `docs/reference/renegade_platinum/Pokemon_Changes.txt` (headed `NNN - Name`).

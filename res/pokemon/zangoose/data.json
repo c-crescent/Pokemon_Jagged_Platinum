@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 73,
+        "hp": 75,
         "attack": 115,
-        "defense": 60,
-        "speed": 90,
+        "defense": 65,
+        "speed": 100,
         "special_attack": 60,
-        "special_defense": 60
+        "special_defense": 65
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
     "catch_rate": 90,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_ERRATIC",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_IMMUNITY", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_TOXIC_BOOST", "ABILITY_NONE" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_WHITE",
     "flip_sprite": true,
@@ -41,13 +41,15 @@
             [ 14, "MOVE_FURY_CUTTER" ],
             [ 18, "MOVE_SLASH" ],
             [ 22, "MOVE_PURSUIT" ],
+            [ 24, "MOVE_FACADE" ],
             [ 27, "MOVE_EMBARGO" ],
+            [ 29, "MOVE_NIGHT_SLASH" ],
             [ 31, "MOVE_CRUSH_CLAW" ],
             [ 35, "MOVE_TAUNT" ],
             [ 40, "MOVE_DETECT" ],
             [ 44, "MOVE_FALSE_SWIPE" ],
-            [ 48, "MOVE_X_SCISSOR" ],
-            [ 53, "MOVE_CLOSE_COMBAT" ]
+            [ 46, "MOVE_CLOSE_COMBAT" ],
+            [ 48, "MOVE_X_SCISSOR" ]
         ],
         "by_tm": [
             "TM01",

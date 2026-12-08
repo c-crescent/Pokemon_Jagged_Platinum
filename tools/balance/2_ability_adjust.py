@@ -4,7 +4,7 @@ K={'atk':'attack','spa':'special_attack','def':'defense','spd':'special_defense'
 # Stat multipliers converted to base-stat equivalents at Lv100, 31 IV, 252 EV:
 # stat = 2B+99, so m*stat = 2B'+99  =>  B' = m*B + 49.5*(m-1)
 MULT={'Huge Power':[('atk',2)],'Pure Power':[('atk',2)],'Truant':[('atk',.5),('spa',.5)],
-'Hustle':[('atk',1.3)],'Guts':[('atk',1.25)],'Adaptability':[('atk',1.2),('spa',1.2)],
+'Hustle':[('atk',1.3)],'Guts':[('atk',1.25)],'Toxic Boost':[('atk',1.5)],'Adaptability':[('atk',1.2),('spa',1.2)],
 'Technician':[('atk',1.15),('spa',1.15)],'Solar Power':[('spa',1.35)],'Drought':[('atk',1.5),('spa',1.5)],'Drizzle':[('atk',1.5),('spa',1.5)],'Speed Boost':[('spe',1.25)],
 'Swift Swim':[('spe',1.5)],'Chlorophyll':[('spe',1.5)],'Unburden':[('spe',1.15)],'Quick Feet':[('spe',1.1)],
 'Marvel Scale':[('def',1.2)],'Iron Fist':[('atk',1.1)],'Reckless':[('atk',1.1)],'Skill Link':[('atk',1.15)],

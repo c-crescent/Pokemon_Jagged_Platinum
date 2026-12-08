@@ -295,3 +295,21 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Persian** (after Alolan Persian, but keeping Normal): 65/70/60/65/65/115 →
   **70**/70/**65/100/70**/115 (BST 440 → 490). Normal → **Normal/Dark**. Abilities kept. Adds Swift
   (31), Hypnosis (36) and Dark Pulse (46). Level 1 copies of Bite and Fake Out dropped (20 entries).
+- **Toxic Boost** (new ability, ID 124): **doubles** Attack while poisoned or badly poisoned (the
+  official ability is 1.5x). It is deliberately left out of `ability_names_uppercase`, which only
+  feeds Easy Chat; adding it there would renumber every later chat word. Valued as 1.5x Attack in the
+  report, since it is conditional.
+- **Zangoose** (after its later-gen Toxic Boost): 73/115/60/60/60/90 → **75**/115/**65**/60/**65/100**
+  (BST 458 → 480). Immunity → **Toxic Boost**. Adds Facade (24) and Night Slash (29); Close Combat
+  moved from 53 to 46 (16 entries). The user may need to add an earlier Toxic Orb.
+- **Dodrio** (Reckless runner): 60/110/70/60/60/100 → **70/115**/70/60/**65/110** (BST 460 → 490).
+  Run Away → **Reckless** (Early Bird kept). Adds Jump Kick (31, on evolving), Brave Bird (44), Swords
+  Dance (50) and Hi Jump Kick (58); Drill Peck moved from 47 to 36 (20 entries).
+- **Sharpedo**: Rough Skin/None → **Speed Boost**/Rough Skin. Adds Aqua Tail (36); the level 1 copy
+  of Rage was dropped (20 entries). Stats unchanged by user choice.
+- **Purugly** (after Renegade Platinum): 71/82/64/64/59/112 → **90/95/70/65/60/115** (BST 452 → 495).
+  Adds Knock Off (38, on evolving) and Bulk Up (49) (18 entries). Abilities unchanged.
+- **Seviper** (viper dragon, mixed breaker; the only Poison/Dragon Pokémon): 73/100/60/100/60/65 →
+  **80/105/65/105/65/75** (BST 458 → 495). Poison → **Poison/Dragon**. Poison Jab moved from 52 to 22;
+  adds Dragon Claw (31), Dragon Pulse (40) and Sludge Bomb (49) (16 entries), plus TM02 and TM59.
+  Shed Skin kept.

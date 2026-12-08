@@ -1251,6 +1251,7 @@ Basic_FlingPoison_AttackerChecks:
     IfLoadedEqualTo ABILITY_POISON_HEAL, ScoreMinus5
     IfLoadedEqualTo ABILITY_MAGIC_GUARD, ScoreMinus5
     IfLoadedEqualTo ABILITY_GUTS, ScoreMinus5
+    IfLoadedEqualTo ABILITY_TOXIC_BOOST, ScoreMinus5
     AddToMoveScore 3
     PopOrEnd 
 

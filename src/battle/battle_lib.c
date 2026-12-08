@@ -6847,6 +6847,9 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
     if (attackerParams.ability == ABILITY_GUTS && attackerParams.statusMask) {
         attackStat = attackStat * 150 / 100;
     }
+    if (attackerParams.ability == ABILITY_TOXIC_BOOST && (attackerParams.statusMask & MON_CONDITION_ANY_POISON)) {
+        attackStat = attackStat * 2;
+    }
 
     if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_MARVEL_SCALE) == TRUE
         && defenderParams.statusMask) {

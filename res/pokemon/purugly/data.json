@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 71,
-        "attack": 82,
-        "defense": 64,
-        "speed": 112,
-        "special_attack": 64,
-        "special_defense": 59
+        "hp": 90,
+        "attack": 95,
+        "defense": 70,
+        "speed": 115,
+        "special_attack": 65,
+        "special_defense": 60
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
     "catch_rate": 75,
@@ -47,8 +47,10 @@
             [ 32, "MOVE_CAPTIVATE" ],
             [ 37, "MOVE_SLASH" ],
             [ 38, "MOVE_SWAGGER" ],
+            [ 38, "MOVE_KNOCK_OFF" ],
             [ 41, "MOVE_SUCKER_PUNCH" ],
             [ 45, "MOVE_BODY_SLAM" ],
+            [ 49, "MOVE_BULK_UP" ],
             [ 53, "MOVE_ATTRACT" ]
         ],
         "by_tm": [

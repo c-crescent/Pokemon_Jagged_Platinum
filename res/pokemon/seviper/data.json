@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 73,
-        "attack": 100,
-        "defense": 60,
-        "speed": 65,
-        "special_attack": 100,
-        "special_defense": 60
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "speed": 75,
+        "special_attack": 105,
+        "special_defense": 65
     },
-    "types": [ "TYPE_POISON", "TYPE_POISON" ],
+    "types": [ "TYPE_POISON", "TYPE_DRAGON" ],
     "catch_rate": 90,
     "base_exp_reward": 165,
     "ev_yields": {
@@ -39,16 +39,20 @@
             [ 10, "MOVE_BITE" ],
             [ 16, "MOVE_POISON_TAIL" ],
             [ 19, "MOVE_SCREECH" ],
+            [ 22, "MOVE_POISON_JAB" ],
             [ 25, "MOVE_GLARE" ],
             [ 28, "MOVE_CRUNCH" ],
+            [ 31, "MOVE_DRAGON_CLAW" ],
             [ 34, "MOVE_POISON_FANG" ],
             [ 37, "MOVE_SWAGGER" ],
+            [ 40, "MOVE_DRAGON_PULSE" ],
             [ 43, "MOVE_HAZE" ],
             [ 46, "MOVE_NIGHT_SLASH" ],
-            [ 52, "MOVE_POISON_JAB" ],
+            [ 49, "MOVE_SLUDGE_BOMB" ],
             [ 55, "MOVE_WRING_OUT" ]
         ],
         "by_tm": [
+            "TM02",
             "TM06",
             "TM10",
             "TM11",
@@ -71,6 +75,7 @@
             "TM46",
             "TM49",
             "TM58",
+            "TM59",
             "TM66",
             "TM78",
             "TM79",
