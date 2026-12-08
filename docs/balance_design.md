@@ -18,6 +18,9 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
   or learnset additions, with a recommendation. The user picks.
 - **Don't put moves at level 1 only.** A level 1 move never comes up during a playthrough. Give new
   moves a real level. To free a slot, drop the level 1 copy of a repeated move, not the leveled one.
+- **No hidden traits.** Never give a species an effect the player can't see, such as a code check
+  keyed to it. Reworking a named ability is fine if its description is updated.
+- **Wait for confirmation.** Plan and revise until the user clearly says to apply it.
 - **Keep a move listed at the evolution level.** A move at the level a Pokémon evolves at (for
   example Beedrill's Fury Attack at 10) is what it learns on evolving. It isn't a duplicate, so
   don't remove it.
