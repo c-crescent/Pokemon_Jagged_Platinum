@@ -173,14 +173,6 @@
         "{STRVAR_1 3, 0, 0}\f",
         "{STRVAR_1 3, 1, 0}"
       ]
-    },
-    {
-      "id": "EternaGym_Text_PartyTooLarge",
-      "en_US": [
-        "The league dictates you may bring\n",
-        "no more than 4 Pokémon to this battle.\r",
-        "Deposit some before coming back!\r"
-      ]
     }
   ]
 }

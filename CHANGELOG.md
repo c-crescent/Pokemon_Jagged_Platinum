@@ -9,6 +9,12 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [0.3.2]
+
+### Removed
+
+- Gym Leaders no longer limit how many Pokémon you can bring. You can challenge every Gym Leader with a full party.
+
 ## [0.3.1]
 
 ### Updated

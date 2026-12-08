@@ -55,8 +55,6 @@ HearthomeGym_FantinaPrepareSpinFaceWest:
 
 HearthomeGym_FantinaMain:
     GoToIfBadgeAcquired BADGE_ID_RELIC, HearthomeGym_FantinaAfterBadge
-    GetPartyCount VAR_RESULT
-    GoToIfGt VAR_RESULT, 5, HearthomeGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_HEARTHOME_CITY_GYM_LEADER_ROOM
     Message HearthomeGym_Text_FantinaIntro
     CloseMessage
@@ -170,10 +168,3 @@ HearthomeGym_LostBattle:
     End
 
     .balign 4, 0
-
-HearthomeGym_PartyTooLarge:
-    Message HearthomeGym_Text_PartyTooLarge
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End

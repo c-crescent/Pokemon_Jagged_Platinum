@@ -79,14 +79,6 @@
     {
       "id": "pl_msg_00000109_00008",
       "garbage": 15
-    },
-    {
-      "id": "HearthomeGym_Text_PartyTooLarge",
-      "en_US": [
-        "The league dictates you may bring\n",
-        "no more than 5 Pokémon to this battle.\r",
-        "Deposit some before coming back!\r"
-      ]
     }
   ]
 }
