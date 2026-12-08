@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 70,
-        "attack": 95,
-        "defense": 85,
+        "hp": 90,
+        "attack": 105,
+        "defense": 90,
         "speed": 70,
         "special_attack": 55,
-        "special_defense": 65
+        "special_defense": 70
     },
     "types": [ "TYPE_ROCK", "TYPE_PSYCHIC" ],
     "catch_rate": 45,
@@ -40,12 +40,17 @@
             [ 8, "MOVE_SMELLING_SALT" ],
             [ 9, "MOVE_ROCK_THROW" ],
             [ 12, "MOVE_FIRE_SPIN" ],
+            [ 15, "MOVE_HELPING_HAND" ],
             [ 20, "MOVE_ROCK_POLISH" ],
             [ 23, "MOVE_PSYWAVE" ],
+            [ 23, "MOVE_ROCK_SLIDE" ],
+            [ 27, "MOVE_WILL_O_WISP" ],
             [ 31, "MOVE_EMBARGO" ],
+            [ 31, "MOVE_ZEN_HEADBUTT" ],
             [ 34, "MOVE_COSMIC_POWER" ],
+            [ 37, "MOVE_MORNING_SUN" ],
             [ 42, "MOVE_HEAL_BLOCK" ],
-            [ 45, "MOVE_ROCK_SLIDE" ],
+            [ 45, "MOVE_EARTHQUAKE" ],
             [ 53, "MOVE_SOLAR_BEAM" ],
             [ 56, "MOVE_EXPLOSION" ]
         ],

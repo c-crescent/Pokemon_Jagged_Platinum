@@ -251,3 +251,24 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Curse's ??? type are ignored. Valued +20 in the report.
 - **Kecleon**: 60/90/70/60/120/40 → **70/100/80**/60/120/**50** (BST 440 → 480). Adds Fake Out (25) and
   Recover (46); Shadow Claw moved to 31 and Sucker Punch to 37 (19 entries).
+- **Fearow** (critical-hit hunter, set apart from Dodrio): 65/90/65/61/61/100 → **70/105/70**/61/**65/105**
+  (BST 442 → 476). Keen Eye/None → **Super Luck/Sniper**. Adds Night Slash (20), Focus Energy (26),
+  Slash (33) and Sky Attack (45); Drill Peck moved from 47 to 29 (18 entries).
+- **Noctowl** (Renegade typing, plus sleep and setup): 100/50/50/76/96/70 → 100/50/50/**90/100**/70
+  (BST 442 → 460; lowered from Renegade's 106/116 by user choice). Normal/Flying → **Psychic/Flying**. Keen Eye → **Tinted Lens** (Insomnia kept).
+  Adds Psychic (34), Calm Mind (30, and TM04) and Dark Void (42). Level-up follows Renegade's order:
+  Extrasensory 20, Psycho Shift 22, Air Slash 26, Reflect 30, Roost 46, Dream Eater 50. Level 1 copy
+  of Hypnosis dropped (20 entries).
+- **Raticate** (after Renegade Platinum, keeping SpA): 55/81/60/50/70/97 → 55/**97/70**/50/70/**113**
+  (BST 413 → 455). Run Away → **Hustle** (Guts kept). Adds Counter (22), Flame Wheel (35), Reversal (43)
+  and Last Resort (51). Level 1 copy of Quick Attack dropped (20 entries).
+- **Lunatone and Solrock** (done together, aimed at double battles). The user rejected a hidden
+  species-pair bonus: never add invisible species-keyed effects. Levitate kept.
+  - Lunatone: 70/55/65/95/85/70 → **90**/55/**70/105/90**/70 (BST 440 → 480). Adds Helping Hand (15),
+    Moonlight (27) and Earth Power (41); Psychic moved to 31 and Power Gem to 37.
+  - Solrock: 70/95/85/55/65/70 → **90/105/90**/55/**70**/70 (BST 440 → 480). Rock Slide moved to 23;
+    adds Helping Hand (15), Will-O-Wisp (27), Zen Headbutt (31), Morning Sun (37) and Earthquake (45).
+- **Rotom**: left unchanged by user choice, since its form changes are its upgrade. Don't propose it again.
+- **Sandslash** (spiny bruiser): 75/100/110/45/55/65 → **85/110/115**/45/**65**/65 (BST 450 → 485).
+  Sand Veil/None → Sand Veil/**Rough Skin**. Adds Dig (23), Night Slash (27), Swords Dance (34), Rock
+  Slide (38) and Earthquake (44). Level 1 copy of Defense Curl dropped (20 entries).

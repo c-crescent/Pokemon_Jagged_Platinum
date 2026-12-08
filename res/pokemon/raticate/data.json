@@ -1,9 +1,9 @@
 {
     "base_stats": {
         "hp": 55,
-        "attack": 81,
-        "defense": 60,
-        "speed": 97,
+        "attack": 97,
+        "defense": 70,
+        "speed": 113,
         "special_attack": 50,
         "special_defense": 70
     },
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FIELD" ],
-    "abilities": [ "ABILITY_RUN_AWAY", "ABILITY_GUTS" ],
+    "abilities": [ "ABILITY_HUSTLE", "ABILITY_GUTS" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,
@@ -37,7 +37,6 @@
             [ 1, "MOVE_SWORDS_DANCE" ],
             [ 1, "MOVE_TACKLE" ],
             [ 1, "MOVE_TAIL_WHIP" ],
-            [ 1, "MOVE_QUICK_ATTACK" ],
             [ 1, "MOVE_FOCUS_ENERGY" ],
             [ 4, "MOVE_QUICK_ATTACK" ],
             [ 7, "MOVE_FOCUS_ENERGY" ],
@@ -46,11 +45,15 @@
             [ 16, "MOVE_HYPER_FANG" ],
             [ 19, "MOVE_SUCKER_PUNCH" ],
             [ 20, "MOVE_SCARY_FACE" ],
+            [ 22, "MOVE_COUNTER" ],
             [ 24, "MOVE_CRUNCH" ],
             [ 29, "MOVE_ASSURANCE" ],
             [ 34, "MOVE_SUPER_FANG" ],
+            [ 35, "MOVE_FLAME_WHEEL" ],
             [ 39, "MOVE_DOUBLE_EDGE" ],
-            [ 44, "MOVE_ENDEAVOR" ]
+            [ 43, "MOVE_REVERSAL" ],
+            [ 44, "MOVE_ENDEAVOR" ],
+            [ 51, "MOVE_LAST_RESORT" ]
         ],
         "by_tm": [
             "TM05",

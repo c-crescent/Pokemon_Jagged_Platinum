@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 65,
-        "attack": 90,
-        "defense": 65,
-        "speed": 100,
+        "hp": 70,
+        "attack": 105,
+        "defense": 70,
+        "speed": 105,
         "special_attack": 61,
-        "special_defense": 61
+        "special_defense": 65
     },
     "types": [ "TYPE_NORMAL", "TYPE_FLYING" ],
     "catch_rate": 90,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FLYING", "EGG_GROUP_FLYING" ],
-    "abilities": [ "ABILITY_KEEN_EYE", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SUPER_LUCK", "ABILITY_SNIPER" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_BROWN",
     "flip_sprite": false,
@@ -43,11 +43,15 @@
             [ 9, "MOVE_FURY_ATTACK" ],
             [ 13, "MOVE_PURSUIT" ],
             [ 17, "MOVE_AERIAL_ACE" ],
+            [ 20, "MOVE_NIGHT_SLASH" ],
             [ 23, "MOVE_MIRROR_MOVE" ],
+            [ 26, "MOVE_FOCUS_ENERGY" ],
             [ 29, "MOVE_AGILITY" ],
+            [ 29, "MOVE_DRILL_PECK" ],
+            [ 33, "MOVE_SLASH" ],
             [ 35, "MOVE_ASSURANCE" ],
             [ 41, "MOVE_ROOST" ],
-            [ 47, "MOVE_DRILL_PECK" ]
+            [ 45, "MOVE_SKY_ATTACK" ]
         ],
         "by_tm": [
             "TM06",
