@@ -1,11 +1,11 @@
 {
     "base_stats": {
         "hp": 64,
-        "attack": 115,
-        "defense": 65,
-        "speed": 65,
-        "special_attack": 83,
-        "special_defense": 63
+        "attack": 145,
+        "defense": 75,
+        "speed": 75,
+        "special_attack": 93,
+        "special_defense": 73
     },
     "types": [ "TYPE_GHOST", "TYPE_GHOST" ],
     "catch_rate": 45,
@@ -35,9 +35,6 @@
     "learnset": {
         "by_level": [
             [ 1, "MOVE_KNOCK_OFF" ],
-            [ 1, "MOVE_SCREECH" ],
-            [ 1, "MOVE_NIGHT_SHADE" ],
-            [ 1, "MOVE_CURSE" ],
             [ 5, "MOVE_SCREECH" ],
             [ 7, "MOVE_NIGHT_SHADE" ],
             [ 12, "MOVE_CURSE" ],
@@ -47,8 +44,11 @@
             [ 25, "MOVE_FAINT_ATTACK" ],
             [ 28, "MOVE_SHADOW_BALL" ],
             [ 32, "MOVE_SUCKER_PUNCH" ],
+            [ 37, "MOVE_SHADOW_CLAW" ],
             [ 38, "MOVE_EMBARGO" ],
+            [ 43, "MOVE_DESTINY_BOND" ],
             [ 46, "MOVE_SNATCH" ],
+            [ 50, "MOVE_GUNK_SHOT" ],
             [ 53, "MOVE_GRUDGE" ],
             [ 60, "MOVE_TRICK" ]
         ],

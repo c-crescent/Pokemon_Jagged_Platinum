@@ -275,3 +275,23 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Sandslash** (spiny bruiser): 75/100/110/45/55/65 → **85/110/115**/45/**65**/65 (BST 450 → 485).
   Sand Veil/None → Sand Veil/**Rough Skin**. Adds Dig (23), Night Slash (27), Swords Dance (34), Rock
   Slide (38) and Earthquake (44). Level 1 copy of Defense Curl dropped (20 entries).
+- **Arbok** (bulky disruptor): 60/85/69/65/79/80 → **80/105/79**/65/79/**90** (BST 438 → 498).
+  Abilities kept. Ice, Thunder and Fire Fang moved from 1 to 24; adds Poison Fang (26), Bulk Up (33)
+  and Sucker Punch (38). Level 1 copies of Poison Sting and Bite and the level 1 Leer dropped
+  (20 entries).
+- **Banette** (after Mega Banette, without Prankster, which the user rejected): 64/115/65/83/63/65 →
+  64/**145/75/93/73/75** (BST 455 → 525). Abilities kept. Adds Shadow Claw (37), Destiny Bond (43)
+  and Gunk Shot (50). Level 1 copies of Screech, Night Shade and Curse dropped (17 entries).
+- **Girafarig** (after Farigiraf, keeping its Speed): 70/80/65/90/65/85 → **105**/80/**70/115/70**/85
+  (BST 455 → 525). Inner Focus/Early Bird → Inner Focus/**Scrappy**. Adds Hyper Voice (25) and Nasty
+  Plot (35) (19 entries).
+- **Jynx** (hail setter for double battles): 65/50/35/115/95/95 → **75**/50/**55/120**/95/**100**
+  (BST 455 → 495). Oblivious/Forewarn → **Snow Warning**/None, so it is guaranteed. Blizzard moved
+  from 55 to 33; adds Nasty Plot (41). Level 1 copies of Lovely Kiss and Powder Snow dropped
+  (19 entries). Smoochum is unchanged.
+- **Primeape** (after Annihilape, held to 490 by the user): 65/105/60/60/70/95 →
+  **80/110/70**/60/**75**/95 (BST 455 → 490). Fighting → **Fighting/Ghost**. Abilities kept. Adds
+  Shadow Claw (31), Bulk Up (38) and Drain Punch (44) (20 entries).
+- **Persian** (after Alolan Persian, but keeping Normal): 65/70/60/65/65/115 →
+  **70**/70/**65/100/70**/115 (BST 440 → 490). Normal → **Normal/Dark**. Abilities kept. Adds Swift
+  (31), Hypnosis (36) and Dark Pulse (46). Level 1 copies of Bite and Fake Out dropped (20 entries).
