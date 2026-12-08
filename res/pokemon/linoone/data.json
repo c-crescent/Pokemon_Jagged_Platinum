@@ -1,9 +1,9 @@
 {
     "base_stats": {
-        "hp": 78,
-        "attack": 70,
+        "hp": 85,
+        "attack": 85,
         "defense": 61,
-        "speed": 100,
+        "speed": 110,
         "special_attack": 50,
         "special_defense": 61
     },
@@ -37,20 +37,22 @@
             [ 1, "MOVE_SWITCHEROO" ],
             [ 1, "MOVE_TACKLE" ],
             [ 1, "MOVE_GROWL" ],
-            [ 1, "MOVE_TAIL_WHIP" ],
-            [ 1, "MOVE_HEADBUTT" ],
             [ 5, "MOVE_TAIL_WHIP" ],
             [ 9, "MOVE_HEADBUTT" ],
             [ 13, "MOVE_SAND_ATTACK" ],
             [ 17, "MOVE_ODOR_SLEUTH" ],
             [ 23, "MOVE_MUD_SPORT" ],
             [ 25, "MOVE_PIN_MISSILE" ],
+            [ 27, "MOVE_TAKE_DOWN" ],
             [ 29, "MOVE_FURY_SWIPES" ],
             [ 33, "MOVE_FLAIL" ],
             [ 35, "MOVE_COVET" ],
+            [ 35, "MOVE_DOUBLE_EDGE" ],
+            [ 39, "MOVE_BELLY_DRUM" ],
             [ 41, "MOVE_SLASH" ],
             [ 47, "MOVE_REST" ],
-            [ 53, "MOVE_BELLY_DRUM" ],
+            [ 47, "MOVE_SUPER_FANG" ],
+            [ 51, "MOVE_EXTREME_SPEED" ],
             [ 59, "MOVE_FLING" ]
         ],
         "by_tm": [

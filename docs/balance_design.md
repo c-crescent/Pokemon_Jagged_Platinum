@@ -197,3 +197,17 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Sudowoodo** (after Renegade Platinum): 70/100/115/30/65/30 → **90/115/125**/30/**75**/30
   (BST 410 → 465). Adds Rollout (24), Counter (33), Stone Edge (42) and Head Smash (48). The
   level 1 copies of Flail and Low Kick were dropped (20 entries). Type and abilities unchanged.
+- **Dugtrio** (Renegade moves, Kaizo-style Attack): Atk 80 → **100** (BST 405 → 425). Level-up
+  follows Renegade: adds Faint Attack (16), Rock Slide (29) and Memento (45), with Tri Attack at 26 and
+  Night Slash at 37. Sand Tomb (26) and Mud-Slap (15) are kept, and Bulldoze doesn't exist here
+  (19 entries). Abilities unchanged.
+- **Linoone** (after Renegade Platinum): 78/70/61/50/61/100 → **85/85**/61/50/61/**110**
+  (BST 420 → 452). Adds Take Down (27), Double-Edge (35), Super Fang (47) and Extreme Speed (51);
+  Belly Drum moved from 53 to 39. Level 1 copies of Tail Whip and Headbutt dropped (20 entries).
+  Abilities unchanged.
+- **Extreme Speed** is now priority **+2** (was +1), for every user.
+- **Mothim** (Volcarona-inspired Calm Mind sweeper, the only Bug/Fire Pokémon): 70/94/50/94/50/66 →
+  **75**/94/**55/110/75/95** (BST 424 → 504). Bug/Flying → **Bug/Fire**. Swarm/None → Swarm/**Tinted
+  Lens**. Level-up: Flame Wheel (20), Silver Wind moved to 24, Calm Mind (29), Lava Plume (34), Bug
+  Buzz moved to 39, Heat Wave (45); 18 entries. TMs add Calm Mind (TM04), Flamethrower (TM35) and
+  Fire Blast (TM38). Tail Glow was rejected by the user.

@@ -15,9 +15,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 45
-- B (490–534): 88
-- C (440–489): 75
-- D (<440): 21
+- B (490–534): 89
+- C (440–489): 77
+- D (<440): 18
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -30,9 +30,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 405 | 405 | +0 Vital Spirit | Delibird | Ice/Water | Special | Y | Frail | Vital Spirit, Hustle |
 | 416 | 411 | +5 Scrappy | Chatot | Normal/Flying | Special | Y | Frail | Scrappy, Tangled Feet |
 | 418 | 408 | +10 Levitate | Unown ⚑ | Psychic | Special |  | Frail | Levitate, Wonder Guard |
-| 420 | 405 | +15 Arena Trap | Dugtrio | Ground | Weak offense | Y | Frail | Sand Veil, Arena Trap |
-| 420 | 420 | +0 Pickup | Linoone | Normal | Weak offense | Y | Frail | Pickup, Gluttony |
-| 424 | 424 | +0 Swarm | Mothim | Bug/Flying | Mixed |  | Frail | Swarm |
 | 424 | 424 | +0 Anticipation | Wormadam | Bug/Grass | Weak offense |  | Special | Anticipation |
 | 425 | 415 | +10 Serene Grace | Dunsparce | Normal | Weak offense |  | Mixed | Serene Grace, Run Away |
 | 425 | 425 | +0 Cute Charm | Wigglytuff | Normal | Weak offense |  | Mixed | Cute Charm |
@@ -44,6 +41,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 435 | 425 | +10 Levitate | Chimecho | Psychic | Special |  | Frail | Levitate |
 | 435 | 420 | +15 Intimidate | Mightyena | Dark | Physical |  | Frail | Intimidate, Quick Feet |
 | 435 | 430 | +5 Water Absorb | Quagsire | Water/Ground | Weak offense |  | Mixed | Damp, Water Absorb |
+| 440 | 425 | +15 Arena Trap | Dugtrio | Ground | Physical | Y | Frail | Sand Veil, Arena Trap |
 | 440 | 440 | +0 Color Change | Kecleon | Normal | Physical |  | Special | Color Change |
 | 442 | 442 | +0 Keen Eye | Fearow | Normal/Flying | Physical | Y | Frail | Keen Eye |
 | 442 | 442 | +0 Keen Eye | Noctowl | Normal/Flying | Weak offense |  | Special | Insomnia, Keen Eye |
@@ -52,6 +50,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 450 | 440 | +10 Levitate | Rotom | Electric/Ghost | Special | Y | Frail | Levitate |
 | 450 | 450 | +0 Sand Veil | Sandslash | Ground | Physical |  | Physical | Sand Veil |
 | 450 | 440 | +10 Levitate | Solrock | Rock/Psychic | Physical |  | Physical | Levitate |
+| 452 | 452 | +0 Pickup | Linoone | Normal | Weak offense | Y | Frail | Pickup, Gluttony |
 | 453 | 438 | +15 Intimidate | Arbok | Poison | Weak offense |  | Frail | Intimidate, Shed Skin |
 | 455 | 455 | +0 Insomnia | Banette | Ghost | Physical |  | Frail | Insomnia, Frisk |
 | 455 | 455 | +0 Inner Focus | Girafarig | Normal/Psychic | Special | Y | Frail | Inner Focus, Early Bird |
@@ -129,6 +128,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 551 | 515 | +36 | Yanmega | Bug/Flying | 86/76/86/116/56/95 | Special | Y | Physical | A | Speed Boost, Tinted Lens |
 | 544 | 500 | +44 | Heracross | Bug/Fighting | 80/125/75/40/95/85 | Physical | Y | Mixed | A | Swarm, Guts |
 | 527 | 500 | +27 | Scizor | Bug/Steel | 70/130/100/55/80/65 | Physical |  | Physical | B | Swarm, Technician |
+| 520 | 504 | +16 | Mothim | Bug/Fire | 75/94/55/110/75/95 | Mixed | Y | Frail | B | Swarm, Tinted Lens |
 | 510 | 505 | +5 | Shuckle | Bug/Rock | 20/10/230/10/230/5 | Weak offense |  | Mixed | B | Sturdy, Gluttony |
 | 508 | 456 | +52 | Ninjask | Bug/Flying | 61/90/45/50/50/160 | Physical | Y | Frail | B | Speed Boost |
 | 505 | 500 | +5 | Pinsir | Bug | 65/125/100/55/70/85 | Physical | Y | Physical | B | Hyper Cutter, Mold Breaker |
@@ -146,7 +146,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 | 460 | 460 | +0 | Volbeat | Bug | 80/73/75/47/85/100 | Weak offense | Y | Mixed | C | Illuminate, Swarm |
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
-| 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
 | 424 | 424 | +0 | Wormadam | Bug/Grass | 60/59/85/79/105/36 | Weak offense |  | Special | D | Anticipation |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
@@ -222,7 +221,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 | 455 | 455 | +0 | Primeape | Fighting | 65/105/60/60/70/95 | Physical | Y | Frail | C | Vital Spirit, Anger Point |
 
-### Fire (13)
+### Fire (14)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -235,12 +234,13 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 534 | 534 | +0 | Typhlosion | Fire | 78/84/78/109/85/100 | Special | Y | Mixed | B | Blaze |
 | 530 | 530 | +0 | Blaziken | Fire/Fighting | 80/120/70/110/70/80 | Mixed |  | Frail | B | Blaze |
 | 530 | 525 | +5 | Flareon | Fire | 65/130/60/95/110/65 | Mixed |  | Special | B | Flash Fire |
+| 520 | 504 | +16 | Mothim | Bug/Fire | 75/94/55/110/75/95 | Mixed | Y | Frail | B | Swarm, Tinted Lens |
 | 510 | 500 | +10 | Magcargo | Fire/Rock | 60/50/150/110/100/30 | Special |  | Mixed | B | Solid Rock, Flame Body |
 | 505 | 500 | +5 | Houndoom | Dark/Fire | 75/90/50/110/80/95 | Mixed | Y | Special | B | Early Bird, Flash Fire |
 | 505 | 500 | +5 | Rapidash | Fire | 65/100/70/80/80/105 | Physical | Y | Frail | B | Run Away, Flash Fire |
 | 470 | 460 | +10 | Camerupt | Fire/Ground | 70/100/70/105/75/40 | Mixed |  | Frail | C | Magma Armor, Solid Rock |
 
-### Flying (33)
+### Flying (32)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -274,7 +274,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 442 | 442 | +0 | Fearow | Normal/Flying | 65/90/65/61/61/100 | Physical | Y | Frail | C | Keen Eye |
 | 442 | 442 | +0 | Noctowl | Normal/Flying | 100/50/50/76/96/70 | Weak offense |  | Special | C | Insomnia, Keen Eye |
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
-| 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 
@@ -344,9 +343,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 460 | +10 | Camerupt | Fire/Ground | 70/100/70/105/75/40 | Mixed |  | Frail | C | Magma Armor, Solid Rock |
 | 468 | 468 | +0 | Whiscash | Water/Ground | 110/78/73/76/71/60 | Weak offense |  | Mixed | C | Oblivious, Anticipation |
 | 450 | 450 | +0 | Sandslash | Ground | 75/100/110/45/55/65 | Physical |  | Physical | C | Sand Veil |
+| 440 | 425 | +15 | Dugtrio | Ground | 35/100/50/50/70/120 | Physical | Y | Frail | C | Sand Veil, Arena Trap |
 | 435 | 430 | +5 | Quagsire | Water/Ground | 95/85/85/65/65/35 | Weak offense |  | Mixed | D | Damp, Water Absorb |
 | 430 | 425 | +5 | Marowak | Ground | 60/80/110/50/80/45 | Weak offense |  | Physical | D | Rock Head, Lightning Rod |
-| 420 | 405 | +15 | Dugtrio | Ground | 35/80/50/50/70/120 | Weak offense | Y | Frail | D | Sand Veil, Arena Trap |
 
 ### Ice (12)
 
@@ -396,6 +395,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 458 | 440 | +18 | Persian | Normal | 65/70/60/65/65/115 | Weak offense | Y | Frail | C | Limber, Technician |
 | 458 | 458 | +0 | Zangoose | Normal | 73/115/60/60/60/90 | Physical | Y | Frail | C | Immunity |
 | 455 | 455 | +0 | Girafarig | Normal/Psychic | 70/80/65/90/65/85 | Special | Y | Frail | C | Inner Focus, Early Bird |
+| 452 | 452 | +0 | Linoone | Normal | 85/85/61/50/61/110 | Weak offense | Y | Frail | C | Pickup, Gluttony |
 | 446 | 413 | +33 | Raticate | Normal | 55/81/60/50/70/97 | Weak offense | Y | Frail | C | Run Away, Guts |
 | 442 | 442 | +0 | Fearow | Normal/Flying | 65/90/65/61/61/100 | Physical | Y | Frail | C | Keen Eye |
 | 442 | 442 | +0 | Noctowl | Normal/Flying | 100/50/50/76/96/70 | Weak offense |  | Special | C | Insomnia, Keen Eye |
@@ -404,7 +404,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 430 | 410 | +20 | Bibarel | Normal/Water | 79/85/60/55/60/71 | Weak offense |  | Frail | D | Simple, Unaware |
 | 425 | 415 | +10 | Dunsparce | Normal | 100/70/70/65/65/45 | Weak offense |  | Mixed | D | Serene Grace, Run Away |
 | 425 | 425 | +0 | Wigglytuff | Normal | 140/70/45/75/50/45 | Weak offense |  | Mixed | D | Cute Charm |
-| 420 | 420 | +0 | Linoone | Normal | 78/70/61/50/61/100 | Weak offense | Y | Frail | D | Pickup, Gluttony |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 288 | 288 | +0 | Ditto ⚑ | Normal | 48/48/48/48/48/48 | Weak offense |  | Frail | D | Limber |
 | 260 | 250 | +10 | Smeargle ⚑ | Normal | 55/20/35/20/45/75 | Weak offense |  | Frail | D | Own Tempo, Technician |
