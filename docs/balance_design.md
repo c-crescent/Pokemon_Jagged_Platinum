@@ -158,3 +158,19 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Volbeat** (dedicated Tail Glow Baton Passer; its own SpA is deliberately left at 47): 65/73/55/47/75/85
   → **80**/73/**75**/47/**85/100** (BST 400 → 460). Adds Encore (25), Thunder Wave (29), Substitute
   (33) and Baton Pass (45); 17 entries. Abilities unchanged (Illuminate/Swarm) by user choice.
+- **Illumise** (Wish support, partner to Volbeat): 65/47/55/73/75/85 → **80**/47/**75**/73/**100/95**
+  (BST 400 → 470). Adds Thunder Wave (19) and U-turn (31) by level-up (15 entries). Abilities
+  unchanged (Oblivious/Tinted Lens).
+- **Ledian**: left unchanged by user choice. Don't propose it again.
+- **Luvdisc** (Alomomola-inspired healing wall): 43/30/55/40/65/97 → **125/65/80**/40/65/97
+  (BST 330 → 472). Swift Swim/None → Swift Swim/**Hydration**. Adds Aqua Jet (9), Protect (17),
+  Wish (27), Mirror Coat (46) and Healing Wish (51); Water Pulse moved from 31 to 14 (18 entries).
+  Regenerator was left out because it doesn't exist in this game. The report's eBST overrates it,
+  since Swift Swim adds little to a wall.
+- **Plus and Minus** now **double** SpA (was 1.5x) while the partner ability is on the same side
+  (`battle_lib.c`). Descriptions updated. The user is adding more double battles, so this niche is
+  deliberate; Plusle and Minun were done together by user request. eBST gives no credit for it.
+- **Plusle** (the pair's fast attacker): 60/50/40/85/75/95 → 60/50/**60/110/80/115** (BST 405 → 475).
+  Adds Discharge (27) and Thunderbolt (34); Nasty Plot moved from 51 to 24 (18 entries).
+- **Minun** (the pair's sturdy half): 60/40/50/75/85/95 → **75**/40/**70/90/105**/95
+  (BST 405 → 475). Adds Wish (21) and Discharge (27) (18 entries).

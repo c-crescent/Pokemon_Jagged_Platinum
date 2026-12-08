@@ -1,8 +1,8 @@
 {
     "base_stats": {
-        "hp": 43,
-        "attack": 30,
-        "defense": 55,
+        "hp": 125,
+        "attack": 65,
+        "defense": 80,
         "speed": 97,
         "special_attack": 40,
         "special_defense": 65
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_WATER_2", "EGG_GROUP_WATER_2" ],
-    "abilities": [ "ABILITY_SWIFT_SWIM", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SWIFT_SWIM", "ABILITY_HYDRATION" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,
@@ -38,15 +38,20 @@
             [ 4, "MOVE_CHARM" ],
             [ 7, "MOVE_WATER_GUN" ],
             [ 9, "MOVE_AGILITY" ],
+            [ 9, "MOVE_AQUA_JET" ],
+            [ 14, "MOVE_WATER_PULSE" ],
             [ 14, "MOVE_TAKE_DOWN" ],
             [ 17, "MOVE_LUCKY_CHANT" ],
+            [ 17, "MOVE_PROTECT" ],
             [ 22, "MOVE_ATTRACT" ],
             [ 27, "MOVE_SWEET_KISS" ],
-            [ 31, "MOVE_WATER_PULSE" ],
+            [ 27, "MOVE_WISH" ],
             [ 37, "MOVE_AQUA_RING" ],
             [ 40, "MOVE_CAPTIVATE" ],
             [ 46, "MOVE_FLAIL" ],
-            [ 51, "MOVE_SAFEGUARD" ]
+            [ 46, "MOVE_MIRROR_COAT" ],
+            [ 51, "MOVE_SAFEGUARD" ],
+            [ 51, "MOVE_HEALING_WISH" ]
         ],
         "by_tm": [
             "TM03",

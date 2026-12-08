@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 65,
+        "hp": 80,
         "attack": 47,
-        "defense": 55,
-        "speed": 85,
+        "defense": 75,
+        "speed": 95,
         "special_attack": 73,
-        "special_defense": 75
+        "special_defense": 100
     },
     "types": [ "TYPE_BUG", "TYPE_BUG" ],
     "catch_rate": 150,
@@ -40,9 +40,11 @@
             [ 11, "MOVE_LEECH_LIFE" ],
             [ 13, "MOVE_MOONLIGHT" ],
             [ 17, "MOVE_QUICK_ATTACK" ],
+            [ 19, "MOVE_THUNDER_WAVE" ],
             [ 21, "MOVE_WISH" ],
             [ 25, "MOVE_ENCORE" ],
             [ 29, "MOVE_FLATTER" ],
+            [ 31, "MOVE_U_TURN" ],
             [ 33, "MOVE_HELPING_HAND" ],
             [ 37, "MOVE_ZEN_HEADBUTT" ],
             [ 41, "MOVE_BUG_BUZZ" ],
