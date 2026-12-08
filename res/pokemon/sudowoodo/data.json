@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 70,
-        "attack": 100,
-        "defense": 115,
+        "hp": 90,
+        "attack": 115,
+        "defense": 125,
         "speed": 30,
         "special_attack": 30,
-        "special_defense": 65
+        "special_defense": 75
     },
     "types": [ "TYPE_ROCK", "TYPE_ROCK" ],
     "catch_rate": 65,
@@ -36,8 +36,6 @@
         "by_level": [
             [ 1, "MOVE_WOOD_HAMMER" ],
             [ 1, "MOVE_COPYCAT" ],
-            [ 1, "MOVE_FLAIL" ],
-            [ 1, "MOVE_LOW_KICK" ],
             [ 1, "MOVE_ROCK_THROW" ],
             [ 1, "MOVE_FAKE_TEARS" ],
             [ 6, "MOVE_FLAIL" ],
@@ -45,12 +43,16 @@
             [ 14, "MOVE_ROCK_THROW" ],
             [ 17, "MOVE_MIMIC" ],
             [ 22, "MOVE_BLOCK" ],
+            [ 24, "MOVE_ROLLOUT" ],
             [ 25, "MOVE_FAINT_ATTACK" ],
             [ 30, "MOVE_ROCK_TOMB" ],
             [ 33, "MOVE_ROCK_SLIDE" ],
+            [ 33, "MOVE_COUNTER" ],
             [ 38, "MOVE_SLAM" ],
             [ 41, "MOVE_SUCKER_PUNCH" ],
+            [ 42, "MOVE_STONE_EDGE" ],
             [ 46, "MOVE_DOUBLE_EDGE" ],
+            [ 48, "MOVE_HEAD_SMASH" ],
             [ 49, "MOVE_HAMMER_ARM" ]
         ],
         "by_tm": [

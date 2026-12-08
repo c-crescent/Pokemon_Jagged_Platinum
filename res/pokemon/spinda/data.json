@@ -34,8 +34,6 @@
     "icon_palette": 1,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_PSYCHO_BOOST" ],
-            [ 1, "MOVE_SUPERPOWER" ],
             [ 1, "MOVE_TACKLE" ],
             [ 1, "MOVE_COPYCAT" ],
             [ 7, "MOVE_FAINT_ATTACK" ],
@@ -53,7 +51,9 @@
             [ 43, "MOVE_WISH" ],
             [ 46, "MOVE_THRASH" ],
             [ 49, "MOVE_TRICK_ROOM" ],
-            [ 52, "MOVE_HYPER_VOICE" ]
+            [ 52, "MOVE_HYPER_VOICE" ],
+            [ 55, "MOVE_PSYCHO_BOOST" ],
+            [ 58, "MOVE_SUPERPOWER" ]
         ],
         "by_tm": [
             "TM01",

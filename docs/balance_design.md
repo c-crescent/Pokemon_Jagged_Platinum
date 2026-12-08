@@ -16,6 +16,8 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 - **For each Pokémon, analyse what it lacks**: stats, ability, movepool (level-up, TM, tutor, egg)
   and typing. Then propose possible solutions as options, which can be stat buffs, ability changes
   or learnset additions, with a recommendation. The user picks.
+- **Don't put moves at level 1 only.** A level 1 move never comes up during a playthrough. Give new
+  moves a real level. To free a slot, drop the level 1 copy of a repeated move, not the leveled one.
 - **Keep a move listed at the evolution level.** A move at the level a Pokémon evolves at (for
   example Beedrill's Fury Attack at 10) is what it learns on evolving. It isn't a duplicate, so
   don't remove it.
@@ -117,6 +119,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   existing move is kept, most at earlier levels. Renegade's Disable was left out to stay at 20 entries.
 - **Delcatty** (after Renegade Platinum): 70/65/65/55/55/70 → 70/**95**/65/**85**/55/**95** (BST 380 → 465).
   Adds Last Resort and Hyper Voice at Lv1 (19 entries). Abilities stay Cute Charm/Normalize.
+- **Level 1 fix** (applies to the entries above and below): Farfetch'd now learns Rock Smash at 5 and
+  Detect at 17; Spinda Psycho Boost at 55 and Superpower at 58; Delcatty Hyper Voice at 20 and Last
+  Resort at 34; Ariados Scary Face at 5 and Constrict at 8 (level 1 copies removed).
 - **Normalize** changed for every user: it now also gives moves 1.5× power (Struggle excluded),
   stacking with STAB. The description text is updated.
 - **Sableye** (Mega Sableye-inspired): 50/75/75/65/65/50 → 50/**85/115/85/105**/50 (BST 380 → 490).
@@ -183,9 +188,12 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Chatot**: Keen Eye → **Scrappy** (Tangled Feet kept). Stats and learnset unchanged by user
   choice, because the user's buffed Chatter (200 power) already gives it enough damage.
 - **Furret** (Renegade stats, Kaizo ability and moves): 85/76/64/45/55/90 → **95/85/65**/45/55/**105**
-  (BST 415 → 450). Run Away/Keen Eye → **Adaptability** only. Adds Dig and Night Slash (1), Knock Off
-  (21), Body Slam (28), Thunder Wave (32) and Super Fang (42). The Sentret-stage repeats of Defense
-  Curl (4) and Quick Attack (7) were dropped; both are still learned at 1 (20 entries).
+  (BST 415 → 450). Run Away/Keen Eye → **Adaptability** only. Adds Dig (19), Knock Off
+  (21), Body Slam (28), Thunder Wave (32), Night Slash (38) and Super Fang (42). The level 1 copies of
+  Defense Curl and Quick Attack were dropped (20 entries).
 - **Parasect** (bulky Spore attacker): 60/95/80/60/80/30 → **80/115/100**/60/**90**/30 (BST 405 → 475).
   X-Scissor moved from 55 to 24 (learned on evolving). Adds Knock Off (28) and Seed Bomb (33)
   (16 entries). Abilities unchanged (Effect Spore/Dry Skin).
+- **Sudowoodo** (after Renegade Platinum): 70/100/115/30/65/30 → **90/115/125**/30/**75**/30
+  (BST 410 → 465). Adds Rollout (24), Counter (33), Stone Edge (42) and Head Smash (48). The
+  level 1 copies of Flail and Low Kick were dropped (20 entries). Type and abilities unchanged.

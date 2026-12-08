@@ -16,8 +16,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 - A (≥535): 45
 - B (490–534): 88
-- C (440–489): 74
-- D (<440): 22
+- C (440–489): 75
+- D (<440): 21
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -28,7 +28,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
 | 390 | 390 | +0 Swarm | Ledian | Bug/Flying | Weak offense | Y | Special | Swarm, Early Bird |
 | 405 | 405 | +0 Vital Spirit | Delibird | Ice/Water | Special | Y | Frail | Vital Spirit, Hustle |
-| 415 | 410 | +5 Sturdy | Sudowoodo | Rock | Physical |  | Physical | Sturdy, Rock Head |
 | 416 | 411 | +5 Scrappy | Chatot | Normal/Flying | Special | Y | Frail | Scrappy, Tangled Feet |
 | 418 | 408 | +10 Levitate | Unown ⚑ | Psychic | Special |  | Frail | Levitate, Wonder Guard |
 | 420 | 405 | +15 Arena Trap | Dugtrio | Ground | Weak offense | Y | Frail | Sand Veil, Arena Trap |
@@ -86,6 +85,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 455 | +15 Iron Fist | Hitmonchan | Fighting | Physical |  | Special | Keen Eye, Iron Fist |
 | 470 | 460 | +10 Filter | Mr Mime | Psychic | Special | Y | Special | Soundproof, Filter |
 | 470 | 465 | +5 Sturdy | Skarmory | Steel/Flying | Weak offense |  | Physical | Keen Eye, Sturdy |
+| 470 | 465 | +5 Sturdy | Sudowoodo | Rock | Physical |  | Mixed | Sturdy, Rock Head |
 | 470 | 470 | +0 Synchronize | Xatu | Psychic/Flying | Special | Y | Frail | Synchronize, Early Bird |
 | 472 | 455 | +17 Reckless | Hitmonlee | Fighting | Physical | Y | Special | Limber, Reckless |
 | 474 | 474 | +0 Pressure | Vespiquen | Bug/Flying | Weak offense |  | Mixed | Pressure |
@@ -484,9 +484,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 495 | 495 | +0 | Cradily | Rock/Grass | 86/81/97/81/107/43 | Weak offense |  | Mixed | B | Suction Cups |
 | 490 | 485 | +5 | Golem | Rock/Ground | 80/110/130/55/65/45 | Physical |  | Physical | B | Rock Head, Sturdy |
 | 485 | 475 | +10 | Corsola | Water/Rock | 65/55/115/90/115/35 | Special |  | Mixed | C | Solid Rock, Natural Cure |
+| 470 | 465 | +5 | Sudowoodo | Rock | 90/115/125/30/75/30 | Physical |  | Mixed | C | Sturdy, Rock Head |
 | 450 | 440 | +10 | Lunatone | Rock/Psychic | 70/55/65/95/85/70 | Special |  | Special | C | Levitate |
 | 450 | 440 | +10 | Solrock | Rock/Psychic | 70/95/85/55/65/70 | Physical |  | Physical | C | Levitate |
-| 415 | 410 | +5 | Sudowoodo | Rock | 70/100/115/30/65/30 | Physical |  | Physical | D | Sturdy, Rock Head |
 
 ### Steel (13)
 
