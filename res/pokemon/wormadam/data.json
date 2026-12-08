@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 60,
+        "hp": 80,
         "attack": 59,
-        "defense": 85,
+        "defense": 95,
         "speed": 36,
-        "special_attack": 79,
-        "special_defense": 105
+        "special_attack": 105,
+        "special_defense": 115
     },
     "types": [ "TYPE_BUG", "TYPE_GRASS" ],
     "catch_rate": 45,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_BUG", "EGG_GROUP_BUG" ],
-    "abilities": [ "ABILITY_ANTICIPATION", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_ANTICIPATION", "ABILITY_FILTER" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,
@@ -38,15 +38,17 @@
             [ 10, "MOVE_PROTECT" ],
             [ 15, "MOVE_BUG_BITE" ],
             [ 20, "MOVE_HIDDEN_POWER" ],
+            [ 20, "MOVE_RAZOR_LEAF" ],
             [ 23, "MOVE_CONFUSION" ],
-            [ 26, "MOVE_RAZOR_LEAF" ],
             [ 29, "MOVE_GROWTH" ],
+            [ 29, "MOVE_BUG_BUZZ" ],
             [ 32, "MOVE_PSYBEAM" ],
             [ 35, "MOVE_CAPTIVATE" ],
+            [ 35, "MOVE_ENERGY_BALL" ],
             [ 38, "MOVE_FLAIL" ],
             [ 41, "MOVE_ATTRACT" ],
             [ 44, "MOVE_PSYCHIC" ],
-            [ 47, "MOVE_LEAF_STORM" ]
+            [ 45, "MOVE_LEAF_STORM" ]
         ],
         "by_tm": [
             "TM06",

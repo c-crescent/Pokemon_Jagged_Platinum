@@ -211,3 +211,27 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Lens**. Level-up: Flame Wheel (20), Silver Wind moved to 24, Calm Mind (29), Lava Plume (34), Bug
   Buzz moved to 39, Heat Wave (45); 18 entries. TMs add Calm Mind (TM04), Flamethrower (TM35) and
   Fire Blast (TM38). Tail Glow was rejected by the user.
+- **Wormadam** (each cloak gets a role; all three forms): Anticipation/None → Anticipation/**Filter**.
+  - Plant, special: 60/59/85/79/105/36 → **80**/59/**95/105/115**/36 (BST 424 → 490). Razor Leaf
+    moved to 20, adds Bug Buzz (29) and Energy Ball (35), Leaf Storm moved to 45.
+  - Sandy, physical: 60/79/105/59/85/36 → **80/105/115**/59/**95**/36 (BST 424 → 490). Adds Dig (20),
+    X-Scissor (29), Rock Slide (35) and Earthquake (45).
+  - Trash, mixed tank: 60/69/95/69/95/36 → **80/85/105/85/105**/36 (BST 424 → 496). Mirror Shot moved
+    to 20, adds Bug Buzz (29) and Flash Cannon (35), Iron Head moved to 41.
+- **Dunsparce** (Serene Grace flinch attacker, stats between ours and Dudunsparce): 100/70/70/65/65/45 →
+  **118/95/80/80/78/55** (BST 415 → 506). Adds Headbutt (17), Body Slam (24) and Air Slash (31)
+  (17 entries). Abilities unchanged.
+- **Wigglytuff** (special tank): 140/70/45/75/50/45 → 140/70/**65/100/75**/45 (BST 425 → 495). Cute
+  Charm/None → Cute Charm/**Magic Guard**. Hyper Voice moved from 45 to 29, adds Wish (33)
+  (17 entries).
+- **Masquerain** (Renegade stats and type, keeping Atk/Def): 70/60/62/80/82/60 → 70/60/62/**110/100/100**
+  (BST 414 → 502). Bug/Flying → **Bug/Water**. Silver Wind moved to 29, Air Slash to 33, Bug Buzz to 38,
+  adds Hydro Pump (46) and Surf (HM03). Level 1 copy of Sweet Scent dropped (20 entries). Intimidate kept.
+- **Bibarel** (Renegade Platinum with an earlier Curse): 79/85/60/55/60/71 → **94/100/65**/55/**65**/71
+  (BST 410 → 450). Adds Aqua Jet (15), Crunch (22), Aqua Tail (26), Swords Dance (38, and TM75) and
+  Double-Edge (50); Curse moved from 53 to 36 (19 entries). Abilities unchanged.
+- **Marowak** (the only Ground/Ghost Pokémon): 60/80/110/50/80/45 → **75**/80/110/50/**90**/45
+  (BST 425 → 450). Ground → **Ground/Ghost**. Bone Rush moved from 43 to 28; adds Shadow Sneak (25),
+  Swords Dance (32), Shadow Claw (37) and Earthquake (45). Level 1 copy of Tail Whip dropped
+  (20 entries). Abilities unchanged. Attack was left at 80 because the user treats **Thick Club** as
+  common for balance and will add a guaranteed way to get one.

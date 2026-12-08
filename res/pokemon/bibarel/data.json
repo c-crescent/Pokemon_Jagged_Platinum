@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 79,
-        "attack": 85,
-        "defense": 60,
+        "hp": 94,
+        "attack": 100,
+        "defense": 65,
         "speed": 71,
         "special_attack": 55,
-        "special_defense": 60
+        "special_defense": 65
     },
     "types": [ "TYPE_NORMAL", "TYPE_WATER" ],
     "catch_rate": 127,
@@ -40,14 +40,19 @@
             [ 9, "MOVE_DEFENSE_CURL" ],
             [ 13, "MOVE_ROLLOUT" ],
             [ 15, "MOVE_WATER_GUN" ],
+            [ 15, "MOVE_AQUA_JET" ],
             [ 18, "MOVE_HEADBUTT" ],
+            [ 22, "MOVE_CRUNCH" ],
             [ 23, "MOVE_HYPER_FANG" ],
+            [ 26, "MOVE_AQUA_TAIL" ],
             [ 28, "MOVE_YAWN" ],
             [ 33, "MOVE_AMNESIA" ],
+            [ 36, "MOVE_CURSE" ],
             [ 38, "MOVE_TAKE_DOWN" ],
+            [ 38, "MOVE_SWORDS_DANCE" ],
             [ 43, "MOVE_SUPER_FANG" ],
             [ 48, "MOVE_SUPERPOWER" ],
-            [ 53, "MOVE_CURSE" ]
+            [ 50, "MOVE_DOUBLE_EDGE" ]
         ],
         "by_tm": [
             "TM01",
@@ -80,6 +85,7 @@
             "TM58",
             "TM68",
             "TM73",
+            "TM75",
             "TM76",
             "TM78",
             "TM82",

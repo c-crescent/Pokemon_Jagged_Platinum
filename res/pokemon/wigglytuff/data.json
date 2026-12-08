@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 140,
         "attack": 70,
-        "defense": 45,
+        "defense": 65,
         "speed": 45,
-        "special_attack": 75,
-        "special_defense": 50
+        "special_attack": 100,
+        "special_defense": 75
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
     "catch_rate": 50,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_FAST",
     "egg_groups": [ "EGG_GROUP_FAIRY", "EGG_GROUP_FAIRY" ],
-    "abilities": [ "ABILITY_CUTE_CHARM", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_CUTE_CHARM", "ABILITY_MAGIC_GUARD" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_PINK",
     "flip_sprite": false,
@@ -45,10 +45,11 @@
             [ 17, "MOVE_COPYCAT" ],
             [ 25, "MOVE_REST" ],
             [ 29, "MOVE_BODY_SLAM" ],
+            [ 29, "MOVE_HYPER_VOICE" ],
             [ 33, "MOVE_GYRO_BALL" ],
+            [ 33, "MOVE_WISH" ],
             [ 37, "MOVE_WAKE_UP_SLAP" ],
             [ 41, "MOVE_MIMIC" ],
-            [ 45, "MOVE_HYPER_VOICE" ],
             [ 49, "MOVE_DOUBLE_EDGE" ]
         ],
         "by_tm": [
