@@ -174,3 +174,18 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Adds Discharge (27) and Thunderbolt (34); Nasty Plot moved from 51 to 24 (18 entries).
 - **Minun** (the pair's sturdy half): 60/40/50/75/85/95 → **75**/40/**70/90/105**/95
   (BST 405 → 475). Adds Wish (21) and Discharge (27) (18 entries).
+- **Pachirisu** (doubles redirector, after the 2014 World Champion set): 60/45/70/45/90/95 →
+  **80**/45/**90**/45/**105**/95 (BST 405 → 460). Run Away → **Volt Absorb** (Pickup kept). Adds Follow
+  Me (17) and Thunder Wave (21); Super Fang moved from 33 to 25 (13 entries).
+- **Magcargo** (after Renegade Platinum): 50/50/120/80/80/30 → **60**/50/**150/110/100**/30
+  (BST 410 → 500, past the usual +60-80 by user choice). Magma Armor → **Solid Rock** (Flame Body
+  kept). Adds Will-O-Wisp (15), Heat Wave (50), Memento (54) and Overheat (58); 20 entries.
+- **Chatot**: Keen Eye → **Scrappy** (Tangled Feet kept). Stats and learnset unchanged by user
+  choice, because the user's buffed Chatter (200 power) already gives it enough damage.
+- **Furret** (Renegade stats, Kaizo ability and moves): 85/76/64/45/55/90 → **95/85/65**/45/55/**105**
+  (BST 415 → 450). Run Away/Keen Eye → **Adaptability** only. Adds Dig and Night Slash (1), Knock Off
+  (21), Body Slam (28), Thunder Wave (32) and Super Fang (42). The Sentret-stage repeats of Defense
+  Curl (4) and Quick Attack (7) were dropped; both are still learned at 1 (20 entries).
+- **Parasect** (bulky Spore attacker): 60/95/80/60/80/30 → **80/115/100**/60/**90**/30 (BST 405 → 475).
+  X-Scissor moved from 55 to 24 (learned on evolving). Adds Knock Off (28) and Seed Bomb (33)
+  (16 entries). Abilities unchanged (Effect Spore/Dry Skin).

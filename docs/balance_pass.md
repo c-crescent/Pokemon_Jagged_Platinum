@@ -15,9 +15,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 45
-- B (490–534): 87
-- C (440–489): 71
-- D (<440): 26
+- B (490–534): 88
+- C (440–489): 74
+- D (<440): 22
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -28,12 +28,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 288 | 288 | +0 Limber | Ditto ⚑ | Normal | Weak offense |  | Frail | Limber |
 | 390 | 390 | +0 Swarm | Ledian | Bug/Flying | Weak offense | Y | Special | Swarm, Early Bird |
 | 405 | 405 | +0 Vital Spirit | Delibird | Ice/Water | Special | Y | Frail | Vital Spirit, Hustle |
-| 405 | 405 | +0 Run Away | Pachirisu | Electric | Weak offense | Y | Frail | Run Away, Pickup |
-| 410 | 410 | +0 Magma Armor | Magcargo | Fire/Rock | Weak offense |  | Physical | Magma Armor, Flame Body |
-| 411 | 411 | +0 Tangled Feet | Chatot | Normal/Flying | Special | Y | Frail | Keen Eye, Tangled Feet |
-| 415 | 415 | +0 Run Away | Furret | Normal | Weak offense | Y | Frail | Run Away, Keen Eye |
-| 415 | 405 | +10 Dry Skin | Parasect | Bug/Grass | Physical |  | Frail | Effect Spore, Dry Skin |
 | 415 | 410 | +5 Sturdy | Sudowoodo | Rock | Physical |  | Physical | Sturdy, Rock Head |
+| 416 | 411 | +5 Scrappy | Chatot | Normal/Flying | Special | Y | Frail | Scrappy, Tangled Feet |
 | 418 | 408 | +10 Levitate | Unown ⚑ | Psychic | Special |  | Frail | Levitate, Wonder Guard |
 | 420 | 405 | +15 Arena Trap | Dugtrio | Ground | Weak offense | Y | Frail | Sand Veil, Arena Trap |
 | 420 | 420 | +0 Pickup | Linoone | Normal | Weak offense | Y | Frail | Pickup, Gluttony |
@@ -76,6 +72,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 464 | 450 | +14 Tinted Lens | Venomoth | Bug/Poison | Special | Y | Frail | Shield Dust, Tinted Lens |
 | 465 | 450 | +15 Intimidate | Granbull | Normal | Physical |  | Physical | Intimidate, Quick Feet |
 | 465 | 460 | +5 Volt Absorb | Lanturn | Water/Electric | Weak offense |  | Mixed | Volt Absorb, Illuminate |
+| 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 467 | 467 | +0 Sticky Hold | Swalot | Poison | Weak offense |  | Mixed | Liquid Ooze, Sticky Hold |
 | 468 | 468 | +0 Shell Armor | Crawdaunt | Water/Dark | Mixed |  | Frail | Hyper Cutter, Shell Armor |
@@ -98,6 +95,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 475 | 475 | +0 Minus | Minun | Electric | Special | Y | Special | Minus |
 | 475 | 475 | +0 Plus | Plusle | Electric | Special | Y | Frail | Plus |
 | 475 | 475 | +0 Static | Raichu | Electric | Mixed | Y | Frail | Static |
+| 477 | 450 | +27 Adaptability | Furret | Normal | Weak offense | Y | Physical | Adaptability |
 | 477 | 455 | +22 Technician | Hitmontop | Fighting | Physical |  | Special | Intimidate, Technician |
 | 479 | 479 | +0 Stench | Skuntank | Poison/Dark | Physical |  | Mixed | Stench, Aftermath |
 | 479 | 425 | +54 Solar Power | Sunflora | Grass | Special |  | Special | Chlorophyll, Solar Power |
@@ -118,6 +116,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 485 | 475 | +10 Solid Rock | Corsola | Water/Rock | Special |  | Mixed | Solid Rock, Natural Cure |
 | 485 | 475 | +10 Thick Fat | Dewgong | Water/Ice | Weak offense |  | Mixed | Thick Fat, Hydration |
 | 485 | 480 | +5 Sniper | Octillery | Water | Mixed |  | Frail | Suction Cups, Sniper |
+| 485 | 475 | +10 Dry Skin | Parasect | Bug/Grass | Physical |  | Mixed | Effect Spore, Dry Skin |
 | 485 | 485 | +0 Pressure | Spiritomb | Ghost/Dark | Mixed |  | Mixed | Pressure |
 | 488 | 473 | +15 Magic Guard | Clefable | Normal | Weak offense |  | Mixed | Cute Charm, Magic Guard |
 
@@ -135,6 +134,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 505 | 500 | +5 | Pinsir | Bug | 65/125/100/55/70/85 | Physical | Y | Physical | B | Hyper Cutter, Mold Breaker |
 | 495 | 495 | +0 | Armaldo | Rock/Bug | 75/125/100/70/80/45 | Physical |  | Mixed | B | Battle Armor |
 | 490 | 465 | +25 | Beedrill | Bug/Poison | 65/120/40/45/80/115 | Physical | Y | Frail | B | Swarm, Technician |
+| 485 | 475 | +10 | Parasect | Bug/Grass | 80/115/100/60/90/30 | Physical |  | Mixed | C | Effect Spore, Dry Skin |
 | 482 | 465 | +17 | Beautifly | Bug/Flying | 60/70/60/125/60/90 | Special | Y | Frail | C | Swarm, Tinted Lens |
 | 482 | 470 | +12 | Illumise | Bug | 80/47/75/73/100/95 | Weak offense | Y | Mixed | C | Oblivious, Tinted Lens |
 | 480 | 455 | +25 | Kricketune | Bug | 80/115/70/55/70/65 | Physical |  | Frail | C | Swarm, Technician |
@@ -148,7 +148,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
 | 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
 | 424 | 424 | +0 | Wormadam | Bug/Grass | 60/59/85/79/105/36 | Weak offense |  | Special | D | Anticipation |
-| 415 | 405 | +10 | Parasect | Bug/Grass | 60/95/80/60/80/30 | Physical |  | Frail | D | Effect Spore, Dry Skin |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
 
@@ -199,8 +198,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 475 | 475 | +0 | Plusle | Electric | 60/50/60/110/80/115 | Special | Y | Frail | C | Plus |
 | 475 | 475 | +0 | Raichu | Electric | 60/90/55/90/80/100 | Mixed | Y | Frail | C | Static |
 | 465 | 460 | +5 | Lanturn | Water/Electric | 125/58/58/76/76/67 | Weak offense |  | Mixed | C | Volt Absorb, Illuminate |
+| 465 | 460 | +5 | Pachirisu | Electric | 80/45/90/45/105/95 | Weak offense | Y | Mixed | C | Volt Absorb, Pickup |
 | 450 | 440 | +10 | Rotom | Electric/Ghost | 50/50/77/95/77/91 | Special | Y | Frail | C | Levitate |
-| 405 | 405 | +0 | Pachirisu | Electric | 60/45/70/45/90/95 | Weak offense | Y | Frail | D | Run Away, Pickup |
 
 ### Fighting (16)
 
@@ -236,10 +235,10 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 534 | 534 | +0 | Typhlosion | Fire | 78/84/78/109/85/100 | Special | Y | Mixed | B | Blaze |
 | 530 | 530 | +0 | Blaziken | Fire/Fighting | 80/120/70/110/70/80 | Mixed |  | Frail | B | Blaze |
 | 530 | 525 | +5 | Flareon | Fire | 65/130/60/95/110/65 | Mixed |  | Special | B | Flash Fire |
+| 510 | 500 | +10 | Magcargo | Fire/Rock | 60/50/150/110/100/30 | Special |  | Mixed | B | Solid Rock, Flame Body |
 | 505 | 500 | +5 | Houndoom | Dark/Fire | 75/90/50/110/80/95 | Mixed | Y | Special | B | Early Bird, Flash Fire |
 | 505 | 500 | +5 | Rapidash | Fire | 65/100/70/80/80/105 | Physical | Y | Frail | B | Run Away, Flash Fire |
 | 470 | 460 | +10 | Camerupt | Fire/Ground | 70/100/70/105/75/40 | Mixed |  | Frail | C | Magma Armor, Solid Rock |
-| 410 | 410 | +0 | Magcargo | Fire/Rock | 50/50/120/80/80/30 | Weak offense |  | Physical | D | Magma Armor, Flame Body |
 
 ### Flying (33)
 
@@ -276,7 +275,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 442 | 442 | +0 | Noctowl | Normal/Flying | 100/50/50/76/96/70 | Weak offense |  | Special | C | Insomnia, Keen Eye |
 | 429 | 414 | +15 | Masquerain | Bug/Flying | 70/60/62/80/82/60 | Weak offense |  | Special | D | Intimidate |
 | 424 | 424 | +0 | Mothim | Bug/Flying | 70/94/50/94/50/66 | Mixed |  | Frail | D | Swarm |
-| 411 | 411 | +0 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Keen Eye, Tangled Feet |
+| 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 
 ### Ghost (10)
@@ -315,13 +314,13 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 510 | 460 | +50 | Tropius | Grass/Flying | 99/68/83/72/87/51 | Weak offense |  | Mixed | B | Chlorophyll, Solar Power |
 | 504 | 494 | +10 | Abomasnow | Grass/Ice | 90/92/75/92/85/60 | Mixed |  | Mixed | B | Snow Warning |
 | 495 | 495 | +0 | Cradily | Rock/Grass | 86/81/97/81/107/43 | Weak offense |  | Mixed | B | Suction Cups |
+| 485 | 475 | +10 | Parasect | Bug/Grass | 80/115/100/60/90/30 | Physical |  | Mixed | C | Effect Spore, Dry Skin |
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
 | 479 | 425 | +54 | Sunflora | Grass | 75/75/55/105/85/30 | Special |  | Special | C | Chlorophyll, Solar Power |
 | 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
 | 470 | 450 | +20 | Cherrim | Grass | 70/60/70/87/78/85 | Weak offense | Y | Frail | C | Flower Gift |
 | 464 | 454 | +10 | Carnivine | Grass | 74/100/72/90/72/46 | Mixed |  | Frail | C | Levitate |
 | 424 | 424 | +0 | Wormadam | Bug/Grass | 60/59/85/79/105/36 | Weak offense |  | Special | D | Anticipation |
-| 415 | 405 | +10 | Parasect | Bug/Grass | 60/95/80/60/80/30 | Physical |  | Frail | D | Effect Spore, Dry Skin |
 
 ### Ground (21)
 
@@ -387,6 +386,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 480 | +0 | Exploud | Normal | 104/91/63/91/63/68 | Mixed |  | Mixed | C | Soundproof |
 | 480 | 480 | +0 | Lopunny | Normal | 65/76/84/54/96/105 | Weak offense | Y | Special | C | Cute Charm, Klutz |
 | 480 | 465 | +15 | Stantler | Normal | 73/95/62/85/65/85 | Physical | Y | Frail | C | Intimidate, Frisk |
+| 477 | 450 | +27 | Furret | Normal | 95/85/65/45/55/105 | Weak offense | Y | Physical | C | Adaptability |
 | 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
 | 465 | 450 | +15 | Granbull | Normal | 90/120/75/60/60/45 | Physical |  | Physical | C | Intimidate, Quick Feet |
 | 464 | 430 | +34 | Swellow | Normal/Flying | 60/85/60/50/50/125 | Weak offense | Y | Frail | C | Guts |
@@ -405,8 +405,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 425 | 415 | +10 | Dunsparce | Normal | 100/70/70/65/65/45 | Weak offense |  | Mixed | D | Serene Grace, Run Away |
 | 425 | 425 | +0 | Wigglytuff | Normal | 140/70/45/75/50/45 | Weak offense |  | Mixed | D | Cute Charm |
 | 420 | 420 | +0 | Linoone | Normal | 78/70/61/50/61/100 | Weak offense | Y | Frail | D | Pickup, Gluttony |
-| 415 | 415 | +0 | Furret | Normal | 85/76/64/45/55/90 | Weak offense | Y | Frail | D | Run Away, Keen Eye |
-| 411 | 411 | +0 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Keen Eye, Tangled Feet |
+| 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 288 | 288 | +0 | Ditto ⚑ | Normal | 48/48/48/48/48/48 | Weak offense |  | Frail | D | Limber |
 | 260 | 250 | +10 | Smeargle ⚑ | Normal | 55/20/35/20/45/75 | Weak offense |  | Frail | D | Own Tempo, Technician |
 
@@ -477,6 +476,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 535 | 530 | +5 | Aggron | Steel/Rock | 70/110/180/60/60/50 | Physical |  | Physical | A | Sturdy, Rock Head |
 | 530 | 525 | +5 | Probopass | Rock/Steel | 60/55/145/75/150/40 | Weak offense |  | Mixed | B | Sturdy, Magnet Pull |
 | 515 | 515 | +0 | Aerodactyl | Rock/Flying | 80/105/65/60/75/130 | Physical | Y | Special | B | Rock Head, Pressure |
+| 510 | 500 | +10 | Magcargo | Fire/Rock | 60/50/150/110/100/30 | Special |  | Mixed | B | Solid Rock, Flame Body |
 | 510 | 505 | +5 | Shuckle | Bug/Rock | 20/10/230/10/230/5 | Weak offense |  | Mixed | B | Sturdy, Gluttony |
 | 500 | 495 | +5 | Bastiodon | Rock/Steel | 60/52/168/47/138/30 | Weak offense |  | Mixed | B | Sturdy |
 | 500 | 495 | +5 | Rampardos | Rock | 97/165/60/65/50/58 | Physical |  | Physical | B | Mold Breaker |
@@ -487,7 +487,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 450 | 440 | +10 | Lunatone | Rock/Psychic | 70/55/65/95/85/70 | Special |  | Special | C | Levitate |
 | 450 | 440 | +10 | Solrock | Rock/Psychic | 70/95/85/55/65/70 | Physical |  | Physical | C | Levitate |
 | 415 | 410 | +5 | Sudowoodo | Rock | 70/100/115/30/65/30 | Physical |  | Physical | D | Sturdy, Rock Head |
-| 410 | 410 | +0 | Magcargo | Fire/Rock | 50/50/120/80/80/30 | Weak offense |  | Physical | D | Magma Armor, Flame Body |
 
 ### Steel (13)
 

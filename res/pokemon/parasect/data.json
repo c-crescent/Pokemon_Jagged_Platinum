@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 60,
-        "attack": 95,
-        "defense": 80,
+        "hp": 80,
+        "attack": 115,
+        "defense": 100,
         "speed": 30,
         "special_attack": 60,
-        "special_defense": 80
+        "special_defense": 90
     },
     "types": [ "TYPE_BUG", "TYPE_GRASS" ],
     "catch_rate": 75,
@@ -44,10 +44,12 @@
             [ 11, "MOVE_LEECH_LIFE" ],
             [ 17, "MOVE_SPORE" ],
             [ 22, "MOVE_SLASH" ],
+            [ 24, "MOVE_X_SCISSOR" ],
+            [ 28, "MOVE_KNOCK_OFF" ],
             [ 30, "MOVE_GROWTH" ],
+            [ 33, "MOVE_SEED_BOMB" ],
             [ 39, "MOVE_GIGA_DRAIN" ],
-            [ 47, "MOVE_AROMATHERAPY" ],
-            [ 55, "MOVE_X_SCISSOR" ]
+            [ 47, "MOVE_AROMATHERAPY" ]
         ],
         "by_tm": [
             "TM06",

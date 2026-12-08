@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 50,
+        "hp": 60,
         "attack": 50,
-        "defense": 120,
+        "defense": 150,
         "speed": 30,
-        "special_attack": 80,
-        "special_defense": 80
+        "special_attack": 110,
+        "special_defense": 100
     },
     "types": [ "TYPE_FIRE", "TYPE_ROCK" ],
     "catch_rate": 75,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_AMORPHOUS", "EGG_GROUP_AMORPHOUS" ],
-    "abilities": [ "ABILITY_MAGMA_ARMOR", "ABILITY_FLAME_BODY" ],
+    "abilities": [ "ABILITY_SOLID_ROCK", "ABILITY_FLAME_BODY" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_RED",
     "flip_sprite": false,
@@ -41,6 +41,7 @@
             [ 7, "MOVE_EMBER" ],
             [ 10, "MOVE_ROCK_THROW" ],
             [ 15, "MOVE_HARDEN" ],
+            [ 15, "MOVE_WILL_O_WISP" ],
             [ 21, "MOVE_RECOVER" ],
             [ 24, "MOVE_ANCIENT_POWER" ],
             [ 28, "MOVE_AMNESIA" ],
@@ -48,7 +49,10 @@
             [ 41, "MOVE_ROCK_SLIDE" ],
             [ 46, "MOVE_POWER_GEM" ],
             [ 47, "MOVE_BODY_SLAM" ],
+            [ 50, "MOVE_HEAT_WAVE" ],
+            [ 54, "MOVE_MEMENTO" ],
             [ 55, "MOVE_FLAMETHROWER" ],
+            [ 58, "MOVE_OVERHEAT" ],
             [ 60, "MOVE_EARTH_POWER" ]
         ],
         "by_tm": [
