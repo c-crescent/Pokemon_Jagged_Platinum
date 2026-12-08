@@ -2129,6 +2129,7 @@ static BOOL BtlCmd_GoToMoveScript(BattleSystem *battleSys, BattleContext *battle
         BattleScript_Jump(battleCtx, NARC_INDEX_BATTLE__SKILL__SUB_SEQ, subscript_no_target);
     } else {
         BattleScript_Jump(battleCtx, NARC_INDEX_BATTLE__SKILL__WAZA_SEQ, battleCtx->moveCur);
+        BattleSystem_TryColorChange(battleSys, battleCtx);
     }
 
     return FALSE;
@@ -3524,6 +3525,7 @@ static BOOL BtlCmd_SetMirrorMove(BattleSystem *battleSys, BattleContext *battleC
         } else {
             ATTACKER_ACTION[BATTLE_ACTION_CHOOSE_TARGET] = battleCtx->defender;
             BattleScript_Jump(battleCtx, NARC_INDEX_BATTLE__SKILL__WAZA_SEQ, move);
+            BattleSystem_TryColorChange(battleSys, battleCtx);
         }
     } else {
         battleCtx->selfTurnFlags[battleCtx->attacker].skipPressureCheck = TRUE;

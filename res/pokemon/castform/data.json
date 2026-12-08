@@ -3,8 +3,8 @@
         "hp": 70,
         "attack": 70,
         "defense": 70,
-        "speed": 70,
-        "special_attack": 70,
+        "speed": 95,
+        "special_attack": 105,
         "special_defense": 70
     },
     "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
@@ -41,7 +41,10 @@
             [ 20, "MOVE_RAIN_DANCE" ],
             [ 20, "MOVE_SUNNY_DAY" ],
             [ 20, "MOVE_HAIL" ],
-            [ 30, "MOVE_WEATHER_BALL" ]
+            [ 25, "MOVE_WEATHER_BALL" ],
+            [ 35, "MOVE_HYDRO_PUMP" ],
+            [ 35, "MOVE_FIRE_BLAST" ],
+            [ 35, "MOVE_BLIZZARD" ]
         ],
         "by_tm": [
             "TM03",

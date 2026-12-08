@@ -3217,6 +3217,7 @@ static void BattleControllerPlayer_BeforeMove(BattleSystem *battleSys, BattleCon
         battleCtx->commandNext = BATTLE_CONTROL_TRY_MOVE;
 
         BattleSystem_UpdateLastResort(battleSys, battleCtx);
+        BattleSystem_TryColorChange(battleSys, battleCtx);
     }
 
     BattleSystem_UpdateMetronomeCount(battleSys, battleCtx);

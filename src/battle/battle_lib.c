@@ -220,6 +220,64 @@ void BattleSystem_CallScript(BattleContext *battleCtx, enum NarcID narcID, int f
     NARC_ReadWholeMemberByIndexPair(&battleCtx->battleScript, narcID, file);
 }
 
+void BattleSystem_TryColorChange(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    int moveType;
+
+    if (Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_COLOR_CHANGE
+        || battleCtx->moveCur == MOVE_STRUGGLE) {
+        return;
+    }
+
+    // These moves only set their type partway through their own scripts.
+    switch (battleCtx->moveCur) {
+    case MOVE_HIDDEN_POWER:
+        moveType = HiddenPower_CalcType(ATTACKING_MON.hpIV,
+            ATTACKING_MON.attackIV,
+            ATTACKING_MON.defenseIV,
+            ATTACKING_MON.speedIV,
+            ATTACKING_MON.spAttackIV,
+            ATTACKING_MON.spDefenseIV);
+        break;
+    case MOVE_WEATHER_BALL:
+        moveType = TYPE_NORMAL;
+
+        if (NO_CLOUD_NINE) {
+            if (WEATHER_IS_RAIN) {
+                moveType = TYPE_WATER;
+            }
+            if (WEATHER_IS_SAND) {
+                moveType = TYPE_ROCK;
+            }
+            if (WEATHER_IS_SUN) {
+                moveType = TYPE_FIRE;
+            }
+            if (WEATHER_IS_HAIL) {
+                moveType = TYPE_ICE;
+            }
+        }
+        break;
+    case MOVE_NATURAL_GIFT:
+        if (Battler_NaturalGiftPower(battleCtx, battleCtx->attacker) == 0) {
+            return; // no berry, so the move fails
+        }
+        moveType = Battler_NaturalGiftType(battleCtx, battleCtx->attacker);
+        break;
+    default:
+        moveType = CURRENT_MOVE_DATA.type;
+        break;
+    }
+
+    // Curse's ??? type is never copied.
+    if (moveType == TYPE_MYSTERY
+        || (ATTACKING_MON.type1 == moveType && ATTACKING_MON.type2 == moveType)) {
+        return;
+    }
+
+    battleCtx->msgTemp = moveType;
+    BattleSystem_CallScript(battleCtx, NARC_INDEX_BATTLE__SKILL__SUB_SEQ, subscript_color_change);
+}
+
 BOOL BattleSystem_PopScript(BattleContext *battleCtx)
 {
     if (battleCtx->scriptStackPointer) {
@@ -4239,31 +4297,6 @@ BOOL BattleSystem_TriggerAbilityOnHit(BattleSystem *battleSys, BattleContext *ba
             battleCtx->msgBattlerTemp = battleCtx->defender;
 
             *subscript = subscript_paralyze;
-            result = TRUE;
-        }
-        break;
-
-    case ABILITY_COLOR_CHANGE:
-        u8 moveType;
-
-        if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_NORMALIZE) {
-            moveType = TYPE_NORMAL;
-        } else if (battleCtx->moveType) {
-            moveType = battleCtx->moveType;
-        } else {
-            moveType = CURRENT_MOVE_DATA.type;
-        }
-
-        if (DEFENDING_MON.curHP
-            && (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
-            && battleCtx->moveCur != MOVE_STRUGGLE
-            && (DEFENDER_SELF_TURN_FLAGS.physicalDamageTaken || DEFENDER_SELF_TURN_FLAGS.specialDamageTaken)
-            && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE
-            && CURRENT_MOVE_DATA.power
-            && BattleMon_Get(battleCtx, battleCtx->defender, BATTLEMON_TYPE_1, NULL) != moveType
-            && BattleMon_Get(battleCtx, battleCtx->defender, BATTLEMON_TYPE_2, NULL) != moveType) {
-            *subscript = subscript_color_change;
-            battleCtx->msgTemp = moveType;
             result = TRUE;
         }
         break;

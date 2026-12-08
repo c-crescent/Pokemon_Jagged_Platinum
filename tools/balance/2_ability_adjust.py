@@ -13,7 +13,7 @@ FLAT={'Rain Dish':10,'Hydration':10,'Flower Gift':20,'Forecast':15,'Leaf Guard':
 'Levitate':10,'Serene Grace':10,'Thick Fat':10,'Filter':10,'Solid Rock':10,'Download':10,'Trace':10,
 'Sand Stream':10,'Snow Warning':10,'Unaware':10,'Sturdy':5,'Volt Absorb':5,'Water Absorb':5,'Flash Fire':5,
 'Motor Drive':5,'Storm Drain':5,'Lightning Rod':5,'Natural Cure':5,'Mold Breaker':5,'Scrappy':5,'Dry Skin':10,
-'Heatproof':5,'Shed Skin':5,'No Guard':5,'Super Luck':5,'Sniper':5,'Stall':-10,'Klutz':-15}
+'Color Change':20,'Heatproof':5,'Shed Skin':5,'No Guard':5,'Super Luck':5,'Sniper':5,'Stall':-10,'Klutz':-15}
 SETTER=25  # team-wide value of permanent weather, on top of the setter's own 1.5x STAB
 PLANNED={'Torkoal':'Drought','Ninetales':'Drought','Politoed':'Drizzle','Pelipper':'Drizzle'}
 def val(a,r):

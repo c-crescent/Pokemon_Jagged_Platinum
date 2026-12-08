@@ -75,6 +75,18 @@ void BattleSystem_LoadScript(BattleContext *battleCtx, enum NarcID narcID, int f
 void BattleSystem_CallScript(BattleContext *battleCtx, enum NarcID narcID, int file);
 
 /**
+ * @brief Color Change (changed in this hack to work like Protean): before the
+ * attacker uses its current move, turn it into that move's type.
+ *
+ * Must be called right after the move's script has been loaded; the type change
+ * is called as a subscript, which then returns to the start of the move script.
+ *
+ * @param battleSys
+ * @param battleCtx
+ */
+void BattleSystem_TryColorChange(BattleSystem *battleSys, BattleContext *battleCtx);
+
+/**
  * @brief Pop a script from the stack, if one is present, and load it for
  * execution.
  *

@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 65,
+        "hp": 75,
         "attack": 50,
-        "defense": 70,
+        "defense": 95,
         "speed": 65,
-        "special_attack": 95,
-        "special_defense": 80
+        "special_attack": 115,
+        "special_defense": 100
     },
-    "types": [ "TYPE_PSYCHIC", "TYPE_PSYCHIC" ],
+    "types": [ "TYPE_PSYCHIC", "TYPE_STEEL" ],
     "catch_rate": 45,
     "base_exp_reward": 147,
     "ev_yields": {
@@ -43,11 +43,14 @@
             [ 22, "MOVE_TAKE_DOWN" ],
             [ 22, "MOVE_LAST_RESORT" ],
             [ 25, "MOVE_YAWN" ],
+            [ 26, "MOVE_EXTRASENSORY" ],
             [ 30, "MOVE_PSYWAVE" ],
+            [ 31, "MOVE_FLASH_CANNON" ],
             [ 33, "MOVE_DOUBLE_EDGE" ],
+            [ 36, "MOVE_WISH" ],
             [ 38, "MOVE_HEAL_BELL" ],
             [ 41, "MOVE_SAFEGUARD" ],
-            [ 46, "MOVE_EXTRASENSORY" ],
+            [ 43, "MOVE_HYPER_VOICE" ],
             [ 49, "MOVE_HEALING_WISH" ]
         ],
         "by_tm": [
@@ -88,6 +91,7 @@
             "TM86",
             "TM87",
             "TM90",
+            "TM91",
             "TM92"
         ],
         "by_tutor": [

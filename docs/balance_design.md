@@ -235,3 +235,19 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Swords Dance (32), Shadow Claw (37) and Earthquake (45). Level 1 copy of Tail Whip dropped
   (20 entries). Abilities unchanged. Attack was left at 80 because the user treats **Thick Club** as
   common for balance and will add a guaranteed way to get one.
+- **Castform** (after Renegade Platinum, keeping HP/Atk/Def): SpA 70 → **105**, Spe 70 → **95**
+  (BST 420 → 480). Weather Ball moved from 30 to 25; adds Hydro Pump, Fire Blast and Blizzard (35)
+  (11 entries). Forecast kept.
+- **Chimecho** (scaled-down Mega Chimecho): 65/50/70/95/80/65 → **75**/50/**95/115/100**/65
+  (BST 425 → 500). Psychic → **Psychic/Steel**. Extrasensory moved from 46 to 26; adds Flash Cannon
+  (31, and TM91), Wish (36) and Hyper Voice (43) (18 entries). Levitate kept.
+- **Mightyena** (pack hunter): 70/90/70/60/60/70 → **75/110/75**/60/**70/95** (BST 420 → 485). Adds
+  Fire, Ice and Thunder Fang (23); Crunch moved from 51 to 28 and Sucker Punch from 60 to 38. Level 1
+  copy of Bite dropped (20 entries). Abilities unchanged.
+- **Quagsire**: left unchanged by user choice. Don't propose it again.
+- **Color Change** now works like **Protean**: just before using a move, the user becomes that move's
+  type (`BattleSystem_TryColorChange`). It no longer reacts to being hit. Covers Hidden Power, Weather
+  Ball, Natural Gift and moves called by Sleep Talk, Metronome, Mirror Move and the like. Struggle and
+  Curse's ??? type are ignored. Valued +20 in the report.
+- **Kecleon**: 60/90/70/60/120/40 → **70/100/80**/60/120/**50** (BST 440 → 480). Adds Fake Out (25) and
+  Recover (46); Shadow Claw moved to 31 and Sucker Punch to 37 (19 entries).
