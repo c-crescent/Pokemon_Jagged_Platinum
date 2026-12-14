@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 46
-- B (490–534): 113
-- C (440–489): 61
+- B (490–534): 114
+- C (440–489): 60
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -39,7 +39,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Mixed | Shield Dust |
 | 460 | 460 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Mixed | Illuminate, Swarm |
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
-| 465 | 460 | +5 Volt Absorb | Lanturn | Water/Electric | Weak offense |  | Mixed | Volt Absorb, Illuminate |
 | 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 467 | 467 | +0 Sticky Hold | Swalot | Poison | Weak offense |  | Mixed | Liquid Ooze, Sticky Hold |
@@ -167,13 +166,13 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 540 | 535 | +5 | Magnezone | Electric/Steel | 70/70/115/130/90/60 | Special |  | Mixed | A | Magnet Pull, Sturdy |
 | 538 | 523 | +15 | Luxray | Electric | 80/120/79/95/79/70 | Mixed |  | Mixed | A | Rivalry, Intimidate |
 | 530 | 525 | +5 | Jolteon | Electric | 65/65/60/110/95/130 | Special | Y | Special | B | Volt Absorb |
+| 509 | 504 | +5 | Lanturn | Water/Electric | 125/58/68/100/86/67 | Special |  | Mixed | B | Volt Absorb, Water Absorb |
 | 500 | 500 | +0 | Ampharos | Electric | 90/75/75/115/90/55 | Special |  | Mixed | B | Static |
 | 480 | 480 | +0 | Electrode | Electric | 60/50/70/80/80/140 | Weak offense | Y | Frail | C | Soundproof, Static |
 | 480 | 475 | +5 | Manectric | Electric | 70/75/60/105/60/105 | Special | Y | Frail | C | Static, Lightning Rod |
 | 475 | 475 | +0 | Minun | Electric | 75/40/70/90/105/95 | Special | Y | Special | C | Minus |
 | 475 | 475 | +0 | Plusle | Electric | 60/50/60/110/80/115 | Special | Y | Frail | C | Plus |
 | 475 | 475 | +0 | Raichu | Electric | 60/90/55/90/80/100 | Mixed | Y | Frail | C | Static |
-| 465 | 460 | +5 | Lanturn | Water/Electric | 125/58/58/76/76/67 | Weak offense |  | Mixed | C | Volt Absorb, Illuminate |
 | 465 | 460 | +5 | Pachirisu | Electric | 80/45/90/45/105/95 | Weak offense | Y | Mixed | C | Volt Absorb, Pickup |
 | 450 | 440 | +10 | Rotom | Electric/Ghost | 50/50/77/95/77/91 | Special | Y | Frail | C | Levitate |
 
@@ -516,6 +515,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 517 | 502 | +15 | Masquerain | Bug/Water | 70/60/62/110/100/100 | Special | Y | Special | B | Intimidate |
 | 515 | 515 | +0 | Tentacruel | Water/Poison | 80/70/65/80/120/100 | Weak offense | Y | Special | B | Clear Body, Liquid Ooze |
 | 510 | 410 | +100 | Azumarill | Water | 100/50/80/50/80/50 | Physical (via ability) |  | Mixed | B | Thick Fat, Huge Power |
+| 509 | 504 | +5 | Lanturn | Water/Electric | 125/58/68/100/86/67 | Special |  | Mixed | B | Volt Absorb, Water Absorb |
 | 509 | 450 | +59 | Seaking | Water | 80/92/65/65/80/68 | Physical |  | Special | B | Swift Swim, Water Veil |
 | 505 | 500 | +5 | Poliwrath | Water/Fighting | 90/85/95/70/90/70 | Weak offense |  | Mixed | B | Water Absorb, Damp |
 | 500 | 500 | +0 | Golduck | Water | 80/82/78/95/80/85 | Special | Y | Mixed | B | Damp, Cloud Nine |
@@ -532,6 +532,5 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 450 | +20 | Bibarel | Normal/Water | 94/100/65/55/65/71 | Physical |  | Mixed | C | Simple, Unaware |
 | 468 | 468 | +0 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | C | Hyper Cutter, Shell Armor |
 | 468 | 468 | +0 | Whiscash | Water/Ground | 110/78/73/76/71/60 | Weak offense |  | Mixed | C | Oblivious, Anticipation |
-| 465 | 460 | +5 | Lanturn | Water/Electric | 125/58/58/76/76/67 | Weak offense |  | Mixed | C | Volt Absorb, Illuminate |
 | 435 | 430 | +5 | Quagsire | Water/Ground | 95/85/85/65/65/35 | Weak offense |  | Mixed | D | Damp, Water Absorb |
 | 405 | 405 | +0 | Delibird | Ice/Water | 45/55/45/105/45/110 | Special | Y | Frail | D | Vital Spirit, Hustle |

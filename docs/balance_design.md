@@ -334,3 +334,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   evolving, instead of Renegade's level 1), Super Fang (34), Close Combat (42), Heal Bell (46),
   Double-Edge (50) and Outrage (54); Crunch moved from 59 to 30; adds Drain Punch (32). The level 1
   Tail Whip and Charm were dropped (20 entries). Abilities unchanged (Intimidate/Quick Feet).
+- **Lanturn** (bulky special attacker and doubles spread-move partner): 125/58/58/76/76/67 →
+  125/58/**68/100/86**/67 (BST 460 → 504). Volt Absorb/Illuminate → Volt Absorb/**Water Absorb**.
+  Level-up follows Renegade's order: Shock Wave (7), Spark 20→12, Charge Beam (18), Bubble Beam
+  30→21, Signal Beam 35→24, Discharge 40→29, Flail 9→33, Thunderbolt (37), Take Down 23→41, Aqua
+  Ring 47→45, Hydro Pump 52→49, Charge 57→53. Stockpile/Swallow/Spit Up stay at 27 (on evolving),
+  which Renegade dropped. Thunder Wave keeps its level (6) and the level 1 copy goes (20 entries).
