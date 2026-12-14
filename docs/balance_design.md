@@ -393,3 +393,4 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   choice. Abilities reordered to Solid Rock/Magma Armor. Level-up follows Renegade's order: adds Ancient
   Power (16), Curse (28) and Yawn (39); Lava Plume 28→22, Earth Power 35→25, Flamethrower 40→35,
   Earthquake 44→43, Eruption 51, Fissure 60→55. Level 1 copies of Ember and Magnitude dropped (18 entries).
+- **Skarmory**: left unchanged by user choice (it already gains from the Sturdy rework). Don't propose it again.
