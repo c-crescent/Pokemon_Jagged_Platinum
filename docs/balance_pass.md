@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 46
-- B (490–534): 110
-- C (440–489): 64
+- B (490–534): 111
+- C (440–489): 63
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -39,7 +39,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Mixed | Shield Dust |
 | 460 | 460 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Mixed | Illuminate, Swarm |
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
-| 464 | 430 | +34 Guts | Swellow | Normal/Flying | Weak offense | Y | Frail | Guts |
 | 464 | 450 | +14 Tinted Lens | Venomoth | Bug/Poison | Special | Y | Frail | Shield Dust, Tinted Lens |
 | 465 | 450 | +15 Intimidate | Granbull | Normal | Physical |  | Physical | Intimidate, Quick Feet |
 | 465 | 460 | +5 Volt Absorb | Lanturn | Water/Electric | Weak offense |  | Mixed | Volt Absorb, Illuminate |
@@ -241,6 +240,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 510 | 460 | +50 | Tropius | Grass/Flying | 99/68/83/72/87/51 | Weak offense |  | Mixed | B | Chlorophyll, Solar Power |
 | 508 | 456 | +52 | Ninjask | Bug/Flying | 61/90/45/50/50/160 | Physical | Y | Frail | B | Speed Boost |
 | 506 | 490 | +16 | Dodrio | Normal/Flying | 70/115/70/60/65/110 | Physical | Y | Frail | B | Reckless, Early Bird |
+| 500 | 465 | +35 | Swellow | Normal/Flying | 60/90/60/80/50/125 | Physical | Y | Frail | B | Guts, Scrappy |
 | 495 | 490 | +5 | Altaria | Dragon/Flying | 75/70/90/70/105/80 | Weak offense |  | Mixed | B | Natural Cure |
 | 490 | 475 | +15 | Staraptor | Normal/Flying | 85/120/70/50/50/100 | Physical | Y | Physical | B | Intimidate |
 | 482 | 465 | +17 | Beautifly | Bug/Flying | 60/70/60/125/60/90 | Special | Y | Frail | C | Swarm, Tinted Lens |
@@ -252,7 +252,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 470 | +0 | Xatu | Psychic/Flying | 65/75/70/95/70/95 | Special | Y | Frail | C | Synchronize, Early Bird |
 | 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
-| 464 | 430 | +34 | Swellow | Normal/Flying | 60/85/60/50/50/125 | Weak offense | Y | Frail | C | Guts |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
 
@@ -367,6 +366,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 504 | 482 | +22 | Ambipom | Normal | 75/100/66/60/66/115 | Physical | Y | Frail | B | Technician, Pickup |
 | 500 | 480 | +20 | Kecleon | Normal | 70/100/80/60/120/50 | Physical |  | Special | B | Color Change |
 | 500 | 490 | +10 | Miltank | Normal | 95/80/105/40/70/100 | Weak offense | Y | Mixed | B | Thick Fat, Scrappy |
+| 500 | 465 | +35 | Swellow | Normal/Flying | 60/90/60/80/50/125 | Physical | Y | Frail | B | Guts, Scrappy |
 | 499 | 455 | +44 | Raticate | Normal | 55/97/70/50/70/113 | Physical | Y | Frail | B | Hustle, Guts |
 | 495 | 480 | +15 | Castform | Normal | 70/70/70/105/70/95 | Special | Y | Frail | B | Forecast |
 | 495 | 490 | +5 | Kangaskhan | Normal | 105/95/80/40/80/90 | Physical | Y | Mixed | B | Early Bird, Scrappy |
@@ -381,7 +381,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 450 | +20 | Bibarel | Normal/Water | 94/100/65/55/65/71 | Physical |  | Mixed | C | Simple, Unaware |
 | 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
 | 465 | 450 | +15 | Granbull | Normal | 90/120/75/60/60/45 | Physical |  | Physical | C | Intimidate, Quick Feet |
-| 464 | 430 | +34 | Swellow | Normal/Flying | 60/85/60/50/50/125 | Weak offense | Y | Frail | C | Guts |
 | 462 | 450 | +12 | Spinda | Normal | 75/75/75/75/75/75 | Weak offense |  | Frail | C | Own Tempo, Iron Fist |
 | 452 | 452 | +0 | Linoone | Normal | 85/85/61/50/61/110 | Weak offense | Y | Frail | C | Pickup, Gluttony |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |

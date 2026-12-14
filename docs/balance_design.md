@@ -318,3 +318,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Spore (24), Knock Off (27), Seed Bomb (30) and Energy Ball (39); the other moves come earlier, with Power
   Whip at 45 (20 entries). Bite stays at a real level (7) rather than Renegade's level 1. Adds Dark Pulse
   (TM79). Ability unchanged (Levitate).
+- **Swellow** (after Renegade Platinum): 60/85/60/50/50/125 → 60/**90**/60/**80**/50/125 (BST 430 → 465).
+  Guts/None → Guts/**Scrappy**. Level-up follows Renegade's order: adds Reversal (23), U-turn (31) and
+  Brave Bird (43); Aerial Ace moved from 37 to 19, Agility from 48 to 27, Air Slash from 60 to 35 and
+  Endeavor from 28 to 39. Extreme Speed takes Hurricane's slot at 47 (Hurricane doesn't exist here;
+  Renegade had Extreme Speed at level 1). Level 1 copies of Focus Energy and Quick Attack dropped
+  (15 entries).
