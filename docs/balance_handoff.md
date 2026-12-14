@@ -40,7 +40,7 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 
 - **Below 470:** all done.
 - **470 to 489 (25 left), lowest eBST first:**
-  Mr. Mime, Hitmonlee, Vespiquen, Cacturne, Raichu, Kingler, Hitmontop, Skuntank, Sunflora, Electrode,
+  Cherrim, Mr. Mime, Hitmonlee, Vespiquen, Cacturne, Raichu, Kingler, Hitmontop, Skuntank, Sunflora, Electrode,
   Manectric, Breloom, Froslass, Gastrodon, Glalie, Exploud, Lopunny, Stantler, Grumpig, Hypno,
   Spiritomb, Dewgong, Octillery, Clefable.
 - **Special cases, judged by hand:** Shedinja, Smeargle, Ditto, Wobbuffet.
