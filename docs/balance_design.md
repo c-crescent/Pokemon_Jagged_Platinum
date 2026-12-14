@@ -358,3 +358,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Dragon Dance (37, earlier than Renegade's 45) and Hydro Pump (49); Aqua Tail 39→25, Earthquake 45→41,
   Rest/Snore 33→22, Future Sight 51→37, Fissure 57→53. Mud Sport keeps its level (6); Water Sport was
   dropped to stay at 20 entries.
+- **Pidgeot** (Mega Pidgeot-inspired fast special attacker; the only one among the Normal/Flying
+  birds): 83/80/75/70/70/91 → 83/80/75/**110/75/105** (BST 469 → 528). Keen Eye/Tangled Feet → **No
+  Guard**/Tangled Feet. Adds Air Cutter (19), Air Slash 60→29, Heat Wave (36, on evolving), Tailwind
+  48→45 and Hyper Voice (50; TM83 is Natural Gift here). Renegade's Atk and Def cuts, its level 1
+  moves and Hurricane were left out. The level 1 copies of Sand Attack, Gust and Quick Attack were
+  dropped (16 entries).

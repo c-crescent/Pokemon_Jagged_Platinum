@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 46
-- B (490–534): 117
-- C (440–489): 57
+- B (490–534): 118
+- C (440–489): 56
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -41,7 +41,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
 | 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
-| 469 | 469 | +0 Tangled Feet | Pidgeot | Normal/Flying | Weak offense | Y | Mixed | Keen Eye, Tangled Feet |
 | 470 | 465 | +5 Super Luck | Absol | Dark | Physical |  | Frail | Pressure, Super Luck |
 | 470 | 450 | +20 Simple | Bibarel | Normal/Water | Physical |  | Mixed | Simple, Unaware |
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
@@ -225,6 +224,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 551 | 515 | +36 | Yanmega | Bug/Flying | 86/76/86/116/56/95 | Special | Y | Physical | A | Speed Boost, Tinted Lens |
 | 535 | 535 | +0 | Crobat | Poison/Flying | 85/90/80/70/80/130 | Physical | Y | Mixed | A | Inner Focus |
 | 534 | 534 | +0 | Charizard | Fire/Flying | 78/84/78/109/85/100 | Special | Y | Mixed | B | Blaze |
+| 533 | 528 | +5 | Pidgeot | Normal/Flying | 83/80/75/110/75/105 | Special | Y | Mixed | B | No Guard, Tangled Feet |
 | 530 | 450 | +80 | Jumpluff | Grass/Flying | 75/55/70/55/85/110 | Weak offense | Y | Special | B | Chlorophyll, Leaf Guard |
 | 525 | 465 | +60 | Mantine | Water/Flying | 65/40/70/80/140/70 | Weak offense |  | Special | B | Swift Swim, Water Absorb |
 | 522 | 430 | +92 | Pelipper | Water/Flying | 60/50/100/85/70/65 | Weak offense |  | Physical | B | Drizzle (planned), Keen Eye |
@@ -245,7 +245,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 455 | +15 | Butterfree | Bug/Flying | 75/45/65/100/100/70 | Special |  | Special | C | Compound Eyes, Tinted Lens |
 | 470 | 465 | +5 | Skarmory | Steel/Flying | 65/80/140/40/70/70 | Weak offense |  | Physical | C | Keen Eye, Sturdy |
 | 470 | 470 | +0 | Xatu | Psychic/Flying | 65/75/70/95/70/95 | Special | Y | Frail | C | Synchronize, Early Bird |
-| 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
@@ -349,6 +348,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 550 | 540 | +10 | Blissey | Normal | 255/10/10/75/135/55 | Weak offense |  | Mixed | A | Natural Cure, Serene Grace |
 | 550 | 540 | +10 | Snorlax | Normal | 160/110/65/65/110/30 | Physical |  | Mixed | A | Immunity, Thick Fat |
 | 545 | 500 | +45 | Ursaring | Normal | 90/130/75/75/75/55 | Physical |  | Mixed | A | Guts, Quick Feet |
+| 533 | 528 | +5 | Pidgeot | Normal/Flying | 83/80/75/110/75/105 | Special | Y | Mixed | B | No Guard, Tangled Feet |
 | 530 | 525 | +5 | Girafarig | Normal/Psychic | 105/80/70/115/70/85 | Special | Y | Mixed | B | Inner Focus, Scrappy |
 | 520 | 505 | +15 | Granbull | Normal/Fighting | 100/125/95/60/80/45 | Physical |  | Mixed | B | Intimidate, Quick Feet |
 | 516 | 506 | +10 | Dunsparce | Normal | 118/95/80/80/78/55 | Physical |  | Mixed | B | Serene Grace, Run Away |
@@ -375,7 +375,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 465 | +15 | Stantler | Normal | 73/95/62/85/65/85 | Physical | Y | Frail | C | Intimidate, Frisk |
 | 477 | 450 | +27 | Furret | Normal | 95/85/65/45/55/105 | Weak offense | Y | Physical | C | Adaptability |
 | 470 | 450 | +20 | Bibarel | Normal/Water | 94/100/65/55/65/71 | Physical |  | Mixed | C | Simple, Unaware |
-| 469 | 469 | +0 | Pidgeot | Normal/Flying | 83/80/75/70/70/91 | Weak offense | Y | Mixed | C | Keen Eye, Tangled Feet |
 | 462 | 450 | +12 | Spinda | Normal | 75/75/75/75/75/75 | Weak offense |  | Frail | C | Own Tempo, Iron Fist |
 | 452 | 452 | +0 | Linoone | Normal | 85/85/61/50/61/110 | Weak offense | Y | Frail | C | Pickup, Gluttony |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
