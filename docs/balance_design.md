@@ -313,3 +313,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   **80/105/65/105/65/75** (BST 458 → 495). Poison → **Poison/Dragon**. Poison Jab moved from 52 to 22;
   adds Dragon Claw (31), Dragon Pulse (40) and Sludge Bomb (49) (16 entries), plus TM02 and TM59.
   Shed Skin kept.
+- **Carnivine** (Renegade Platinum, without its Speed cut): 74/100/72/90/72/46 → 74/**110**/72/**100**/72/46
+  (BST 454 → 474). Learnset follows Renegade's: adds Bug Bite (9), Razor Leaf (15), Sleep Powder and Stun
+  Spore (24), Knock Off (27), Seed Bomb (30) and Energy Ball (39); the other moves come earlier, with Power
+  Whip at 45 (20 entries). Bite stays at a real level (7) rather than Renegade's level 1. Adds Dark Pulse
+  (TM79). Ability unchanged (Levitate).

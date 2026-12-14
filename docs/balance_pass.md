@@ -39,7 +39,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Mixed | Shield Dust |
 | 460 | 460 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Mixed | Illuminate, Swarm |
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
-| 464 | 454 | +10 Levitate | Carnivine | Grass | Mixed |  | Frail | Levitate |
 | 464 | 430 | +34 Guts | Swellow | Normal/Flying | Weak offense | Y | Frail | Guts |
 | 464 | 450 | +14 Tinted Lens | Venomoth | Bug/Poison | Special | Y | Frail | Shield Dust, Tinted Lens |
 | 465 | 450 | +15 Intimidate | Granbull | Normal | Physical |  | Physical | Intimidate, Quick Feet |
@@ -89,6 +88,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 482 | 465 | +17 Tinted Lens | Beautifly | Bug/Flying | Special | Y | Frail | Swarm, Tinted Lens |
 | 482 | 470 | +12 Tinted Lens | Illumise | Bug | Weak offense | Y | Mixed | Oblivious, Tinted Lens |
 | 483 | 483 | +0 Insomnia | Hypno | Psychic | Weak offense |  | Mixed | Insomnia, Forewarn |
+| 484 | 474 | +10 Levitate | Carnivine | Grass | Mixed |  | Frail | Levitate |
 | 485 | 475 | +10 Solid Rock | Corsola | Water/Rock | Special |  | Mixed | Solid Rock, Natural Cure |
 | 485 | 475 | +10 Thick Fat | Dewgong | Water/Ice | Weak offense |  | Mixed | Thick Fat, Hydration |
 | 485 | 480 | +5 Sniper | Octillery | Water | Mixed |  | Frail | Suction Cups, Sniper |
@@ -296,11 +296,11 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 500 | 490 | +10 | Wormadam | Bug/Grass | 80/59/95/105/115/36 | Special |  | Mixed | B | Anticipation, Filter |
 | 495 | 495 | +0 | Cradily | Rock/Grass | 86/81/97/81/107/43 | Weak offense |  | Mixed | B | Suction Cups |
 | 485 | 475 | +10 | Parasect | Bug/Grass | 80/115/100/60/90/30 | Physical |  | Mixed | C | Effect Spore, Dry Skin |
+| 484 | 474 | +10 | Carnivine | Grass | 74/110/72/100/72/46 | Mixed |  | Frail | C | Levitate |
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
 | 479 | 425 | +54 | Sunflora | Grass | 75/75/55/105/85/30 | Special |  | Special | C | Chlorophyll, Solar Power |
 | 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
 | 470 | 450 | +20 | Cherrim | Grass | 70/60/70/87/78/85 | Weak offense | Y | Frail | C | Flower Gift |
-| 464 | 454 | +10 | Carnivine | Grass | 74/100/72/90/72/46 | Mixed |  | Frail | C | Levitate |
 
 ### Ground (21)
 
