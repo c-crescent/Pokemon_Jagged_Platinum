@@ -11,7 +11,7 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
 - **Done:** 64 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
-- **Next:** everything below an eBST of 470 is done. Decide the cutoff before going on to the 470–489 group.
+- **Next:** Forretress (the 470–489 group, lowest eBST first).
 
 ## How to work with the user
 
@@ -36,13 +36,13 @@ The user's preferences so far:
 
 ## Remaining candidates
 
-The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
+The cutoff is now an eBST of **490**: the user chose to go on through the 470–489 group (2026-12-14).
 
 - **Below 470:** all done.
-- **470 to 489 (31):** Absol, Camerupt, Cherrim, Forretress, Hitmonchan, Mr. Mime, Skarmory, Xatu,
-  Hitmonlee, Vespiquen, Cacturne, Kingler, Raichu, Hitmontop, Skuntank, Sunflora, Breloom, Electrode,
-  Exploud, Froslass, Gastrodon, Glalie, Grumpig, Lopunny, Manectric, Stantler, Hypno, Dewgong,
-  Octillery, Spiritomb, Clefable.
+- **470 to 489 (31), lowest eBST first:** Forretress, Absol, Hitmonchan, Camerupt, Skarmory, Xatu,
+  Cherrim, Mr. Mime, Hitmonlee, Vespiquen, Cacturne, Raichu, Kingler, Hitmontop, Skuntank, Sunflora, Electrode,
+  Manectric, Breloom, Froslass, Gastrodon, Glalie, Exploud, Lopunny, Stantler, Grumpig, Hypno,
+  Spiritomb, Dewgong, Octillery, Clefable.
 - **Special cases, judged by hand:** Shedinja, Smeargle, Ditto, Wobbuffet.
 
 ## Open items
