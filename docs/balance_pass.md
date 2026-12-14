@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 47
-- B (490–534): 119
-- C (440–489): 54
+- B (490–534): 120
+- C (440–489): 53
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -43,7 +43,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 470 | 450 | +20 Simple | Bibarel | Normal/Water | Physical |  | Mixed | Simple, Unaware |
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
-| 470 | 460 | +10 Solid Rock | Camerupt | Fire/Ground | Mixed |  | Frail | Magma Armor, Solid Rock |
 | 470 | 450 | +20 Flower Gift | Cherrim | Grass | Weak offense | Y | Frail | Flower Gift |
 | 470 | 460 | +10 Filter | Mr Mime | Psychic | Special | Y | Special | Soundproof, Filter |
 | 470 | 470 | +0 Synchronize | Xatu | Psychic/Flying | Special | Y | Frail | Synchronize, Early Bird |
@@ -206,10 +205,10 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 530 | 530 | +0 | Blaziken | Fire/Fighting | 80/120/70/110/70/80 | Mixed |  | Frail | B | Blaze |
 | 530 | 525 | +5 | Flareon | Fire | 65/130/60/95/110/65 | Mixed |  | Special | B | Flash Fire |
 | 520 | 504 | +16 | Mothim | Bug/Fire | 75/94/55/110/75/95 | Mixed | Y | Frail | B | Swarm, Tinted Lens |
+| 510 | 500 | +10 | Camerupt | Fire/Ground | 70/100/90/125/95/20 | Mixed |  | Mixed | B | Solid Rock, Magma Armor |
 | 510 | 500 | +10 | Magcargo | Fire/Rock | 60/50/150/110/100/30 | Special |  | Mixed | B | Solid Rock, Flame Body |
 | 505 | 500 | +5 | Houndoom | Dark/Fire | 75/90/50/110/80/95 | Mixed | Y | Special | B | Early Bird, Flash Fire |
 | 505 | 500 | +5 | Rapidash | Fire | 65/100/70/80/80/105 | Physical | Y | Frail | B | Run Away, Flash Fire |
-| 470 | 460 | +10 | Camerupt | Fire/Ground | 70/100/70/105/75/40 | Mixed |  | Frail | C | Magma Armor, Solid Rock |
 
 ### Flying (31)
 
@@ -307,6 +306,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 525 | 525 | +0 | Torterra | Grass/Ground | 95/109/105/75/85/56 | Physical |  | Mixed | B | Overgrow |
 | 525 | 515 | +10 | Whiscash | Water/Ground | 110/100/78/76/76/75 | Physical |  | Mixed | B | Hydration, Anticipation |
 | 515 | 500 | +15 | Donphan | Ground | 90/120/120/60/60/50 | Physical |  | Physical | B | Sturdy |
+| 510 | 500 | +10 | Camerupt | Fire/Ground | 70/100/90/125/95/20 | Mixed |  | Mixed | B | Solid Rock, Magma Armor |
 | 510 | 500 | +10 | Claydol | Ground/Psychic | 60/70/105/70/120/75 | Weak offense |  | Mixed | B | Levitate |
 | 510 | 510 | +0 | Gliscor | Ground/Flying | 75/95/125/45/75/95 | Physical | Y | Physical | B | Hyper Cutter, Sand Veil |
 | 500 | 485 | +15 | Golem | Rock/Ground | 80/110/130/55/65/45 | Physical |  | Physical | B | Rock Head, Sturdy |
@@ -314,7 +314,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 495 | 495 | +0 | Nidoqueen | Poison/Ground | 90/82/87/75/85/76 | Weak offense |  | Mixed | B | Poison Point, Rivalry |
 | 485 | 485 | +0 | Sandslash | Ground | 85/110/115/45/65/65 | Physical |  | Physical | C | Sand Veil, Rough Skin |
 | 480 | 475 | +5 | Gastrodon | Water/Ground | 111/83/68/92/82/39 | Special |  | Mixed | C | Sticky Hold, Storm Drain |
-| 470 | 460 | +10 | Camerupt | Fire/Ground | 70/100/70/105/75/40 | Mixed |  | Frail | C | Magma Armor, Solid Rock |
 | 455 | 450 | +5 | Marowak | Ground/Ghost | 75/80/110/50/90/45 | Weak offense |  | Mixed | C | Rock Head, Lightning Rod |
 | 440 | 425 | +15 | Dugtrio | Ground | 35/100/50/50/70/120 | Physical | Y | Frail | C | Sand Veil, Arena Trap |
 | 435 | 430 | +5 | Quagsire | Water/Ground | 95/85/85/65/65/35 | Weak offense |  | Mixed | D | Damp, Water Absorb |

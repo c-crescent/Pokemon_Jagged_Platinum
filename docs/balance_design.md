@@ -6,7 +6,8 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 ## Hard rules
 
 - **Buffs only. Never nerf.** No base stat or ability may get worse. That includes Pokémon already
-  at the top, like Slaking and the pseudo-legendaries.
+  at the top, like Slaking and the pseudo-legendaries. Only the user can make an exception (so far:
+  Camerupt's Speed, lowered for Trick Room); never propose one.
 - **Scope:** final evolutions only (species with no `evolutions` in `res/pokemon/<name>/data.json`),
   excluding legendaries and mythicals. That is 229 species. The excluded list is `LEG` in
   `tools/balance/1_extract.py`.
@@ -386,3 +387,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   (on evolving; Renegade had Mach Punch at level 1), Brick Break (25), Bullet Punch 27, elemental
   punches 29, Close Combat 56→35, Sky Uppercut 43, Focus Punch (45). Adds Shadow Punch (32) for Ghost
   types. Fake Out kept at 1; Tackle, Helping Hand (still a tutor move) and Foresight dropped (20 entries).
+- **Camerupt** (Mega Camerupt-inspired Trick Room cannon): 70/100/70/105/75/40 →
+  70/100/**90/125/95/20** (BST 460 → 500). **Speed lowered from 40 to 20 at the user's request**, an
+  exception to buffs-only, so it moves first under Trick Room. Adds Trick Room (TM92), TM only by user
+  choice. Abilities reordered to Solid Rock/Magma Armor. Level-up follows Renegade's order: adds Ancient
+  Power (16), Curse (28) and Yawn (39); Lava Plume 28→22, Earth Power 35→25, Flamethrower 40→35,
+  Earthquake 44→43, Eruption 51, Fissure 60→55. Level 1 copies of Ember and Magnitude dropped (18 entries).
