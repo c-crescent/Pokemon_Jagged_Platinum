@@ -10,8 +10,8 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
   session, so the user pushes: `git push origin balance-pass`.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
-- **Done:** 71 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom, Skarmory.
-- **Next:** Hitmonlee (the 470–489 group, lowest eBST first).
+- **Done:** 72 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom, Skarmory.
+- **Next:** Vespiquen (the 470–489 group, lowest eBST first).
 
 ## How to work with the user
 
@@ -39,8 +39,8 @@ The user's preferences so far:
 The cutoff is now an eBST of **490**: the user chose to go on through the 470–489 group (2026-12-14).
 
 - **Below 470:** all done.
-- **470 to 489 (23 left), lowest eBST first:**
-  Hitmonlee, Vespiquen, Cacturne, Raichu, Kingler, Hitmontop, Skuntank, Sunflora, Electrode,
+- **470 to 489 (22 left), lowest eBST first:**
+  Vespiquen, Cacturne, Raichu, Kingler, Hitmontop, Skuntank, Sunflora, Electrode,
   Manectric, Breloom, Froslass, Gastrodon, Glalie, Exploud, Lopunny, Stantler, Grumpig, Hypno,
   Spiritomb, Dewgong, Octillery, Clefable.
 - **Special cases, judged by hand:** Shedinja, Smeargle, Ditto, Wobbuffet.

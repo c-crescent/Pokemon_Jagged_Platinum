@@ -43,11 +43,11 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 470 | 450 | +20 Simple | Bibarel | Normal/Water | Physical |  | Mixed | Simple, Unaware |
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
-| 472 | 455 | +17 Reckless | Hitmonlee | Fighting | Physical | Y | Special | Limber, Reckless |
 | 474 | 460 | +14 Tinted Lens | Noctowl | Psychic/Flying | Special |  | Special | Insomnia, Tinted Lens |
 | 474 | 474 | +0 Pressure | Vespiquen | Bug/Flying | Weak offense |  | Mixed | Pressure |
 | 475 | 460 | +15 Intimidate | Ariados | Bug/Poison | Physical |  | Frail | Intimidate, Insomnia |
 | 475 | 475 | +0 Sand Veil | Cacturne | Grass/Dark | Mixed |  | Frail | Sand Veil |
+| 475 | 455 | +20 Unburden | Hitmonlee | Fighting | Physical | Y | Special | Reckless, Unburden |
 | 475 | 475 | +0 Shell Armor | Kingler | Water | Physical |  | Physical | Hyper Cutter, Shell Armor |
 | 475 | 475 | +0 Minus | Minun | Electric | Special | Y | Special | Minus |
 | 475 | 475 | +0 Plus | Plusle | Electric | Special | Y | Frail | Plus |
@@ -185,7 +185,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 490 | 490 | +0 | Primeape | Fighting/Ghost | 80/110/70/60/75/95 | Physical | Y | Special | B | Vital Spirit, Anger Point |
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
 | 477 | 455 | +22 | Hitmontop | Fighting | 50/95/95/35/110/70 | Physical |  | Special | C | Intimidate, Technician |
-| 472 | 455 | +17 | Hitmonlee | Fighting | 50/120/53/35/110/87 | Physical | Y | Special | C | Limber, Reckless |
+| 475 | 455 | +20 | Hitmonlee | Fighting | 50/120/53/35/110/87 | Physical | Y | Special | C | Reckless, Unburden |
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 
 ### Fire (14)

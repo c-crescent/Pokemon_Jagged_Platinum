@@ -414,3 +414,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   (BST 460 → 475). Soundproof/Filter → **Filter/Technician**. Level-up follows Renegade's order: adds
   Nasty Plot (39); Psybeam 25→21, Psychic 39→33, Encore 11→15, Double Slap 15→12. Dazzling Gleam (no
   Fairy type) left out and Recycle dropped, as in Renegade (20 entries).
+- **Hitmonlee** (the kicker of the three Hitmons): stats unchanged by user choice. Limber/Reckless →
+  **Reckless/Unburden**. Level-up follows Renegade's order: Double Kick and Low Kick at 20 (on evolving;
+  Renegade had Low Kick at level 1), Brick Break 17→25, Jump Kick 13→27, Hi Jump Kick 29, Close Combat
+  53→35, Blaze Kick 43, Reversal 57→45. Focus Energy stays at 21 and Fake Out at 1; Tackle and Helping
+  Hand (still a tutor move) dropped (18 entries).
