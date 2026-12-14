@@ -20,8 +20,6 @@ VeilstoneGym_Maylene:
     LockAll
     FacePlayer
     GoToIfBadgeAcquired BADGE_ID_COBBLE, VeilstoneGym_MayleneAfterBadge
-    GetPartyCount VAR_RESULT
-    GoToIfGt VAR_RESULT, 4, VeilstoneGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_VEILSTONE_CITY_GYM
     Message VeilstoneGym_Text_MayleneIntro
     CloseMessage
@@ -136,10 +134,3 @@ VeilstoneGym_MiddlePoster:
     End
 
     .balign 4, 0
-
-VeilstoneGym_PartyTooLarge:
-    Message VeilstoneGym_Text_PartyTooLarge
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End

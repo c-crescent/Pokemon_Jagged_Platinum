@@ -15,6 +15,12 @@ are listed here.
 
 - 100 moves got later-generation power, PP and accuracy, then an accuracy pass. Most damaging moves under 110 BP now hit 100% of the time, and trapping moves are 90% accurate. Sleep, confusion, powder and one-hit KO moves keep their accuracy. See the README for the full table.
 
+## [0.3.2]
+
+### Removed
+
+- Gym Leaders no longer limit how many Pokémon you can bring. You can challenge every Gym Leader with a full party.
+
 ## [0.3.1]
 
 ### Updated

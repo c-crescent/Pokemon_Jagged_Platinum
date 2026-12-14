@@ -62,8 +62,6 @@ EternaGym_Gardenia:
     LockAll
     FacePlayer
     GoToIfBadgeAcquired BADGE_ID_FOREST, EternaGym_Gardenia_AlreadyHaveForestbadge
-    GetPartyCount VAR_RESULT
-    GoToIfGt VAR_RESULT, 4, EternaGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_ETERNA_CITY_GYM
     Message EternaGym_Text_GardeniaIntro
     CloseMessage
@@ -251,10 +249,3 @@ EternaGym_FaceWest:
     SetObjectEventMovementType VAR_0x8007, MOVEMENT_TYPE_LOOK_WEST
     SetObjectEventDir VAR_0x8007, DIR_WEST
     Return
-
-EternaGym_PartyTooLarge:
-    Message EternaGym_Text_PartyTooLarge
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End

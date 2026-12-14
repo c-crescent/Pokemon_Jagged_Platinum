@@ -130,14 +130,6 @@
     {
       "id": "VeilstoneGym_Text_OneDayAtATime",
       "en_US": "One day at a time."
-    },
-    {
-      "id": "VeilstoneGym_Text_PartyTooLarge",
-      "en_US": [
-        "The league dictates you may bring\n",
-        "no more than 4 Pokémon to this battle.\r",
-        "Deposit some before coming back!\r"
-      ]
     }
   ]
 }

@@ -44,8 +44,6 @@ PastoriaGym_Wake:
     LockAll
     FacePlayer
     GoToIfBadgeAcquired BADGE_ID_FEN, PastoriaGym_WakeAlreadyHaveFenBadge
-    GetPartyCount VAR_RESULT
-    GoToIfGt VAR_RESULT, 5, PastoriaGym_PartyTooLarge
     CreateJournalEvent LOCATION_EVENT_GYM_WAS_TOO_TOUGH, MAP_HEADER_PASTORIA_CITY_GYM
     Message PastoriaGym_Text_WakeIntro
     CloseMessage
@@ -148,10 +146,3 @@ PastoriaGym_GymStatueAfterBadge:
     End
 
     .balign 4, 0
-
-PastoriaGym_PartyTooLarge:
-    Message PastoriaGym_Text_PartyTooLarge
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End
