@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 47
-- B (490–534): 118
-- C (440–489): 55
+- B (490–534): 119
+- C (440–489): 54
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -45,7 +45,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
 | 470 | 460 | +10 Solid Rock | Camerupt | Fire/Ground | Mixed |  | Frail | Magma Armor, Solid Rock |
 | 470 | 450 | +20 Flower Gift | Cherrim | Grass | Weak offense | Y | Frail | Flower Gift |
-| 470 | 455 | +15 Iron Fist | Hitmonchan | Fighting | Physical |  | Special | Keen Eye, Iron Fist |
 | 470 | 460 | +10 Filter | Mr Mime | Psychic | Special | Y | Special | Soundproof, Filter |
 | 470 | 470 | +0 Synchronize | Xatu | Psychic/Flying | Special | Y | Frail | Synchronize, Early Bird |
 | 472 | 455 | +17 Reckless | Hitmonlee | Fighting | Physical | Y | Special | Limber, Reckless |
@@ -180,6 +179,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 534 | 534 | +0 | Infernape | Fire/Fighting | 76/104/71/104/71/108 | Mixed | Y | Frail | B | Blaze |
 | 530 | 530 | +0 | Blaziken | Fire/Fighting | 80/120/70/110/70/80 | Mixed |  | Frail | B | Blaze |
 | 525 | 525 | +0 | Lucario | Fighting/Steel | 70/110/70/115/70/90 | Mixed | Y | Frail | B | Steadfast, Inner Focus |
+| 521 | 505 | +16 | Hitmonchan | Fighting | 70/115/89/35/110/86 | Physical | Y | Mixed | B | Iron Fist, Keen Eye |
 | 520 | 505 | +15 | Granbull | Normal/Fighting | 100/125/95/60/80/45 | Physical |  | Mixed | B | Intimidate, Quick Feet |
 | 520 | 410 | +110 | Medicham | Fighting/Psychic | 60/60/75/60/75/80 | Physical (via ability) |  | Frail | B | Pure Power |
 | 518 | 518 | +0 | Gallade | Psychic/Fighting | 68/125/65/65/115/80 | Physical |  | Special | B | Steadfast |
@@ -190,7 +190,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
 | 477 | 455 | +22 | Hitmontop | Fighting | 50/95/95/35/110/70 | Physical |  | Special | C | Intimidate, Technician |
 | 472 | 455 | +17 | Hitmonlee | Fighting | 50/120/53/35/110/87 | Physical | Y | Special | C | Limber, Reckless |
-| 470 | 455 | +15 | Hitmonchan | Fighting | 50/105/79/35/110/76 | Physical |  | Special | C | Keen Eye, Iron Fist |
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 
 ### Fire (14)

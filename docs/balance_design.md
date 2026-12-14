@@ -380,3 +380,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Renegade's order: Slash and Night Slash 22, Swords Dance 25, Psycho Cut 28, Sucker Punch 37; adds
   Megahorn (43) and Knock Off (46, instead of Renegade's level 1). Play Rough (no Fairy type) left out,
   and Snarl (was Assurance) dropped (20 entries). The Dark/Psychic retype was declined.
+- **Hitmonchan** (Iron Fist boxer; the Hitmons are kept apart: Hitmonchan punches, Hitmonlee kicks,
+  Hitmontop supports): 50/105/79/35/110/76 → **70/115/89**/35/110/**86** (BST 455 → 505). Abilities
+  reordered to Iron Fist/Keen Eye. Level-up follows Renegade's order: Mach Punch and Comet Punch at 20
+  (on evolving; Renegade had Mach Punch at level 1), Brick Break (25), Bullet Punch 27, elemental
+  punches 29, Close Combat 56→35, Sky Uppercut 43, Focus Punch (45). Adds Shadow Punch (32) for Ghost
+  types. Fake Out kept at 1; Tackle, Helping Hand (still a tutor move) and Foresight dropped (20 entries).
