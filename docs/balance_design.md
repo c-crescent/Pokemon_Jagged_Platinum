@@ -419,3 +419,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Renegade had Low Kick at level 1), Brick Break 17→25, Jump Kick 13→27, Hi Jump Kick 29, Close Combat
   53→35, Blaze Kick 43, Reversal 57→45. Focus Energy stays at 21 and Fake Out at 1; Tackle and Helping
   Hand (still a tutor move) dropped (18 entries).
+- **Vespiquen** (after Renegade Platinum): stats unchanged by user choice. Pressure/None →
+  **Intimidate**/Pressure. Level-up follows Renegade's order: all three Orders at 21 (on evolving), Air
+  Slash (25), Bug Buzz (37, at a real level instead of Renegade's level 1), Tailwind (45); Toxic 27→29,
+  Power Gem 21→33, Slash 31→17. Adds Fly (HM02); Hurricane doesn't exist here (20 entries).
