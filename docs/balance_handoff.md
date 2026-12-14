@@ -65,6 +65,7 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 - **Flower Gift:** in sun, 1.5x Atk, SpA and SpD for Cherrim and its partner; check Solar Beam and
   Weather Ball damage and the Sunshine form change.
 - **Tail Glow:** +3 SpA.
+- **Defend Order:** +2 Def and +2 SpD with "sharply rose" for each; stops at +6. **Attack Order:** 110 power.
 - **Toxic Boost:** 2x physical damage when poisoned or badly poisoned (try Toxic Orb), none otherwise;
   check the name and description on the summary screen and the in-battle party screen.
 - **Extreme Speed:** priority +2, for every user.

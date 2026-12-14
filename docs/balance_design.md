@@ -423,3 +423,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   **Intimidate**/Pressure. Level-up follows Renegade's order: all three Orders at 21 (on evolving), Air
   Slash (25), Bug Buzz (37, at a real level instead of Renegade's level 1), Tailwind (45); Toxic 27→29,
   Power Gem 21→33, Slash 31→17. Adds Fly (HM02); Hurricane doesn't exist here (20 entries).
+- **Attack Order** (Vespiquen only): power 90 → **110**; high critical-hit ratio kept.
+- **Defend Order** (Vespiquen only): now raises Def and SpD by **+2** each (was +1). Special-cased in
+  `BtlCmd_ChangeStatStage` (`battle_script.c`), beside Tail Glow, for the user's own Defend Order.
+  Description updated. Heal Order was left unchanged by user choice.

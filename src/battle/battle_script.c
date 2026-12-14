@@ -2845,6 +2845,13 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
         statOffset = battleCtx->sideEffectParam - MOVE_SUBSCRIPT_PTR_ATTACK_UP_1_STAGE;
         stageChange = 1;
         battleCtx->scriptTemp = BATTLE_ANIMATION_STAT_BOOST;
+
+        // Defend Order raises Defense and Sp. Def by 2 stages each in this hack
+        if (battleCtx->moveCur == MOVE_DEFEND_ORDER
+            && battleCtx->sideEffectMon == battleCtx->attacker
+            && battleCtx->sideEffectType == SIDE_EFFECT_TYPE_DIRECT) {
+            stageChange = 2;
+        }
     }
 
     if (stageChange > 0) {
