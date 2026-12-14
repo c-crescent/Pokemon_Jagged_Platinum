@@ -10,8 +10,8 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
   session, so the user pushes: `git push origin balance-pass`.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
-- **Done:** 62 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
-- **Next:** Whiscash.
+- **Done:** 63 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
+- **Next:** Pidgeot.
 
 ## How to work with the user
 
@@ -38,8 +38,7 @@ The user's preferences so far:
 
 The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
 
-- **Below 470 (2):** Whiscash,
-  Pidgeot.
+- **Below 470 (1):** Pidgeot.
 - **470 to 489 (31):** Absol, Camerupt, Cherrim, Forretress, Hitmonchan, Mr. Mime, Skarmory, Xatu,
   Hitmonlee, Vespiquen, Cacturne, Kingler, Raichu, Hitmontop, Skuntank, Sunflora, Breloom, Electrode,
   Exploud, Froslass, Gastrodon, Glalie, Grumpig, Lopunny, Manectric, Stantler, Hypno, Dewgong,

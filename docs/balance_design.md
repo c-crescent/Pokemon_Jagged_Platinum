@@ -352,3 +352,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   (49) and Superpower (53); Crabhammer 41→20, Night Slash 36→26, Knock Off 24→33, Swords Dance 48→37,
   Crunch 53→41, Guillotine 60→57, Swift 28→30 (on evolving). Snarl (was Assurance) dropped, as in
   Renegade. Harden, Vice Grip and Leer keep their levels (6, 9, 12) and their level 1 copies go (20 entries).
+- **Whiscash** (Dragon Dance sweeper; the only Water/Ground that sets up): 110/78/73/76/71/60 →
+  110/**100/78**/76/**76/75** (BST 468 → 515). Oblivious/Anticipation → **Hydration**/Anticipation.
+  Level-up follows Renegade's order: adds Earth Power (28), Thrash (30, on evolving), Muddy Water (33),
+  Dragon Dance (37, earlier than Renegade's 45) and Hydro Pump (49); Aqua Tail 39→25, Earthquake 45→41,
+  Rest/Snore 33→22, Future Sight 51→37, Fissure 57→53. Mud Sport keeps its level (6); Water Sport was
+  dropped to stay at 20 entries.
