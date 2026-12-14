@@ -375,3 +375,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   31 (on evolving, instead of Renegade's level 1), Pin Missile (15); Rapid Spin 15→12, Gyro Ball 45→34,
   Explosion 34→42, Iron Defense 40→46. Drill Run (doesn't exist here) left out. The level 1 copies of
   Selfdestruct and Bug Bite were dropped (20 entries).
+- **Absol** (Mega Absol-inspired fast attacker): 65/130/60/75/60/75 → 65/**140**/60/**85**/60/**100**
+  (BST 465 → 510). Abilities reordered to Super Luck/Pressure, as in Renegade. Level-up follows
+  Renegade's order: Slash and Night Slash 22, Swords Dance 25, Psycho Cut 28, Sucker Punch 37; adds
+  Megahorn (43) and Knock Off (46, instead of Renegade's level 1). Play Rough (no Fairy type) left out,
+  and Snarl (was Assurance) dropped (20 entries). The Dark/Psychic retype was declined.

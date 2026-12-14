@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 47
-- B (490–534): 117
-- C (440–489): 56
+- B (490–534): 118
+- C (440–489): 55
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -41,7 +41,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
 | 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
-| 470 | 465 | +5 Super Luck | Absol | Dark | Physical |  | Frail | Pressure, Super Luck |
 | 470 | 450 | +20 Simple | Bibarel | Normal/Water | Physical |  | Mixed | Simple, Unaware |
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
 | 470 | 460 | +10 Solid Rock | Camerupt | Fire/Ground | Mixed |  | Frail | Magma Armor, Solid Rock |
@@ -128,6 +127,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 594 | 450 | +144 | Mawile | Steel/Dark | 50/95/115/55/85/50 | Physical (via ability) |  | Physical | A | Huge Power, Intimidate |
 | 545 | 480 | +65 | Shiftry | Grass/Dark | 90/100/60/90/60/80 | Mixed |  | Frail | A | Chlorophyll, Early Bird |
 | 525 | 525 | +0 | Umbreon | Dark | 95/65/110/60/130/65 | Weak offense |  | Mixed | B | Synchronize |
+| 515 | 510 | +5 | Absol | Dark | 65/140/60/85/60/100 | Physical | Y | Frail | B | Super Luck, Pressure |
 | 512 | 490 | +22 | Persian | Normal/Dark | 70/70/65/100/70/115 | Special | Y | Frail | B | Limber, Technician |
 | 510 | 505 | +5 | Honchkrow | Dark/Flying | 100/125/52/105/52/71 | Mixed |  | Mixed | B | Insomnia, Super Luck |
 | 510 | 510 | +0 | Weavile | Dark/Ice | 70/120/65/45/85/125 | Physical | Y | Special | B | Pressure |
@@ -140,7 +140,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 485 | 485 | +0 | Spiritomb | Ghost/Dark | 50/92/108/92/108/35 | Mixed |  | Mixed | C | Pressure |
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
 | 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
-| 470 | 465 | +5 | Absol | Dark | 65/130/60/75/60/75 | Physical |  | Frail | C | Pressure, Super Luck |
 
 ### Dragon (7)
 
