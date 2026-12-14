@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 46
-- B (490–534): 115
-- C (440–489): 59
+- B (490–534): 116
+- C (440–489): 58
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -41,7 +41,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
 | 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
-| 468 | 468 | +0 Shell Armor | Crawdaunt | Water/Dark | Mixed |  | Frail | Hyper Cutter, Shell Armor |
 | 468 | 468 | +0 Oblivious | Whiscash | Water/Ground | Weak offense |  | Mixed | Oblivious, Anticipation |
 | 469 | 469 | +0 Tangled Feet | Pidgeot | Normal/Flying | Weak offense | Y | Mixed | Keen Eye, Tangled Feet |
 | 470 | 465 | +5 Super Luck | Absol | Dark | Physical |  | Frail | Pressure, Super Luck |
@@ -136,6 +135,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 510 | 510 | +0 | Weavile | Dark/Ice | 70/120/65/45/85/125 | Physical | Y | Special | B | Pressure |
 | 505 | 500 | +5 | Drapion | Poison/Dark | 70/90/110/60/75/95 | Physical | Y | Physical | B | Battle Armor, Sniper |
 | 505 | 500 | +5 | Houndoom | Dark/Fire | 75/90/50/110/80/95 | Mixed | Y | Special | B | Early Bird, Flash Fire |
+| 502 | 468 | +34 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | B | Adaptability, Hyper Cutter |
 | 500 | 485 | +15 | Mightyena | Dark | 75/110/75/60/70/95 | Physical | Y | Frail | B | Intimidate, Quick Feet |
 | 496 | 460 | +36 | Sharpedo | Water/Dark | 70/120/40/95/40/95 | Mixed | Y | Frail | B | Speed Boost, Rough Skin |
 | 490 | 490 | +0 | Sableye | Dark/Ghost | 50/85/115/85/105/50 | Weak offense |  | Mixed | B | Keen Eye, Stall |
@@ -143,7 +143,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
 | 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
 | 470 | 465 | +5 | Absol | Dark | 65/130/60/75/60/75 | Physical |  | Frail | C | Pressure, Super Luck |
-| 468 | 468 | +0 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | C | Hyper Cutter, Shell Armor |
 
 ### Dragon (7)
 
@@ -517,6 +516,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 509 | 504 | +5 | Lanturn | Water/Electric | 125/58/68/100/86/67 | Special |  | Mixed | B | Volt Absorb, Water Absorb |
 | 509 | 450 | +59 | Seaking | Water | 80/92/65/65/80/68 | Physical |  | Special | B | Swift Swim, Water Veil |
 | 505 | 500 | +5 | Poliwrath | Water/Fighting | 90/85/95/70/90/70 | Weak offense |  | Mixed | B | Water Absorb, Damp |
+| 502 | 468 | +34 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | B | Adaptability, Hyper Cutter |
 | 500 | 500 | +0 | Golduck | Water | 80/82/78/95/80/85 | Special | Y | Mixed | B | Damp, Cloud Nine |
 | 500 | 500 | +0 | Wailord | Water | 170/90/45/90/45/60 | Mixed |  | Mixed | B | Water Veil, Oblivious |
 | 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Poison Point, Swift Swim |
@@ -529,7 +529,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 475 | +5 | Gastrodon | Water/Ground | 111/83/68/92/82/39 | Special |  | Mixed | C | Sticky Hold, Storm Drain |
 | 475 | 475 | +0 | Kingler | Water | 55/130/115/50/50/75 | Physical |  | Physical | C | Hyper Cutter, Shell Armor |
 | 470 | 450 | +20 | Bibarel | Normal/Water | 94/100/65/55/65/71 | Physical |  | Mixed | C | Simple, Unaware |
-| 468 | 468 | +0 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | C | Hyper Cutter, Shell Armor |
 | 468 | 468 | +0 | Whiscash | Water/Ground | 110/78/73/76/71/60 | Weak offense |  | Mixed | C | Oblivious, Anticipation |
 | 435 | 430 | +5 | Quagsire | Water/Ground | 95/85/85/65/65/35 | Weak offense |  | Mixed | D | Damp, Water Absorb |
 | 405 | 405 | +0 | Delibird | Ice/Water | 45/55/45/105/45/110 | Special | Y | Frail | D | Vital Spirit, Hustle |

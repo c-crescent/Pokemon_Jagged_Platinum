@@ -346,3 +346,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   54→47, Gunk Shot 60→51. Renegade's level 1 Gunk Shot and Seed Bomb were left out (Seed Bomb is a
   tutor move), and the level 1 copies of Yawn, Poison Gas and Sludge were dropped (18 entries).
   Abilities unchanged (Liquid Ooze/Sticky Hold).
+- **Crawdaunt** (after Renegade Platinum; the slow Adaptability brawler, set apart from Sharpedo):
+  stats unchanged by user choice. Hyper Cutter/Shell Armor → **Adaptability**/Hyper Cutter. Level-up
+  follows Renegade's: adds Aqua Jet (8), Double Hit (17), Switcheroo (29), Payback (45), Dragon Dance
+  (49) and Superpower (53); Crabhammer 41→20, Night Slash 36→26, Knock Off 24→33, Swords Dance 48→37,
+  Crunch 53→41, Guillotine 60→57, Swift 28→30 (on evolving). Snarl (was Assurance) dropped, as in
+  Renegade. Harden, Vice Grip and Leer keep their levels (6, 9, 12) and their level 1 copies go (20 entries).
