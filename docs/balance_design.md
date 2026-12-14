@@ -328,3 +328,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   70/65/**65/110/85/100** (BST 450 → 495). Bug/Poison → **Bug/Psychic** (Venonat stays Bug/Poison).
   Psychic moved from 55 to 38 and Bug Buzz from 59 to 46; adds Morning Sun (42). The level 1 copy of
   Supersonic was dropped (18 entries). Sludge Bomb stays on TM36. Abilities unchanged (Shield Dust/Tinted Lens).
+- **Granbull** (bulldog boxer; the only Normal/Fighting Pokémon): 90/120/75/60/60/45 →
+  **100/125/95**/60/**80**/45 (BST 450 → 505). Normal → **Normal/Fighting** (Snubbull stays Normal).
+  Level-up follows Renegade's additions, without Play Rough (no Fairy type): Lovely Kiss (23, on
+  evolving, instead of Renegade's level 1), Super Fang (34), Close Combat (42), Heal Bell (46),
+  Double-Edge (50) and Outrage (54); Crunch moved from 59 to 30; adds Drain Punch (32). The level 1
+  Tail Whip and Charm were dropped (20 entries). Abilities unchanged (Intimidate/Quick Feet).

@@ -10,8 +10,8 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
   session, so the user pushes: `git push origin balance-pass`.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
-- **Done:** 58 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
-- **Next:** Granbull.
+- **Done:** 59 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom.
+- **Next:** Lanturn.
 
 ## How to work with the user
 
@@ -38,7 +38,7 @@ The user's preferences so far:
 
 The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
 
-- **Below 470 (6):** Granbull, Lanturn, Swalot, Crawdaunt, Whiscash,
+- **Below 470 (5):** Lanturn, Swalot, Crawdaunt, Whiscash,
   Pidgeot.
 - **470 to 489 (31):** Absol, Camerupt, Cherrim, Forretress, Hitmonchan, Mr. Mime, Skarmory, Xatu,
   Hitmonlee, Vespiquen, Cacturne, Kingler, Raichu, Hitmontop, Skuntank, Sunflora, Breloom, Electrode,
@@ -68,7 +68,7 @@ The cutoff is **not decided**. The agent suggested stopping at an eBST of 470.
   check the name and description on the summary screen and the in-battle party screen.
 - **Extreme Speed:** priority +2, for every user.
 - **Retyped Pokémon:** check effectiveness and the summary screen, for example Mothim (Bug/Fire), Seviper (Poison/Dragon),
-  Marowak (Ground/Ghost), Chimecho (Psychic/Steel), Noctowl (Psychic/Flying) and Venomoth (Bug/Psychic).
+  Marowak (Ground/Ghost), Chimecho (Psychic/Steel), Noctowl (Psychic/Flying), Venomoth (Bug/Psychic) and Granbull (Normal/Fighting).
 
 ## Tools
 
