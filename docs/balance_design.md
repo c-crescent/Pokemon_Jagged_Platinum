@@ -394,3 +394,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Power (16), Curse (28) and Yawn (39); Lava Plume 28→22, Earth Power 35→25, Flamethrower 40→35,
   Earthquake 44→43, Eruption 51, Fissure 60→55. Level 1 copies of Ember and Magnitude dropped (18 entries).
 - **Skarmory**: left unchanged by user choice (it already gains from the Sturdy rework). Don't propose it again.
+- **Xatu** (Galarian Articuno-inspired Calm Mind sweeper; faster than Noctowl, with Recover instead of
+  sleep): 65/75/70/95/70/95 → **75**/75/**80/110/90**/95 (BST 470 → 525). Abilities unchanged
+  (Freezing Glare, Hurricane and Competitive don't exist here). Level-up follows Renegade's order:
+  Confusion (14), Air Cutter (17), Ominous Wind 47→19, Air Slash (25), Wish 30→26, Psychic 59→30;
+  Tailwind stays at 27 (Renegade had it at level 1). Adds Calm Mind (33, also TM04) and Recover (46).
+  Lucky Chant and Me First dropped; Smelling Salt kept at 8 (20 entries).

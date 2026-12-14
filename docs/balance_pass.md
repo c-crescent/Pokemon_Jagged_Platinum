@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 47
-- B (490–534): 120
-- C (440–489): 53
+- B (490–534): 121
+- C (440–489): 52
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -45,7 +45,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
 | 470 | 450 | +20 Flower Gift | Cherrim | Grass | Weak offense | Y | Frail | Flower Gift |
 | 470 | 460 | +10 Filter | Mr Mime | Psychic | Special | Y | Special | Soundproof, Filter |
-| 470 | 470 | +0 Synchronize | Xatu | Psychic/Flying | Special | Y | Frail | Synchronize, Early Bird |
 | 472 | 455 | +17 Reckless | Hitmonlee | Fighting | Physical | Y | Special | Limber, Reckless |
 | 474 | 460 | +14 Tinted Lens | Noctowl | Psychic/Flying | Special |  | Special | Insomnia, Tinted Lens |
 | 474 | 474 | +0 Pressure | Vespiquen | Bug/Flying | Weak offense |  | Mixed | Pressure |
@@ -224,6 +223,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 533 | 528 | +5 | Pidgeot | Normal/Flying | 83/80/75/110/75/105 | Special | Y | Mixed | B | No Guard, Tangled Feet |
 | 530 | 450 | +80 | Jumpluff | Grass/Flying | 75/55/70/55/85/110 | Weak offense | Y | Special | B | Chlorophyll, Leaf Guard |
 | 525 | 465 | +60 | Mantine | Water/Flying | 65/40/70/80/140/70 | Weak offense |  | Special | B | Swift Swim, Water Absorb |
+| 525 | 525 | +0 | Xatu | Psychic/Flying | 75/75/80/110/90/95 | Special | Y | Mixed | B | Synchronize, Early Bird |
 | 522 | 430 | +92 | Pelipper | Water/Flying | 60/50/100/85/70/65 | Weak offense |  | Physical | B | Drizzle (planned), Keen Eye |
 | 517 | 498 | +19 | Drifblim | Ghost/Flying | 150/80/44/90/54/80 | Special |  | Mixed | B | Aftermath, Unburden |
 | 515 | 515 | +0 | Aerodactyl | Rock/Flying | 80/105/65/60/75/130 | Physical | Y | Special | B | Rock Head, Pressure |
@@ -241,7 +241,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 474 | 460 | +14 | Noctowl | Psychic/Flying | 100/50/50/90/100/70 | Special |  | Special | C | Insomnia, Tinted Lens |
 | 474 | 474 | +0 | Vespiquen | Bug/Flying | 70/80/102/80/102/40 | Weak offense |  | Mixed | C | Pressure |
 | 470 | 455 | +15 | Butterfree | Bug/Flying | 75/45/65/100/100/70 | Special |  | Special | C | Compound Eyes, Tinted Lens |
-| 470 | 470 | +0 | Xatu | Psychic/Flying | 65/75/70/95/70/95 | Special | Y | Frail | C | Synchronize, Early Bird |
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 | 416 | 411 | +5 | Chatot | Normal/Flying | 76/65/45/92/42/91 | Special | Y | Frail | D | Scrappy, Tangled Feet |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
@@ -414,6 +413,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 528 | 518 | +10 | Gardevoir | Psychic | 68/65/65/125/115/80 | Special |  | Special | B | Synchronize, Trace |
 | 525 | 525 | +0 | Espeon | Psychic | 65/65/60/130/95/110 | Special | Y | Special | B | Synchronize |
 | 525 | 520 | +5 | Starmie | Water/Psychic | 60/75/85/100/85/115 | Special | Y | Frail | B | Illuminate, Natural Cure |
+| 525 | 525 | +0 | Xatu | Psychic/Flying | 75/75/80/110/90/95 | Special | Y | Mixed | B | Synchronize, Early Bird |
 | 520 | 410 | +110 | Medicham | Fighting/Psychic | 60/60/75/60/75/80 | Physical (via ability) |  | Frail | B | Pure Power |
 | 518 | 518 | +0 | Gallade | Psychic/Fighting | 68/125/65/65/115/80 | Physical |  | Special | B | Steadfast |
 | 511 | 495 | +16 | Venomoth | Bug/Psychic | 70/65/65/110/85/100 | Special | Y | Special | B | Shield Dust, Tinted Lens |
@@ -430,7 +430,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 470 | +10 | Grumpig | Psychic | 80/45/65/90/110/80 | Special |  | Special | C | Thick Fat, Own Tempo |
 | 474 | 460 | +14 | Noctowl | Psychic/Flying | 100/50/50/90/100/70 | Special |  | Special | C | Insomnia, Tinted Lens |
 | 470 | 460 | +10 | Mr Mime | Psychic | 40/45/65/100/120/90 | Special | Y | Special | C | Soundproof, Filter |
-| 470 | 470 | +0 | Xatu | Psychic/Flying | 65/75/70/95/70/95 | Special | Y | Frail | C | Synchronize, Early Bird |
 | 425 | 405 | +20 | Wobbuffet ⚑ | Psychic | 190/33/58/33/58/33 | Weak offense |  | Mixed | D | Shadow Tag |
 | 418 | 408 | +10 | Unown ⚑ | Psychic | 48/72/48/144/48/48 | Special |  | Frail | D | Levitate, Wonder Guard |
 
