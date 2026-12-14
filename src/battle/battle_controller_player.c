@@ -3349,6 +3349,7 @@ static void BattleControllerPlayer_UpdateHP(BattleSystem *battleSys, BattleConte
     if (battleCtx->damage) {
         int itemEffect = Battler_HeldItemEffect(battleCtx, battleCtx->defender);
         int itemPower = Battler_HeldItemPower(battleCtx, battleCtx->defender, 0);
+        BOOL sturdyActivated = FALSE;
 
         GF_ASSERT(battleCtx->damage < 0);
 
@@ -3385,7 +3386,16 @@ static void BattleControllerPlayer_UpdateHP(BattleSystem *battleSys, BattleConte
             battleCtx->damage = (DEFENDING_MON.curHP - 1) * -1;
         }
 
-        if (DEFENDER_TURN_FLAGS.enduring == 0) {
+        // Sturdy (Gen 5+): survive a hit that would KO from full HP with 1 HP left.
+        // Checked before the Focus items so a Focus Sash is not used up needlessly.
+        if (DEFENDER_TURN_FLAGS.enduring == 0
+            && DEFENDING_MON.curHP == DEFENDING_MON.maxHP
+            && DEFENDING_MON.curHP + battleCtx->damage <= 0
+            && Battler_IgnorableAbility(battleCtx, battleCtx->attacker, battleCtx->defender, ABILITY_STURDY) == TRUE) {
+            sturdyActivated = TRUE;
+        }
+
+        if (DEFENDER_TURN_FLAGS.enduring == 0 && sturdyActivated == FALSE) {
             if (itemEffect == HOLD_EFFECT_MAYBE_ENDURE && (BattleSystem_RandNext(battleSys) % 100) < itemPower) {
                 DEFENDER_SELF_TURN_FLAGS.focusItemActivated = TRUE;
             }
@@ -3395,11 +3405,11 @@ static void BattleControllerPlayer_UpdateHP(BattleSystem *battleSys, BattleConte
             }
         }
 
-        if ((DEFENDER_TURN_FLAGS.enduring || DEFENDER_SELF_TURN_FLAGS.focusItemActivated)
+        if ((DEFENDER_TURN_FLAGS.enduring || DEFENDER_SELF_TURN_FLAGS.focusItemActivated || sturdyActivated)
             && DEFENDING_MON.curHP + battleCtx->damage <= 0) {
             battleCtx->damage = (DEFENDING_MON.curHP - 1) * -1;
 
-            if (DEFENDER_TURN_FLAGS.enduring) {
+            if (DEFENDER_TURN_FLAGS.enduring || sturdyActivated) {
                 battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED;
             } else {
                 battleCtx->moveStatusFlags |= MOVE_STATUS_ENDURED_ITEM;

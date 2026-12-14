@@ -364,3 +364,14 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   48→45 and Hyper Voice (50; TM83 is Natural Gift here). Renegade's Atk and Def cuts, its level 1
   moves and Hurricane were left out. The level 1 copies of Sand Attack, Gust and Quick Attack were
   dropped (16 entries).
+- **Sturdy** changed for every user (Gen 5+): at full HP, a hit that would KO leaves the Pokémon at
+  1 HP ("endured the hit!"). It still blocks one-hit KO moves, Mold Breaker ignores it, and it is checked
+  before Focus Sash so the Sash isn't used up (`BattleControllerPlayer_UpdateHP` in
+  `battle_controller_player.c`). Only direct move damage; Future Sight, Pursuit on switch-out and
+  confusion self-hits don't trigger it. Description updated. Valued at +15 in eBST (was +5). Affects
+  21 species, including Skarmory, Steelix, Magnezone, Aggron, Golem, Shuckle, Bastiodon and Sudowoodo.
+- **Forretress** (hazard setter): stats unchanged by user choice; Sturdy now works as above.
+  Level-up follows Renegade's order: Toxic Spikes gets a real level (27, beside Spikes), Power Trick at
+  31 (on evolving, instead of Renegade's level 1), Pin Missile (15); Rapid Spin 15→12, Gyro Ball 45→34,
+  Explosion 34→42, Iron Defense 40→46. Drill Run (doesn't exist here) left out. The level 1 copies of
+  Selfdestruct and Bug Bite were dropped (20 entries).
