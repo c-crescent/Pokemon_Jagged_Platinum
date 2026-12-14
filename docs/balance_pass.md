@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 48
-- B (490–534): 121
-- C (440–489): 51
+- B (490–534): 122
+- C (440–489): 50
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -43,7 +43,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 470 | 450 | +20 Simple | Bibarel | Normal/Water | Physical |  | Mixed | Simple, Unaware |
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
-| 470 | 460 | +10 Filter | Mr Mime | Psychic | Special | Y | Special | Soundproof, Filter |
 | 472 | 455 | +17 Reckless | Hitmonlee | Fighting | Physical | Y | Special | Limber, Reckless |
 | 474 | 460 | +14 Tinted Lens | Noctowl | Psychic/Flying | Special |  | Special | Insomnia, Tinted Lens |
 | 474 | 474 | +0 Pressure | Vespiquen | Bug/Flying | Weak offense |  | Mixed | Pressure |
@@ -420,6 +419,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 510 | 500 | +10 | Chimecho | Psychic/Steel | 75/50/95/115/100/65 | Special |  | Mixed | B | Levitate |
 | 510 | 500 | +10 | Claydol | Ground/Psychic | 60/70/105/70/120/75 | Weak offense |  | Mixed | B | Levitate |
 | 505 | 495 | +10 | Jynx | Ice/Psychic | 75/50/55/120/95/100 | Special | Y | Special | B | Snow Warning |
+| 499 | 475 | +24 | Mr Mime | Psychic | 40/45/65/110/120/95 | Special | Y | Special | B | Filter, Technician |
 | 490 | 490 | +0 | Alakazam | Psychic | 55/50/45/135/85/120 | Special | Y | Frail | B | Synchronize, Inner Focus |
 | 490 | 480 | +10 | Lunatone | Rock/Psychic | 90/55/70/105/90/70 | Special |  | Mixed | B | Levitate |
 | 490 | 490 | +0 | Slowbro | Water/Psychic | 95/75/110/100/80/30 | Special |  | Mixed | B | Oblivious, Own Tempo |
@@ -428,7 +428,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 483 | 483 | +0 | Hypno | Psychic | 85/73/70/73/115/67 | Weak offense |  | Mixed | C | Insomnia, Forewarn |
 | 480 | 470 | +10 | Grumpig | Psychic | 80/45/65/90/110/80 | Special |  | Special | C | Thick Fat, Own Tempo |
 | 474 | 460 | +14 | Noctowl | Psychic/Flying | 100/50/50/90/100/70 | Special |  | Special | C | Insomnia, Tinted Lens |
-| 470 | 460 | +10 | Mr Mime | Psychic | 40/45/65/100/120/90 | Special | Y | Special | C | Soundproof, Filter |
 | 425 | 405 | +20 | Wobbuffet ⚑ | Psychic | 190/33/58/33/58/33 | Weak offense |  | Mixed | D | Shadow Tag |
 | 418 | 408 | +10 | Unown ⚑ | Psychic | 48/72/48/144/48/48 | Special |  | Frail | D | Levitate, Wonder Guard |
 

@@ -410,3 +410,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   and Healing Wish (46), with Weather Ball and Morning Sun at real levels instead of Renegade's level 1;
   Magical Leaf 19→16, Worry Seed 30→19, Solar Beam 43→50. The level 1 copy of Growth was dropped
   (17 entries).
+- **Mr. Mime** (after Renegade Platinum, without its Atk cut): 40/45/65/100/120/90 → 40/45/65/**110**/120/**95**
+  (BST 460 → 475). Soundproof/Filter → **Filter/Technician**. Level-up follows Renegade's order: adds
+  Nasty Plot (39); Psybeam 25→21, Psychic 39→33, Encore 11→15, Double Slap 15→12. Dazzling Gleam (no
+  Fairy type) left out and Recycle dropped, as in Renegade (20 entries).
