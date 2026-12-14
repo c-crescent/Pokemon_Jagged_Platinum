@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 46
-- B (490–534): 114
-- C (440–489): 60
+- B (490–534): 115
+- C (440–489): 59
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -41,7 +41,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
 | 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
-| 467 | 467 | +0 Sticky Hold | Swalot | Poison | Weak offense |  | Mixed | Liquid Ooze, Sticky Hold |
 | 468 | 468 | +0 Shell Armor | Crawdaunt | Water/Dark | Mixed |  | Frail | Hyper Cutter, Shell Armor |
 | 468 | 468 | +0 Oblivious | Whiscash | Water/Ground | Weak offense |  | Mixed | Oblivious, Anticipation |
 | 469 | 469 | +0 Tangled Feet | Pidgeot | Normal/Flying | Weak offense | Y | Mixed | Keen Eye, Tangled Feet |
@@ -393,6 +392,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 535 | 535 | +0 | Crobat | Poison/Flying | 85/90/80/70/80/130 | Physical | Y | Mixed | A | Inner Focus |
 | 530 | 480 | +50 | Vileplume | Grass/Poison | 75/80/85/100/90/50 | Special |  | Mixed | B | Chlorophyll |
 | 525 | 525 | +0 | Venusaur | Grass/Poison | 80/82/83/100/100/80 | Special |  | Mixed | B | Overgrow |
+| 517 | 517 | +0 | Swalot | Poison | 120/73/93/73/103/55 | Weak offense |  | Mixed | B | Liquid Ooze, Sticky Hold |
 | 515 | 515 | +0 | Tentacruel | Water/Poison | 80/70/65/80/120/100 | Weak offense | Y | Special | B | Clear Body, Liquid Ooze |
 | 513 | 498 | +15 | Arbok | Poison | 80/105/79/65/79/90 | Physical | Y | Mixed | B | Intimidate, Shed Skin |
 | 510 | 500 | +10 | Gengar | Ghost/Poison | 60/65/60/130/75/110 | Special | Y | Frail | B | Levitate |
@@ -408,7 +408,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 490 | 465 | +25 | Beedrill | Bug/Poison | 65/120/40/45/80/115 | Physical | Y | Frail | B | Swarm, Technician |
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
 | 475 | 460 | +15 | Ariados | Bug/Poison | 70/110/70/60/70/80 | Physical |  | Frail | C | Intimidate, Insomnia |
-| 467 | 467 | +0 | Swalot | Poison | 100/73/83/73/83/55 | Weak offense |  | Mixed | C | Liquid Ooze, Sticky Hold |
 | 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 
 ### Psychic (25)

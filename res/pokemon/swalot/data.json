@@ -1,11 +1,11 @@
 {
     "base_stats": {
-        "hp": 100,
+        "hp": 120,
         "attack": 73,
-        "defense": 83,
+        "defense": 93,
         "speed": 55,
         "special_attack": 73,
-        "special_defense": 83
+        "special_defense": 103
     },
     "types": [ "TYPE_POISON", "TYPE_POISON" ],
     "catch_rate": 75,
@@ -35,23 +35,23 @@
     "learnset": {
         "by_level": [
             [ 1, "MOVE_POUND" ],
-            [ 1, "MOVE_YAWN" ],
-            [ 1, "MOVE_POISON_GAS" ],
-            [ 1, "MOVE_SLUDGE" ],
             [ 5, "MOVE_YAWN" ],
-            [ 8, "MOVE_POISON_GAS" ],
-            [ 13, "MOVE_SLUDGE" ],
-            [ 15, "MOVE_AMNESIA" ],
-            [ 21, "MOVE_ENCORE" ],
-            [ 24, "MOVE_BODY_SLAM" ],
-            [ 27, "MOVE_TOXIC" ],
+            [ 8, "MOVE_SMOG" ],
+            [ 11, "MOVE_POISON_GAS" ],
+            [ 14, "MOVE_AMNESIA" ],
+            [ 17, "MOVE_SLUDGE" ],
+            [ 20, "MOVE_ENCORE" ],
+            [ 23, "MOVE_PAIN_SPLIT" ],
+            [ 26, "MOVE_BODY_SLAM" ],
+            [ 27, "MOVE_SLUDGE_BOMB" ],
+            [ 31, "MOVE_TOXIC" ],
             [ 35, "MOVE_STOCKPILE" ],
             [ 35, "MOVE_SPIT_UP" ],
             [ 35, "MOVE_SWALLOW" ],
-            [ 41, "MOVE_SLUDGE_BOMB" ],
-            [ 47, "MOVE_GASTRO_ACID" ],
-            [ 54, "MOVE_WRING_OUT" ],
-            [ 60, "MOVE_GUNK_SHOT" ]
+            [ 39, "MOVE_GASTRO_ACID" ],
+            [ 43, "MOVE_DESTINY_BOND" ],
+            [ 47, "MOVE_WRING_OUT" ],
+            [ 51, "MOVE_GUNK_SHOT" ]
         ],
         "by_tm": [
             "TM03",

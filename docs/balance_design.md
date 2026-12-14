@@ -340,3 +340,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   30→21, Signal Beam 35→24, Discharge 40→29, Flail 9→33, Thunderbolt (37), Take Down 23→41, Aqua
   Ring 47→45, Hydro Pump 52→49, Charge 57→53. Stockpile/Swallow/Spit Up stay at 27 (on evolving),
   which Renegade dropped. Thunder Wave keeps its level (6) and the level 1 copy goes (20 entries).
+- **Swalot** (Stockpile tank, bulky on both sides): 100/73/83/73/83/55 → **120**/73/**93**/73/**103**/55
+  (BST 467 → 517). Level-up follows Renegade's order: adds Smog (8), Pain Split (23) and Destiny Bond
+  (43); Body Slam 24→26 (on evolving), Sludge Bomb 41→27, Toxic 27→31, Gastro Acid 47→39, Wring Out
+  54→47, Gunk Shot 60→51. Renegade's level 1 Gunk Shot and Seed Bomb were left out (Seed Bomb is a
+  tutor move), and the level 1 copies of Yawn, Poison Gas and Sludge were dropped (18 entries).
+  Abilities unchanged (Liquid Ooze/Sticky Hold).
