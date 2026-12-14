@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 46
-- B (490–534): 111
-- C (440–489): 63
+- B (490–534): 112
+- C (440–489): 62
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -39,7 +39,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 460 | 460 | +0 Shield Dust | Dustox | Bug/Poison | Weak offense |  | Mixed | Shield Dust |
 | 460 | 460 | +0 Swarm | Volbeat | Bug | Weak offense | Y | Mixed | Illuminate, Swarm |
 | 462 | 450 | +12 Iron Fist | Spinda | Normal | Weak offense |  | Frail | Own Tempo, Iron Fist |
-| 464 | 450 | +14 Tinted Lens | Venomoth | Bug/Poison | Special | Y | Frail | Shield Dust, Tinted Lens |
 | 465 | 450 | +15 Intimidate | Granbull | Normal | Physical |  | Physical | Intimidate, Quick Feet |
 | 465 | 460 | +5 Volt Absorb | Lanturn | Water/Electric | Weak offense |  | Mixed | Volt Absorb, Illuminate |
 | 465 | 460 | +5 Volt Absorb | Pachirisu | Electric | Weak offense | Y | Mixed | Volt Absorb, Pickup |
@@ -107,6 +106,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 527 | 500 | +27 | Scizor | Bug/Steel | 70/130/100/55/80/65 | Physical |  | Physical | B | Swarm, Technician |
 | 520 | 504 | +16 | Mothim | Bug/Fire | 75/94/55/110/75/95 | Mixed | Y | Frail | B | Swarm, Tinted Lens |
 | 517 | 502 | +15 | Masquerain | Bug/Water | 70/60/62/110/100/100 | Special | Y | Special | B | Intimidate |
+| 511 | 495 | +16 | Venomoth | Bug/Psychic | 70/65/65/110/85/100 | Special | Y | Special | B | Shield Dust, Tinted Lens |
 | 510 | 505 | +5 | Shuckle | Bug/Rock | 20/10/230/10/230/5 | Weak offense |  | Mixed | B | Sturdy, Gluttony |
 | 508 | 456 | +52 | Ninjask | Bug/Flying | 61/90/45/50/50/160 | Physical | Y | Frail | B | Speed Boost |
 | 505 | 500 | +5 | Pinsir | Bug | 65/125/100/55/70/85 | Physical | Y | Physical | B | Hyper Cutter, Mold Breaker |
@@ -121,7 +121,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 474 | 474 | +0 | Vespiquen | Bug/Flying | 70/80/102/80/102/40 | Weak offense |  | Mixed | C | Pressure |
 | 470 | 455 | +15 | Butterfree | Bug/Flying | 75/45/65/100/100/70 | Special |  | Special | C | Compound Eyes, Tinted Lens |
 | 470 | 465 | +5 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
-| 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
 | 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 | 460 | 460 | +0 | Volbeat | Bug | 80/73/75/47/85/100 | Weak offense | Y | Mixed | C | Illuminate, Swarm |
 | 390 | 390 | +0 | Ledian | Bug/Flying | 55/35/50/55/110/85 | Weak offense | Y | Special | D | Swarm, Early Bird |
@@ -387,7 +386,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 288 | 288 | +0 | Ditto ⚑ | Normal | 48/48/48/48/48/48 | Weak offense |  | Frail | D | Limber |
 | 260 | 250 | +10 | Smeargle ⚑ | Normal | 55/20/35/20/45/75 | Weak offense |  | Frail | D | Own Tempo, Technician |
 
-### Poison (22)
+### Poison (21)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -411,10 +410,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
 | 475 | 460 | +15 | Ariados | Bug/Poison | 70/110/70/60/70/80 | Physical |  | Frail | C | Intimidate, Insomnia |
 | 467 | 467 | +0 | Swalot | Poison | 100/73/83/73/83/55 | Weak offense |  | Mixed | C | Liquid Ooze, Sticky Hold |
-| 464 | 450 | +14 | Venomoth | Bug/Poison | 70/65/60/90/75/90 | Special | Y | Frail | C | Shield Dust, Tinted Lens |
 | 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 
-### Psychic (24)
+### Psychic (25)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -426,6 +424,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 525 | 520 | +5 | Starmie | Water/Psychic | 60/75/85/100/85/115 | Special | Y | Frail | B | Illuminate, Natural Cure |
 | 520 | 410 | +110 | Medicham | Fighting/Psychic | 60/60/75/60/75/80 | Physical (via ability) |  | Frail | B | Pure Power |
 | 518 | 518 | +0 | Gallade | Psychic/Fighting | 68/125/65/65/115/80 | Physical |  | Special | B | Steadfast |
+| 511 | 495 | +16 | Venomoth | Bug/Psychic | 70/65/65/110/85/100 | Special | Y | Special | B | Shield Dust, Tinted Lens |
 | 510 | 500 | +10 | Bronzong | Steel/Psychic | 67/89/116/79/116/33 | Weak offense |  | Mixed | B | Levitate, Heatproof |
 | 510 | 500 | +10 | Chimecho | Psychic/Steel | 75/50/95/115/100/65 | Special |  | Mixed | B | Levitate |
 | 510 | 500 | +10 | Claydol | Ground/Psychic | 60/70/105/70/120/75 | Weak offense |  | Mixed | B | Levitate |

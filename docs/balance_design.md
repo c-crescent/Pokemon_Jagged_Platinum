@@ -324,3 +324,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Endeavor from 28 to 39. Extreme Speed takes Hurricane's slot at 47 (Hurricane doesn't exist here;
   Renegade had Extreme Speed at level 1). Level 1 copies of Focus Energy and Quick Attack dropped
   (15 entries).
+- **Venomoth** (Orbeetle-inspired psychic moth; the only Bug/Psychic Pokémon): 70/65/60/90/75/90 →
+  70/65/**65/110/85/100** (BST 450 → 495). Bug/Poison → **Bug/Psychic** (Venonat stays Bug/Poison).
+  Psychic moved from 55 to 38 and Bug Buzz from 59 to 46; adds Morning Sun (42). The level 1 copy of
+  Supersonic was dropped (18 entries). Sludge Bomb stays on TM36. Abilities unchanged (Shield Dust/Tinted Lens).
