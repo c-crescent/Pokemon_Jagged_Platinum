@@ -400,3 +400,13 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Confusion (14), Air Cutter (17), Ominous Wind 47→19, Air Slash (25), Wish 30→26, Psychic 59→30;
   Tailwind stays at 27 (Renegade had it at level 1). Adds Calm Mind (33, also TM04) and Recover (46).
   Lucky Chant and Me First dropped; Smelling Salt kept at 8 (20 entries).
+- **Flower Gift** changed: in sun it now also gives 1.5x **SpA** to the holder and its allies, on top of
+  the Gen 4 1.5x Atk and SpD (`battle_lib.c`, beside the Atk boost). Only Cherrim has it. The description
+  ("Powers up party Pokémon when it is sunny") still fits. In eBST it is now valued like Solar Power,
+  1.35x on the attacking stat (was +20 flat).
+- **Cherrim** (sun special attacker that still boosts its partner): 70/60/70/87/78/85 →
+  70/60/70/**107/83/90** (BST 450 → 480; Renegade's stats without its Atk cut). Level-up follows Renegade's
+  order: adds Giga Drain (26), Weather Ball (28), Morning Sun (32), Grass Whistle (34), Energy Ball (38)
+  and Healing Wish (46), with Weather Ball and Morning Sun at real levels instead of Renegade's level 1;
+  Magical Leaf 19→16, Worry Seed 30→19, Solar Beam 43→50. The level 1 copy of Growth was dropped
+  (17 entries).

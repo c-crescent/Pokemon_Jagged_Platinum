@@ -3,9 +3,9 @@
         "hp": 70,
         "attack": 60,
         "defense": 70,
-        "speed": 85,
-        "special_attack": 87,
-        "special_defense": 78
+        "speed": 90,
+        "special_attack": 107,
+        "special_defense": 83
     },
     "types": [ "TYPE_GRASS", "TYPE_GRASS" ],
     "catch_rate": 75,
@@ -35,17 +35,22 @@
     "learnset": {
         "by_level": [
             [ 1, "MOVE_TACKLE" ],
-            [ 1, "MOVE_GROWTH" ],
             [ 7, "MOVE_GROWTH" ],
             [ 10, "MOVE_LEECH_SEED" ],
             [ 13, "MOVE_HELPING_HAND" ],
-            [ 19, "MOVE_MAGICAL_LEAF" ],
+            [ 16, "MOVE_MAGICAL_LEAF" ],
+            [ 19, "MOVE_WORRY_SEED" ],
             [ 22, "MOVE_SUNNY_DAY" ],
             [ 25, "MOVE_PETAL_DANCE" ],
-            [ 30, "MOVE_WORRY_SEED" ],
-            [ 35, "MOVE_TAKE_DOWN" ],
-            [ 43, "MOVE_SOLAR_BEAM" ],
-            [ 48, "MOVE_LUCKY_CHANT" ]
+            [ 26, "MOVE_GIGA_DRAIN" ],
+            [ 28, "MOVE_WEATHER_BALL" ],
+            [ 30, "MOVE_TAKE_DOWN" ],
+            [ 32, "MOVE_MORNING_SUN" ],
+            [ 34, "MOVE_GRASS_WHISTLE" ],
+            [ 38, "MOVE_ENERGY_BALL" ],
+            [ 42, "MOVE_LUCKY_CHANT" ],
+            [ 46, "MOVE_HEALING_WISH" ],
+            [ 50, "MOVE_SOLAR_BEAM" ]
         ],
         "by_tm": [
             "TM06",

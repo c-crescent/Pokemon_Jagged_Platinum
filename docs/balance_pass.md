@@ -14,9 +14,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 ## Tier counts
 
-- A (≥535): 47
+- A (≥535): 48
 - B (490–534): 121
-- C (440–489): 52
+- C (440–489): 51
 - D (<440): 9
 
 ## Buff candidates (eBST < 490), lowest first
@@ -43,7 +43,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 467 | 462 | +5 Super Luck | Farfetchd | Fighting/Flying | Physical |  | Frail | Super Luck, Inner Focus |
 | 470 | 450 | +20 Simple | Bibarel | Normal/Water | Physical |  | Mixed | Simple, Unaware |
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
-| 470 | 450 | +20 Flower Gift | Cherrim | Grass | Weak offense | Y | Frail | Flower Gift |
 | 470 | 460 | +10 Filter | Mr Mime | Psychic | Special | Y | Special | Soundproof, Filter |
 | 472 | 455 | +17 Reckless | Hitmonlee | Fighting | Physical | Y | Special | Limber, Reckless |
 | 474 | 460 | +14 Tinted Lens | Noctowl | Psychic/Flying | Special |  | Special | Insomnia, Tinted Lens |
@@ -271,6 +270,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 545 | 480 | +65 | Shiftry | Grass/Dark | 90/100/60/90/60/80 | Mixed |  | Frail | A | Chlorophyll, Early Bird |
 | 540 | 480 | +60 | Ludicolo | Water/Grass | 80/70/70/90/100/70 | Special |  | Special | A | Swift Swim, Rain Dish |
 | 540 | 480 | +60 | Victreebel | Grass/Poison | 80/105/65/100/60/70 | Mixed |  | Frail | A | Chlorophyll |
+| 535 | 480 | +55 | Cherrim | Grass | 70/60/70/107/83/90 | Special | Y | Special | A | Flower Gift |
 | 530 | 480 | +50 | Bellossom | Grass | 75/80/85/90/100/50 | Special |  | Mixed | B | Chlorophyll |
 | 530 | 450 | +80 | Jumpluff | Grass/Flying | 75/55/70/55/85/110 | Weak offense | Y | Special | B | Chlorophyll, Leaf Guard |
 | 530 | 525 | +5 | Leafeon | Grass | 65/110/130/60/65/95 | Physical | Y | Physical | B | Leaf Guard |
@@ -289,7 +289,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
 | 479 | 425 | +54 | Sunflora | Grass | 75/75/55/105/85/30 | Special |  | Special | C | Chlorophyll, Solar Power |
 | 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
-| 470 | 450 | +20 | Cherrim | Grass | 70/60/70/87/78/85 | Weak offense | Y | Frail | C | Flower Gift |
 
 ### Ground (21)
 

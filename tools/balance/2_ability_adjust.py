@@ -5,11 +5,11 @@ K={'atk':'attack','spa':'special_attack','def':'defense','spd':'special_defense'
 # stat = 2B+99, so m*stat = 2B'+99  =>  B' = m*B + 49.5*(m-1)
 MULT={'Huge Power':[('atk',2)],'Pure Power':[('atk',2)],'Truant':[('atk',.5),('spa',.5)],
 'Hustle':[('atk',1.3)],'Guts':[('atk',1.25)],'Toxic Boost':[('atk',1.5)],'Adaptability':[('atk',1.2),('spa',1.2)],
-'Technician':[('atk',1.15),('spa',1.15)],'Solar Power':[('spa',1.35)],'Drought':[('atk',1.5),('spa',1.5)],'Drizzle':[('atk',1.5),('spa',1.5)],'Speed Boost':[('spe',1.25)],
+'Technician':[('atk',1.15),('spa',1.15)],'Solar Power':[('spa',1.35)],'Flower Gift':[('atk',1.35),('spa',1.35)],'Drought':[('atk',1.5),('spa',1.5)],'Drizzle':[('atk',1.5),('spa',1.5)],'Speed Boost':[('spe',1.25)],
 'Swift Swim':[('spe',1.5)],'Chlorophyll':[('spe',1.5)],'Unburden':[('spe',1.15)],'Quick Feet':[('spe',1.1)],
 'Marvel Scale':[('def',1.2)],'Iron Fist':[('atk',1.1)],'Reckless':[('atk',1.1)],'Skill Link':[('atk',1.15)],
 'Normalize':[('atk',1.5),('spa',1.5)],'Tinted Lens':[('atk',1.1),('spa',1.1)]}
-FLAT={'Rain Dish':10,'Hydration':10,'Flower Gift':20,'Forecast':15,'Leaf Guard':5,'Simple':20,'Poison Heal':20,'Shadow Tag':20,'Magic Guard':15,'Intimidate':15,'Arena Trap':15,
+FLAT={'Rain Dish':10,'Hydration':10,'Forecast':15,'Leaf Guard':5,'Simple':20,'Poison Heal':20,'Shadow Tag':20,'Magic Guard':15,'Intimidate':15,'Arena Trap':15,
 'Levitate':10,'Serene Grace':10,'Thick Fat':10,'Filter':10,'Solid Rock':10,'Download':10,'Trace':10,
 'Sand Stream':10,'Snow Warning':10,'Unaware':10,'Sturdy':15,'Volt Absorb':5,'Water Absorb':5,'Flash Fire':5,
 'Motor Drive':5,'Storm Drain':5,'Lightning Rod':5,'Natural Cure':5,'Mold Breaker':5,'Scrappy':5,'Dry Skin':10,
