@@ -512,3 +512,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Dewgong** (BST 475 → 495): Atk 70 → 80, SpA 70 → 80, as in Renegade. Abilities kept. Seel and
   Dewgong use Renegade's level-up lists, with Fake Out at 3 and Icicle Spear at 19 (Drill Run does not
   exist here). A Technician priority role was considered and not taken.
+- **Octillery:** stats and abilities kept. Remoraid and Octillery use Renegade's level-up lists (Charge
+  Beam at 16, Rock Blast at 25, Flash Cannon at 34; Octillery drops Wring Out). **Octazooka** 65 → 100
+  power, still 100 accuracy with a 50% chance to lower accuracy.
+- **Clefable:** skipped by user choice.

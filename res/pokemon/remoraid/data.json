@@ -35,16 +35,22 @@
     "learnset": {
         "by_level": [
             [ 1, "MOVE_WATER_GUN" ],
-            [ 6, "MOVE_LOCK_ON" ],
-            [ 10, "MOVE_PSYBEAM" ],
-            [ 14, "MOVE_AURORA_BEAM" ],
-            [ 19, "MOVE_BUBBLE_BEAM" ],
-            [ 23, "MOVE_FOCUS_ENERGY" ],
-            [ 27, "MOVE_BULLET_SEED" ],
-            [ 32, "MOVE_WATER_PULSE" ],
-            [ 36, "MOVE_SIGNAL_BEAM" ],
-            [ 40, "MOVE_ICE_BEAM" ],
-            [ 45, "MOVE_HYPER_BEAM" ]
+            [ 1, "MOVE_LOCK_ON" ],
+            [ 6, "MOVE_BULLET_SEED" ],
+            [ 9, "MOVE_PSYBEAM" ],
+            [ 12, "MOVE_AURORA_BEAM" ],
+            [ 15, "MOVE_MUD_SHOT" ],
+            [ 18, "MOVE_BUBBLE_BEAM" ],
+            [ 21, "MOVE_FOCUS_ENERGY" ],
+            [ 24, "MOVE_WATER_PULSE" ],
+            [ 27, "MOVE_SIGNAL_BEAM" ],
+            [ 30, "MOVE_ICE_BEAM" ],
+            [ 33, "MOVE_SEED_BOMB" ],
+            [ 36, "MOVE_FLAMETHROWER" ],
+            [ 39, "MOVE_HYDRO_PUMP" ],
+            [ 42, "MOVE_GUNK_SHOT" ],
+            [ 45, "MOVE_HYPER_BEAM" ],
+            [ 48, "MOVE_WATER_SPOUT" ]
         ],
         "by_tm": [
             "TM03",
