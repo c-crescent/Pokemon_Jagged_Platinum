@@ -15,10 +15,13 @@ typedef struct {
     RTCTime time;
     RTCDate tempDate;
     RTCTime tempTime;
+    s64 hardwareTimestamp;
+    s64 clockOffset; // seconds the in-game clock runs ahead of the hardware clock
 } RTCState;
 
 static void GetTimeCallback(RTCResult param0, void *param1);
 static void StartRTCRead(RTCState *param0);
+static void ApplyClockOffset(RTCState *state);
 
 static RTCState sRTCState;
 
@@ -55,9 +58,39 @@ static void GetTimeCallback(RTCResult result, void *data)
     GF_ASSERT(result == RTC_RESULT_SUCCESS);
 
     state->valid = 1;
-    state->date = state->tempDate;
-    state->time = state->tempTime;
+    state->hardwareTimestamp = RTC_ConvertDateTimeToSecond(&state->tempDate, &state->tempTime);
+    ApplyClockOffset(state);
     state->readInProgress = 0;
+}
+
+static void ApplyClockOffset(RTCState *state)
+{
+    RTC_ConvertSecondToDateTime(&state->date, &state->time, state->hardwareTimestamp + state->clockOffset);
+}
+
+void RTC_SetClockOffset(s64 seconds)
+{
+    GF_ASSERT(sRTCState.valid == 1);
+
+    sRTCState.clockOffset = seconds;
+    ApplyClockOffset(&sRTCState);
+}
+
+s64 RTC_AdvanceClockTo(int dayOfWeek, int hour)
+{
+    GF_ASSERT(dayOfWeek >= 0 && dayOfWeek < RTC_WEEK_MAX);
+    GF_ASSERT(hour >= 0 && hour < 24);
+
+    int daysAhead = (dayOfWeek - (int)sRTCState.date.week + RTC_WEEK_MAX) % RTC_WEEK_MAX;
+    int secondsAhead = daysAhead * (24 * 60 * 60) + hour * (60 * 60) - GetSecondsSinceMidnight();
+
+    // Only ever move forward: a time which has already passed means next week.
+    if (secondsAhead <= 0) {
+        secondsAhead += RTC_WEEK_MAX * (24 * 60 * 60);
+    }
+
+    RTC_SetClockOffset(sRTCState.clockOffset + secondsAhead);
+    return sRTCState.clockOffset;
 }
 
 static void StartRTCRead(RTCState *param0)

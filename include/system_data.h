@@ -24,7 +24,8 @@ typedef struct SystemData {
     u8 isMysteryGiftUnlocked;
     u8 padding_49[3];
     s32 dwcProfileId;
-    u32 unused_50[3];
+    s64 clockOffset; // see RTC_SetClockOffset
+    u32 unused_58;
 } SystemData;
 
 int SystemData_SaveSize(void);

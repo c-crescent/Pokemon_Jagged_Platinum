@@ -944,6 +944,7 @@ CommonScript_AddMenuEntryOaksPC:
 
 CommonScript_PCMenuHallOfFame:
     AddMenuEntryImm MenuEntries_Text_PC_HallOfFame, 3
+    AddMenuEntry MenuEntries_Text_PC_ChangeClock, 5
     AddMenuEntryImm MenuEntries_Text_PC_SwitchOff, 4
     ShowMenu
     SetVar VAR_0x8008, VAR_0x8006
@@ -951,16 +952,47 @@ CommonScript_PCMenuHallOfFame:
     GoToIfEq VAR_0x8008, 1, CommonScript_PlayersPC
     GoToIfEq VAR_0x8008, 2, CommonScript_ProfsPC
     GoToIfEq VAR_0x8008, 3, CommonScript_PCHallOfFame
+    GoToIfEq VAR_0x8008, 5, CommonScript_ChangeClock
     GoTo CommonScript_PCSwitchOff
 
 CommonScript_PCMenu:
+    AddMenuEntry MenuEntries_Text_PC_ChangeClock, 5
     AddMenuEntryImm MenuEntries_Text_PC_SwitchOff, 3
     ShowMenu
     SetVar VAR_0x8008, VAR_0x8006
     GoToIfEq VAR_0x8008, 0, CommonScript_StorageSystem
     GoToIfEq VAR_0x8008, 1, CommonScript_PlayersPC
     GoToIfEq VAR_0x8008, 2, CommonScript_ProfsPC
+    GoToIfEq VAR_0x8008, 5, CommonScript_ChangeClock
     GoTo CommonScript_PCSwitchOff
+
+CommonScript_ChangeClock:
+    Message CommonStrings_Text_ClockWhichDay
+    InitGlobalTextMenu 1, 1, 0, VAR_0x8004
+    AddMenuEntry MenuEntries_Text_Clock_Sunday, DAY_OF_WEEK_SUNDAY
+    AddMenuEntry MenuEntries_Text_Clock_Monday, DAY_OF_WEEK_MONDAY
+    AddMenuEntry MenuEntries_Text_Clock_Tuesday, DAY_OF_WEEK_TUESDAY
+    AddMenuEntry MenuEntries_Text_Clock_Wednesday, DAY_OF_WEEK_WEDNESDAY
+    AddMenuEntry MenuEntries_Text_Clock_Thursday, DAY_OF_WEEK_THURSDAY
+    AddMenuEntry MenuEntries_Text_Clock_Friday, DAY_OF_WEEK_FRIDAY
+    AddMenuEntry MenuEntries_Text_Clock_Saturday, DAY_OF_WEEK_SATURDAY
+    AddMenuEntry MenuEntries_Text_Clock_Cancel, 7
+    ShowMenu
+    GoToIfGt VAR_0x8004, DAY_OF_WEEK_SATURDAY, CommonScript_AccessWhichPC
+    Message CommonStrings_Text_ClockWhichTime
+    InitGlobalTextMenu 1, 1, 0, VAR_0x8005
+    AddMenuEntry MenuEntries_Text_Clock_Morning, 7
+    AddMenuEntry MenuEntries_Text_Clock_Day, 12
+    AddMenuEntry MenuEntries_Text_Clock_Evening, 18
+    AddMenuEntry MenuEntries_Text_Clock_Night, 21
+    AddMenuEntry MenuEntries_Text_Clock_Cancel, 24
+    ShowMenu
+    GoToIfGt VAR_0x8005, 23, CommonScript_AccessWhichPC
+    AdvanceClock VAR_0x8004, VAR_0x8005
+    PlaySE SE_CONFIRM_sseq_3
+    Message CommonStrings_Text_ClockChanged
+    WaitABPress
+    GoTo CommonScript_AccessWhichPC
 
 CommonScript_StorageSystem:
     PlaySE SEQ_SE_DP_PC_LOGIN_sseq

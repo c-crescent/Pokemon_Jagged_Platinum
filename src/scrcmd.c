@@ -610,6 +610,7 @@ static BOOL ScrCmd_TurnOnPokedexFormDetection(ScriptContext *ctx);
 static BOOL ScrCmd_GetSetNationalDexEnabled(ScriptContext *ctx);
 static BOOL ScrCmd_GetPartyMonEVTotal(ScriptContext *ctx);
 static BOOL ScrCmd_GetDayOfWeek(ScriptContext *ctx);
+static BOOL ScrCmd_AdvanceClock(ScriptContext *ctx);
 static BOOL ScrCmd_OpenBattleRegulationMenu(ScriptContext *ctx);
 static BOOL ScrCmd_GetPartyMonFootprintType(ScriptContext *ctx);
 static BOOL ScrCmd_PlayPokecenterHealingAnimation(ScriptContext *ctx);
@@ -5508,6 +5509,16 @@ static BOOL ScrCmd_GetDayOfWeek(ScriptContext *ctx)
 
     GetCurrentDate(&date);
     *weekDay = date.week;
+
+    return FALSE;
+}
+
+static BOOL ScrCmd_AdvanceClock(ScriptContext *ctx)
+{
+    u16 dayOfWeek = ScriptContext_GetVar(ctx);
+    u16 hour = ScriptContext_GetVar(ctx);
+
+    SaveData_GetSystemData(ctx->fieldSystem->saveData)->clockOffset = RTC_AdvanceClockTo(dayOfWeek, hour);
 
     return FALSE;
 }

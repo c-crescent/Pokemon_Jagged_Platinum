@@ -887,6 +887,21 @@
         "{STRVAR_1 3, 0, 0} used the\n",
         "{STRVAR_1 8, 1, 0}."
       ]
+    },
+    {
+      "id": "CommonStrings_Text_ClockWhichDay",
+      "en_US": [
+        "Move the clock ahead\n",
+        "to which day?"
+      ]
+    },
+    {
+      "id": "CommonStrings_Text_ClockWhichTime",
+      "en_US": "At what time of day?"
+    },
+    {
+      "id": "CommonStrings_Text_ClockChanged",
+      "en_US": "The clock was moved ahead."
     }
   ]
 }

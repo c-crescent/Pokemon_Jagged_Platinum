@@ -1144,6 +1144,58 @@
     {
       "id": "MenuEntries_Text_StarPieces_10",
       "en_US": "10"
+    },
+    {
+      "id": "MenuEntries_Text_PC_ChangeClock",
+      "en_US": "CHANGE CLOCK"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Sunday",
+      "en_US": "SUNDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Monday",
+      "en_US": "MONDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Tuesday",
+      "en_US": "TUESDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Wednesday",
+      "en_US": "WEDNESDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Thursday",
+      "en_US": "THURSDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Friday",
+      "en_US": "FRIDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Saturday",
+      "en_US": "SATURDAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Morning",
+      "en_US": "MORNING"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Day",
+      "en_US": "DAY"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Evening",
+      "en_US": "EVENING"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Night",
+      "en_US": "NIGHT"
+    },
+    {
+      "id": "MenuEntries_Text_Clock_Cancel",
+      "en_US": "CANCEL"
     }
   ]
 }

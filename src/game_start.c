@@ -15,6 +15,7 @@
 #include "play_time_manager.h"
 #include "pokemon.h"
 #include "record_mixed_rng.h"
+#include "rtc.h"
 #include "save_player.h"
 #include "savedata.h"
 #include "savedata_misc.h"
@@ -121,6 +122,7 @@ static int GameStartLoadSave_Main(ApplicationManager *appMan, int *state)
 
     TryLoadingSave(HEAP_ID_GAME_START, saveData);
     Options_SetSystemButtonMode(saveData, OPTIONS_BUTTON_MODE_NORMAL);
+    RTC_SetClockOffset(systemData->clockOffset);
 
     if (!SystemData_MatchesCurrentSystem(systemData) || !SystemData_MatchesCurrentRTCOffset(systemData)) {
         GameTime_StartPenalty(SaveData_GetGameTime(saveData));
@@ -150,6 +152,8 @@ static void InitializeNewSave(enum HeapID heapID, SaveData *saveData, BOOL setTr
     RecordMixedRNG *rngCollection;
 
     SystemData_Init(SaveData_GetSystemData(saveData));
+    SaveData_GetSystemData(saveData)->clockOffset = 0;
+    RTC_SetClockOffset(0);
 
     gameTime = SaveData_GetGameTime(saveData);
     GameTime_Clear(gameTime);

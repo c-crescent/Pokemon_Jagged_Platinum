@@ -5249,3 +5249,13 @@ _start:
     .short SCRCMD_USEREPEL
     .short \item
     .endm
+
+    /*
+     * Moves the in-game clock forward to the next time it is the given
+     * day of the week and hour.
+     */
+    .macro AdvanceClock dayOfWeek, hour
+    .short SCRCMD_ADVANCECLOCK
+    .short \dayOfWeek
+    .short \hour
+    .endm

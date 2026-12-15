@@ -16,6 +16,8 @@ static inline BOOL IsLeapYear(u32 year)
 
 void InitRTC(void);
 void UpdateRTC(void);
+void RTC_SetClockOffset(s64 seconds);
+s64 RTC_AdvanceClockTo(int dayOfWeek, int hour);
 void GetCurrentDateTime(RTCDate *date, RTCTime *time);
 void RTC_GetCurrentTime(RTCTime *time);
 void GetCurrentDate(RTCDate *date);
