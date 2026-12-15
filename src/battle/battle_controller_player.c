@@ -473,6 +473,31 @@ static void BattleControllerPlayer_CommandSelectionInput(BattleSystem *battleSys
                     }
                     break;
 
+                case PLAYER_INPUT_QUICK_BALL: {
+                    u16 quickBall;
+                    u32 blockedMsg = BattleController_CheckQuickBall(battleSys, battleCtx, i, &quickBall);
+
+                    if (blockedMsg != 0) {
+                        msg.id = blockedMsg;
+                        msg.tags = TAG_NONE;
+                        BattleController_EmitSetAlertMessage(battleSys, i, msg);
+
+                        battleCtx->curCommandState[i] = COMMAND_SELECTION_ALERT_MESSAGE_WAIT;
+                        battleCtx->nextCommandState[i] = COMMAND_SELECTION_INIT;
+                    } else {
+                        // Same action the bag would produce for the Ball.
+                        BattleItemUse *used = (BattleItemUse *)&battleCtx->battlerActions[i][BATTLE_ACTION_TEMP_VALUE];
+                        used->item = quickBall;
+                        used->category = ITEM_BATTLE_CATEGORY_POKE_BALLS;
+                        used->target = 0;
+
+                        battleCtx->battlerActions[i][BATTLE_ACTION_SELECTED_COMMAND] = PLAYER_INPUT_ITEM;
+                        battleCtx->battlerActions[i][BATTLE_ACTION_PICK_COMMAND] = BATTLE_CONTROL_ITEM;
+                        battleCtx->curCommandState[i] = COMMAND_SELECTION_CLEAR_TOUCH_SCREEN;
+                        battleCtx->nextCommandState[i] = COMMAND_SELECTION_WAIT;
+                    }
+                } break;
+
                 case PLAYER_INPUT_PARTY:
                     battleCtx->battlerActions[i][BATTLE_ACTION_PICK_COMMAND] = BATTLE_CONTROL_PARTY;
                     battleCtx->curCommandState[i] = COMMAND_SELECTION_PARTY_SELECT_INIT;
@@ -1960,6 +1985,7 @@ static void BattleControllerPlayer_ItemCommand(BattleSystem *battleSys, BattleCo
                 && (BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_CATCH_TUTORIAL) == FALSE) {
                 Bag_TryRemoveItem(BattleSystem_GetBag(battleSys), used->item, 1, HEAP_ID_BATTLE);
                 Bag_SetLastBattleItemUsed(BattleSystem_GetBagCursor(battleSys), used->item, used->category);
+                BagCursor_SetLastBattleBall(BattleSystem_GetBagCursor(battleSys), used->item);
             }
 
             break;

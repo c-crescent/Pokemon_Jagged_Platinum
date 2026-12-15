@@ -3,6 +3,8 @@
 #include <nitro.h>
 #include <string.h>
 
+#include "constants/heap.h"
+#include "constants/items.h"
 #include "constants/pokemon.h"
 #include "constants/species.h"
 #include "generated/genders.h"
@@ -20,13 +22,17 @@
 #include "battle/common.h"
 #include "battle/message_defs.h"
 
+#include "bag.h"
 #include "communication_system.h"
 #include "flags.h"
 #include "move_table.h"
 #include "party.h"
+#include "pc_boxes.h"
 #include "pokemon.h"
 #include "unk_0202F1D4.h"
 #include "unk_0207A6DC.h"
+
+#include "res/text/bank/battle_strings.h"
 
 static void BattleController_SendLocalMessage(BattleSystem *battleSys, int recipient, int battler, void *message, u8 size);
 static void SendMessage(BattleSystem *battleSys, int recipient, int battler, void *message, u8 size);
@@ -842,6 +848,98 @@ void BattleController_EmitSelectedTarget(BattleSystem *battleSys, int battler, i
 }
 
 /**
+ * @brief Works out whether the opposing side can be aimed at with a Poke Ball: whether there
+ * are two opponents, and whether the one being aimed at is out of sight or behind a Substitute.
+ */
+static void GetBallTargetState(BattleSystem *battleSys, BattleContext *battleCtx, BOOL *twoOpponents, BOOL *semiInvulnerable, BOOL *substitute)
+{
+    if (BattleSystem_GetBattleType(battleSys) == BATTLE_TYPE_AI_PARTNER) {
+        if ((battleCtx->battlersSwitchingMask & FlagIndex(1)) == 0 && (battleCtx->battlersSwitchingMask & FlagIndex(3)) == 0) {
+            *twoOpponents = TRUE;
+            *semiInvulnerable = FALSE;
+            *substitute = FALSE;
+        } else if ((battleCtx->battlersSwitchingMask & FlagIndex(1)) == 0) {
+            *twoOpponents = FALSE;
+
+            if (battleCtx->battleMons[1].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) {
+                *semiInvulnerable = TRUE;
+                *substitute = FALSE;
+            } else if (battleCtx->battleMons[1].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) {
+                *semiInvulnerable = FALSE;
+                *substitute = TRUE;
+            } else {
+                *semiInvulnerable = FALSE;
+                *substitute = FALSE;
+            }
+        } else {
+            *twoOpponents = FALSE;
+
+            if (battleCtx->battleMons[3].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) {
+                *semiInvulnerable = TRUE;
+                *substitute = FALSE;
+            } else if (battleCtx->battleMons[3].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) {
+                *semiInvulnerable = FALSE;
+                *substitute = TRUE;
+            } else {
+                *semiInvulnerable = FALSE;
+                *substitute = FALSE;
+            }
+        }
+    } else if (BattleSystem_GetBattleType(battleSys) == (BATTLE_TYPE_SINGLES | BATTLE_TYPE_WILD_MON)) { // Was (0x0 | 0x0). Is this what they intended?
+        *twoOpponents = FALSE;
+
+        if (battleCtx->battleMons[1].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) {
+            *semiInvulnerable = TRUE;
+            *substitute = FALSE;
+        } else if (battleCtx->battleMons[1].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) {
+            *semiInvulnerable = FALSE;
+            *substitute = TRUE;
+        } else {
+            *semiInvulnerable = FALSE;
+            *substitute = FALSE;
+        }
+    } else {
+        *twoOpponents = FALSE;
+        *semiInvulnerable = FALSE;
+        *substitute = FALSE;
+    }
+}
+
+/**
+ * @brief Checks whether a Poke Ball can be thrown right now with the quick throw button.
+ *
+ * @return The battle string explaining why not, or 0 if the throw is allowed. The Ball to throw is
+ * written to outBall.
+ */
+u32 BattleController_CheckQuickBall(BattleSystem *battleSys, BattleContext *battleCtx, int battler, u16 *outBall)
+{
+    BOOL twoOpponents, semiInvulnerable, substitute;
+    u16 ball = BagCursor_GetLastBattleBall(BattleSystem_GetBagCursor(battleSys));
+
+    if (ball == ITEM_NONE || Bag_CanRemoveItem(BattleSystem_GetBag(battleSys), ball, 1, HEAP_ID_BATTLE) == FALSE) {
+        return BattleStrings_Text_NoBallToThrow;
+    }
+
+    GetBallTargetState(battleSys, battleCtx, &twoOpponents, &semiInvulnerable, &substitute);
+
+    if (twoOpponents == TRUE) {
+        return BattleStrings_Text_CantAimWithTwoPokemon;
+    }
+
+    if (semiInvulnerable == TRUE || substitute == TRUE) {
+        return BattleStrings_Text_CantAimAtUnseenPokemon;
+    }
+
+    if (Party_GetCurrentCount(BattleSystem_GetParty(battleSys, battler)) == MAX_PARTY_SIZE
+        && PCBoxes_FirstEmptyBox(BattleSystem_GetPCBoxes(battleSys)) == MAX_PC_BOXES) {
+        return BattleStrings_Text_NoRoomLeftInPC;
+    }
+
+    *outBall = ball;
+    return 0;
+}
+
+/**
  * @brief Emits a message to bring up the bag menu
  *
  * @param battleSys
@@ -852,6 +950,7 @@ void BattleController_EmitShowBagMenu(BattleSystem *battleSys, BattleContext *ba
 {
     BagMenuMessage message;
     int i, j;
+    BOOL twoOpponents, semiInvulnerable, substitute;
 
     BattleIO_ClearBuffer(battleCtx, battler);
 
@@ -867,56 +966,10 @@ void BattleController_EmitShowBagMenu(BattleSystem *battleSys, BattleContext *ba
         message.embargoTurns[i] = battleCtx->battleMons[i].moveEffectsData.embargoTurns;
     }
 
-    if (BattleSystem_GetBattleType(battleSys) == BATTLE_TYPE_AI_PARTNER) {
-        if ((battleCtx->battlersSwitchingMask & FlagIndex(1)) == 0 && (battleCtx->battlersSwitchingMask & FlagIndex(3)) == 0) {
-            message.hasTwoOpponents = TRUE;
-            message.semiInvulnerable = FALSE;
-            message.substitute = FALSE;
-        } else if ((battleCtx->battlersSwitchingMask & FlagIndex(1)) == 0) {
-            message.hasTwoOpponents = FALSE;
-
-            if (battleCtx->battleMons[1].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) {
-                message.semiInvulnerable = TRUE;
-                message.substitute = FALSE;
-            } else if (battleCtx->battleMons[1].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) {
-                message.semiInvulnerable = FALSE;
-                message.substitute = TRUE;
-            } else {
-                message.semiInvulnerable = FALSE;
-                message.substitute = FALSE;
-            }
-        } else {
-            message.hasTwoOpponents = FALSE;
-
-            if (battleCtx->battleMons[3].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) {
-                message.semiInvulnerable = TRUE;
-                message.substitute = FALSE;
-            } else if (battleCtx->battleMons[3].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) {
-                message.semiInvulnerable = FALSE;
-                message.substitute = TRUE;
-            } else {
-                message.semiInvulnerable = FALSE;
-                message.substitute = FALSE;
-            }
-        }
-    } else if (BattleSystem_GetBattleType(battleSys) == (BATTLE_TYPE_SINGLES | BATTLE_TYPE_WILD_MON)) { // Was (0x0 | 0x0). Is this what they intended?
-        message.hasTwoOpponents = FALSE;
-
-        if (battleCtx->battleMons[1].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) {
-            message.semiInvulnerable = TRUE;
-            message.substitute = FALSE;
-        } else if (battleCtx->battleMons[1].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) {
-            message.semiInvulnerable = FALSE;
-            message.substitute = TRUE;
-        } else {
-            message.semiInvulnerable = FALSE;
-            message.substitute = FALSE;
-        }
-    } else {
-        message.hasTwoOpponents = FALSE;
-        message.semiInvulnerable = FALSE;
-        message.substitute = FALSE;
-    }
+    GetBallTargetState(battleSys, battleCtx, &twoOpponents, &semiInvulnerable, &substitute);
+    message.hasTwoOpponents = twoOpponents;
+    message.semiInvulnerable = semiInvulnerable;
+    message.substitute = substitute;
 
     SendMessage(battleSys, COMM_RECIPIENT_CLIENT, battler, &message, sizeof(BagMenuMessage));
 }

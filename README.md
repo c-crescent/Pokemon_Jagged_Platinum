@@ -41,6 +41,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Eggs hatch on the first step you take with them, one per step.
 - The Day Care has a new Egg ready on the next step for any compatible pair.
 - Press **Y** in the battle fight menu to see each move's category, base power and accuracy instead of its type and PP. Press it again to switch back.
+- Press **Y** on the battle action menu (Fight, Bag, Pokémon, Run) to throw the last Poké Ball you used at a wild Pokémon, without opening the Bag.
 
 ## Balance
 ### Abilities

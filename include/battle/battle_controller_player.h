@@ -63,6 +63,7 @@ enum BattleControllerPlayerInput {
     PLAYER_INPUT_ITEM,
     PLAYER_INPUT_PARTY,
     PLAYER_INPUT_RUN,
+    PLAYER_INPUT_QUICK_BALL = 6, // Y on the action menu: throw the last Ball without opening the bag
 
     PLAYER_INPUT_SAFARI_BALL = PLAYER_INPUT_FIGHT,
     PLAYER_INPUT_SAFARI_BAIT = PLAYER_INPUT_ITEM,

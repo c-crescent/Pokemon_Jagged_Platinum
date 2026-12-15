@@ -14,6 +14,7 @@ are listed here.
 ### Added
 
 - Press Y in the battle fight menu to show each move's category, base power and accuracy in place of its type and PP. Values are not adjusted for Abilities, items, weather or stat changes.
+- Press Y on the battle action menu to throw the last Poké Ball you used at a wild Pokémon, without opening the Bag. It follows the same rules as the Bag (two wild Pokémon, a hidden or Substituted target and a full PC all block it) and shows the reason.
 - The start menu shows the current level cap. On the summary screen, a Pokémon at the cap reads CAP in place of the Exp. to its next level.
 
 ### Updated

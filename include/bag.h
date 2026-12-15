@@ -57,6 +57,7 @@ typedef struct BattleBagCursor {
     u16 lastUsedItemID;
     u16 lastUsedCategory;
     u16 currentCategory;
+    u16 lastBallID;
 } BattleBagCursor;
 
 typedef struct BagCursor {
@@ -104,6 +105,8 @@ u16 BagCursor_GetBattleCurrentCategory(BagCursor *cursor);
 void BagCursor_SetBattleCategoryPosition(BagCursor *cursor, u32 category, u8 index, u8 scroll);
 void BagCursor_ResetBattle(BagCursor *cursor);
 void Bag_SetLastBattleItemUsed(BagCursor *cursor, u16 itemID, u16 category);
+u16 BagCursor_GetLastBattleBall(BagCursor *cursor);
+void BagCursor_SetLastBattleBall(BagCursor *cursor, u16 itemID);
 void BagCursor_SetBattleCurrentCategory(BagCursor *cursor, u16 category);
 
 #endif // POKEPLATINUM_BAG_H

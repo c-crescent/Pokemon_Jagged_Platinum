@@ -8496,6 +8496,28 @@
     {
       "id": "BattleStrings_Text_MoveInfoNoValue",
       "en_US": "---"
+    },
+    {
+      "id": "BattleStrings_Text_NoBallToThrow",
+      "en_US": "You have no Poké Ball to throw!\r"
+    },
+    {
+      "id": "BattleStrings_Text_CantAimWithTwoPokemon",
+      "en_US": [
+        "It’s no good! It’s impossible to aim\n",
+        "when there are two Pokémon!\r"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_CantAimAtUnseenPokemon",
+      "en_US": [
+        "It’s no good! It’s impossible to aim\n",
+        "at a Pokémon that’s not in sight!\r"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_NoRoomLeftInPC",
+      "en_US": "There is no room left in the PC!\r"
     }
   ]
 }

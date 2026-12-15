@@ -477,6 +477,16 @@ void Bag_SetLastBattleItemUsed(BagCursor *cursor, u16 itemID, u16 category)
     cursor->battle.lastUsedCategory = category;
 }
 
+u16 BagCursor_GetLastBattleBall(BagCursor *cursor)
+{
+    return cursor->battle.lastBallID;
+}
+
+void BagCursor_SetLastBattleBall(BagCursor *cursor, u16 itemID)
+{
+    cursor->battle.lastBallID = itemID;
+}
+
 void BagCursor_SetBattleCurrentCategory(BagCursor *cursor, u16 category)
 {
     cursor->battle.currentCategory = category;

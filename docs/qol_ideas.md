@@ -20,7 +20,7 @@ README, changelog and source searches, not in game.
 
 ## Battle
 
-- [ ] Quick-throw the last Ball with one button (Gen 6 onwards).
+- [x] Quick-throw the last Ball with Y on the action menu (wild battles only).
 - [ ] Stat stage viewer for both sides.
 
 ## Overworld and living dex

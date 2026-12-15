@@ -12,6 +12,7 @@
 #include "struct_defs/battler_data.h"
 #include "struct_defs/struct_020127E8.h"
 
+#include "battle/battle_controller_player.h"
 #include "battle/battle_display.h"
 #include "battle/battle_system.h"
 #include "battle/cursor_renderer.h"
@@ -1301,6 +1302,17 @@ int BattleSystem_MenuInput(BattleSubscreen *btlSubscreen)
             if (battleMenuConfig->drawMenu == BattleSubscreen_DrawMoveSelectMenu && (gSystem.pressedKeys & PAD_BUTTON_Y)) {
                 BattleSubscreen_ToggleMoveInfo(btlSubscreen);
                 return 0xffffffff;
+            }
+
+            // Y on the action menu throws the last Poke Ball. Only in wild battles.
+            if ((battleMenuConfig->drawMenu == BattleSubscreen_OpenActionMenu || battleMenuConfig->drawMenu == BattleSubscreen_DrawActionMenu)
+                && (gSystem.pressedKeys & PAD_BUTTON_Y)
+                && btlSubscreen->menuTransitionTask == NULL
+                && (BattleSystem_GetBattleType(btlSubscreen->battleSys) & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER | BATTLE_TYPE_SAFARI | BATTLE_TYPE_PAL_PARK | BATTLE_TYPE_CATCH_TUTORIAL)) == 0) {
+                MI_CpuClear8(&btlSubscreen->cursor, sizeof(MenuCursor));
+                CursorRenderer_HideAllSprites(btlSubscreen->cursorRenderer);
+                btlSubscreen->suppressActivationSfx = 1;
+                return PLAYER_INPUT_QUICK_BALL;
             }
 
             buttonIndex = BattleSystem_MenuKeys(btlSubscreen);

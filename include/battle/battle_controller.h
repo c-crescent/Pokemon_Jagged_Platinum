@@ -28,6 +28,7 @@ void ov16_02265790(BattleSystem *battleSys, int battler, int command);
 void BattleCommand_EmitShowTargetSelectMenu(BattleSystem *battleSys, BattleContext *battleCtx, int range, int battler);
 void ov16_022658CC(BattleSystem *battleSys, int battler, int command);
 void BattleController_EmitShowBagMenu(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
+u32 BattleController_CheckQuickBall(BattleSystem *battleSys, BattleContext *battleCtx, int battler, u16 *outBall);
 void BattleController_EmitSelectedBagItem(BattleSystem *battleSys, int battler, BattleItemUse message);
 void BattleController_EmitShowPartyMenu(BattleSystem *battleSys, BattleContext *battleCtx, int battler, int listMode, int canSwitch, int doublesSelection);
 void BattleController_EmitPartyMenuResult(BattleSystem *battleSys, int battler, int command);
