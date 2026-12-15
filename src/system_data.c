@@ -116,10 +116,3 @@ void GameTime_DecrementPenalty(GameTime *gameTime, int val)
         gameTime->penaltyInMinutes -= val;
     }
 }
-
-void GameTime_StartPenalty(GameTime *gameTime)
-{
-    gameTime->penaltyInMinutes = 60 * 24;
-    GetCurrentDateTime(&gameTime->date, &gameTime->time);
-    gameTime->day = RTC_ConvertDateToDay(&gameTime->date);
-}

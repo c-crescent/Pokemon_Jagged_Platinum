@@ -44,6 +44,5 @@ void SystemData_SetDWCProfileId(SystemData *systemData, s32 profileId);
 void GameTime_Clear(GameTime *gameTime);
 BOOL GameTime_HasPenalty(const GameTime *gameTime);
 void GameTime_DecrementPenalty(GameTime *gameTime, int val);
-void GameTime_StartPenalty(GameTime *gameTime);
 
 #endif // POKEPLATINUM_SYSTEM_DATA_H
