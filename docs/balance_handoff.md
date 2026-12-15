@@ -33,6 +33,9 @@ The user's preferences so far:
   user is adding more of them).
 - Dislikes two Pokémon filling the same role (Fearow was reworked to differ from Dodrio).
 - Check what the hack already changed before proposing (Chatter is already 200 power).
+- Often picks something other than the recommendation, or trims it (Sharpedo got no stat buffs,
+  Purugly got the plain Renegade stats). Offer a lighter option.
+- Is open to new abilities, and may want them stronger than official (Toxic Boost is 2x).
 
 ## Remaining candidates
 
@@ -47,7 +50,6 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 
 ## Open items
 
-- **Toxic Orb:** only found as a Battle Frontier item; Zangoose wants an earlier source.
 - **Thick Club:** the user will add a guaranteed way to get one. Marowak's stats assume it.
 - **Weather setters:** Drought (Torkoal, Ninetales) and Drizzle (Politoed, Pelipper) are still only
   planned, not applied.
@@ -73,6 +75,15 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
   Focus Sash is not used up if Sturdy triggers; Mold Breaker ignores it; it still blocks Fissure and Guillotine.
 - **Retyped Pokémon:** check effectiveness and the summary screen, for example Mothim (Bug/Fire), Seviper (Poison/Dragon),
   Marowak (Ground/Ghost), Chimecho (Psychic/Steel), Noctowl (Psychic/Flying), Venomoth (Bug/Psychic) and Granbull (Normal/Fighting).
+
+## Adding a new ability (as done for Toxic Boost)
+
+- Append it to `generated/abilities.txt`, and add its text to `res/text/ability_names.json` and
+  `ability_descriptions.json`.
+- Do **not** add it to `ability_names_uppercase.json`: that bank only feeds Easy Chat, and a new
+  entry would renumber every later chat word.
+- Add the effect in `src/battle/`, check whether the trainer AI (`trainer_ai/script.s`) should know
+  about it, and give it a value in `tools/balance/2_ability_adjust.py`.
 
 ## Tools
 

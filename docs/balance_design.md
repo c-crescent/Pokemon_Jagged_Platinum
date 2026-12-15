@@ -302,7 +302,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   report, since it is conditional.
 - **Zangoose** (after its later-gen Toxic Boost): 73/115/60/60/60/90 → **75**/115/**65**/60/**65/100**
   (BST 458 → 480). Immunity → **Toxic Boost**. Adds Facade (24) and Night Slash (29); Close Combat
-  moved from 53 to 46 (16 entries). The user may need to add an earlier Toxic Orb.
+  moved from 53 to 46 (16 entries).
 - **Dodrio** (Reckless runner): 60/110/70/60/60/100 → **70/115**/70/60/**65/110** (BST 460 → 490).
   Run Away → **Reckless** (Early Bird kept). Adds Jump Kick (31, on evolving), Brave Bird (44), Swords
   Dance (50) and Hi Jump Kick (58); Drill Peck moved from 47 to 36 (20 entries).
