@@ -48,8 +48,6 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 ## Open items
 
 - **Thick Club:** the user will add a guaranteed way to get one. Marowak's stats assume it.
-- **Weather setters:** Drought (Torkoal, Ninetales) and Drizzle (Politoed, Pelipper) are still only
-  planned, not applied.
 - **Sableye:** Magic Bounce or Magic Guard was left open.
 - **CHANGELOG.md:** the balance changes have not been written up there.
 - **Report limits:** eBST ignores typing, moves, Plus/Minus and held items, and overrates Luvdisc
@@ -59,6 +57,8 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 
 - **Color Change (now like Protean):** the type changes before the move; being hit does nothing;
   switching resets it. Also try Hidden Power, Sleep Talk, Snatch and Magic Coat.
+- **Drought/Drizzle:** Ninetales, Torkoal, Politoed and Pelipper with the setter ability start permanent
+  sun or rain on switching in.
 - **Plus/Minus:** 2x SpA when paired in a double battle.
 - **Normalize:** 1.5x power.
 - **Flower Gift:** in sun, 1.5x Atk, SpA and SpD for Cherrim and its partner; check Solar Beam and

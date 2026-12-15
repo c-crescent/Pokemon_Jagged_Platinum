@@ -56,12 +56,10 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 
 ## Weather
 
-- **Automatic weather setters are planned:**
-  - Sun (Drought): Torkoal and Ninetales.
-  - Rain (Drizzle): Politoed and Pelipper.
-
-  These abilities are **not yet applied** in the data. The `ABILITY_DROUGHT` and `ABILITY_DRIZZLE`
-  constants already exist.
+- **Automatic weather setters.** Each has the setter ability in its second slot, so about half of
+  individuals get it:
+  - Ninetales: Flash Fire/**Drought**. Torkoal: White Smoke/**Drought**.
+  - Politoed: Water Absorb/**Drizzle** (Damp dropped). Pelipper: Keen Eye/**Drizzle**.
 - **Setters get a huge bonus.** Each is valued at 1.5× on its attacking stat (permanent
   weather-boosted STAB), plus +25 for the team.
 - Swift Swim and Chlorophyll count as 1.5× speed. The real effect is 2× in weather, discounted

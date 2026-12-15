@@ -7,7 +7,7 @@ Classification rules:
 - **Speed**: Fast = Spe ≥ 85
 - **Bulk**: Physical = HP+Def > 150, Special = HP+SpD > 150, Mixed = both, Frail = neither
 - **eBST** = BST + ability value (best of its abilities). Stat-multiplying abilities are converted to base-stat equivalents at Lv100 with 31 IV / 252 EV (stat = 2B+99, so a ×m boost is worth B′ = m·B + 49.5·(m−1)). They count only on the attacking stat the Pokémon actually uses, except Truant, which halves both. Utility abilities get small flat values (Intimidate +15, Levitate +10, etc.).
-- **Weather**: Torkoal and Ninetales get Drought, Politoed and Pelipper get Drizzle (planned; marked *(planned)*). Setters are valued as 1.5× on their attacking stat (permanent weather-boosted STAB) plus +25 team utility. Swift Swim and Chlorophyll count as 1.5× speed (2× in weather, discounted because it needs a setter on the team); Solar Power 1.35×; Rain Dish, Hydration and Dry Skin +10; Flower Gift +20; Forecast +15.
+- **Weather**: Torkoal and Ninetales can have Drought, Politoed and Pelipper can have Drizzle (one of two ability slots). Setters are valued as 1.5× on their attacking stat (permanent weather-boosted STAB) plus +25 team utility. Swift Swim and Chlorophyll count as 1.5× speed (2× in weather, discounted because it needs a setter on the team); Solar Power 1.35×; Rain Dish, Hydration and Dry Skin +10; Flower Gift +20; Forecast +15.
 - **Tier** (eBST): A ≥ 535, B 490–534, C 440–489, D < 440
 
 Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, Ditto, Wobbuffet, Unown), judged by hand rather than by eBST.
@@ -177,9 +177,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 595 | 505 | +90 | Ninetales | Fire | 73/76/75/81/100/100 | Weak offense | Y | Special | A | Drought (planned), Flash Fire |
+| 595 | 505 | +90 | Ninetales | Fire | 73/76/75/81/100/100 | Weak offense | Y | Special | A | Flash Fire, Drought |
 | 570 | 555 | +15 | Arcanine | Fire | 90/110/80/100/80/95 | Mixed | Y | Mixed | A | Intimidate, Flash Fire |
-| 562 | 470 | +92 | Torkoal | Fire | 70/85/140/85/70/20 | Weak offense |  | Physical | A | Drought (planned), White Smoke |
+| 562 | 470 | +92 | Torkoal | Fire | 70/85/140/85/70/20 | Weak offense |  | Physical | A | White Smoke, Drought |
 | 540 | 540 | +0 | Magmortar | Fire | 75/95/67/125/95/83 | Mixed |  | Special | A | Flame Body |
 | 534 | 534 | +0 | Charizard | Fire/Flying | 78/84/78/109/85/100 | Special | Y | Mixed | B | Blaze |
 | 534 | 534 | +0 | Infernape | Fire/Fighting | 76/104/71/104/71/108 | Mixed | Y | Frail | B | Blaze |
@@ -207,7 +207,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 530 | 450 | +80 | Jumpluff | Grass/Flying | 75/55/70/55/85/110 | Weak offense | Y | Special | B | Chlorophyll, Leaf Guard |
 | 525 | 465 | +60 | Mantine | Water/Flying | 65/40/70/80/140/70 | Weak offense |  | Special | B | Swift Swim, Water Absorb |
 | 525 | 525 | +0 | Xatu | Psychic/Flying | 75/75/80/110/90/95 | Special | Y | Mixed | B | Synchronize, Early Bird |
-| 522 | 430 | +92 | Pelipper | Water/Flying | 60/50/100/85/70/65 | Weak offense |  | Physical | B | Drizzle (planned), Keen Eye |
+| 522 | 430 | +92 | Pelipper | Water/Flying | 60/50/100/85/70/65 | Weak offense |  | Physical | B | Keen Eye, Drizzle |
 | 517 | 498 | +19 | Drifblim | Ghost/Flying | 150/80/44/90/54/80 | Special |  | Mixed | B | Aftermath, Unburden |
 | 515 | 515 | +0 | Aerodactyl | Rock/Flying | 80/105/65/60/75/130 | Physical | Y | Special | B | Rock Head, Pressure |
 | 510 | 510 | +0 | Gliscor | Ground/Flying | 75/95/125/45/75/95 | Physical | Y | Physical | B | Hyper Cutter, Sand Veil |
@@ -466,7 +466,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 607 | 540 | +67 | Kingdra | Water/Dragon | 75/95/95/95/95/85 | Mixed | Y | Mixed | A | Swift Swim, Sniper |
-| 595 | 500 | +95 | Politoed | Water | 90/75/75/90/100/70 | Special |  | Mixed | A | Drizzle (planned), Water Absorb, Damp |
+| 595 | 500 | +95 | Politoed | Water | 90/75/75/90/100/70 | Special |  | Mixed | A | Water Absorb, Drizzle |
 | 577 | 495 | +82 | Floatzel | Water | 85/105/55/85/50/115 | Physical | Y | Frail | A | Swift Swim |
 | 566 | 540 | +26 | Milotic | Water | 95/60/79/100/125/81 | Special |  | Mixed | A | Marvel Scale |
 | 560 | 495 | +65 | Kabutops | Rock/Water | 60/115/105/65/70/80 | Physical |  | Physical | A | Swift Swim, Battle Armor |
@@ -489,7 +489,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 525 | 465 | +60 | Mantine | Water/Flying | 65/40/70/80/140/70 | Weak offense |  | Special | B | Swift Swim, Water Absorb |
 | 525 | 520 | +5 | Starmie | Water/Psychic | 60/75/85/100/85/115 | Special | Y | Frail | B | Illuminate, Natural Cure |
 | 525 | 515 | +10 | Whiscash | Water/Ground | 110/100/78/76/76/75 | Physical |  | Mixed | B | Hydration, Anticipation |
-| 522 | 430 | +92 | Pelipper | Water/Flying | 60/50/100/85/70/65 | Weak offense |  | Physical | B | Drizzle (planned), Keen Eye |
+| 522 | 430 | +92 | Pelipper | Water/Flying | 60/50/100/85/70/65 | Weak offense |  | Physical | B | Keen Eye, Drizzle |
 | 517 | 502 | +15 | Masquerain | Bug/Water | 70/60/62/110/100/100 | Special | Y | Special | B | Intimidate |
 | 515 | 515 | +0 | Tentacruel | Water/Poison | 80/70/65/80/120/100 | Weak offense | Y | Special | B | Clear Body, Liquid Ooze |
 | 510 | 410 | +100 | Azumarill | Water | 100/50/80/50/80/50 | Physical (via ability) |  | Mixed | B | Thick Fat, Huge Power |

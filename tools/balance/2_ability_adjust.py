@@ -15,7 +15,7 @@ FLAT={'Rain Dish':10,'Hydration':10,'Forecast':15,'Leaf Guard':5,'Simple':20,'Po
 'Motor Drive':5,'Storm Drain':5,'Lightning Rod':5,'Natural Cure':5,'Mold Breaker':5,'Scrappy':5,'Dry Skin':10,
 'Color Change':20,'Heatproof':5,'Shed Skin':5,'No Guard':5,'Super Luck':5,'Stench':5,'Refrigerate':10,'Sniper':5,'Stall':-10,'Klutz':-15}
 SETTER=25  # team-wide value of permanent weather, on top of the setter's own 1.5x STAB
-PLANNED={'Torkoal':'Drought','Ninetales':'Drought','Politoed':'Drizzle','Pelipper':'Drizzle'}
+PLANNED={}  # abilities decided but not yet in the data: {'Name':'Ability'}
 def val(a,r):
     a=a.replace(' (planned)','')
     if a in MULT:
