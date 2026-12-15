@@ -10,8 +10,8 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
   session, so the user pushes: `git push origin balance-pass`.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
-- **Done:** 73 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom, Skarmory.
-- **Next:** Cacturne (the 470–489 group, lowest eBST first).
+- **Done:** 77 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom, Skarmory.
+- **Next:** Skuntank (the 470–489 group, lowest eBST first).
 
 ## How to work with the user
 
@@ -42,8 +42,8 @@ The user's preferences so far:
 The cutoff is now an eBST of **490**: the user chose to go on through the 470–489 group (2026-12-14).
 
 - **Below 470:** all done.
-- **470 to 489 (21 left), lowest eBST first:**
-  Cacturne, Raichu, Kingler, Hitmontop, Skuntank, Sunflora, Electrode,
+- **470 to 489 (17 left), lowest eBST first:**
+  Skuntank, Sunflora, Electrode,
   Manectric, Breloom, Froslass, Gastrodon, Glalie, Exploud, Lopunny, Stantler, Grumpig, Hypno,
   Spiritomb, Dewgong, Octillery, Clefable.
 - **Special cases, judged by hand:** Shedinja, Smeargle, Ditto, Wobbuffet.
@@ -70,6 +70,7 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 - **Defend Order:** +2 Def and +2 SpD with "sharply rose" for each; stops at +6. **Attack Order:** 110 power.
 - **Toxic Boost:** 2x physical damage when poisoned or badly poisoned (try Toxic Orb), none otherwise;
   check the name and description on the summary screen and the in-battle party screen.
+- **Light Ball:** doubles move power for Pikachu and Raichu, physical and special.
 - **Extreme Speed:** priority +2, for every user.
 - **Sturdy (now Gen 5+):** a full-HP Sturdy Pokémon survives a KO hit at 1 HP with "endured the hit!";
   Focus Sash is not used up if Sturdy triggers; Mold Breaker ignores it; it still blocks Fissure and Guillotine.

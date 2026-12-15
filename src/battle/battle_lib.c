@@ -6800,7 +6800,7 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         spDefenseStat *= 2;
     }
     if (attackerParams.heldItemEffect == HOLD_EFFECT_PIKA_SPATK_UP
-        && attackerParams.species == SPECIES_PIKACHU) {
+        && (attackerParams.species == SPECIES_PIKACHU || attackerParams.species == SPECIES_RAICHU)) {
         movePower *= 2;
     }
     if (defenderParams.heldItemEffect == HOLD_EFFECT_DITTO_DEF_UP

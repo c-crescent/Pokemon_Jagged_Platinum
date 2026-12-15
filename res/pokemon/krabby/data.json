@@ -34,21 +34,23 @@
     "icon_palette": 2,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_MUD_SPORT" ],
             [ 1, "MOVE_BUBBLE" ],
+            [ 1, "MOVE_MUD_SPORT" ],
             [ 5, "MOVE_VICE_GRIP" ],
-            [ 9, "MOVE_LEER" ],
+            [ 8, "MOVE_LEER" ],
             [ 10, "MOVE_HARDEN" ],
+            [ 11, "MOVE_MUD_SHOT" ],
             [ 14, "MOVE_BUBBLE_BEAM" ],
-            [ 18, "MOVE_MUD_SHOT" ],
-            [ 20, "MOVE_METAL_CLAW" ],
-            [ 24, "MOVE_STOMP" ],
-            [ 28, "MOVE_PROTECT" ],
-            [ 30, "MOVE_GUILLOTINE" ],
-            [ 33, "MOVE_SLAM" ],
-            [ 37, "MOVE_BRINE" ],
-            [ 39, "MOVE_CRABHAMMER" ],
-            [ 43, "MOVE_FLAIL" ]
+            [ 17, "MOVE_METAL_CLAW" ],
+            [ 20, "MOVE_STOMP" ],
+            [ 23, "MOVE_CRABHAMMER" ],
+            [ 26, "MOVE_PROTECT" ],
+            [ 29, "MOVE_KNOCK_OFF" ],
+            [ 32, "MOVE_GUILLOTINE" ],
+            [ 35, "MOVE_SLAM" ],
+            [ 38, "MOVE_X_SCISSOR" ],
+            [ 41, "MOVE_AGILITY" ],
+            [ 44, "MOVE_FLAIL" ]
         ],
         "by_tm": [
             "TM03",
@@ -74,6 +76,7 @@
             "TM55",
             "TM56",
             "TM58",
+            "TM65",
             "TM75",
             "TM78",
             "TM80",
@@ -85,7 +88,8 @@
             "HM01",
             "HM03",
             "HM04",
-            "HM06"
+            "HM06",
+            "HM07"
         ],
         "by_tutor": [
             "MOVE_DIVE",

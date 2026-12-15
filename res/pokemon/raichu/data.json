@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 60,
-        "attack": 90,
-        "defense": 55,
-        "speed": 100,
-        "special_attack": 90,
-        "special_defense": 80
+        "hp": 50,
+        "attack": 80,
+        "defense": 45,
+        "speed": 90,
+        "special_attack": 80,
+        "special_defense": 70
     },
-    "types": [ "TYPE_ELECTRIC", "TYPE_ELECTRIC" ],
+    "types": [ "TYPE_ELECTRIC", "TYPE_PSYCHIC" ],
     "catch_rate": 75,
     "base_exp_reward": 122,
     "ev_yields": {
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FIELD", "EGG_GROUP_FAIRY" ],
-    "abilities": [ "ABILITY_STATIC", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_STATIC", "ABILITY_LIGHTNING_ROD" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_YELLOW",
     "flip_sprite": false,
@@ -48,6 +48,7 @@
             [ 29, "MOVE_FEINT" ],
             [ 34, "MOVE_AGILITY" ],
             [ 37, "MOVE_DISCHARGE" ],
+            [ 40, "MOVE_PSYCHIC" ],
             [ 42, "MOVE_LIGHT_SCREEN" ],
             [ 45, "MOVE_THUNDER" ],
             [ 50, "MOVE_VOLT_TACKLE" ]
@@ -66,6 +67,7 @@
             "TM25",
             "TM27",
             "TM28",
+            "TM29",
             "TM31",
             "TM32",
             "TM34",
@@ -87,6 +89,7 @@
             "TM86",
             "TM87",
             "TM90",
+            "HM03",
             "HM04",
             "HM06"
         ],

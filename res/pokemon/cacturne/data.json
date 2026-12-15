@@ -2,10 +2,10 @@
     "base_stats": {
         "hp": 70,
         "attack": 115,
-        "defense": 60,
-        "speed": 55,
+        "defense": 70,
+        "speed": 70,
         "special_attack": 115,
-        "special_defense": 60
+        "special_defense": 70
     },
     "types": [ "TYPE_GRASS", "TYPE_DARK" ],
     "catch_rate": 60,
@@ -27,7 +27,7 @@
     "base_friendship": 35,
     "exp_rate": "EXP_RATE_MEDIUM_SLOW",
     "egg_groups": [ "EGG_GROUP_GRASS", "EGG_GROUP_HUMAN_LIKE" ],
-    "abilities": [ "ABILITY_SAND_VEIL", "ABILITY_NONE" ],
+    "abilities": [ "ABILITY_SAND_VEIL", "ABILITY_TECHNICIAN" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GREEN",
     "flip_sprite": false,
@@ -37,7 +37,6 @@
             [ 1, "MOVE_REVENGE" ],
             [ 1, "MOVE_POISON_STING" ],
             [ 1, "MOVE_LEER" ],
-            [ 1, "MOVE_ABSORB" ],
             [ 1, "MOVE_GROWTH" ],
             [ 4, "MOVE_ABSORB" ],
             [ 8, "MOVE_GROWTH" ],
@@ -48,9 +47,10 @@
             [ 21, "MOVE_INGRAIN" ],
             [ 25, "MOVE_FAINT_ATTACK" ],
             [ 30, "MOVE_SPIKES" ],
+            [ 33, "MOVE_NEEDLE_ARM" ],
             [ 35, "MOVE_SUCKER_PUNCH" ],
+            [ 37, "MOVE_BULLET_SEED" ],
             [ 40, "MOVE_PAYBACK" ],
-            [ 45, "MOVE_NEEDLE_ARM" ],
             [ 50, "MOVE_COTTON_SPORE" ],
             [ 55, "MOVE_SANDSTORM" ],
             [ 60, "MOVE_DESTINY_BOND" ]

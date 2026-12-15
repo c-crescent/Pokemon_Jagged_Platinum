@@ -427,3 +427,24 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Defend Order** (Vespiquen only): now raises Def and SpD by **+2** each (was +1). Special-cased in
   `BtlCmd_ChangeStatStage` (`battle_script.c`), beside Tail Glow, for the user's own Defend Order.
   Description updated. Heal Order was left unchanged by user choice.
+- **Cacturne** (Technician ambusher): 70/115/60/115/60/55 → 70/115/**70**/115/**70/70** (BST 475 → 510).
+  Sand Veil/None → Sand Veil/**Technician**. Adds Bullet Seed (37, also TM09); Needle Arm 45→33. The
+  level 1 copy of Absorb was dropped (20 entries). Cacnea unchanged.
+- **Raichu** (Alolan typing, Light Ball user): 60/90/55/90/80/100 → **50/80/45/80/70/90** (BST 475 → 415;
+  -10 to every stat by user choice). Electric → **Electric/Psychic**. Static/None → Static/**Lightning
+  Rod**. Adds Psychic (40), TM29 Psychic and HM03 Surf (18 entries). **Light Ball** now doubles move
+  power for Raichu as well as Pikachu (`battle_lib.c`); its description names both. eBST ignores held
+  items, so the report undervalues Raichu.
+- **Kingler** (after Renegade Platinum, moves only): stats and abilities unchanged. Krabby and Kingler
+  follow Renegade's level-up lists: Crabhammer at 23, Knock Off, X-Scissor, Agility, and Hammer Arm (28)
+  for Kingler. Renegade's level 1 Amnesia and Superpower are at 32 and 55, its level 1 Agility copy is
+  dropped, and Harden stays at 10. Both gain TM65 Shadow Claw and HM07 Waterfall (Krabby 17, Kingler 20
+  entries).
+- **The three Hitmons share a BST of 485** (user choice); this replaces the stats in the earlier
+  Hitmonchan and Hitmonlee entries. Hitmonlee 50/120/53/35/110/87 → **55/125/58**/35/110/**102**.
+  Hitmonchan 70/115/89/35/110/86 → **65/110/84**/35/110/**81**. Hitmontop 50/95/95/35/110/70 →
+  **65/105/105**/35/110/**65**.
+- **Hitmontop** (doubles support): abilities unchanged. Level-up follows Renegade's order from 20 to 45,
+  with Rapid Spin, Focus Energy and Revenge at real levels (Drill Run doesn't exist here) and Fake Out
+  at 26. Tackle stays at 1; Helping Hand (still a tutor move), Foresight and Gyro Ball (still TM74)
+  dropped (18 entries).

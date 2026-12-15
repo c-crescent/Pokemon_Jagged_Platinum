@@ -14,10 +14,10 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 ## Tier counts
 
-- A (≥535): 48
-- B (490–534): 122
-- C (440–489): 50
-- D (<440): 9
+- A (≥535): 49
+- B (490–534): 124
+- C (440–489): 46
+- D (<440): 10
 
 ## Buff candidates (eBST < 490), lowest first
 
@@ -30,6 +30,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 405 | 405 | +0 Vital Spirit | Delibird | Ice/Water | Special | Y | Frail | Vital Spirit, Hustle |
 | 416 | 411 | +5 Scrappy | Chatot | Normal/Flying | Special | Y | Frail | Scrappy, Tangled Feet |
 | 418 | 408 | +10 Levitate | Unown ⚑ | Psychic | Special |  | Frail | Levitate, Wonder Guard |
+| 420 | 415 | +5 Lightning Rod | Raichu | Electric/Psychic | Weak offense | Y | Frail | Static, Lightning Rod |
 | 425 | 405 | +20 Shadow Tag | Wobbuffet ⚑ | Psychic | Weak offense |  | Mixed | Shadow Tag |
 | 435 | 430 | +5 Water Absorb | Quagsire | Water/Ground | Weak offense |  | Mixed | Damp, Water Absorb |
 | 440 | 425 | +15 Arena Trap | Dugtrio | Ground | Physical | Y | Frail | Sand Veil, Arena Trap |
@@ -45,14 +46,10 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 470 | 455 | +15 Tinted Lens | Butterfree | Bug/Flying | Special |  | Special | Compound Eyes, Tinted Lens |
 | 474 | 460 | +14 Tinted Lens | Noctowl | Psychic/Flying | Special |  | Special | Insomnia, Tinted Lens |
 | 475 | 460 | +15 Intimidate | Ariados | Bug/Poison | Physical |  | Frail | Intimidate, Insomnia |
-| 475 | 475 | +0 Sand Veil | Cacturne | Grass/Dark | Mixed |  | Frail | Sand Veil |
-| 475 | 455 | +20 Unburden | Hitmonlee | Fighting | Physical | Y | Special | Reckless, Unburden |
 | 475 | 475 | +0 Shell Armor | Kingler | Water | Physical |  | Physical | Hyper Cutter, Shell Armor |
 | 475 | 475 | +0 Minus | Minun | Electric | Special | Y | Special | Minus |
 | 475 | 475 | +0 Plus | Plusle | Electric | Special | Y | Frail | Plus |
-| 475 | 475 | +0 Static | Raichu | Electric | Mixed | Y | Frail | Static |
 | 477 | 450 | +27 Adaptability | Furret | Normal | Weak offense | Y | Physical | Adaptability |
-| 477 | 455 | +22 Technician | Hitmontop | Fighting | Physical |  | Special | Intimidate, Technician |
 | 479 | 479 | +0 Stench | Skuntank | Poison/Dark | Physical |  | Mixed | Stench, Aftermath |
 | 479 | 425 | +54 Solar Power | Sunflora | Grass | Special |  | Special | Chlorophyll, Solar Power |
 | 480 | 460 | +20 Poison Heal | Breloom | Grass/Fighting | Physical |  | Frail | Effect Spore, Poison Heal |
@@ -121,6 +118,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 610 | 600 | +10 | Tyranitar | Rock/Dark | 100/134/110/95/100/61 | Mixed |  | Mixed | A | Sand Stream |
 | 594 | 450 | +144 | Mawile | Steel/Dark | 50/95/115/55/85/50 | Physical (via ability) |  | Physical | A | Huge Power, Intimidate |
 | 545 | 480 | +65 | Shiftry | Grass/Dark | 90/100/60/90/60/80 | Mixed |  | Frail | A | Chlorophyll, Early Bird |
+| 535 | 510 | +25 | Cacturne | Grass/Dark | 70/115/70/115/70/70 | Mixed |  | Frail | A | Sand Veil, Technician |
 | 525 | 525 | +0 | Umbreon | Dark | 95/65/110/60/130/65 | Weak offense |  | Mixed | B | Synchronize |
 | 515 | 510 | +5 | Absol | Dark | 65/140/60/85/60/100 | Physical | Y | Frail | B | Super Luck, Pressure |
 | 512 | 490 | +22 | Persian | Normal/Dark | 70/70/65/100/70/115 | Special | Y | Frail | B | Limber, Technician |
@@ -134,7 +132,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 490 | 490 | +0 | Sableye | Dark/Ghost | 50/85/115/85/105/50 | Weak offense |  | Mixed | B | Keen Eye, Stall |
 | 485 | 485 | +0 | Spiritomb | Ghost/Dark | 50/92/108/92/108/35 | Mixed |  | Mixed | C | Pressure |
 | 479 | 479 | +0 | Skuntank | Poison/Dark | 103/93/67/71/61/84 | Physical |  | Mixed | C | Stench, Aftermath |
-| 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
 
 ### Dragon (7)
 
@@ -162,9 +159,9 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 475 | +5 | Manectric | Electric | 70/75/60/105/60/105 | Special | Y | Frail | C | Static, Lightning Rod |
 | 475 | 475 | +0 | Minun | Electric | 75/40/70/90/105/95 | Special | Y | Special | C | Minus |
 | 475 | 475 | +0 | Plusle | Electric | 60/50/60/110/80/115 | Special | Y | Frail | C | Plus |
-| 475 | 475 | +0 | Raichu | Electric | 60/90/55/90/80/100 | Mixed | Y | Frail | C | Static |
 | 465 | 460 | +5 | Pachirisu | Electric | 80/45/90/45/105/95 | Weak offense | Y | Mixed | C | Volt Absorb, Pickup |
 | 450 | 440 | +10 | Rotom | Electric/Ghost | 50/50/77/95/77/91 | Special | Y | Frail | C | Levitate |
+| 420 | 415 | +5 | Raichu | Electric/Psychic | 50/80/45/80/70/90 | Weak offense | Y | Frail | D | Static, Lightning Rod |
 
 ### Fighting (17)
 
@@ -175,17 +172,17 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 534 | 534 | +0 | Infernape | Fire/Fighting | 76/104/71/104/71/108 | Mixed | Y | Frail | B | Blaze |
 | 530 | 530 | +0 | Blaziken | Fire/Fighting | 80/120/70/110/70/80 | Mixed |  | Frail | B | Blaze |
 | 525 | 525 | +0 | Lucario | Fighting/Steel | 70/110/70/115/70/90 | Mixed | Y | Frail | B | Steadfast, Inner Focus |
-| 521 | 505 | +16 | Hitmonchan | Fighting | 70/115/89/35/110/86 | Physical | Y | Mixed | B | Iron Fist, Keen Eye |
 | 520 | 505 | +15 | Granbull | Normal/Fighting | 100/125/95/60/80/45 | Physical |  | Mixed | B | Intimidate, Quick Feet |
 | 520 | 410 | +110 | Medicham | Fighting/Psychic | 60/60/75/60/75/80 | Physical (via ability) |  | Frail | B | Pure Power |
 | 518 | 518 | +0 | Gallade | Psychic/Fighting | 68/125/65/65/115/80 | Physical |  | Special | B | Steadfast |
 | 516 | 474 | +42 | Hariyama | Fighting | 144/120/60/40/60/50 | Physical |  | Mixed | B | Thick Fat, Guts |
+| 508 | 485 | +23 | Hitmonlee | Fighting | 55/125/58/35/110/102 | Physical | Y | Special | B | Reckless, Unburden |
+| 508 | 485 | +23 | Hitmontop | Fighting | 65/105/105/35/110/65 | Physical |  | Mixed | B | Intimidate, Technician |
 | 505 | 500 | +5 | Poliwrath | Water/Fighting | 90/85/95/70/90/70 | Weak offense |  | Mixed | B | Water Absorb, Damp |
+| 501 | 485 | +16 | Hitmonchan | Fighting | 65/110/84/35/110/81 | Physical |  | Special | B | Iron Fist, Keen Eye |
 | 500 | 490 | +10 | Toxicroak | Poison/Fighting | 83/106/65/86/65/85 | Physical | Y | Frail | B | Anticipation, Dry Skin |
 | 490 | 490 | +0 | Primeape | Fighting/Ghost | 80/110/70/60/75/95 | Physical | Y | Special | B | Vital Spirit, Anger Point |
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
-| 477 | 455 | +22 | Hitmontop | Fighting | 50/95/95/35/110/70 | Physical |  | Special | C | Intimidate, Technician |
-| 475 | 455 | +20 | Hitmonlee | Fighting | 50/120/53/35/110/87 | Physical | Y | Special | C | Reckless, Unburden |
 | 467 | 462 | +5 | Farfetchd | Fighting/Flying | 62/120/85/58/72/65 | Physical |  | Frail | C | Super Luck, Inner Focus |
 
 ### Fire (14)
@@ -269,6 +266,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 545 | 480 | +65 | Shiftry | Grass/Dark | 90/100/60/90/60/80 | Mixed |  | Frail | A | Chlorophyll, Early Bird |
 | 540 | 480 | +60 | Ludicolo | Water/Grass | 80/70/70/90/100/70 | Special |  | Special | A | Swift Swim, Rain Dish |
 | 540 | 480 | +60 | Victreebel | Grass/Poison | 80/105/65/100/60/70 | Mixed |  | Frail | A | Chlorophyll |
+| 535 | 510 | +25 | Cacturne | Grass/Dark | 70/115/70/115/70/70 | Mixed |  | Frail | A | Sand Veil, Technician |
 | 535 | 480 | +55 | Cherrim | Grass | 70/60/70/107/83/90 | Special | Y | Special | A | Flower Gift |
 | 530 | 480 | +50 | Bellossom | Grass | 75/80/85/90/100/50 | Special |  | Mixed | B | Chlorophyll |
 | 530 | 450 | +80 | Jumpluff | Grass/Flying | 75/55/70/55/85/110 | Weak offense | Y | Special | B | Chlorophyll, Leaf Guard |
@@ -287,7 +285,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 484 | 474 | +10 | Carnivine | Grass | 74/110/72/100/72/46 | Mixed |  | Frail | C | Levitate |
 | 480 | 460 | +20 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Effect Spore, Poison Heal |
 | 479 | 425 | +54 | Sunflora | Grass | 75/75/55/105/85/30 | Special |  | Special | C | Chlorophyll, Solar Power |
-| 475 | 475 | +0 | Cacturne | Grass/Dark | 70/115/60/115/60/55 | Mixed |  | Frail | C | Sand Veil |
 
 ### Ground (21)
 
@@ -401,7 +398,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 475 | 460 | +15 | Ariados | Bug/Poison | 70/110/70/60/70/80 | Physical |  | Frail | C | Intimidate, Insomnia |
 | 460 | 460 | +0 | Dustox | Bug/Poison | 80/50/85/70/110/65 | Weak offense |  | Mixed | C | Shield Dust |
 
-### Psychic (25)
+### Psychic (26)
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -429,6 +426,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 480 | 470 | +10 | Grumpig | Psychic | 80/45/65/90/110/80 | Special |  | Special | C | Thick Fat, Own Tempo |
 | 474 | 460 | +14 | Noctowl | Psychic/Flying | 100/50/50/90/100/70 | Special |  | Special | C | Insomnia, Tinted Lens |
 | 425 | 405 | +20 | Wobbuffet ⚑ | Psychic | 190/33/58/33/58/33 | Weak offense |  | Mixed | D | Shadow Tag |
+| 420 | 415 | +5 | Raichu | Electric/Psychic | 50/80/45/80/70/90 | Weak offense | Y | Frail | D | Static, Lightning Rod |
 | 418 | 408 | +10 | Unown ⚑ | Psychic | 48/72/48/144/48/48 | Special |  | Frail | D | Levitate, Wonder Guard |
 
 ### Rock (19)
