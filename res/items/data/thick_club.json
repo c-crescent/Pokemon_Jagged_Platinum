@@ -12,7 +12,7 @@
     "palette": "rare_bone_NCLR"
   },
   "gbaID": "GBA_ITEM_THICK_CLUB",
-  "price": 500,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_CUBONE_ATK_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",

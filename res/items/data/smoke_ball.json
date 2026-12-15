@@ -12,7 +12,7 @@
     "palette": "smoke_ball_NCLR"
   },
   "gbaID": "GBA_ITEM_SMOKE_BALL",
-  "price": 200,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_FLEE",
   "pluckEffect": "PLUCK_EFFECT_NONE",

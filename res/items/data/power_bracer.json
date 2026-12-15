@@ -12,7 +12,7 @@
     "palette": "power_bracer_NCLR"
   },
   "gbaID": "GBA_ITEM_NONE",
-  "price": 3000,
+  "price": 1000,
   "effectParam": 4,
   "holdEffect": "HOLD_EFFECT_LVLUP_ATK_EV_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",

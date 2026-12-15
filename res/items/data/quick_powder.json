@@ -12,7 +12,7 @@
     "palette": "quick_powder_NCLR"
   },
   "gbaID": "GBA_ITEM_NONE",
-  "price": 10,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_DITTO_SPEED_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",

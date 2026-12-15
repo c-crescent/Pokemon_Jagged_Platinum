@@ -12,7 +12,7 @@
     "palette": "wave_incense_NCLR"
   },
   "gbaID": "GBA_ITEM_NONE",
-  "price": 9600,
+  "price": 1000,
   "effectParam": 20,
   "holdEffect": "HOLD_EFFECT_STRENGTHEN_WATER",
   "pluckEffect": "PLUCK_EFFECT_NONE",

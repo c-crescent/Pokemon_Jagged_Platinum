@@ -47,7 +47,7 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 
 ## Open items
 
-- **Thick Club:** the user will add a guaranteed way to get one. Marowak's stats assume it.
+- **Thick Club:** sold at the Pastoria Mart for 1000. Marowak's stats assume it.
 - **Sableye:** Magic Bounce or Magic Guard was left open.
 - **CHANGELOG.md:** the balance changes have not been written up there.
 - **Report limits:** eBST ignores typing, moves, Plus/Minus and held items, and overrates Luvdisc

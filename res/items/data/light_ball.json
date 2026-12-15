@@ -12,7 +12,7 @@
     "palette": "light_ball_NCLR"
   },
   "gbaID": "GBA_ITEM_LIGHT_BALL",
-  "price": 100,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_PIKA_SPATK_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",

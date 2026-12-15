@@ -12,7 +12,7 @@
     "palette": "cleanse_tag_NCLR"
   },
   "gbaID": "GBA_ITEM_CLEANSE_TAG",
-  "price": 200,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_ENCOUNTERS_DOWN",
   "pluckEffect": "PLUCK_EFFECT_NONE",

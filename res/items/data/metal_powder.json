@@ -12,7 +12,7 @@
     "palette": "metal_powder_NCLR"
   },
   "gbaID": "GBA_ITEM_METAL_POWDER",
-  "price": 10,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_DITTO_DEF_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",

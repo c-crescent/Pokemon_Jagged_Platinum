@@ -12,7 +12,7 @@
     "palette": "macho_brace_NCLR"
   },
   "gbaID": "GBA_ITEM_MACHO_BRACE",
-  "price": 3000,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_EVS_UP_SPEED_DOWN",
   "pluckEffect": "PLUCK_EFFECT_NONE",

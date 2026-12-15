@@ -12,7 +12,7 @@
     "palette": "lucky_punch_NCLR"
   },
   "gbaID": "GBA_ITEM_LUCKY_PUNCH",
-  "price": 10,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_CHANSEY_CRITRATE_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",

@@ -12,7 +12,7 @@
     "palette": "everstone_NCLR"
   },
   "gbaID": "GBA_ITEM_EVERSTONE",
-  "price": 200,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_NO_EVOLVE",
   "pluckEffect": "PLUCK_EFFECT_NONE",

@@ -12,7 +12,7 @@
     "palette": "soothe_bell_NCLR"
   },
   "gbaID": "GBA_ITEM_SOOTHE_BELL",
-  "price": 100,
+  "price": 1000,
   "effectParam": 0,
   "holdEffect": "HOLD_EFFECT_FRIENDSHIP_UP",
   "pluckEffect": "PLUCK_EFFECT_NONE",
