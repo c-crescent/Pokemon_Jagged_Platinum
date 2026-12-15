@@ -10,8 +10,9 @@ every Pokémon). `docs/balance_pass.md` is the generated ranking.
   session, so the user pushes: `git push origin balance-pass`.
 - **Not merged:** `main` has `e61c30330` (remove Gym Leader party size limits), which this branch lacks.
 - **Build:** `make` succeeds. **Nothing has been tested in a battle or in game.**
-- **Done:** 84 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom, Skarmory.
-- **Next:** Gastrodon (the 470–489 group, lowest eBST first).
+- **Done:** 84 Pokémon changed. **Skipped by the user:** Ledian, Quagsire, Rotom, Skarmory,
+  Gastrodon.
+- **Next:** Exploud (the 470–489 group, lowest eBST first).
 
 ## How to work with the user
 
@@ -42,8 +43,8 @@ The user's preferences so far:
 The cutoff is now an eBST of **490**: the user chose to go on through the 470–489 group (2026-12-14).
 
 - **Below 470:** all done.
-- **470 to 489 (10 left), lowest eBST first:**
-  Gastrodon, Exploud, Lopunny, Stantler, Grumpig, Hypno,
+- **470 to 489 (9 left), lowest eBST first:**
+  Exploud, Lopunny, Stantler, Grumpig, Hypno,
   Spiritomb, Dewgong, Octillery, Clefable.
 - **Special cases, judged by hand:** Shedinja, Smeargle, Ditto, Wobbuffet.
 
@@ -72,6 +73,7 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 - **Light Ball:** doubles move power for Pikachu and Raichu, physical and special.
 - **Stench:** 10% flinch on damaging moves; never stacks with a flinching move or King's Rock.
 - **Refrigerate:** Return, Body Slam and Explosion hit as Ice moves (STAB, effectiveness, Yache Berry); Hidden Power and Weather Ball keep their own type.
+- **Lightning Rod:** an Electric move on a Ground-type holder raises its Sp. Atk, with no "doesn't affect" message.
 - **Extreme Speed:** priority +2, for every user.
 - **Sturdy (now Gen 5+):** a full-HP Sturdy Pokémon survives a KO hit at 1 HP with "endured the hit!";
   Focus Sash is not used up if Sturdy triggers; Mold Breaker ignores it; it still blocks Fissure and Guillotine.

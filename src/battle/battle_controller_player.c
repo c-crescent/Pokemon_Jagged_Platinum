@@ -2789,6 +2789,14 @@ static BOOL BattleControllerPlayer_TriggerImmunityAbilities(BattleSystem *battle
         case IMMUNITY_ABILITY_STATE_CHECK:
             int nextSeq = BattleSystem_TriggerImmunityAbility(battleCtx, battleCtx->attacker, battleCtx->defender);
 
+            // As in later generations, Lightning Rod raises Sp. Atk even when the
+            // holder's type is already immune to the move.
+            if (nextSeq == subscript_absorb_and_sp_attack_up_1_stage
+                && (battleCtx->moveStatusFlags & MOVE_STATUS_DID_NOT_HIT) == MOVE_STATUS_INEFFECTIVE) {
+                battleCtx->moveStatusFlags &= ~MOVE_STATUS_INEFFECTIVE;
+                battleCtx->moveFailFlags[battleCtx->attacker].noEffect = FALSE;
+            }
+
             if ((nextSeq && (battleCtx->moveStatusFlags & MOVE_STATUS_DID_NOT_HIT) == FALSE)
                 || nextSeq == subscript_blocked_by_soundproof) {
                 LOAD_SUBSEQ(nextSeq);

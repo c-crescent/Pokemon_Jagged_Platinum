@@ -485,3 +485,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   520). Inner Focus/Ice Body → **Refrigerate**/Ice Body, for Snorunt too. Adds Body Slam (33),
   Double-Edge (48) and Explosion (55) (20 entries). Snorunt follows Renegade's level-up list and evolves
   at **32** (was 42).
+- **Lightning Rod** now raises Sp. Atk for Ground types too (Rhyhorn line, Cubone, Marowak), as in later
+  games. The AI counts the boost when its Surf or Discharge hits a Storm Drain or Lightning Rod
+  partner, and both descriptions mention Sp. Atk.
+- **Gastrodon:** skipped by user choice; the Storm Drain work is enough.

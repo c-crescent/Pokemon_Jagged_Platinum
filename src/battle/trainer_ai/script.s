@@ -7205,7 +7205,7 @@ TagStrategy_PartnerHasLightningRod:
     GoTo TagStrategy_CheckElectric_End
 
 TagStrategy_SpreadElectricMove:
-    // If our partner has Volt Absorb or Motor Drive, score +3
+    // If our partner has Volt Absorb, Motor Drive, or Lightning Rod, score +3
     //
     // If our partner otherwise has a Water or Flying typing, score -10
     //
@@ -7215,6 +7215,8 @@ TagStrategy_SpreadElectricMove:
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_MOTOR_DRIVE
     IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_VOLT_ABSORB
+    IfLoadedEqualTo AI_HAVE, ScorePlus3
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_LIGHTNING_ROD
     IfLoadedEqualTo AI_HAVE, ScorePlus3
     FlagBattlerIsType AI_BATTLER_ATTACKER_PARTNER, TYPE_WATER
     IfLoadedEqualTo AI_HAVE, ScoreMinus10
@@ -7250,7 +7252,7 @@ TagStrategy_CheckPartnerStormDrain:
     GoTo TagStrategy_CheckWater_End
 
 TagStrategy_SpreadWaterMove:
-    // If our partner has Dry Skin or Water Absorb, score +3
+    // If our partner has Dry Skin, Water Absorb, or Storm Drain, score +3
     //
     // If our partner otherwise has a Ground or Fire typing, score -10
     //
@@ -7258,6 +7260,8 @@ TagStrategy_SpreadWaterMove:
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_DRY_SKIN
     IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_WATER_ABSORB
+    IfLoadedEqualTo AI_HAVE, ScorePlus3
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_STORM_DRAIN
     IfLoadedEqualTo AI_HAVE, ScorePlus3
 
     // BUG: This should also include a similar check for the Rock type
