@@ -7,7 +7,8 @@ README, changelog and source searches, not in game.
 
 - [ ] **Retry after losing a trainer battle** (difficulty hacks). Skips the walk back and rematch dialogue. Medium.
 - [ ] **Move relearner from the party menu** (Gen 9). Removes the trip to the Move Maniac. Small to medium.
-- [ ] **Move info in battle:** power, accuracy, category, description (Radical Red and others). Medium.
+- [x] **Move info in battle:** category, base power and accuracy, on Y in the fight menu. Descriptions are only in the
+  party summary.
 - [ ] **Show the current level cap**, for example on the Trainer Card. Small.
 
 ## Team building

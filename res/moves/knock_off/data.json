@@ -2,10 +2,10 @@
     "name": "Knock Off",
     "description": [
         "The user slaps down\n",
-        "the foe’s held item,\n",
-        "preventing the item\n",
-        "from being used\n",
-        "during the battle."
+        "the foe’s held item.\n",
+        "Its power rises\n",
+        "if the foe is\n",
+        "holding one."
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_DARK",

@@ -11,10 +11,15 @@ are listed here.
 
 ## [Unreleased]
 
+### Added
+
+- Press Y in the battle fight menu to show each move's category, base power and accuracy in place of its type and PP. Values are not adjusted for Abilities, items, weather or stat changes.
+
 ### Updated
 
 - Every Egg now hatches on the first step taken with it, one Egg per step. Flame Body and Magma Armor no longer affect hatching.
 - The Day Care now has an Egg ready on the next step whenever the two Pokémon in it are compatible and no Egg is already waiting.
+- Fixed the descriptions of Double Slap, Fury Swipes, Defog, Rapid Spin, Knock Off and Extreme Speed to match what they do.
 
 ## [0.4.0]
 

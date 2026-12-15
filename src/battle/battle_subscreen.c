@@ -64,6 +64,10 @@ static int BattleSubscreen_ProcessActionInput(BattleSubscreen *btlSubscreen, int
 static int BattleSubscreen_ProcessMoveInput(BattleSubscreen *btlSubscreen, int selectedMove, int unused);
 static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, int unused1, int unused2);
 static void DrawMoveTypeIcons(BattleSubscreen *btlSubscreen);
+static void BattleSubscreen_ToggleMoveInfo(BattleSubscreen *btlSubscreen);
+static void DrawMoveSlotIcon(BattleSubscreen *btlSubscreen, int slot);
+static void DrawMoveSlotDetails(BattleSubscreen *btlSubscreen, int slot);
+static void AppendMoveStat(String *dst, MessageLoader *msgLoader, int value);
 static void FreeMoveTypeIcons(BattleSubscreen *btlSubscreen);
 static void FreeCategoryIcons(BattleSubscreen *btlSubscreen);
 static void StartMenuTransitionTask(SysTaskFunc callback, BattleSubscreen *btlSubscreen);
@@ -1293,6 +1297,12 @@ int BattleSystem_MenuInput(BattleSubscreen *btlSubscreen)
         buttonIndex = TouchScreen_CheckRectanglePressed(battleMenuConfig->touchScreenRects);
 
         if (buttonIndex == TOUCHSCREEN_INPUT_NONE) {
+            // Y swaps the fight menu between PP and each move's category, power and accuracy.
+            if (battleMenuConfig->drawMenu == BattleSubscreen_DrawMoveSelectMenu && (gSystem.pressedKeys & PAD_BUTTON_Y)) {
+                BattleSubscreen_ToggleMoveInfo(btlSubscreen);
+                return 0xffffffff;
+            }
+
             buttonIndex = BattleSystem_MenuKeys(btlSubscreen);
             isKeyInput++;
         }
@@ -1567,6 +1577,7 @@ static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, in
     GF_ASSERT(moveData);
 
     btlSubscreen->battlerType = moveData->battlerType;
+    btlSubscreen->showMoveInfo = FALSE;
 
     MessageLoader *msgLoader = BattleSystem_GetMessageLoader(btlSubscreen->battleSys);
     MoveDisplayData *moveDisplayData = GetMoveDisplayData(btlSubscreen, moveData->battlerType);
@@ -1623,6 +1634,109 @@ static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, in
         sub_020129D0(btlSubscreen->fontOAMEntry[8].fontOAM, 0);
         sub_020129D0(btlSubscreen->fontOAMEntry[12].fontOAM, 0);
     }
+}
+
+static void BattleSubscreen_ToggleMoveInfo(BattleSubscreen *btlSubscreen)
+{
+    // The Cancel button's text is only missing while the menu is being torn down.
+    if (btlSubscreen->menuTransitionTask || btlSubscreen->fontOAMEntry[4].fontOAM == NULL) {
+        return;
+    }
+
+    MoveSelectData *moveData = &btlSubscreen->activeMenuData.moveData;
+    btlSubscreen->showMoveInfo ^= TRUE;
+
+    for (int i = 0; i < LEARNED_MOVES_MAX; i++) {
+        if (moveData->moveIDs[i] != 0) {
+            DrawMoveSlotIcon(btlSubscreen, i);
+            DrawMoveSlotDetails(btlSubscreen, i);
+        }
+    }
+
+    Sound_PlayEffect(SE_CONFIRM_sseq_3);
+}
+
+// Swaps a move button's type icon for its category icon, or back.
+static void DrawMoveSlotIcon(BattleSubscreen *btlSubscreen, int slot)
+{
+    MoveSelectData *moveData = &btlSubscreen->activeMenuData.moveData;
+    MoveDisplayData *moveDisplayData = GetMoveDisplayData(btlSubscreen, btlSubscreen->battlerType);
+    Sprite *sprite = btlSubscreen->moveSelectSprites[slot]->sprite;
+
+    int moveClass = MoveTable_LoadParam(moveData->moveIDs[slot], MOVEATTRIBUTE_CLASS);
+    int typePltt = TypeIcon_GetPltt(moveData->moveTypes[slot]);
+    int classPltt = CategoryIcon_GetPltt(moveClass);
+    int oldPltt = btlSubscreen->showMoveInfo ? typePltt : classPltt;
+    int newPltt = btlSubscreen->showMoveInfo ? classPltt : typePltt;
+
+    Sprite_SetExplicitPalette(sprite, Sprite_GetExplicitPalette(sprite) - oldPltt + newPltt);
+
+    NNSG2dImageProxy *imageProxy = Sprite_GetImageProxy(sprite);
+    void *dest = (void *)((u32)G2S_GetOBJCharPtr() + imageProxy->vramLocation.baseAddrOfVram[NNS_G2D_VRAM_TYPE_2DSUB]);
+
+    if (btlSubscreen->showMoveInfo) {
+        NNSG2dCharacterData *charInfo;
+        void *charData = Graphics_GetCharData(CategoryIcon_GetNARC(), CategoryIcon_GetChar(moveClass), TRUE, &charInfo, HEAP_ID_BATTLE);
+
+        MI_CpuCopy16(charInfo->pRawData, dest, sub_0208C098(6));
+        Heap_Free(charData);
+    } else {
+        MI_CpuCopy16(moveDisplayData->moveIcons[slot], dest, sub_0208C098(6));
+    }
+}
+
+// Swaps a move button's PP for its base power and accuracy, or back.
+static void DrawMoveSlotDetails(BattleSubscreen *btlSubscreen, int slot)
+{
+    MoveSelectData *moveData = &btlSubscreen->activeMenuData.moveData;
+    MoveDisplayData *moveDisplayData = GetMoveDisplayData(btlSubscreen, btlSubscreen->battlerType);
+    FontOAMEntry *label = &btlSubscreen->fontOAMEntry[5 + slot];
+    FontOAMEntry *ppCount = &btlSubscreen->fontOAMEntry[9 + slot];
+    TextColor textColor = GetPPTextColor(moveData->currPP[slot], moveData->maxPP[slot]);
+
+    sub_02012870(label->fontOAM);
+    CharTransfer_ClearRange(&label->allocation);
+    label->fontOAM = NULL;
+
+    if (btlSubscreen->showMoveInfo) {
+        MessageLoader *msgLoader = BattleSystem_GetMessageLoader(btlSubscreen->battleSys);
+        u16 moveID = moveData->moveIDs[slot];
+        int power = MoveTable_LoadParam(moveID, MOVEATTRIBUTE_POWER);
+        String *info = String_Init(16, HEAP_ID_BATTLE);
+
+        // A power of 1 marks a move whose power varies.
+        AppendMoveStat(info, msgLoader, power > 1 ? power : 0);
+
+        String *separator = MessageLoader_GetNewString(msgLoader, BattleStrings_Text_MoveInfoSeparator);
+        String_Concat(info, separator);
+        String_Free(separator);
+
+        AppendMoveStat(info, msgLoader, MoveTable_LoadParam(moveID, MOVEATTRIBUTE_ACCURACY));
+
+        BattleSubscreen_NewFontOAM(btlSubscreen, label, info, FONT_SYSTEM, textColor, 4, 20023, sMoveSlotPPLabelPositions[slot][0], sMoveSlotPPLabelPositions[slot][1], 0, NULL);
+        String_Free(info);
+    } else {
+        BattleSubscreen_NewFontOAM(btlSubscreen, label, NULL, FONT_SYSTEM, textColor, 4, 20023, sMoveSlotPPLabelPositions[slot][0], sMoveSlotPPLabelPositions[slot][1], 0, &moveDisplayData->ppLabelWindows[slot]);
+    }
+
+    // The count is only hidden, as the button press animation still moves it.
+    sub_020129D0(ppCount->fontOAM, !btlSubscreen->showMoveInfo);
+}
+
+// Appends a move's power or accuracy, or dashes if it has none.
+static void AppendMoveStat(String *dst, MessageLoader *msgLoader, int value)
+{
+    String *text;
+
+    if (value) {
+        text = String_Init(4, HEAP_ID_BATTLE);
+        String_FormatInt(text, value, 3, PADDING_MODE_NONE, CHARSET_MODE_EN);
+    } else {
+        text = MessageLoader_GetNewString(msgLoader, BattleStrings_Text_MoveInfoNoValue);
+    }
+
+    String_Concat(dst, text);
+    String_Free(text);
 }
 
 static void BattleSubscreen_DrawYesNoMenu(BattleSubscreen *btlSubscreen, int unused1, int unused2)

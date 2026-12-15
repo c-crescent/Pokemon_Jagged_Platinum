@@ -222,6 +222,7 @@ typedef struct BattleSubscreen {
     MenuCursor cursor;
     u8 suppressActivationSfx;
     u8 isWaitingForPartner;
+    u8 showMoveInfo;
     struct {
         Indicator *indicator;
         u8 step;

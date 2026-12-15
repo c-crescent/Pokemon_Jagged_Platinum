@@ -8488,6 +8488,14 @@
         "The Distortion World’s {STRVAR_1 1, 0, 0}\n",
         "appeared!\r"
       ]
+    },
+    {
+      "id": "BattleStrings_Text_MoveInfoSeparator",
+      "en_US": " / "
+    },
+    {
+      "id": "BattleStrings_Text_MoveInfoNoValue",
+      "en_US": "---"
     }
   ]
 }

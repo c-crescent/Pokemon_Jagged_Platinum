@@ -2,9 +2,9 @@
     "name": "DoubleSlap",
     "description": [
         "The foe is slapped\n",
-        "repeatedly, back\n",
-        "and forth, two to\n",
-        "five times in a row.\n"
+        "back and forth,\n",
+        "striking twice\n",
+        "in a row."
     ],
     "class": "CLASS_PHYSICAL",
     "type": "TYPE_NORMAL",
