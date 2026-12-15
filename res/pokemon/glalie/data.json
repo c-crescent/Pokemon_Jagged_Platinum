@@ -1,11 +1,11 @@
 {
     "base_stats": {
         "hp": 80,
-        "attack": 80,
-        "defense": 80,
-        "speed": 80,
-        "special_attack": 80,
-        "special_defense": 80
+        "attack": 100,
+        "defense": 75,
+        "speed": 90,
+        "special_attack": 100,
+        "special_defense": 75
     },
     "types": [ "TYPE_ICE", "TYPE_ICE" ],
     "catch_rate": 75,
@@ -27,7 +27,7 @@
     "base_friendship": 70,
     "exp_rate": "EXP_RATE_MEDIUM_FAST",
     "egg_groups": [ "EGG_GROUP_FAIRY", "EGG_GROUP_MINERAL" ],
-    "abilities": [ "ABILITY_INNER_FOCUS", "ABILITY_ICE_BODY" ],
+    "abilities": [ "ABILITY_REFRIGERATE", "ABILITY_ICE_BODY" ],
     "safari_flee_rate": 0,
     "body_color": "MON_COLOR_GRAY",
     "flip_sprite": false,
@@ -45,11 +45,14 @@
             [ 22, "MOVE_PROTECT" ],
             [ 28, "MOVE_ICE_FANG" ],
             [ 31, "MOVE_CRUNCH" ],
+            [ 33, "MOVE_BODY_SLAM" ],
             [ 37, "MOVE_ICE_BEAM" ],
             [ 37, "MOVE_ICE_SHARD" ],
             [ 40, "MOVE_HAIL" ],
             [ 46, "MOVE_AVALANCHE" ],
+            [ 48, "MOVE_DOUBLE_EDGE" ],
             [ 51, "MOVE_BLIZZARD" ],
+            [ 55, "MOVE_EXPLOSION" ],
             [ 59, "MOVE_SHEER_COLD" ]
         ],
         "by_tm": [

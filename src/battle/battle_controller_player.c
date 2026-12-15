@@ -2837,6 +2837,8 @@ static inline int CalcMoveType(BattleContext *battleCtx, int attacker, int move)
 {
     if (Battler_Ability(battleCtx, attacker) == ABILITY_NORMALIZE) {
         return TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, Battler_Ability(battleCtx, attacker), move)) {
+        return TYPE_ICE;
     } else if (battleCtx->moveType) {
         return battleCtx->moveType;
     }
@@ -3625,6 +3627,8 @@ static inline int CalcCurrentMoveType(BattleContext *battleCtx)
 {
     if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_NORMALIZE) {
         return TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, Battler_Ability(battleCtx, battleCtx->attacker), battleCtx->moveCur)) {
+        return TYPE_ICE;
     } else if (battleCtx->moveType) {
         return battleCtx->moveType;
     }

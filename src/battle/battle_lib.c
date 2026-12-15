@@ -2639,6 +2639,8 @@ int BattleSystem_ApplyTypeChart(BattleSystem *battleSys, BattleContext *battleCt
 
     if (Battler_Ability(battleCtx, attacker) == ABILITY_NORMALIZE) {
         moveType = TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, Battler_Ability(battleCtx, attacker), move)) {
+        moveType = TYPE_ICE;
     } else if (inType) {
         moveType = inType;
     } else {
@@ -2747,6 +2749,8 @@ void BattleSystem_CalcEffectiveness(BattleContext *battleCtx, int move, int inTy
 
     if (attackerAbility == ABILITY_NORMALIZE) {
         moveType = TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, attackerAbility, move)) {
+        moveType = TYPE_ICE;
     } else if (inType) {
         moveType = inType;
     } else {
@@ -3141,6 +3145,24 @@ BOOL BattleSystem_CanWhirlwind(BattleSystem *battleSys, BattleContext *battleCtx
     }
 
     return result;
+}
+
+BOOL Move_IsRefrigerated(BattleContext *battleCtx, int ability, int move)
+{
+    if (ability != ABILITY_REFRIGERATE || MOVE_DATA(move).type != TYPE_NORMAL) {
+        return FALSE;
+    }
+
+    switch (move) {
+    case MOVE_STRUGGLE:
+    case MOVE_HIDDEN_POWER:
+    case MOVE_WEATHER_BALL:
+    case MOVE_NATURAL_GIFT:
+    case MOVE_JUDGMENT:
+        return FALSE;
+    }
+
+    return TRUE;
 }
 
 u8 Battler_Ability(BattleContext *battleCtx, int battler)
@@ -3549,6 +3571,8 @@ int BattleSystem_TriggerImmunityAbility(BattleContext *battleCtx, int attacker, 
 
     if (Battler_Ability(battleCtx, attacker) == ABILITY_NORMALIZE) {
         moveType = TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, Battler_Ability(battleCtx, attacker), battleCtx->moveCur)) {
+        moveType = TYPE_ICE;
     } else if (battleCtx->moveType) {
         moveType = battleCtx->moveType;
     } else {
@@ -6725,6 +6749,8 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
 
     if (attackerParams.ability == ABILITY_NORMALIZE) {
         moveType = TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, attackerParams.ability, move)) {
+        moveType = TYPE_ICE;
     } else if (inType == TYPE_NORMAL) {
         moveType = MOVE_DATA(move).type;
     } else {
@@ -6753,6 +6779,11 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         && moveType == TYPE_NORMAL
         && move != MOVE_STRUGGLE) {
         movePower = movePower * 15 / 10;
+    }
+
+    // Refrigerate powers up the moves which it turns into Ice-type by 30%
+    if (Move_IsRefrigerated(battleCtx, attackerParams.ability, move)) {
+        movePower = movePower * 13 / 10;
     }
 
     moveClass = MOVE_DATA(move).class;
@@ -8114,6 +8145,13 @@ int BattleAI_PostKOSwitchIn(BattleSystem *battleSys, int battler)
                 move = Pokemon_GetValue(mon, MON_DATA_MOVE1 + j, NULL);
                 moveType = Move_CalcVariableType(battleSys, battleCtx, mon, move);
 
+                // The damage below is estimated with the fainted battler's ability, so
+                // account for the candidate's own Refrigerate here.
+                BOOL refrigerated = Move_IsRefrigerated(battleCtx, Pokemon_GetValue(mon, MON_DATA_ABILITY, NULL), move);
+                if (refrigerated) {
+                    moveType = TYPE_ICE;
+                }
+
                 if (move && MOVE_DATA(move).power != 1) {
                     score = BattleSystem_CalcMoveDamage(battleSys,
                         battleCtx,
@@ -8138,6 +8176,11 @@ int BattleAI_PostKOSwitchIn(BattleSystem *battleSys, int battler)
 
                     if (moveStatusFlags & MOVE_STATUS_IMMUNE) {
                         score = 0;
+                    }
+
+                    // Skip the boost if the estimate above already included it.
+                    if (refrigerated && Battler_Ability(battleCtx, battler) != ABILITY_REFRIGERATE) {
+                        score = score * 13 / 10;
                     }
                 }
 

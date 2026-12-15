@@ -15,6 +15,10 @@ _020:
 
 _031:
     GetCurrentMoveData MOVEATTRIBUTE_TYPE
+    // Refrigerate turns Normal-type moves into Ice-type ones
+    CheckAbility CHECK_NOT_HAVE, BTLSCR_ATTACKER, ABILITY_REFRIGERATE, _033
+    CompareVarToValue OPCODE_NEQ, BTLVAR_CALC_TEMP, TYPE_NORMAL, _033
+    UpdateVar OPCODE_SET, BTLVAR_CALC_TEMP, TYPE_ICE
 
 _033:
     GetItemHoldEffect BTLSCR_MSG_TEMP, BTLVAR_SCRIPT_TEMP

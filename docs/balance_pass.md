@@ -15,8 +15,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 ## Tier counts
 
 - A (≥535): 50
-- B (490–534): 127
-- C (440–489): 42
+- B (490–534): 129
+- C (440–489): 40
 - D (<440): 10
 
 ## Buff candidates (eBST < 490), lowest first
@@ -52,9 +52,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 477 | 450 | +27 Adaptability | Furret | Normal | Weak offense | Y | Physical | Adaptability |
 | 480 | 480 | +0 Soundproof | Exploud | Normal | Mixed |  | Mixed | Soundproof |
 | 480 | 465 | +15 Sturdy | Forretress | Bug/Steel | Physical |  | Physical | Sturdy |
-| 480 | 480 | +0 Snow Cloak | Froslass | Ice/Ghost | Weak offense | Y | Frail | Snow Cloak |
 | 480 | 475 | +5 Storm Drain | Gastrodon | Water/Ground | Special |  | Mixed | Sticky Hold, Storm Drain |
-| 480 | 480 | +0 Inner Focus | Glalie | Ice | Weak offense |  | Mixed | Inner Focus, Ice Body |
 | 480 | 470 | +10 Thick Fat | Grumpig | Psychic | Special |  | Special | Thick Fat, Own Tempo |
 | 480 | 455 | +25 Technician | Kricketune | Bug | Physical |  | Frail | Swarm, Technician |
 | 480 | 480 | +0 Cute Charm | Lopunny | Normal | Weak offense | Y | Special | Cute Charm, Klutz |
@@ -240,6 +238,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 530 | 520 | +10 | Froslass | Ice/Ghost | 70/80/70/110/80/110 | Special | Y | Frail | B | Snow Warning, Snow Cloak |
 | 525 | 525 | +0 | Banette | Ghost | 64/145/75/93/73/75 | Mixed |  | Frail | B | Insomnia, Frisk |
 | 525 | 525 | +0 | Dusknoir | Ghost | 45/100/135/65/135/45 | Physical |  | Mixed | B | Pressure |
 | 517 | 498 | +19 | Drifblim | Ghost/Flying | 150/80/44/90/54/80 | Special |  | Mixed | B | Aftermath, Unburden |
@@ -248,7 +247,6 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 490 | 490 | +0 | Primeape | Fighting/Ghost | 80/110/70/60/75/95 | Physical | Y | Special | B | Vital Spirit, Anger Point |
 | 490 | 490 | +0 | Sableye | Dark/Ghost | 50/85/115/85/105/50 | Weak offense |  | Mixed | B | Keen Eye, Stall |
 | 485 | 485 | +0 | Spiritomb | Ghost/Dark | 50/92/108/92/108/35 | Mixed |  | Mixed | C | Pressure |
-| 480 | 480 | +0 | Froslass | Ice/Ghost | 70/80/70/80/70/110 | Weak offense | Y | Frail | C | Snow Cloak |
 | 455 | 450 | +5 | Marowak | Ground/Ghost | 75/80/110/50/90/45 | Weak offense |  | Mixed | C | Rock Head, Lightning Rod |
 | 450 | 440 | +10 | Rotom | Electric/Ghost | 50/50/77/95/77/91 | Special | Y | Frail | C | Levitate |
 | 236 | 236 | +0 | Shedinja ⚑ | Bug/Ghost | 1/90/45/30/30/40 | Physical |  | Frail | D | Wonder Guard |
@@ -315,14 +313,14 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 547 | 525 | +22 | Cloyster | Water/Ice | 50/95/180/85/45/70 | Physical |  | Physical | A | Shell Armor, Skill Link |
 | 540 | 535 | +5 | Lapras | Water/Ice | 130/85/80/85/95/60 | Weak offense |  | Mixed | A | Water Absorb, Shell Armor |
 | 540 | 530 | +10 | Walrein | Ice/Water | 110/80/90/95/90/65 | Special |  | Mixed | A | Thick Fat, Ice Body |
+| 530 | 520 | +10 | Froslass | Ice/Ghost | 70/80/70/110/80/110 | Special | Y | Frail | B | Snow Warning, Snow Cloak |
+| 530 | 520 | +10 | Glalie | Ice | 80/100/75/100/75/90 | Mixed | Y | Mixed | B | Refrigerate, Ice Body |
 | 530 | 530 | +0 | Mamoswine | Ice/Ground | 110/130/80/70/60/80 | Physical |  | Mixed | B | Oblivious, Snow Cloak |
 | 525 | 525 | +0 | Glaceon | Ice | 65/60/110/130/95/65 | Special |  | Mixed | B | Snow Cloak |
 | 510 | 510 | +0 | Weavile | Dark/Ice | 70/120/65/45/85/125 | Physical | Y | Special | B | Pressure |
 | 505 | 495 | +10 | Jynx | Ice/Psychic | 75/50/55/120/95/100 | Special | Y | Special | B | Snow Warning |
 | 504 | 494 | +10 | Abomasnow | Grass/Ice | 90/92/75/92/85/60 | Mixed |  | Mixed | B | Snow Warning |
 | 485 | 475 | +10 | Dewgong | Water/Ice | 90/70/80/70/95/70 | Weak offense |  | Mixed | C | Thick Fat, Hydration |
-| 480 | 480 | +0 | Froslass | Ice/Ghost | 70/80/70/80/70/110 | Weak offense | Y | Frail | C | Snow Cloak |
-| 480 | 480 | +0 | Glalie | Ice | 80/80/80/80/80/80 | Weak offense |  | Mixed | C | Inner Focus, Ice Body |
 | 405 | 405 | +0 | Delibird | Ice/Water | 45/55/45/105/45/110 | Special | Y | Frail | D | Vital Spirit, Hustle |
 
 ### Normal (38)

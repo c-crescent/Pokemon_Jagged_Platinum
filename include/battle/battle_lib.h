@@ -662,6 +662,19 @@ BOOL BattleSystem_CanWhirlwind(BattleSystem *battleSys, BattleContext *battleCtx
 u8 Battler_Ability(BattleContext *battleCtx, int battler);
 
 /**
+ * @brief Check if Refrigerate turns the given move into an Ice-type move.
+ *
+ * Refrigerate affects Normal-type moves, except for Struggle and the moves
+ * which pick their own type.
+ *
+ * @param battleCtx
+ * @param ability The attacker's ability
+ * @param move
+ * @return TRUE if the move becomes Ice-type
+ */
+BOOL Move_IsRefrigerated(BattleContext *battleCtx, int ability, int move);
+
+/**
  * @brief Check if the given defender has the specified ability, treating it as
  * ignorable.
  *

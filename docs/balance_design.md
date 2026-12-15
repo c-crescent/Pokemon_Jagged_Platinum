@@ -474,3 +474,14 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Heal → **Technician**/Poison Heal, and Renegade's level-up lists (Bullet Seed 13, Spore 19, Drain
   Punch). Renegade's level 1 Feint is at 28. Breloom gains TM54 False Swipe (Shroomish 17, Breloom 19
   entries).
+- **Refrigerate** (new ability, ID 125): the holder's Normal moves become Ice and are **30%** stronger.
+  Struggle, Hidden Power, Weather Ball, Natural Gift and Judgment are unaffected (`Move_IsRefrigerated`
+  in `battle_lib.c`; the resist berry script knows it too). The AI's choice of
+  next Pokémon after a faint also counts a candidate's Refrigerate.
+- **Froslass** (after Mega Froslass, scaled down): 70/80/70/80/70/110 → 70/80/70/**110/80**/110 (BST 480
+  → 520). Snow Cloak → **Snow Warning**/Snow Cloak. Level-up follows Renegade, without Draining Kiss,
+  with Ominous Wind at 18 and Weather Ball at 36 (19 entries).
+- **Glalie** (after Mega Glalie, scaled down): 80/80/80/80/80/80 → 80/**100/75/100/75/90** (BST 480 →
+  520). Inner Focus/Ice Body → **Refrigerate**/Ice Body, for Snorunt too. Adds Body Slam (33),
+  Double-Edge (48) and Explosion (55) (20 entries). Snorunt follows Renegade's level-up list and evolves
+  at **32** (was 42).

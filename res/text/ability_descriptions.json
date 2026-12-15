@@ -872,6 +872,13 @@
         "Doubles Attack when\n",
         "poisoned."
       ]
+    },
+    {
+      "id": "pl_msg_00000612_00125",
+      "en_US": [
+        "Normal moves turn\n",
+        "into Ice and grow."
+      ]
     }
   ]
 }

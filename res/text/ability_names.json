@@ -500,6 +500,10 @@
     {
       "id": "pl_msg_00000610_00124",
       "en_US": "Toxic Boost"
+    },
+    {
+      "id": "pl_msg_00000610_00125",
+      "en_US": "Refrigerate"
     }
   ]
 }

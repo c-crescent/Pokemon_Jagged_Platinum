@@ -1326,6 +1326,8 @@ static void BattleScript_CalcMoveDamage(BattleSystem *battleSys, BattleContext *
     int moveType;
     if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_NORMALIZE) {
         moveType = TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, Battler_Ability(battleCtx, battleCtx->attacker), battleCtx->moveCur)) {
+        moveType = TYPE_ICE;
     } else if (battleCtx->moveType) {
         moveType = battleCtx->moveType;
     } else {
