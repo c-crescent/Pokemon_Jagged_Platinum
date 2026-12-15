@@ -38,6 +38,8 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - In L=A Button Mode, L turboes A and R turboes B.
 - Rare Candies can now be used in multiples at once (respecting level caps).
 - Repels now have a reuse prompt.
+- Eggs hatch on the first step you take with them, one per step.
+- The Day Care has a new Egg ready on the next step for any compatible pair.
 
 ## Balance
 ### Abilities

@@ -837,7 +837,7 @@ static BOOL Field_UpdateDaycare(FieldSystem *fieldSystem)
     Party *party = SaveData_GetParty(fieldSystem->saveData);
     Daycare *daycare = SaveData_GetDaycare(fieldSystem->saveData);
 
-    if (Daycare_Update(daycare, party, fieldSystem) == TRUE) {
+    if (Daycare_Update(daycare, party) == TRUE) {
         GameRecords *records = SaveData_GetGameRecords(fieldSystem->saveData);
 
         GameRecords_IncrementRecordValue(records, RECORD_EGGS_HATCHED);

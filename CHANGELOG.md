@@ -9,6 +9,13 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [Unreleased]
+
+### Updated
+
+- Every Egg now hatches on the first step taken with it, one Egg per step. Flame Body and Magma Armor no longer affect hatching.
+- The Day Care now has an Egg ready on the next step whenever the two Pokémon in it are compatible and no Egg is already waiting.
+
 ## [0.4.0]
 
 ### Updated

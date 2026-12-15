@@ -1,0 +1,35 @@
+# Quality of life ideas
+
+Saved for later (2026-12-15). Nothing here is planned or approved yet. "Not present" was checked against the
+README, changelog and source searches, not in game.
+
+## Top picks
+
+- [ ] **Retry after losing a trainer battle** (difficulty hacks). Skips the walk back and rematch dialogue. Medium.
+- [ ] **Move relearner from the party menu** (Gen 9). Removes the trip to the Move Maniac. Small to medium.
+- [ ] **Move info in battle:** power, accuracy, category, description (Radical Red and others). Medium.
+- [ ] **Show the current level cap**, for example on the Trainer Card. Small.
+
+## Team building
+
+- [ ] Nature Mints.
+- [ ] Ability Capsule or Patch.
+- [ ] Bottle Caps to max IVs. Also changes Hidden Power's type, so decide whether that is intended.
+- [ ] Nickname from the party menu.
+
+## Battle
+
+- [ ] Quick-throw the last Ball with one button (Gen 6 onwards).
+- [ ] Stat stage viewer for both sides.
+
+## Overworld and living dex
+
+- [ ] "What's catchable here" list with caught markers, like a simple DexNav. Largest job.
+- [ ] Register several key items.
+- [ ] No poison damage while walking (Gen 5). It currently drains to 1 HP. Small.
+- [x] Faster egg hatching and production (both now take one step).
+- [ ] Shiny Charm as a dex completion reward.
+
+## Suggested first batch
+
+Level cap display, the overworld poison change and the party menu relearner.
