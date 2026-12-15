@@ -489,3 +489,17 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   games. The AI counts the boost when its Surf or Discharge hits a Storm Drain or Lightning Rod
   partner, and both descriptions mention Sp. Atk.
 - **Gastrodon:** skipped by user choice; the Storm Drain work is enough.
+- **Exploud** (BST 480 → 500): SpA 91 → 111. Soundproof → Soundproof/**Scrappy** for the whole line, so
+  its Normal moves hit Ghosts. All three use Renegade's level-up lists (Hyper Voice at 31 on Exploud);
+  Exploud gets the elemental Fangs at 40 and drops Pound. Punk Rock was considered and not taken.
+- **Lopunny** (BST 480 → 520): 65/76/84/54/96/105 → 65/**116**/84/**44**/96/**115**, Normal →
+  **Normal/Fighting**, after a milder Mega Lopunny. Cute Charm/Klutz → **Scrappy/Limber**; Buneary gets
+  the same abilities. Level-up follows Renegade's lists plus Drain Punch at 29. Lopunny gets Blaze Kick
+  at 20 and Mega Kick at 53, and drops Splash, Foresight, Mirror Coat and Magic Coat.
+- **Stantler** (BST 465 → 520): 73/95/62/85/65/85 → **83/110/72**/85/**75/95**, Normal →
+  **Normal/Psychic**, after Wyrdeer but fast and physical so it differs from Girafarig. Abilities kept
+  (Intimidate/Frisk). Level-up is Renegade's list (adds Thrash, Jump Kick, Bounce, Megahorn,
+  Double-Edge).
+- **Grumpig** (BST 470 → 490): Def 65 → 75, SpA 90 → 100. Types and abilities kept, as a doubles
+  disruptor with Teeter Dance and Trick Room (TM). Spoink and Grumpig use Renegade's level-up lists.
+  Psychic/Dark was considered and not taken.

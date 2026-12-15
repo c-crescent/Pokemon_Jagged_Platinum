@@ -1,13 +1,13 @@
 {
     "base_stats": {
-        "hp": 73,
-        "attack": 95,
-        "defense": 62,
-        "speed": 85,
+        "hp": 83,
+        "attack": 110,
+        "defense": 72,
+        "speed": 95,
         "special_attack": 85,
-        "special_defense": 65
+        "special_defense": 75
     },
-    "types": [ "TYPE_NORMAL", "TYPE_NORMAL" ],
+    "types": [ "TYPE_NORMAL", "TYPE_PSYCHIC" ],
     "catch_rate": 45,
     "base_exp_reward": 165,
     "ev_yields": {
@@ -34,20 +34,26 @@
     "icon_palette": 2,
     "learnset": {
         "by_level": [
+            [ 1, "MOVE_ME_FIRST" ],
             [ 1, "MOVE_TACKLE" ],
-            [ 3, "MOVE_LEER" ],
+            [ 1, "MOVE_LEER" ],
             [ 7, "MOVE_ASTONISH" ],
             [ 10, "MOVE_HYPNOSIS" ],
             [ 13, "MOVE_STOMP" ],
             [ 16, "MOVE_SAND_ATTACK" ],
+            [ 18, "MOVE_CONFUSE_RAY" ],
             [ 21, "MOVE_TAKE_DOWN" ],
-            [ 23, "MOVE_CONFUSE_RAY" ],
-            [ 27, "MOVE_CALM_MIND" ],
-            [ 33, "MOVE_ROLE_PLAY" ],
-            [ 38, "MOVE_ZEN_HEADBUTT" ],
-            [ 43, "MOVE_IMPRISON" ],
-            [ 49, "MOVE_CAPTIVATE" ],
-            [ 53, "MOVE_ME_FIRST" ]
+            [ 24, "MOVE_CALM_MIND" ],
+            [ 27, "MOVE_ZEN_HEADBUTT" ],
+            [ 31, "MOVE_ROLE_PLAY" ],
+            [ 34, "MOVE_THRASH" ],
+            [ 37, "MOVE_JUMP_KICK" ],
+            [ 40, "MOVE_IMPRISON" ],
+            [ 43, "MOVE_BOUNCE" ],
+            [ 46, "MOVE_CAPTIVATE" ],
+            [ 48, "MOVE_MEGAHORN" ],
+            [ 51, "MOVE_DOUBLE_EDGE" ],
+            [ 54, "MOVE_ME_FIRST" ]
         ],
         "by_tm": [
             "TM04",
