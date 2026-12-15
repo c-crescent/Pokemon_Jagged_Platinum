@@ -15,8 +15,12 @@ _020:
 
 _031:
     GetCurrentMoveData MOVEATTRIBUTE_TYPE
-    // Refrigerate turns Normal-type moves into Ice-type ones
+    // Refrigerate turns Normal-type moves into Ice-type ones, except those
+    // which pick their own type
     CheckAbility CHECK_NOT_HAVE, BTLSCR_ATTACKER, ABILITY_REFRIGERATE, _033
+    CompareVarToValue OPCODE_EQU, BTLVAR_CURRENT_MOVE, MOVE_WEATHER_BALL, _033
+    CompareVarToValue OPCODE_EQU, BTLVAR_CURRENT_MOVE, MOVE_NATURAL_GIFT, _033
+    CompareVarToValue OPCODE_EQU, BTLVAR_CURRENT_MOVE, MOVE_JUDGMENT, _033
     CompareVarToValue OPCODE_NEQ, BTLVAR_CALC_TEMP, TYPE_NORMAL, _033
     UpdateVar OPCODE_SET, BTLVAR_CALC_TEMP, TYPE_ICE
 
