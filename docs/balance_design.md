@@ -516,3 +516,9 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Beam at 16, Rock Blast at 25, Flash Cannon at 34; Octillery drops Wring Out). **Octazooka** 65 → 100
   power, still 100 accuracy with a 50% chance to lower accuracy.
 - **Clefable:** skipped by user choice.
+- **Shedinja:** stats and Wonder Guard kept. Level-up is Renegade's list (Shadow Sneak at 23,
+  X-Scissor at 27), with Bug Bite at 20 and no Absorb. It can now learn Swords Dance by TM.
+- **Smeargle:** Sketch every 5 levels from 1 to 96, as in Renegade.
+- **Ditto** (BST 288 → 384): 48 → 64 in every stat. Limber → Limber/**Shadow Tag**. Imposter was
+  considered and not taken.
+- **Wobbuffet:** unchanged by user choice.
