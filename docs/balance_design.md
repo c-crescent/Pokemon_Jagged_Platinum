@@ -503,3 +503,12 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Grumpig** (BST 470 → 490): Def 65 → 75, SpA 90 → 100. Types and abilities kept, as a doubles
   disruptor with Teeter Dance and Trick Room (TM). Spoink and Grumpig use Renegade's level-up lists.
   Psychic/Dark was considered and not taken.
+- **Hypno** (BST 483 → 508): SpA 73 → 98. Insomnia/Forewarn → Insomnia/**Bad Dreams** for both stages.
+  Level-up follows Renegade's lists, with Dream Eater at 24 and Nightmare at 26 on Hypno, which drops
+  Pound.
+- **Spiritomb** (BST 485 → 527): HP 50 → 92. Pressure only, by user choice (Cursed Body and Levitate
+  were considered). Level-up is Renegade's list (adds Will-O-Wisp, Disable, Shadow Ball, Pain Split,
+  Destiny Bond; Curse moves to 25).
+- **Dewgong** (BST 475 → 495): Atk 70 → 80, SpA 70 → 80, as in Renegade. Abilities kept. Seel and
+  Dewgong use Renegade's level-up lists, with Fake Out at 3 and Icicle Spear at 19 (Drill Run does not
+  exist here). A Technician priority role was considered and not taken.

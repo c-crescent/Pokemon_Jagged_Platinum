@@ -1,6 +1,6 @@
 {
     "base_stats": {
-        "hp": 50,
+        "hp": 92,
         "attack": 92,
         "defense": 108,
         "speed": 35,
@@ -34,20 +34,24 @@
     "icon_palette": 0,
     "learnset": {
         "by_level": [
-            [ 1, "MOVE_CURSE" ],
             [ 1, "MOVE_PURSUIT" ],
             [ 1, "MOVE_CONFUSE_RAY" ],
             [ 1, "MOVE_SPITE" ],
             [ 1, "MOVE_SHADOW_SNEAK" ],
             [ 7, "MOVE_FAINT_ATTACK" ],
-            [ 13, "MOVE_HYPNOSIS" ],
-            [ 16, "MOVE_ASSURANCE" ],
-            [ 19, "MOVE_DREAM_EATER" ],
-            [ 25, "MOVE_OMINOUS_WIND" ],
-            [ 31, "MOVE_SUCKER_PUNCH" ],
+            [ 10, "MOVE_HYPNOSIS" ],
+            [ 13, "MOVE_DREAM_EATER" ],
+            [ 16, "MOVE_WILL_O_WISP" ],
+            [ 19, "MOVE_OMINOUS_WIND" ],
+            [ 22, "MOVE_DISABLE" ],
+            [ 25, "MOVE_CURSE" ],
+            [ 28, "MOVE_SHADOW_BALL" ],
+            [ 31, "MOVE_DARK_PULSE" ],
+            [ 34, "MOVE_SUCKER_PUNCH" ],
             [ 37, "MOVE_NASTY_PLOT" ],
-            [ 43, "MOVE_MEMENTO" ],
-            [ 49, "MOVE_DARK_PULSE" ]
+            [ 40, "MOVE_MEMENTO" ],
+            [ 43, "MOVE_PAIN_SPLIT" ],
+            [ 46, "MOVE_DESTINY_BOND" ]
         ],
         "by_tm": [
             "TM03",
