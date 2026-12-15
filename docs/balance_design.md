@@ -448,3 +448,29 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   with Rapid Spin, Focus Energy and Revenge at real levels (Drill Run doesn't exist here) and Fake Out
   at 26. Tackle stays at 1; Helping Hand (still a tutor move), Foresight and Gyro Ball (still TM74)
   dropped (18 entries).
+- **Stench** reworked (as in Gen 5): the holder's damaging moves have a 10% chance to make the target
+  flinch, unless the move can already flinch; it does not stack with King's Rock
+  (`battle_controller_player.c`). The wild encounter effect is kept. Also affects Grimer and Muk. The
+  AI no longer treats it as useless for Gastro Acid. Valued at +5 in eBST.
+- **Stunky and Skuntank** (after Renegade Platinum): Stunky 63/63/47/41/41/74 → **65/65/50/40/40/75**,
+  evolving at **32** (was 34). Skuntank 103/93/67/71/61/84 → **115/95/70/70/60/85** (BST 479 → 495).
+  Abilities unchanged. Level-up follows Renegade, without Play Rough (not in this hack): adds Bite,
+  Smog, Poison Jab, Crunch, Sludge Bomb, Sucker Punch, Gunk Shot and, for Skuntank, Flamethrower at 32
+  (19 and 20 entries).
+- **Sunflora** (slow sun nuke): 75/75/55/105/85/30 → **85/55/85/155/95/30** (BST 425 → 505;
+  Renegade's stats with SpA raised from 125 by user choice). Abilities unchanged. Sunkern and Sunflora
+  follow Renegade's level-up lists: add Morning Sun, Energy Ball, Natural Gift, Earth Power, Double-Edge
+  and, for Sunflora, Leaf Storm (45). Sunflora's Pound was dropped (20 entries each).
+- **Electrode**: 60/50/70/80/80/140 → SpA **100** (BST 480 → 500). Voltorb and Electrode:
+  Soundproof/Static → Soundproof/**Aftermath**, and Renegade's level-up lists (adds Thunder Shock,
+  Discharge, Thunderbolt and Thunder), with Tackle at 5 and Screech at 19. Electrode gains TM53 Energy
+  Ball. Renegade's TM62 Bug Buzz was skipped: TM62 is Silver Wind here (18 entries each).
+- **Manectric** (after Mega Manectric): 70/75/60/105/60/105 → 70/75/**70/115/70**/105 (BST 475 → 505).
+  Electrike and Manectric: Static/Lightning Rod → **Intimidate**/Lightning Rod. Level-up follows
+  Renegade (adds Charge Beam, Ice Fang, Fire Fang at 25 and Crunch), without Wild Charge (not in this
+  hack) or the second Roar. Manectric also gets Flamethrower at 43. Volt Tackle is kept at 50 (Electrike)
+  and 55 (Manectric) (18 and 19 entries).
+- **Breloom** (after Renegade Platinum): stats unchanged. Shroomish and Breloom: Effect Spore/Poison
+  Heal → **Technician**/Poison Heal, and Renegade's level-up lists (Bullet Seed 13, Spore 19, Drain
+  Punch). Renegade's level 1 Feint is at 28. Breloom gains TM54 False Swipe (Shroomish 17, Breloom 19
+  entries).

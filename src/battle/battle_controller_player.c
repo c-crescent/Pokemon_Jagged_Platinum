@@ -4632,8 +4632,31 @@ static BOOL BattleControllerPlayer_RageBuilding(BattleSystem *battleSys, BattleC
 }
 
 /**
+ * @brief Check if a move effect has its own chance to flinch.
+ */
+static BOOL BattleControllerPlayer_MoveCanFlinch(u16 effect)
+{
+    switch (effect) {
+    case BATTLE_EFFECT_ALWAYS_FLINCH_FIRST_TURN_ONLY:
+    case BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT_FLINCH:
+    case BATTLE_EFFECT_FLINCH_BURN_HIT:
+    case BATTLE_EFFECT_FLINCH_DOUBLE_DAMAGE_FLY_OR_BOUNCE:
+    case BATTLE_EFFECT_FLINCH_FREEZE_HIT:
+    case BATTLE_EFFECT_FLINCH_HIT:
+    case BATTLE_EFFECT_FLINCH_MINIMIZE_DOUBLE_HIT:
+    case BATTLE_EFFECT_FLINCH_PARALYZE_HIT:
+        return TRUE;
+    }
+
+    return FALSE;
+}
+
+/**
  * @brief Check if an additional flinch effect should be applied due to King's
- * Rock.
+ * Rock or Stench.
+ *
+ * Stench works on any damaging move which cannot already flinch, as in Gen 5.
+ * It does not stack with King's Rock.
  *
  * @param battleSys
  * @param battleCtx
@@ -4645,12 +4668,21 @@ static BOOL BattleControllerPlayer_CheckExtraFlinch(BattleSystem *battleSys, Bat
     int itemEffect = Battler_HeldItemEffect(battleCtx, battleCtx->attacker);
     int itemPower = Battler_HeldItemPower(battleCtx, battleCtx->attacker, 0);
 
+    int flinchChance = 0;
+
+    if (itemEffect == HOLD_EFFECT_SOMETIMES_FLINCH
+        && (CURRENT_MOVE_DATA.flags & MOVE_FLAG_TRIGGERS_KINGS_ROCK)) {
+        flinchChance = itemPower;
+    } else if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_STENCH
+        && BattleControllerPlayer_MoveCanFlinch(CURRENT_MOVE_DATA.effect) == FALSE) {
+        flinchChance = 10;
+    }
+
     if (battleCtx->defender != BATTLER_NONE
-        && itemEffect == HOLD_EFFECT_SOMETIMES_FLINCH
+        && flinchChance
         && (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
         && (DEFENDER_SELF_TURN_FLAGS.physicalDamageTaken || DEFENDER_SELF_TURN_FLAGS.specialDamageTaken)
-        && (BattleSystem_RandNext(battleSys) % 100) < itemPower
-        && (CURRENT_MOVE_DATA.flags & MOVE_FLAG_TRIGGERS_KINGS_ROCK)
+        && (BattleSystem_RandNext(battleSys) % 100) < flinchChance
         && DEFENDING_MON.curHP) {
         battleCtx->sideEffectMon = battleCtx->defender;
         battleCtx->sideEffectType = SIDE_EFFECT_TYPE_INDIRECT;

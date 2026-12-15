@@ -1374,7 +1374,6 @@ Basic_CheckGastroAcid:
     IfLoadedEqualTo ABILITY_MULTITYPE, ScoreMinus10
     IfLoadedEqualTo ABILITY_TRUANT, ScoreMinus10
     IfLoadedEqualTo ABILITY_SLOW_START, ScoreMinus10
-    IfLoadedEqualTo ABILITY_STENCH, ScoreMinus10
     IfLoadedEqualTo ABILITY_RUN_AWAY, ScoreMinus10
     IfLoadedEqualTo ABILITY_PICKUP, ScoreMinus10
     IfLoadedEqualTo ABILITY_HONEY_GATHER, ScoreMinus10
