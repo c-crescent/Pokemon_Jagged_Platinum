@@ -16,6 +16,7 @@
 typedef struct StartMenu {
     Window primaryWindow;
     Window secondaryWindow;
+    Window levelCapWindow;
     Menu *menu;
     StringList *menuOptions;
     u16 cursorPos;

@@ -907,6 +907,10 @@
     {
       "id": "PokemonSummary_Text_Stats",
       "en_US": "Stats"
+    },
+    {
+      "id": "PokemonSummary_Text_ExpAtLevelCap",
+      "en_US": "CAP"
     }
   ]
 }

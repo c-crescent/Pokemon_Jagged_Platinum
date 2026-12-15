@@ -9,7 +9,7 @@ README, changelog and source searches, not in game.
 - [ ] **Move relearner from the party menu** (Gen 9). Removes the trip to the Move Maniac. Small to medium.
 - [x] **Move info in battle:** category, base power and accuracy, on Y in the fight menu. Descriptions are only in the
   party summary.
-- [ ] **Show the current level cap**, for example on the Trainer Card. Small.
+- [x] **Show the current level cap:** in the start menu, and as CAP under "To Next Lv." in the summary.
 
 ## Team building
 

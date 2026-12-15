@@ -17,6 +17,7 @@
 #include "font.h"
 #include "font_special_chars.h"
 #include "heap.h"
+#include "level_cap.h"
 #include "message.h"
 #include "move_table.h"
 #include "pokemon.h"
@@ -1082,7 +1083,9 @@ static void DrawInfoPageWindows(PokemonSummaryScreen *summaryScreen)
     SetAndFormatNumberBuf(summaryScreen, PokemonSummary_Text_TemplateExp, summaryScreen->monData.curExp, 7, PADDING_MODE_SPACES);
     PrintStringToWindow(summaryScreen, &summaryScreen->extraWindows[SUMMARY_WINDOW_EXP], SUMMARY_TEXT_BLACK, ALIGN_CENTER);
 
-    if (summaryScreen->monData.level < MAX_POKEMON_LEVEL) {
+    if (summaryScreen->monData.level < MAX_POKEMON_LEVEL && summaryScreen->monData.level >= LevelCap_GetCurrent()) {
+        MessageLoader_GetString(summaryScreen->msgLoader, PokemonSummary_Text_ExpAtLevelCap, summaryScreen->string);
+    } else if (summaryScreen->monData.level < MAX_POKEMON_LEVEL) {
         SetAndFormatNumberBuf(summaryScreen, PokemonSummary_Text_TemplateExpNextLv, summaryScreen->monData.nextLevelExp - summaryScreen->monData.curExp, 7, PADDING_MODE_SPACES);
     } else {
         SetAndFormatNumberBuf(summaryScreen, PokemonSummary_Text_TemplateExpNextLv, 0, 7, PADDING_MODE_SPACES);

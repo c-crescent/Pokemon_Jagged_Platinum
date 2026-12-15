@@ -14,6 +14,7 @@ are listed here.
 ### Added
 
 - Press Y in the battle fight menu to show each move's category, base power and accuracy in place of its type and PP. Values are not adjusted for Abilities, items, weather or stat changes.
+- The start menu shows the current level cap. On the summary screen, a Pokémon at the cap reads CAP in place of the Exp. to its next level.
 
 ### Updated
 

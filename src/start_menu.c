@@ -49,6 +49,7 @@
 #include "item.h"
 #include "item_use_functions.h"
 #include "journal.h"
+#include "level_cap.h"
 #include "mail.h"
 #include "map_header.h"
 #include "map_object.h"
@@ -152,6 +153,8 @@ static void StartMenu_Close(StartMenu *menu);
 static void sub_0203B2EC(StartMenu *menu, FieldSystem *fieldSystem);
 static void StartMenu_PrintBallCount(FieldTask *fieldTask);
 static void StartMenu_EraseBallCount(FieldTask *fieldTask);
+static void StartMenu_PrintLevelCap(FieldTask *fieldTask);
+static void StartMenu_EraseLevelCap(StartMenu *menu);
 static void StartMenu_ApplicationStart(FieldTask *fieldTask);
 static void StartMenu_ApplicationRun(FieldTask *fieldTask);
 static BOOL StartMenu_SelectPokedex(FieldTask *fieldTask);
@@ -358,6 +361,7 @@ static StartMenu *StartMenu_New(void)
     menu->state = START_MENU_STATE_INIT;
     menu->cursorPos = 0;
     menu->taskData = NULL;
+    Window_Init(&menu->levelCapWindow);
 
     return menu;
 }
@@ -426,6 +430,7 @@ static BOOL StartMenu_Main(FieldTask *fieldTask)
         FieldMoves_SetUsableMoves(fieldSystem, &menu->fieldMoveContext);
         StartMenu_InitMenu(fieldTask);
         StartMenu_PrintBallCount(fieldTask);
+        StartMenu_PrintLevelCap(fieldTask);
         menu->state = START_MENU_STATE_SELECT;
         break;
     case START_MENU_STATE_SELECT:
@@ -456,6 +461,7 @@ static BOOL StartMenu_Main(FieldTask *fieldTask)
             MapObjectMan_PauseAllMovement(fieldSystem->mapObjMan);
             StartMenu_InitMenu(fieldTask);
             StartMenu_PrintBallCount(fieldTask);
+            StartMenu_PrintLevelCap(fieldTask);
             FieldMap_FadeScreen(FADE_TYPE_BRIGHTNESS_IN);
             menu->state = START_MENU_STATE_REINIT_WAIT_FOR_FADE;
         }
@@ -674,6 +680,8 @@ static void StartMenu_EraseBallCount(FieldTask *fieldTask)
     FieldSystem *fieldSystem = FieldTask_GetFieldSystem(fieldTask);
     StartMenu *menu = FieldTask_GetEnv(fieldTask);
 
+    StartMenu_EraseLevelCap(menu);
+
     if (!SystemFlag_CheckSafariGameActive(SaveData_GetVarsFlags(fieldSystem->saveData))
         && !SystemFlag_CheckInPalPark(SaveData_GetVarsFlags(fieldSystem->saveData))) {
         return;
@@ -681,6 +689,52 @@ static void StartMenu_EraseBallCount(FieldTask *fieldTask)
 
     Window_EraseStandardFrame(&menu->secondaryWindow, TRUE);
     Window_Remove(&menu->secondaryWindow);
+}
+
+static void StartMenu_PrintLevelCap(FieldTask *fieldTask)
+{
+    FieldSystem *fieldSystem = FieldTask_GetFieldSystem(fieldTask);
+    StartMenu *menu = FieldTask_GetEnv(fieldTask);
+    u8 levelCap = LevelCap_Get(fieldSystem->saveData);
+
+    if (levelCap >= MAX_POKEMON_LEVEL) {
+        return;
+    }
+
+    // Sits below the ball count window in the Safari Game and Pal Park.
+    VarsFlags *varsFlags = SaveData_GetVarsFlags(fieldSystem->saveData);
+    BOOL hasBallCount = SystemFlag_CheckSafariGameActive(varsFlags) || SystemFlag_CheckInPalPark(varsFlags);
+
+    // Tiles 0-47 of the message window area belong to the ball count window.
+    Window_Add(fieldSystem->bgConfig, &menu->levelCapWindow, BG_LAYER_MAIN_3, 1, hasBallCount ? 7 : 1, 12, 2, 13, BASE_TILE_MESSAGE_WINDOW + 12 * 4);
+    LoadStandardWindowGraphics(fieldSystem->bgConfig, BG_LAYER_MAIN_3, BASE_TILE_STANDARD_WINDOW_FRAME, 11, STANDARD_WINDOW_FIELD, HEAP_ID_FIELD2);
+    Window_DrawStandardFrame(&menu->levelCapWindow, TRUE, BASE_TILE_STANDARD_WINDOW_FRAME, 11);
+    Window_FillTilemap(&menu->levelCapWindow, 15);
+
+    MessageLoader *loader = MessageLoader_Init(MSG_LOADER_PRELOAD_ENTIRE_BANK, NARC_INDEX_MSGDATA__PL_MSG, TEXT_BANK_START_MENU, HEAP_ID_FIELD2);
+    StringTemplate *template = StringTemplate_Default(HEAP_ID_FIELD2);
+    String *string = String_Init(32, HEAP_ID_FIELD2);
+    String *fmtString = MessageLoader_GetNewString(loader, StartMenu_Text_LevelCap);
+
+    StringTemplate_SetNumber(template, 0, levelCap, 3, PADDING_MODE_NONE, CHARSET_MODE_EN);
+    StringTemplate_Format(template, string, fmtString);
+    Text_AddPrinterWithParams(&menu->levelCapWindow, FONT_SYSTEM, string, 0, 0, TEXT_SPEED_NO_TRANSFER, NULL);
+
+    String_Free(fmtString);
+    String_Free(string);
+    StringTemplate_Free(template);
+    MessageLoader_Free(loader);
+    Window_ScheduleCopyToVRAM(&menu->levelCapWindow);
+}
+
+static void StartMenu_EraseLevelCap(StartMenu *menu)
+{
+    if (!Window_IsInUse(&menu->levelCapWindow)) {
+        return;
+    }
+
+    Window_EraseStandardFrame(&menu->levelCapWindow, TRUE);
+    Window_Remove(&menu->levelCapWindow);
 }
 
 static BOOL StartMenu_Select(FieldTask *fieldTask)
