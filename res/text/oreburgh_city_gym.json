@@ -122,6 +122,37 @@
         "{STRVAR_1 3, 0, 0}\f",
         "{STRVAR_1 3, 1, 0}"
       ]
+    },
+    {
+      "id": "OreburghGym_Text_RoarkRematchAsk",
+      "en_US": [
+        "I’ve been working on my Pokémon ever\n",
+        "since you won that Badge.\r",
+        "Would you give me a rematch, right\n",
+        "here where we first battled?"
+      ]
+    },
+    {
+      "id": "OreburghGym_Text_RoarkRematchAccepted",
+      "en_US": [
+        "All right! I’ll show you how solid\n",
+        "my Pokémon have become!"
+      ]
+    },
+    {
+      "id": "OreburghGym_Text_RoarkRematchDeclined",
+      "en_US": [
+        "That’s OK. I’ll be here, polishing up\n",
+        "my Pokémon."
+      ]
+    },
+    {
+      "id": "OreburghGym_Text_RoarkRematchWon",
+      "en_US": [
+        "You cracked us wide open again!\r",
+        "I’ve still got a lot of digging to do\n",
+        "before I catch up to you."
+      ]
     }
   ]
 }

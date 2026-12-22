@@ -91,6 +91,7 @@
     ScriptEntry CommonScript_FadeToDefaultMusic_4
     ScriptEntry CommonScript_GriseousOrbCouldNotBeRemoved
     ScriptEntry CommonScript_PocketPC
+    ScriptEntry CommonScript_CheckBeatAllGymLeaderRematches
     ScriptEntryEnd
 
 CommonScript_Dummy2010:
@@ -1741,6 +1742,25 @@ CommonScript_CheckObtainedAllGoldPrints:
     End
 
 CommonScript_CheckObtainedAllGoldPrintsEnd:
+    ReturnCommonScript
+    End
+
+// Call this after winning a Gym Leader rematch and setting that rematch's trainer flag. Beating all
+// eight raises the level cap (src/level_cap.c) and unlocks the Pokemon League rematches.
+CommonScript_CheckBeatAllGymLeaderRematches:
+    GoToIfNotDefeated TRAINER_LEADER_ROARK_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_GARDENIA_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_FANTINA_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_MAYLENE_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_WAKE_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_BYRON_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_CANDICE_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_VOLKNER_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    SetFlag FLAG_BEAT_ALL_GYM_LEADER_REMATCHES
+    GoTo CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    End
+
+CommonScript_CheckBeatAllGymLeaderRematchesEnd:
     ReturnCommonScript
     End
 

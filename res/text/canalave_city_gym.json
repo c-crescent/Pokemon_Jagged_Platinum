@@ -112,6 +112,36 @@
         "{STRVAR_1 3, 0, 0}\f",
         "{STRVAR_1 3, 1, 0}"
       ]
+    },
+    {
+      "id": "CanalaveGym_Text_ByronRematchAsk",
+      "en_US": [
+        "Gwahahaha! It’s you!\r",
+        "I’ve hammered my defenses into\n",
+        "better shape since we last met.\r",
+        "Care to test them in a rematch?"
+      ]
+    },
+    {
+      "id": "CanalaveGym_Text_ByronRematchAccepted",
+      "en_US": [
+        "Good answer!\n",
+        "Come and try to break through!"
+      ]
+    },
+    {
+      "id": "CanalaveGym_Text_ByronRematchDeclined",
+      "en_US": [
+        "Hm! Then I’ll keep on hammering\n",
+        "until you’re ready!"
+      ]
+    },
+    {
+      "id": "CanalaveGym_Text_ByronRematchWon",
+      "en_US": [
+        "Gwahahaha! You broke right through!\r",
+        "There’s always more tempering to do!"
+      ]
     }
   ]
 }

@@ -109,6 +109,36 @@
         "{STRVAR_1 3, 0, 0}\f",
         "{STRVAR_1 3, 1, 0}"
       ]
+    },
+    {
+      "id": "PastoriaGym_Text_WakeRematchAsk",
+      "en_US": [
+        "Hahahah! Look who washed back in!\r",
+        "My team’s been training in rough\n",
+        "waters. How about a rematch?"
+      ]
+    },
+    {
+      "id": "PastoriaGym_Text_WakeRematchAccepted",
+      "en_US": [
+        "That’s the spirit!\n",
+        "Get ready for the big wave!"
+      ]
+    },
+    {
+      "id": "PastoriaGym_Text_WakeRematchDeclined",
+      "en_US": [
+        "Fair enough!\n",
+        "The ring’s open whenever you are!"
+      ]
+    },
+    {
+      "id": "PastoriaGym_Text_WakeRematchWon",
+      "en_US": [
+        "Hahahah! Swept away again!\r",
+        "That was a grand battle!\n",
+        "I had a blast!"
+      ]
     }
   ]
 }

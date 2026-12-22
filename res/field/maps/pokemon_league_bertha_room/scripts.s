@@ -15,17 +15,17 @@ PokemonLeagueBerthaRoom_Bertha:
     PlayTrainerEncounterBGM TRAINER_ELITE_FOUR_BERTHA
     Message PokemonLeagueBerthaRoom_Text_BerthaIntro
     CloseMessage
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueBerthaRoom_StartBerthaBattle
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueBerthaRoom_StartBerthaRematchBattle
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueBerthaRoom_StartBerthaBattle
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueBerthaRoom_StartBerthaRematchBattle
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, PokemonLeagueBerthaRoom_BlackOut
     SetFlag FLAG_DEFEATED_BERTHA
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueBerthaRoom_SetTrainerFlagBertha
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueBerthaRoom_SetTrainerFlagRematchBertha
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueBerthaRoom_SetTrainerFlagBertha
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueBerthaRoom_SetTrainerFlagRematchBertha
     PlaySE SEQ_SE_DP_KI_GASYAN_sseq
     RemoveObject LOCALID_EXIT_DOOR
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueBerthaRoom_CreateJournalEventDefeatedBertha
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueBerthaRoom_CreateJournalEventDefeatedRematchBertha
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueBerthaRoom_CreateJournalEventDefeatedBertha
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueBerthaRoom_CreateJournalEventDefeatedRematchBertha
     Message PokemonLeagueBerthaRoom_Text_BerthaDefeat
     WaitButton
     CloseMessage

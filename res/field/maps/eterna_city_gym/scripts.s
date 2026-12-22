@@ -107,7 +107,38 @@ EternaGym_GardeniaGiveTM86BagFullAgain:
 
 EternaGym_Gardenia_AlreadyHaveForestbadge:
     GoToIfUnset FLAG_RECEIVED_GARDENIA_TM86, EternaGym_GardeniaTryGiveTM86Again
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, EternaGym_GardeniaRematch
+    GoTo EternaGym_GardeniaAfterBadgeMessage
+    End
+
+EternaGym_GardeniaAfterBadgeMessage:
     Message EternaGym_Text_GardeniaGymBeaten
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+EternaGym_GardeniaRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_GARDENIA, EternaGym_GardeniaAfterBadgeMessage
+    Message EternaGym_Text_GardeniaRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, EternaGym_GardeniaRematchDeclined
+    Message EternaGym_Text_GardeniaRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_GARDENIA_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, EternaGym_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_GARDENIA
+    SetTrainerFlag TRAINER_LEADER_GARDENIA_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message EternaGym_Text_GardeniaRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+EternaGym_GardeniaRematchDeclined:
+    Message EternaGym_Text_GardeniaRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

@@ -107,7 +107,40 @@ HearthomeGym_FantinaCannotGiveTM65:
 
 HearthomeGym_FantinaAfterBadge:
     GoToIfUnset FLAG_RECEIVED_FANTINA_TM65, HearthomeGym_FantinaTryGiveTM65
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, HearthomeGym_FantinaRematch
+    GoTo HearthomeGym_FantinaAfterBadgeMessage
+    End
+
+HearthomeGym_FantinaAfterBadgeMessage:
     Message HearthomeGym_Text_FantinaAfterBadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+HearthomeGym_FantinaRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_FANTINA, HearthomeGym_FantinaAfterBadgeMessage
+    Message HearthomeGym_Text_FantinaRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, HearthomeGym_FantinaRematchDeclined
+    Message HearthomeGym_Text_FantinaRematchAccepted
+    CloseMessage
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartTrainerBattle TRAINER_LEADER_FANTINA_REMATCH
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, HearthomeGym_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_FANTINA
+    SetTrainerFlag TRAINER_LEADER_FANTINA_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message HearthomeGym_Text_FantinaRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+HearthomeGym_FantinaRematchDeclined:
+    Message HearthomeGym_Text_FantinaRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

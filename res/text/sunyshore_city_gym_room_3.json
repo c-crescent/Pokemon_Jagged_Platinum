@@ -76,6 +76,35 @@
         "Against you, even the Elite Four will\n",
         "be pushed to fend off your challenge!"
       ]
+    },
+    {
+      "id": "SunyshoreGymRoom3_Text_VolknerRematchAsk",
+      "en_US": [
+        "Ever since our battle, I’ve been\n",
+        "waiting for another one like it.\r",
+        "What do you say to a rematch?"
+      ]
+    },
+    {
+      "id": "SunyshoreGymRoom3_Text_VolknerRematchAccepted",
+      "en_US": [
+        "That’s what I wanted to hear!\n",
+        "Let’s make some sparks fly!"
+      ]
+    },
+    {
+      "id": "SunyshoreGymRoom3_Text_VolknerRematchDeclined",
+      "en_US": [
+        "Don’t keep me waiting too long."
+      ]
+    },
+    {
+      "id": "SunyshoreGymRoom3_Text_VolknerRematchWon",
+      "en_US": [
+        "Heh... That’s the spark I was\n",
+        "looking for.\r",
+        "Come back anytime. I’ll be ready."
+      ]
     }
   ]
 }

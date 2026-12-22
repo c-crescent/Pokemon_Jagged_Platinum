@@ -76,7 +76,38 @@ SunyshoreGymRoom3_VolknerCannotGiveTM57:
 
 SunyshoreGymRoom3_VolknerAlreadyHaveBeaconBadge:
     GoToIfUnset FLAG_RECEIVED_VOLKNER_TM57, SunyshoreGymRoom3_VolknerTryGiveTM57
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, SunyshoreGymRoom3_VolknerRematch
+    GoTo SunyshoreGymRoom3_VolknerAfterBadgeMessage
+    End
+
+SunyshoreGymRoom3_VolknerAfterBadgeMessage:
     Message SunyshoreGymRoom3_Text_Afterbadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+SunyshoreGymRoom3_VolknerRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_VOLKNER, SunyshoreGymRoom3_VolknerAfterBadgeMessage
+    Message SunyshoreGymRoom3_Text_VolknerRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, SunyshoreGymRoom3_VolknerRematchDeclined
+    Message SunyshoreGymRoom3_Text_VolknerRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_VOLKNER_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, SunyshoreGymRoom3_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_VOLKNER
+    SetTrainerFlag TRAINER_LEADER_VOLKNER_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message SunyshoreGymRoom3_Text_VolknerRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+SunyshoreGymRoom3_VolknerRematchDeclined:
+    Message SunyshoreGymRoom3_Text_VolknerRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

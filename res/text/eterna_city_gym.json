@@ -173,6 +173,37 @@
         "{STRVAR_1 3, 0, 0}\f",
         "{STRVAR_1 3, 1, 0}"
       ]
+    },
+    {
+      "id": "EternaGym_Text_GardeniaRematchAsk",
+      "en_US": [
+        "You’re back! My Grass-type Pokémon\n",
+        "have really grown since last time.\r",
+        "How about a rematch?"
+      ]
+    },
+    {
+      "id": "EternaGym_Text_GardeniaRematchAccepted",
+      "en_US": [
+        "Yes! I was hoping you’d say that!\n",
+        "Here we go!"
+      ]
+    },
+    {
+      "id": "EternaGym_Text_GardeniaRematchDeclined",
+      "en_US": [
+        "Aww, really?\n",
+        "Well, come back when you’re ready!"
+      ]
+    },
+    {
+      "id": "EternaGym_Text_GardeniaRematchWon",
+      "en_US": [
+        "Wow! You’ve grown even more than my\n",
+        "Pokémon have!\r",
+        "We’ll put down some deeper roots for\n",
+        "next time."
+      ]
     }
   ]
 }

@@ -79,6 +79,35 @@
     {
       "id": "pl_msg_00000109_00008",
       "garbage": 15
+    },
+    {
+      "id": "HearthomeGym_Text_FantinaRematchAsk",
+      "en_US": [
+        "You have returned to me!\n",
+        "I am so very much stronger now.\r",
+        "You shall challenge me again, yes?"
+      ]
+    },
+    {
+      "id": "HearthomeGym_Text_FantinaRematchAccepted",
+      "en_US": [
+        "Très bien!\n",
+        "Let us dance once more!"
+      ]
+    },
+    {
+      "id": "HearthomeGym_Text_FantinaRematchDeclined",
+      "en_US": [
+        "No? It is sad, but I shall wait."
+      ]
+    },
+    {
+      "id": "HearthomeGym_Text_FantinaRematchWon",
+      "en_US": [
+        "Fantastique! You dazzle me again!\r",
+        "I shall practice, and you shall see\n",
+        "an even finer Fantina!"
+      ]
     }
   ]
 }

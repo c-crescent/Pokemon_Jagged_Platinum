@@ -130,6 +130,36 @@
     {
       "id": "VeilstoneGym_Text_OneDayAtATime",
       "en_US": "One day at a time."
+    },
+    {
+      "id": "VeilstoneGym_Text_MayleneRematchAsk",
+      "en_US": [
+        "I’ve kept up my training every day\n",
+        "since we battled.\r",
+        "Please, would you accept a rematch?"
+      ]
+    },
+    {
+      "id": "VeilstoneGym_Text_MayleneRematchAccepted",
+      "en_US": [
+        "Thank you!\n",
+        "We won’t hold anything back!"
+      ]
+    },
+    {
+      "id": "VeilstoneGym_Text_MayleneRematchDeclined",
+      "en_US": [
+        "I understand.\n",
+        "I’ll go back to my training, then."
+      ]
+    },
+    {
+      "id": "VeilstoneGym_Text_MayleneRematchWon",
+      "en_US": [
+        "You really are strong...\r",
+        "Losing to you shows me how far we’ve\n",
+        "come, and how far we have to go."
+      ]
     }
   ]
 }

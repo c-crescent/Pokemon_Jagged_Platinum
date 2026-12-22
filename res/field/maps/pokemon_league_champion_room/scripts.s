@@ -19,16 +19,16 @@ PokemonLeagueChampionRoom_OnFrame_EnterRoom:
     CallIfSet FLAG_GAME_COMPLETED, PokemonLeagueChampionRoom_CynthiaGameCompletedIntro
     CloseMessage
     SetFlag FLAG_ALT_MUSIC_CHAMPION_ROOM
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueChampionRoom_StartCynthiaBattle
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueChampionRoom_StartCynthiaRematchBattle
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueChampionRoom_StartCynthiaBattle
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueChampionRoom_StartCynthiaRematchBattle
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, PokemonLeagueChampionRoom_BlackOut
     Message PokemonLeagueChampionRoom_Text_CynthiaDefeat
     SetFlag FLAG_DEFEATED_CYNTHIA
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueChampionRoom_SetTrainerFlagCynthia
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueChampionRoom_SetTrainerFlagRematchCynthia
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueChampionRoom_CreateJournalEventDefeatedCynthia
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueChampionRoom_CreateJournalEventDefeatedRematchCynthia
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueChampionRoom_SetTrainerFlagCynthia
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueChampionRoom_SetTrainerFlagRematchCynthia
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueChampionRoom_CreateJournalEventDefeatedCynthia
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueChampionRoom_CreateJournalEventDefeatedRematchCynthia
     Message PokemonLeagueChampionRoom_Text_ComeWithMe
     CloseMessage
     ApplyMovement LOCALID_CYNTHIA, PokemonLeagueChampionRoom_Movement_CynthiaWalkAwayFromElevator
