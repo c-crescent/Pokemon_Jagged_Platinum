@@ -73,7 +73,7 @@ def team_weather(party):
     return out
 
 
-def expected_power(const, move, weather=frozenset()):
+def expected_power(const, move, weather=frozenset(), item=None):
     """(power x accuracy, accuracy) in this hack, or None for status and variable-power moves"""
     data = move_data(move)
     effect, power, accuracy = data['effect']['type'], data['power'] or 0, data['accuracy'] or 100
@@ -86,6 +86,8 @@ def expected_power(const, move, weather=frozenset()):
         power *= 1.2
     if effect == 'BATTLE_EFFECT_REMOVE_HELD_ITEM':
         power *= 1.5  # the player's Pokemon usually hold something
+    if effect == 'BATTLE_EFFECT_DOUBLE_POWER_WHEN_STATUSED' and item in ('ITEM_FLAME_ORB', 'ITEM_TOXIC_ORB'):
+        power *= 2
     if effect == 'BATTLE_EFFECT_MULTI_HIT':
         power *= 5 if ability == 'ABILITY_SKILL_LINK' else 3
     if (effect == 'BATTLE_EFFECT_BLIZZARD' and 'hail' in weather) or (effect == 'BATTLE_EFFECT_THUNDER' and 'rain' in weather):
@@ -93,9 +95,9 @@ def expected_power(const, move, weather=frozenset()):
     return power * accuracy / 100, accuracy
 
 
-def stronger_move(const, level, moves, move, weather, form=0):
+def stronger_move(const, level, moves, move, weather, form=0, item=None):
     """The strongest attack of the same type and class it could know instead, if better than this one"""
-    now, data = expected_power(const, move, weather), move_data(move)
+    now, data = expected_power(const, move, weather, item), move_data(move)
     if now is None or data['priority'] > 0:
         return None
     best = None
@@ -104,7 +106,7 @@ def stronger_move(const, level, moves, move, weather, form=0):
         if (known > level or other in moves or new['type'] != data['type'] or new['class'] != data['class']
                 or new['priority'] < data['priority'] or new['effect']['type'] in COSTLY_EFFECTS or makes_player_miss(other)):
             continue
-        power = expected_power(const, other, weather)
+        power = expected_power(const, other, weather, item)
         if power and power[0] > now[0] and power[1] >= min(90, now[1]) and (best is None or power[0] > best[1]):
             best = other, power[0]
     return best and best[0]
@@ -273,7 +275,7 @@ def check(stem):
                     errors.append(f'{who}: cannot learn {c.pretty(move)}')
                 elif known > level and (stem, const, move) not in EARLY_MOVES:
                     errors.append(f'{who}: learns {c.pretty(move)} at Lv{known}')
-                better = stronger_move(const, level, moves, move, weather, mon.get('form', 0))
+                better = stronger_move(const, level, moves, move, weather, mon.get('form', 0), mon.get('item'))
                 if better:
                     warnings.append(f'{who}: {describe(move)} is weaker than {describe(better)}')
     return errors, warnings

@@ -92,6 +92,13 @@ for 437 important Pokémon. Our numbers come from `res/trainers/data/*.json`.
     - It also covers Pokémon with no set moves, which use their last four level-up moves.
 11. **Every Pokémon gets used (goal, decided).** Each non-legendary, non-mythical Pokémon appears on at least one
     trainer's team, and two if possible. Evolution stages count separately. `coverage.py` lists what is missing.
+12. **Fewer Heracross (decided).** It's on 26 trainer versions: 21 are the rival (7 fights, each with 3 starter versions),
+    2 are Aaron, and the others are Collector Fernando, Black Belt Jeffery and Black Belt Willie. Aaron keeps it in his
+    first League fight. Don't add it to new teams, and replace it as the other trainers are redone: Aaron's rematch,
+    the three ordinary trainers and most of the rival's fights.
+13. **Check Smogon for each Pokémon (decided).** Read its Gen 4 page (`smogon.com/dex/dp/pokemon/<name>/`) for set ideas
+    before proposing a team. Then test the ideas with this hack's data, since stats, types, abilities and moves differ.
+    A Pokémon with a boosting move such as Swords Dance usually wants a Speed nature like Jolly, not more Attack.
 
 ## Level caps (applied, not tested in game)
 
