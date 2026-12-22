@@ -18,7 +18,7 @@ BOSS = re.compile(r'^(leader|elite_four|champion|commander|galactic_boss|rival)_
 CAP_BOSS = re.compile(r'^(leader|elite_four|champion)_')  # the level caps are set by these
 MAX_PARTY = 6
 # Cynthia is meant to be above the cap.
-ABOVE_CAP = {'champion_cynthia': 78, 'champion_cynthia_rematch': 100}
+ABOVE_CAP = {'champion_cynthia': 76, 'champion_cynthia_rematch': 100}
 
 # Moves a boss may know early, agreed with the user (see the plan, design rule 5).
 EARLY_MOVES = {

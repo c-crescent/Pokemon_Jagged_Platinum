@@ -12,57 +12,71 @@
         {
             "species": "SPECIES_STARAVIA",
             "form": 0,
-            "level": 25,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SHARP_BEAK",
             "moves": [
                 "MOVE_WING_ATTACK",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_ENDEAVOR",
-                "MOVE_DOUBLE_TEAM"
+                "MOVE_TAKE_DOWN",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
             ],
-            "iv_scale": 50,
+            "iv_scale": 246,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_MEGA_DRAIN",
-                "MOVE_POISON_STING",
-                "MOVE_LEECH_SEED",
-                "MOVE_STUN_SPORE"
+                "MOVE_THUNDER_FANG",
+                "MOVE_CRUNCH",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_FANG"
             ],
-            "iv_scale": 50,
+            "iv_scale": 139,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MUNCHLAX",
+            "form": 0,
+            "level": 33,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CURSE",
+                "MOVE_BODY_SLAM",
+                "MOVE_SUPERPOWER",
+                "MOVE_FIRE_PUNCH"
+            ],
+            "iv_scale": 135,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_PONYTA",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_CHARCOAL",
             "moves": [
-                "MOVE_EMBER",
-                "MOVE_TACKLE",
-                "MOVE_TAIL_WHIP",
-                "MOVE_GROWL"
+                "MOVE_FLAME_WHEEL",
+                "MOVE_TAKE_DOWN",
+                "MOVE_IRON_TAIL",
+                "MOVE_WILL_O_WISP"
             ],
-            "iv_scale": 50,
+            "iv_scale": 142,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_PRINPLUP",
             "form": 0,
-            "level": 27,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_BUBBLE_BEAM",
-                "MOVE_PECK",
-                "MOVE_METAL_CLAW",
-                "MOVE_GROWL"
+                "MOVE_SURF",
+                "MOVE_ICY_WIND",
+                "MOVE_GRASS_KNOT",
+                "MOVE_YAWN"
             ],
-            "iv_scale": 50,
+            "iv_scale": 245,
             "ball_seal": 0
         }
     ],

@@ -115,7 +115,7 @@ the game gives about twice the EXP (1.9 to 2.7 times). Average level after beati
 | Byron | 48 | 38 | 48 | 55 | **53** |
 | Candice | 53 | 41 | 52 | 59 | **56** |
 | Volkner | 58 | 45 | 57 | 66 | **62** |
-| Elite Four (flat) | 65 | 49 | 63 | 72 | **72** (Cynthia fights at 78) |
+| Elite Four (flat) | 65 | 49 | 63 | 72 | **72** (Cynthia fights at 76) |
 | Post-game, until Charon is arrested | 80 | - | - | - | **84** |
 | Gym Leader rematches and rival, after Charon is arrested | 80 | - | - | - | **90** |
 | League rematch (flat), after beating all 8 leader rematches | 80 | - | - | - | **95** (Cynthia fights at 100) |
@@ -129,7 +129,7 @@ the game gives about twice the EXP (1.9 to 2.7 times). Average level after beati
   to the next, and come back levelled past the intended cap for the earlier members. They could also leave a Pokémon just
   below the cap so it evolves the moment the cap rises. The same goes for the rematches.
 - **Cynthia is the exception and sits above the cap (decided).** Her rematch is the ultimate battle at Lv100, against a
-  cap of 95. Her first fight at 78 (RP's level) is 6 above the cap; that number is a proposal. Elite Four aces are at the cap.
+  cap of 95. Her first fight at 76 (decided; RP uses 78) is 4 above the cap. Elite Four aces are at the cap.
 - **Secret bosses, planned for later, are all Lv100 (decided).** Beating Cynthia's rematch removes the cap, so any the
   player can reach before that are fought at 95 or lower.
 - **Post-game steps:** 84 until Charon is arrested, then 90, then 95 once all eight Gym Leader rematches are beaten.
@@ -178,6 +178,34 @@ up to Stark Mountain. The Battleground and the rival at the Survival Area come a
   - A win in either place counts, and is recorded permanently with the leader's rematch trainer flag.
     `CommonScript_CheckBeatAllGymLeaderRematches` then sets the flag that unlocks the League rematch. The Battleground's daily flags are shared, so each leader fights once a day.
   - The Battleground's random line-up stays as it is, since the gyms make every leader available.
+- **The rival's team grows through the whole game (decided).** His two partners are the types his starter doesn't cover.
+
+  | Fight | Level | Team |
+  |---|---|---|
+  | Route 201 | 5 | Starter |
+  | Route 203 (applied) | 10-11 | Starly, Shinx, starter |
+  | Route 209, after Fantina (applied) | 33 | Staravia, Luxray, Munchlax, first partner, starter |
+  | Pastoria, before Wake (applied) | 42 | Staraptor, Luxray, Snorlax, both partners, starter |
+  | Canalave, before Byron (applied) | 49 | Same six, better items and moves |
+  | Spear Pillar (the player's partner, applied) | 59 | Same six, moves that help the player |
+  | Before the Elite Four (applied) | 70 | Same six, full competitive sets |
+  | Fight Area (the player's partner, applied) | 75 | Same six, light update |
+  | Survival Area | 90 | Team 1 is the main team; teams 2 and 3 are new |
+
+  - Partners, first then second: Chimchar has Gloom (later Vileplume), then Floatzel. Piplup has Ponyta (later Rapidash),
+    then Vileplume. Turtwig has Ponyta (later Rapidash), then Floatzel.
+  - Survival Area rosters, all Lv90, with his starter on every team:
+
+    | Starter | Team 2 | Team 3 |
+    |---|---|---|
+    | Infernape | Weezing, Dragonite, Heracross, Venusaur, Feraligatr | Nidoqueen, Porygon-Z, Honchkrow, Meganium, Blastoise |
+    | Empoleon | Weezing, Dragonite, Heracross, Typhlosion, Venusaur | Nidoqueen, Porygon-Z, Honchkrow, Charizard, Sceptile |
+    | Torterra | Weezing, Dragonite, Heracross, Typhlosion, Blastoise | Nidoqueen, Porygon-Z, Honchkrow, Charizard, Feraligatr |
+
+    All three teams are applied. Heracross is only on Team 2.
+  - Pick the nature first, then the highest IV that gives it. Naive, Hasty and Mild are only for sets that use both
+    physical and special moves.
+  - As the player's partner he has no moves that hit the player's Pokemon (Earthquake, Surf, Discharge).
 - **The rival rotates teams (decided)** instead of having a final one, all with aces at 90. The 20 League wins
   check is gone.
   - He has three Survival Area teams per starter (`rival_survival_area_1` to `_3`; the third used to be unused). He uses

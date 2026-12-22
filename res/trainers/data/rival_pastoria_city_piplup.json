@@ -10,60 +10,88 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_STARAVIA",
+            "species": "SPECIES_STARAPTOR",
             "form": 0,
-            "level": 34,
-            "item": null,
+            "level": 42,
+            "item": "ITEM_SHARP_BEAK",
             "moves": [
-                "MOVE_WING_ATTACK",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_ENDEAVOR",
-                "MOVE_DOUBLE_TEAM"
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
             ],
-            "iv_scale": 80,
+            "iv_scale": 175,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUIZEL",
+            "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 32,
-            "item": null,
+            "level": 42,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_AQUA_JET",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_PURSUIT",
-                "MOVE_GROWL"
+                "MOVE_THUNDER_FANG",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
             ],
-            "iv_scale": 80,
+            "iv_scale": 166,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PONYTA",
+            "species": "SPECIES_SNORLAX",
             "form": 0,
-            "level": 32,
-            "item": null,
+            "level": 42,
+            "item": "ITEM_CHESTO_BERRY",
             "moves": [
-                "MOVE_EMBER",
-                "MOVE_STOMP",
-                "MOVE_TAIL_WHIP",
-                "MOVE_GROWL"
+                "MOVE_CURSE",
+                "MOVE_BODY_SLAM",
+                "MOVE_EARTHQUAKE",
+                "MOVE_REST"
             ],
-            "iv_scale": 80,
+            "iv_scale": 175,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GROTLE",
+            "species": "SPECIES_RAPIDASH",
             "form": 0,
-            "level": 36,
-            "item": null,
+            "level": 42,
+            "item": "ITEM_CHARCOAL",
             "moves": [
-                "MOVE_RAZOR_LEAF",
-                "MOVE_BITE",
-                "MOVE_MEGA_DRAIN",
-                "MOVE_WITHDRAW"
+                "MOVE_FLAMETHROWER",
+                "MOVE_MEGAHORN",
+                "MOVE_IRON_TAIL",
+                "MOVE_WILL_O_WISP"
             ],
-            "iv_scale": 80,
-            "ball_seal": 10
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLOATZEL",
+            "form": 0,
+            "level": 42,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 166,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TORTERRA",
+            "form": 0,
+            "level": 42,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_WOOD_HAMMER",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 182,
+            "ball_seal": 0
         }
     ],
     "messages": [
