@@ -7966,6 +7966,9 @@ Weather_Main:
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_WEATHER_SANDSTORM, Weather_Sand
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_WEATHER_HAIL, Weather_Hail
 
+    // Other moves get no bonus. Without this they would fall through to Weather_Sun and also get +5.
+    GoTo Weather_Terminate
+
 Weather_Sun:
     LoadCurrentWeather 
     IfLoadedEqualTo AI_WEATHER_SUNNY, Weather_Terminate
