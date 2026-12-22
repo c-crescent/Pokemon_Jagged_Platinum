@@ -8,48 +8,90 @@
         "AI_FLAG_EXPERT",
         "AI_FLAG_SETUP_FIRST_TURN"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
-        {
-            "species": "SPECIES_BRONZONG",
-            "form": 0,
-            "level": 58,
-            "item": "ITEM_NONE",
-            "moves": [
-                "MOVE_GYRO_BALL",
-                "MOVE_EXTRASENSORY",
-                "MOVE_LIGHT_SCREEN",
-                "MOVE_CONFUSE_RAY"
-            ],
-            "iv_scale": 200,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_GOLBAT",
-            "form": 0,
-            "level": 58,
-            "item": "ITEM_NONE",
-            "moves": [
-                "MOVE_AIR_CUTTER",
-                "MOVE_BITE",
-                "MOVE_POISON_FANG",
-                "MOVE_CONFUSE_RAY"
-            ],
-            "iv_scale": 200,
-            "ball_seal": 0
-        },
         {
             "species": "SPECIES_PURUGLY",
             "form": 0,
-            "level": 60,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 78,
+            "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_SLASH",
-                "MOVE_SHADOW_CLAW",
-                "MOVE_AERIAL_ACE",
-                "MOVE_HYPNOSIS"
+                "MOVE_FAKE_OUT",
+                "MOVE_BODY_SLAM",
+                "MOVE_KNOCK_OFF",
+                "MOVE_TAUNT"
             ],
-            "iv_scale": 200,
+            "iv_scale": 248,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BEEDRILL",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_TWINEEDLE",
+                "MOVE_POISON_JAB",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 252,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BRONZONG",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_GYRO_BALL",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 245,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CROBAT",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_CHOICE_BAND",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CROSS_POISON",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 229,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MIGHTYENA",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_BLACKGLASSES",
+            "moves": [
+                "MOVE_CRUNCH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_FIRE_FANG",
+                "MOVE_THUNDER_FANG"
+            ],
+            "iv_scale": 217,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PERSIAN",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_SWIFT",
+                "MOVE_DARK_PULSE",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 251,
             "ball_seal": 0
         }
     ],

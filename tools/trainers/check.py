@@ -26,6 +26,20 @@ EARLY_MOVES = {
     ('leader_maylene', 'SPECIES_LUCARIO', 'MOVE_EXTREME_SPEED'),
 }
 
+# Pokemon a boss may have before they could evolve, as in the original game (see the plan, design rule 5).
+EARLY_EVOLUTIONS = {
+    ('commander_mars_valley_windworks', 'SPECIES_PURUGLY'),
+    ('commander_jupiter_team_galactic_eterna_building', 'SPECIES_SKUNTANK'),
+}
+
+# Bosses with fewer than six Pokemon by design.
+SMALL_TEAMS = {
+    'rival_route_201': 1,
+    'commander_mars_valley_windworks': 4,
+    'commander_jupiter_team_galactic_eterna_building': 5,
+    'galactic_boss_cyrus_celestic_town_ruins': 5,
+}
+
 # Design rule 10: trainers get nothing that makes the player miss.
 MISS_MOVE_EFFECTS = {'BATTLE_EFFECT_' + e for e in (
     'ACC_DOWN', 'ACC_DOWN_2', 'LOWER_ACCURACY_HIT', 'EVA_UP', 'EVA_UP_2', 'EVA_UP_2_MINIMIZE')}
@@ -90,6 +104,8 @@ def expected_power(const, move, weather=frozenset(), item=None):
         power *= 2
     if effect == 'BATTLE_EFFECT_MULTI_HIT':
         power *= 5 if ability == 'ABILITY_SKILL_LINK' else 3
+    if effect in ('BATTLE_EFFECT_HIT_TWICE', 'BATTLE_EFFECT_POISON_MULTI_HIT'):
+        power *= 2
     if (effect == 'BATTLE_EFFECT_BLIZZARD' and 'hail' in weather) or (effect == 'BATTLE_EFFECT_THUNDER' and 'rain' in weather):
         accuracy = 100
     return power * accuracy / 100, accuracy
@@ -114,7 +130,8 @@ def stronger_move(const, level, moves, move, weather, form=0, item=None):
 
 def describe(move):
     data = move_data(move)
-    note = {'BATTLE_EFFECT_MULTI_HIT': ' per hit', 'BATTLE_EFFECT_REMOVE_HELD_ITEM': ', x1.5 against a held item'}
+    note = {'BATTLE_EFFECT_MULTI_HIT': ' per hit', 'BATTLE_EFFECT_HIT_TWICE': ' per hit',
+            'BATTLE_EFFECT_POISON_MULTI_HIT': ' per hit', 'BATTLE_EFFECT_REMOVE_HELD_ITEM': ', x1.5 against a held item'}
     accuracy = f'{data["accuracy"]}%' if data['accuracy'] else 'never misses'
     return f'{data["name"]} ({data["power"]} power{note.get(data["effect"]["type"], "")}, {accuracy})'
 
@@ -226,13 +243,15 @@ def check(stem):
             errors.append(f'"{field}" is ignored for everyone because the first Pokemon has none')
         elif any(has) and not all(has):
             errors.append(f'"{field}" is missing on some Pokemon but the first one has it')
+    if re.match('commander_|galactic_boss_', stem) and 'spear_pillar' not in stem and not data['double_battle']:
+        warnings.append('Team Galactic boss without a double battle')
     if boss and stage is not None:
         ace = max(mon['level'] for mon in party)
         if CAP_BOSS.match(stem) and any(mon['level'] != ace for mon in party):
             warnings.append('cap boss whose Pokemon are not all the same level')
         if ace < cap and CAP_BOSS.match(stem):
             warnings.append(f'ace is Lv{ace}, cap is {cap}')
-        want = 1 if stem.startswith('rival_route_201') else 6
+        want = next((n for name, n in SMALL_TEAMS.items() if stem.startswith(name)), 6)
         if len(party) < want:
             warnings.append(f'boss has {len(party)} Pokemon')
 
@@ -246,7 +265,7 @@ def check(stem):
         if cap is not None and level > cap:
             errors.append(f'{who}: above the level cap of {cap}')
         need = min_level(const)
-        if level < need:
+        if level < need and (stem, const) not in EARLY_EVOLUTIONS:
             errors.append(f'{who}: cannot be evolved before Lv{need}')
         if mon.get('item') is not None and mon['item'] not in c.index('items'):
             errors.append(f'{who}: unknown item {mon["item"]}')

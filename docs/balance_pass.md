@@ -393,7 +393,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 500 | 495 | +5 | Seviper | Poison/Dragon | 80/105/65/105/65/75 | Mixed |  | Frail | B | Shed Skin |
 | 500 | 490 | +10 | Toxicroak | Poison/Fighting | 83/106/65/86/65/85 | Physical | Y | Frail | B | Dry Skin, Anticipation |
 | 500 | 490 | +10 | Weezing | Poison | 65/90/120/85/70/60 | Physical |  | Physical | B | Levitate |
-| 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Poison Point, Swift Swim |
+| 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Swift Swim, Poison Point |
 | 495 | 495 | +0 | Nidoking | Poison/Ground | 81/92/77/85/75/85 | Physical | Y | Mixed | B | Poison Point, Rivalry |
 | 495 | 495 | +0 | Nidoqueen | Poison/Ground | 90/82/87/75/85/76 | Weak offense |  | Mixed | B | Poison Point, Rivalry |
 | 490 | 465 | +25 | Beedrill | Bug/Poison | 65/120/40/45/80/115 | Physical | Y | Frail | B | Technician, Swarm |
@@ -512,7 +512,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 502 | 468 | +34 | Crawdaunt | Water/Dark | 63/120/85/90/55/55 | Mixed |  | Frail | B | Adaptability, Hyper Cutter |
 | 500 | 500 | +0 | Golduck | Water | 80/82/78/95/80/85 | Special | Y | Mixed | B | Damp, Cloud Nine |
 | 500 | 500 | +0 | Wailord | Water | 170/90/45/90/45/60 | Mixed |  | Mixed | B | Water Veil, Oblivious |
-| 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Poison Point, Swift Swim |
+| 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Swift Swim, Poison Point |
 | 496 | 460 | +36 | Sharpedo | Water/Dark | 70/120/40/95/40/95 | Mixed | Y | Frail | B | Speed Boost, Rough Skin |
 | 490 | 490 | +0 | Slowbro | Water/Psychic | 95/75/110/100/80/30 | Special |  | Mixed | B | Oblivious, Own Tempo |
 | 490 | 490 | +0 | Slowking | Water/Psychic | 95/75/80/100/110/30 | Special |  | Mixed | B | Oblivious, Own Tempo |

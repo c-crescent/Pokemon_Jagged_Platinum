@@ -31,6 +31,11 @@ StarkMountainOutside_OnFrame_TeamGalactic:
     WaitMovement
     Message StarkMountainRoom1_Text_IllGoUpNext
     CloseMessage
+    PlayFanfare SEQ_ASA_sseq
+    WaitFanfare
+    HealParty
+    Message StarkMountainRoom1_Text_PokemonFullyHealed
+    CloseMessage
     ApplyMovement LOCALID_JUPITER, StarkMountainRoom1_Movement_JupiterWalkSouth
     WaitMovement
     StartTrainerBattle TRAINER_COMMANDER_JUPITER_STARK_MOUNTAIN

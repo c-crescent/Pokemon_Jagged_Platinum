@@ -11,45 +11,87 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BRONZOR",
+            "species": "SPECIES_ARIADOS",
             "form": 0,
-            "level": 44,
-            "item": "ITEM_NONE",
+            "level": 58,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_GYRO_BALL",
-                "MOVE_EXTRASENSORY",
-                "MOVE_ROCK_SLIDE",
-                "MOVE_REFLECT"
+                "MOVE_TOXIC_SPIKES",
+                "MOVE_MEGAHORN",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 200,
+            "iv_scale": 250,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GOLBAT",
+            "species": "SPECIES_ARBOK",
             "form": 0,
-            "level": 44,
-            "item": "ITEM_NONE",
+            "level": 58,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_SLUDGE_BOMB",
-                "MOVE_AIR_CUTTER",
-                "MOVE_GIGA_DRAIN",
-                "MOVE_MEAN_LOOK"
+                "MOVE_EARTHQUAKE",
+                "MOVE_POISON_JAB",
+                "MOVE_AQUA_TAIL",
+                "MOVE_GLARE"
             ],
-            "iv_scale": 200,
+            "iv_scale": 236,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WEEZING",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WILL_O_WISP",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_FLAMETHROWER",
+                "MOVE_PAIN_SPLIT"
+            ],
+            "iv_scale": 229,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CACTURNE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_SEED_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 228,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MUK",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_CURSE",
+                "MOVE_POISON_JAB",
+                "MOVE_BRICK_BREAK",
+                "MOVE_SHADOW_SNEAK"
+            ],
+            "iv_scale": 246,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_SKUNTANK",
             "form": 0,
-            "level": 46,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_NIGHT_SLASH",
+                "MOVE_CRUNCH",
+                "MOVE_SUCKER_PUNCH",
                 "MOVE_POISON_JAB",
-                "MOVE_FLAMETHROWER",
-                "MOVE_SMOKE_SCREEN"
+                "MOVE_FLAMETHROWER"
             ],
-            "iv_scale": 200,
+            "iv_scale": 247,
             "ball_seal": 0
         }
     ],

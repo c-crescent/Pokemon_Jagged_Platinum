@@ -434,6 +434,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   for 92 species. Slots were only swapped, so wild odds are unchanged. When adding an ability, put the one
   trainers should have in slot 1. The list is in `docs/trainer_difficulty_plan.md`.
 - **Swinub, Piloswine, Mamoswine:** Oblivious/Snow Cloak → **Thick Fat**/Snow Cloak.
+- **Qwilfish:** Poison Point/Swift Swim → **Swift Swim**/Poison Point, for Saturn's rain team.
 - **Growth:** +1 SpA → **+1 Atk and SpA, or +2 each in sun**, as in Gen 5 and later. Cloud Nine and Air Lock stop the
   sun bonus. The effect is now `BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN`, with its own subscript; no other move uses it.
   Trainers with the expert AI like it a little more in sun. Description updated.

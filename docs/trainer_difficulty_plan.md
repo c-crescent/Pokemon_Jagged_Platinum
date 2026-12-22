@@ -75,6 +75,8 @@ for 437 important Pokémon. Our numbers come from `res/trainers/data/*.json`.
    `EARLY_MOVES` in `check.py`:
    - Gardenia's Breloom has Spore at 26 (normally 45). Floaroma Mart sells Chesto and Lum Berries before her.
    - Maylene's Lucario has Extreme Speed at 39 (normally 51), as her ace's priority move after Swords Dance.
+   - Mars's Purugly (normally 38) and Jupiter's Skuntank (normally 34) are evolved in their first fights, as in the
+     original game. See `EARLY_EVOLUTIONS` in `check.py`.
 6. **Natures** are chosen for bosses, rivals, commanders and gym trainers, through `iv_scale`. Everyone
    else keeps whatever they get.
 7. **Abilities are per species.** A set can only use the slot 1 ability, so adapt RP sets that rely on another.
@@ -163,6 +165,34 @@ In `tools/trainers/`. Run `tools/balance/fetch_references.sh` once first; it now
 ### 3. Bosses, in story order
 Gym Leaders, rival, Mars/Jupiter/Saturn, Cyrus, Elite Four, Cynthia. These define the curve, so they are
 proposed **one at a time** for approval, like the balance pass. Rival teams need all three starter versions.
+
+- **All Team Galactic fights are double battles (decided).** Their teams are mostly Poison and Dark types, and keep the iconic
+  Pokemon. Mars and Jupiter's shared fight at Spear Pillar is already a double.
+
+  | Fight | Level (cap) | Pokemon |
+  |---|---|---|
+  | Mars, Valley Windworks (applied) | 19 (26) | 4 |
+  | Jupiter, Eterna (applied) | 27 (33) | 5 |
+  | Cyrus, Celestic Town (applied) | 46 (53) | 5 |
+  | Saturn, Lake Valor (applied) | 53 (56) | 6 |
+  | Mars, Lake Verity (applied) | 53-54 (56) | 6 |
+  | Cyrus, Galactic HQ (applied) | 58 (62) | 6 |
+  | Saturn, Galactic HQ (applied) | 57 (62) | 6 |
+  | Mars and Jupiter, Spear Pillar (applied) | 58 (62) | 6 each |
+  | Cyrus, Distortion World (applied) | 60 (62) | 6 |
+  | Mars, then Jupiter, Stark Mountain (applied) | 78 (84) | 6 each |
+
+  | Leader | Style | Full team |
+  |---|---|---|
+  | Mars | Speed and Fake Out | Purugly, Crobat, Bronzong, Persian, Mightyena, Beedrill |
+  | Jupiter | Poison, status and Intimidate | Skuntank, Arbok, Weezing, Ariados, Cacturne, Muk |
+  | Saturn | Rain, which heals Toxicroak (Dry Skin) | Toxicroak, Politoed, Tentacruel, Crawdaunt, Qwilfish, Seviper |
+  | Cyrus | Earthquake beside Flying partners | Weavile, Honchkrow, Crobat, Gyarados, Houndoom, Drapion |
+
+  - Stark Mountain: the script fully heals the player between Mars and Jupiter, since the two fights run back to back.
+  - If the player has only one healthy Pokemon, a double battle trainer fights a single battle instead (`Trainer_Encounter`).
+  - Grunts still need code: a double battle trainer who spots the player must have a second person beside them
+    (`FindTrainerPartner`), and many grunts have only one Pokemon.
 
 ### 4. Regular trainers, in batches per badge
 Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.

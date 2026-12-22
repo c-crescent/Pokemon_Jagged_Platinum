@@ -19,6 +19,7 @@
 #include "savedata.h"
 #include "savedata_misc.h"
 #include "string_gf.h"
+#include "unk_02054884.h"
 
 static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID heapID);
 
@@ -47,7 +48,12 @@ void Trainer_Encounter(FieldBattleDTO *dto, const SaveData *saveData, enum HeapI
         TrainerData_BuildParty(dto, i, heapID);
     }
 
-    dto->battleType |= trdata.header.battleType;
+    // Double battle trainers fight a single battle if the player has only one Pokemon left to send out.
+    // Scripted battles do not check for this, and the battle would load a second Pokemon that is not there.
+    if (trdata.header.battleType != BATTLE_TYPE_DOUBLES || Party_HasTwoAliveMons(dto->parties[BATTLER_PLAYER_1])) {
+        dto->battleType |= trdata.header.battleType;
+    }
+
     MessageLoader_Free(msgLoader);
 }
 

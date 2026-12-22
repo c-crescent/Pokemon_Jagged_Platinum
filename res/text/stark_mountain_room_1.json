@@ -109,6 +109,12 @@
         "We’ll be off to collect the Magma Stone.\n",
         "It’s all for the money!\r"
       ]
+    },
+    {
+      "id": "StarkMountainRoom1_Text_PokemonFullyHealed",
+      "en_US": [
+        "Your Pokémon were fully healed!\r"
+      ]
     }
   ]
 }
