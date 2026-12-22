@@ -427,3 +427,6 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Defend Order** (Vespiquen only): now raises Def and SpD by **+2** each (was +1). Special-cased in
   `BtlCmd_ChangeStatStage` (`battle_script.c`), beside Tail Glow, for the user's own Defend Order.
   Description updated. Heal Order was left unchanged by user choice.
+- **Growth:** +1 SpA → **+1 Atk and SpA, or +2 each in sun**, as in Gen 5 and later. Cloud Nine and Air Lock stop the
+  sun bonus. The effect is now `BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN`, with its own subscript; no other move uses it.
+  Trainers with the expert AI like it a little more in sun. Description updated.

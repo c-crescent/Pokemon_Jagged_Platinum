@@ -66,6 +66,7 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
   Weather Ball damage and the Sunshine form change.
 - **Tail Glow:** +3 SpA.
 - **Defend Order:** +2 Def and +2 SpD with "sharply rose" for each; stops at +6. **Attack Order:** 110 power.
+- **Growth:** +1 Atk and SpA; +2 each in sun ("sharply rose"), but +1 with Cloud Nine or Air Lock out; stops at +6.
 - **Toxic Boost:** 2x physical damage when poisoned or badly poisoned (try Toxic Orb), none otherwise;
   check the name and description on the summary screen and the in-battle party screen.
 - **Extreme Speed:** priority +2, for every user.

@@ -140,7 +140,7 @@ Basic_ScoreMoveEffect:
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_ATK_UP, Basic_CheckHighStatStage_Attack
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_DEF_UP, Basic_CheckHighStatStage_Defense
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SPEED_UP, Basic_CheckHighStatStage_Speed
-    IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SP_ATK_UP, Basic_CheckHighStatStage_SpAttack
+    IfCurrentMoveEffectEqualTo BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN, Basic_CheckHighStatStage_SpAttack
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SP_DEF_UP, Basic_CheckHighStatStage_SpDefense
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_ACC_UP, Basic_CheckHighStatStage_Accuracy
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_EVA_UP, Basic_CheckHighStatStage_Evasion
@@ -1638,7 +1638,7 @@ Expert_Main:
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_ATK_UP, Expert_StatusAttackUp
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_DEF_UP, Expert_StatusDefenseUp
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SPEED_UP, Expert_StatusSpeedUp
-    IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SP_ATK_UP, Expert_StatusSpAttackUp
+    IfCurrentMoveEffectEqualTo BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN, Expert_StatusSpAttackUp
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_SP_DEF_UP, Expert_StatusSpDefenseUp
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_ACC_UP, Expert_StatusAccuracyUp
     IfCurrentMoveEffectEqualTo BATTLE_EFFECT_EVA_UP, Expert_StatusEvasionUp
@@ -2092,6 +2092,13 @@ Expert_StatusSpAttackUp:
     // If the attacker's HP is < 40%, additional score -2.
     //
     // Otherwise, ~84.4% chance of additional score -2.
+    //
+    // This is Growth's effect: in Sun it raises both stats by 2 stages, so additional score +1.
+    LoadCurrentWeather
+    IfLoadedNotEqualTo AI_WEATHER_SUNNY, Expert_StatusSpAttackUp_CheckStage
+    AddToMoveScore 1
+
+Expert_StatusSpAttackUp_CheckStage:
     IfStatStageLessThan AI_BATTLER_ATTACKER, BATTLE_STAT_SP_ATTACK, 9, Expert_StatusSpAttackUp_CheckUserAtMaxHP
     IfRandomLessThan 100, Expert_StatusSpAttackUp_CheckUserHPRange
     AddToMoveScore -1
@@ -3208,7 +3215,7 @@ Expert_Encore_EncouragedMoveEffects:
     TableEntry BATTLE_EFFECT_ATK_UP
     TableEntry BATTLE_EFFECT_DEF_UP
     TableEntry BATTLE_EFFECT_SPEED_UP
-    TableEntry BATTLE_EFFECT_SP_ATK_UP
+    TableEntry BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN
     TableEntry BATTLE_EFFECT_RESET_STAT_CHANGES
     TableEntry BATTLE_EFFECT_FORCE_SWITCH
     TableEntry BATTLE_EFFECT_CONVERSION
@@ -6406,7 +6413,7 @@ SetupFirstTurn_SetupEffects:
     TableEntry BATTLE_EFFECT_ATK_UP
     TableEntry BATTLE_EFFECT_DEF_UP
     TableEntry BATTLE_EFFECT_SPEED_UP
-    TableEntry BATTLE_EFFECT_SP_ATK_UP
+    TableEntry BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN
     TableEntry BATTLE_EFFECT_SP_DEF_UP
     TableEntry BATTLE_EFFECT_ACC_UP
     TableEntry BATTLE_EFFECT_EVA_UP
@@ -7735,7 +7742,7 @@ CheckHP_DiscourageAtMediumHP:
     TableEntry BATTLE_EFFECT_ATK_UP
     TableEntry BATTLE_EFFECT_DEF_UP
     TableEntry BATTLE_EFFECT_SPEED_UP
-    TableEntry BATTLE_EFFECT_SP_ATK_UP
+    TableEntry BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN
     TableEntry BATTLE_EFFECT_SP_DEF_UP
     TableEntry BATTLE_EFFECT_ACC_UP
     TableEntry BATTLE_EFFECT_EVA_UP
@@ -7783,7 +7790,7 @@ CheckHP_DiscourageAtLowHP:
     TableEntry BATTLE_EFFECT_ATK_UP
     TableEntry BATTLE_EFFECT_DEF_UP
     TableEntry BATTLE_EFFECT_SPEED_UP
-    TableEntry BATTLE_EFFECT_SP_ATK_UP
+    TableEntry BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN
     TableEntry BATTLE_EFFECT_SP_DEF_UP
     TableEntry BATTLE_EFFECT_ACC_UP
     TableEntry BATTLE_EFFECT_EVA_UP
@@ -7840,7 +7847,7 @@ CheckHP_Target_DiscourageAtMediumHP:
     TableEntry BATTLE_EFFECT_ATK_UP
     TableEntry BATTLE_EFFECT_DEF_UP
     TableEntry BATTLE_EFFECT_SPEED_UP
-    TableEntry BATTLE_EFFECT_SP_ATK_UP
+    TableEntry BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN
     TableEntry BATTLE_EFFECT_SP_DEF_UP
     TableEntry BATTLE_EFFECT_ACC_UP
     TableEntry BATTLE_EFFECT_EVA_UP
@@ -7887,7 +7894,7 @@ CheckHP_Target_DiscourageAtLowHP:
     TableEntry BATTLE_EFFECT_ATK_UP
     TableEntry BATTLE_EFFECT_DEF_UP
     TableEntry BATTLE_EFFECT_SPEED_UP
-    TableEntry BATTLE_EFFECT_SP_ATK_UP
+    TableEntry BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN
     TableEntry BATTLE_EFFECT_SP_DEF_UP
     TableEntry BATTLE_EFFECT_ACC_UP
     TableEntry BATTLE_EFFECT_EVA_UP
