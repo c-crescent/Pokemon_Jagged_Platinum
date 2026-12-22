@@ -6,17 +6,35 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
+        {
+            "species": "SPECIES_MAGNEMITE",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SHOCK_WAVE",
+                "MOVE_FLASH_CANNON",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_LIGHT_SCREEN"
+            ],
+            "iv_scale": 20,
+            "ball_seal": 0
+        },
         {
             "species": "SPECIES_KADABRA",
             "form": 0,
-            "level": 20,
-            "item": null,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_CONFUSION"
+                "MOVE_PSYCHIC",
+                "MOVE_SHOCK_WAVE",
+                "MOVE_REFLECT",
+                "MOVE_DISABLE"
             ],
             "iv_scale": 20,
             "ball_seal": 0

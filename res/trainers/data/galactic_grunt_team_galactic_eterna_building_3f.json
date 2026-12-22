@@ -3,34 +3,50 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_STUNKY",
+            "species": "SPECIES_MEOWTH",
             "form": 0,
-            "level": 16,
-            "item": null,
-            "moves": null,
+            "level": 24,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_BITE",
+                "MOVE_AERIAL_ACE",
+                "MOVE_HYPNOSIS"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_HOUNDOUR",
             "form": 0,
-            "level": 16,
-            "item": null,
-            "moves": null,
+            "level": 24,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_DARK_PULSE",
+                "MOVE_WILL_O_WISP",
+                "MOVE_TAUNT"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GLAMEOW",
+            "species": "SPECIES_SKORUPI",
             "form": 0,
-            "level": 16,
-            "item": null,
-            "moves": null,
+            "level": 24,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_X_SCISSOR",
+                "MOVE_KNOCK_OFF",
+                "MOVE_CONFUSE_RAY"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }

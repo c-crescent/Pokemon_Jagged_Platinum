@@ -3,25 +3,36 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
             "species": "SPECIES_ZUBAT",
             "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": null,
+            "level": 16,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_AERIAL_ACE",
+                "MOVE_BITE",
+                "MOVE_U_TURN",
+                "MOVE_SUPERSONIC"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ZUBAT",
+            "species": "SPECIES_SPEAROW",
             "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": null,
+            "level": 16,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_AERIAL_ACE",
+                "MOVE_SECRET_POWER",
+                "MOVE_FAINT_ATTACK",
+                "MOVE_QUICK_ATTACK"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }

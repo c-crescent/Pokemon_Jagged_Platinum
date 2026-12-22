@@ -9,6 +9,7 @@
 #include "constants/fieldmap.h"
 #include "generated/bg_event_types.h"
 #include "generated/text_banks.h"
+#include "generated/trainer_classes.h"
 
 #include "data/field/hidden_items.h"
 #include "field/field_system.h"
@@ -477,8 +478,19 @@ int Script_GetTrainerBattlerIndex(u16 scriptID)
     return !(scriptID < SCRIPT_ID_OFFSET_DOUBLE_BATTLES);
 }
 
+// Whether this trainer is one of a pair of people who share a trainer ID, such as Twins.
+//
+// Team Galactic's grunts and scientists fight double battles alone. They approach and talk like
+// a single battle trainer, and Trainer_Encounter makes the battle itself a double.
 BOOL Script_IsTrainerDoubleBattle(u16 trainerID)
 {
+    switch (Trainer_LoadParam(trainerID, TRDATA_CLASS)) {
+    case TRAINER_CLASS_GALACTIC_GRUNT_MALE:
+    case TRAINER_CLASS_GALACTIC_GRUNT_FEMALE:
+    case TRAINER_CLASS_SCIENTIST:
+        return FALSE;
+    }
+
     return Trainer_LoadParam(trainerID, TRDATA_BATTLE_TYPE) != BATTLE_TYPE_SINGLES;
 }
 

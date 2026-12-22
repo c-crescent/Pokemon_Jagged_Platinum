@@ -3,34 +3,50 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ZUBAT",
+            "species": "SPECIES_MIGHTYENA",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
+            "level": 46,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_CRUNCH",
+                "MOVE_FIRE_FANG",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_YAWN"
+            ],
             "iv_scale": 30,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_HOUNDOUR",
+            "species": "SPECIES_MAROWAK",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
+            "level": 46,
+            "item": "ITEM_THICK_CLUB",
+            "moves": [
+                "MOVE_BONE_CLUB",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_BRICK_BREAK"
+            ],
             "iv_scale": 30,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GOLBAT",
+            "species": "SPECIES_MUK",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
+            "level": 46,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_SHADOW_SNEAK"
+            ],
             "iv_scale": 30,
             "ball_seal": 0
         }

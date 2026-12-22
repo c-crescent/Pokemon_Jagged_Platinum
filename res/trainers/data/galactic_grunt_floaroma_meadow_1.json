@@ -3,16 +3,36 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_STUNKY",
+            "species": "SPECIES_EKANS",
             "form": 0,
-            "level": 13,
-            "item": null,
-            "moves": null,
+            "level": 16,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_POISON_FANG",
+                "MOVE_BITE",
+                "MOVE_ROCK_TOMB",
+                "MOVE_GLARE"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SNUBBULL",
+            "form": 0,
+            "level": 16,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_BITE",
+                "MOVE_SECRET_POWER",
+                "MOVE_FIRE_FANG",
+                "MOVE_CHARM"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }

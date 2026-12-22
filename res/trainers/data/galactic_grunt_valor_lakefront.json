@@ -3,16 +3,50 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_HOUNDOOM",
             "form": 0,
-            "level": 31,
-            "item": null,
-            "moves": null,
+            "level": 41,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_HEAT_WAVE",
+                "MOVE_DARK_PULSE",
+                "MOVE_WILL_O_WISP",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 30,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CACTURNE",
+            "form": 0,
+            "level": 41,
+            "item": "ITEM_MIRACLE_SEED",
+            "moves": [
+                "MOVE_SEED_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER",
+                "MOVE_SPIKES"
+            ],
+            "iv_scale": 30,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SWALOT",
+            "form": 0,
+            "level": 41,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SLUDGE",
+                "MOVE_ICE_BEAM",
+                "MOVE_YAWN",
+                "MOVE_PAIN_SPLIT"
+            ],
             "iv_scale": 30,
             "ball_seal": 0
         }

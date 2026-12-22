@@ -191,8 +191,64 @@ proposed **one at a time** for approval, like the balance pass. Rival teams need
 
   - Stark Mountain: the script fully heals the player between Mars and Jupiter, since the two fights run back to back.
   - If the player has only one healthy Pokemon, a double battle trainer fights a single battle instead (`Trainer_Encounter`).
-  - Grunts still need code: a double battle trainer who spots the player must have a second person beside them
-    (`FindTrainerPartner`), and many grunts have only one Pokemon.
+  - Grunts and Galactic scientists fight double battles alone. They approach and talk like single battle trainers
+    (`Script_IsTrainerDoubleBattle`). Two who spot the player together are fought at once. Pairs started by a script
+    (Jubilife, Veilstone, Iron Island, Spear Pillar) are already doubles, so they do not need `double_battle`.
+  - **Grunt teams (decided):** mostly Dark and Poison, plus mean or evil-themed Pokemon, with a wide variety. Moves are
+    proposed in three batches: early (Jubilife to Windworks), middle (Eterna to Iron Island), late (the rest).
+
+  | Trainer (`galactic_grunt_...`) | Level | Pokemon |
+  |---|---|---|
+  | `jubilife_city_1` (applied) | 15 | Stunky, Rattata |
+  | `jubilife_city_2` (applied) | 15 | Glameow, Poochyena |
+  | `floaroma_meadow_1` (applied) | 16 | Ekans, Snubbull |
+  | `floaroma_meadow_2` (applied) | 16 | Zubat, Spearow |
+  | `valley_windworks_1` (applied) | 17 | Glameow, Nidorino |
+  | `valley_windworks_2` (applied) | 17 | Koffing, Voltorb |
+  | `valley_windworks_3` (applied) | 17 | Grimer, Spinarak |
+  | `eterna_building_1f_1` (applied) | 23 | Stunky, Vigoroth, Croagunk |
+  | `eterna_building_1f_2` (applied) | 23 | Carvanha, Nidorina, Gulpin |
+  | `eterna_building_2f_1` (applied) | 23 | Grimer, Mankey, Murkrow |
+  | `eterna_building_2f_2` (applied) | 23 | Weepinbell, Cacnea, Venonat |
+  | `eterna_building_3f` (applied) | 24 | Skorupi, Meowth, Houndour |
+  | `veilstone_city_1` (applied) | 38 | Crobat, Sableye, Skuntank |
+  | `veilstone_city_2` (applied) | 38 | Purugly, Toxicroak, Sharpedo |
+  | `valor_lakefront` (applied) | 41 | Houndoom, Cacturne, Swalot |
+  | `celestic_town` (applied) | 42 | Crobat, Hypno, Nuzleaf |
+  | `iron_island_1` (applied) | 46 | Muk, Marowak, Mightyena |
+  | `iron_island_2` (applied) | 46 | Aggron, Skuntank, Drapion |
+  | `lake_valor_1` | 49 | Sharpedo, Arbok, Gyarados |
+  | `lake_valor_2` | 49 | Weezing, Primeape, Houndoom, Crobat |
+  | `lake_valor_3` | 49 | Honchkrow, Purugly, Venomoth |
+  | `lake_verity_1` | 49 | Toxicroak, Scyther, Absol |
+  | `lake_verity_2` | 49 | Persian, Nidoqueen, Granbull |
+  | `lake_verity_3` | 49 | Seviper, Zangoose, Skuntank |
+  | `lake_verity_4` | 49 | Jynx, Weavile, Ariados |
+  | `galactic_hq_1f` | 53 | Banette, Muk, Raticate |
+  | `galactic_hq_2f_1` | 53 | Shiftry, Gengar, Slaking |
+  | `galactic_hq_2f_2` | 53 | Nidoking, Fearow, Mightyena |
+  | `galactic_hq_2f_3` | 53 | Houndoom, Victreebel, Mawile |
+  | `galactic_hq_3f_1` | 53 | Skuntank, Hypno, Carnivine |
+  | `galactic_hq_3f_2` | 53 | Honchkrow, Swalot, Pinsir |
+  | `galactic_hq_3f_3` | 53 | Toxicroak, Exploud, Weezing |
+  | `galactic_hq_3f_4` | 53 | Venomoth, Sableye, Bronzong |
+  | `galactic_hq_b2f_1` | 53 | Spiritomb, Dusclops, Crobat |
+  | `galactic_hq_b2f_2` | 53 | Gliscor, Arbok, Mightyena |
+  | `mt_coronet_tunnel_room_1` | 55 | Aggron, Tyranitar, Marowak |
+  | `mt_coronet_tunnel_room_2` | 55 | Beedrill, Drapion, Primeape |
+  | `mt_coronet_tunnel_room_3` | 55 | Mismagius, Purugly, Skuntank |
+  | `mt_coronet_3f_1` | 55 | Houndoom, Gengar, Machamp |
+  | `mt_coronet_3f_2` | 55 | Weavile, Glalie, Muk |
+  | `mt_coronet_4f_1` | 55 | Absol, Crobat, Claydol |
+  | `mt_coronet_4f_2` | 55 | Vileplume, Shiftry, Umbreon |
+  | `mt_coronet_5f_1` | 55 | Jynx, Mightyena, Granbull |
+  | `mt_coronet_5f_2` | 55 | Spiritomb, Nidoqueen, Banette |
+  | `mt_coronet_6f` | 55 | Honchkrow, Sharpedo, Toxicroak |
+  | `spear_pillar_1` | 56 | Toxicroak, Gyarados, Dusknoir |
+  | `spear_pillar_2` | 56 | Skuntank, Purugly, Houndoom |
+  | `scientist_travon` (applied) | 23 | Magnemite, Kadabra |
+  | `scientist_fredrick` | 53 | Magnezone, Alakazam, Castform |
+  | `scientist_darrius` | 53 | Porygon2, Electrode, Ditto |
 
 ### 4. Regular trainers, in batches per badge
 Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.
