@@ -56,12 +56,13 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 
 ## Weather
 
-- **Automatic weather setters are planned:**
+- **Automatic weather setters:**
   - Sun (Drought): Torkoal and Ninetales.
   - Rain (Drizzle): Politoed and Pelipper.
+  - Hail (Snow Warning): Froslass, alongside Abomasnow, which always had it.
 
-  These abilities are **not yet applied** in the data. The `ABILITY_DROUGHT` and `ABILITY_DRIZZLE`
-  constants already exist.
+  The sun and rain setters are applied in slot 1. Slot 2 keeps White Smoke, Flash Fire, Water Absorb and Keen Eye
+  respectively. Politoed lost Damp, since a species only has two slots.
 - **Setters get a huge bonus.** Each is valued at 1.5× on its attacking stat (permanent
   weather-boosted STAB), plus +25 for the team.
 - Swift Swim and Chlorophyll count as 1.5× speed. The real effect is 2× in weather, discounted
@@ -438,5 +439,5 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Trainers with the expert AI like it a little more in sun. Description updated.
 - **Glaceon:** Snow Cloak/Snow Cloak → **Ice Body**/Snow Cloak, so trainers' Glaceon heal in hail instead of making the
   player miss.
-- **Froslass:** Snow Cloak/Snow Cloak → **Levitate**/Snow Cloak, so trainers' Froslass gain a Ground immunity instead of
-  making the player miss.
+- **Froslass:** Snow Cloak/Snow Cloak → **Snow Warning**/Snow Cloak, so trainers' Froslass bring hail instead of making the
+  player miss.

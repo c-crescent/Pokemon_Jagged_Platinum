@@ -49,8 +49,6 @@ The cutoff is now an eBST of **490**: the user chose to go on through the 470–
 
 - **Toxic Orb:** only found as a Battle Frontier item; Zangoose wants an earlier source.
 - **Thick Club:** the user will add a guaranteed way to get one. Marowak's stats assume it.
-- **Weather setters:** Drought (Torkoal, Ninetales) and Drizzle (Politoed, Pelipper) are still only
-  planned, not applied.
 - **Sableye:** Magic Bounce or Magic Guard was left open.
 - **CHANGELOG.md:** the balance changes have not been written up there.
 - **Report limits:** eBST ignores typing, moves, Plus/Minus and held items, and overrates Luvdisc
