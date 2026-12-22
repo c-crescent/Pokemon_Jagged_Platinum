@@ -273,6 +273,8 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   - Solrock: 70/95/85/55/65/70 → **90/105/90**/55/**70**/70 (BST 440 → 480). Rock Slide moved to 23;
     adds Helping Hand (15), Will-O-Wisp (27), Zen Headbutt (31), Morning Sun (37) and Earthquake (45).
 - **Rotom**: left unchanged by user choice, since its form changes are its upgrade. Don't propose it again.
+  The user later gave the forms their Gen 5 types: Heat Electric/Fire, Wash Electric/Water, Frost Electric/Ice, Fan
+  Electric/Flying and Mow Electric/Grass. Base Rotom stays Electric/Ghost. Stats, moves and Levitate are unchanged.
 - **Sandslash** (spiny bruiser): 75/100/110/45/55/65 → **85/110/115**/45/**65**/65 (BST 450 → 485).
   Sand Veil/None → Sand Veil/**Rough Skin**. Adds Dig (23), Night Slash (27), Swords Dance (34), Rock
   Slide (38) and Earthquake (44). Level 1 copy of Defense Curl dropped (20 entries).
@@ -427,6 +429,14 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
 - **Defend Order** (Vespiquen only): now raises Def and SpD by **+2** each (was +1). Special-cased in
   `BtlCmd_ChangeStatStage` (`battle_script.c`), beside Tail Glow, for the user's own Defend Order.
   Description updated. Heal Order was left unchanged by user choice.
+- **Slot 1 abilities for trainers:** enemy trainers always get slot 1, so the better ability now sits there
+  for 92 species. Slots were only swapped, so wild odds are unchanged. When adding an ability, put the one
+  trainers should have in slot 1. The list is in `docs/trainer_difficulty_plan.md`.
+- **Swinub, Piloswine, Mamoswine:** Oblivious/Snow Cloak → **Thick Fat**/Snow Cloak.
 - **Growth:** +1 SpA → **+1 Atk and SpA, or +2 each in sun**, as in Gen 5 and later. Cloud Nine and Air Lock stop the
   sun bonus. The effect is now `BATTLE_EFFECT_ATK_SP_ATK_UP_MORE_IN_SUN`, with its own subscript; no other move uses it.
   Trainers with the expert AI like it a little more in sun. Description updated.
+- **Glaceon:** Snow Cloak/Snow Cloak → **Ice Body**/Snow Cloak, so trainers' Glaceon heal in hail instead of making the
+  player miss.
+- **Froslass:** Snow Cloak/Snow Cloak → **Levitate**/Snow Cloak, so trainers' Froslass gain a Ground immunity instead of
+  making the player miss.
