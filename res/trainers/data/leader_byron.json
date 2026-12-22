@@ -13,45 +13,87 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNETON",
+            "species": "SPECIES_STEELIX",
             "form": 0,
-            "level": 37,
-            "item": "ITEM_NONE",
+            "level": 53,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_FLASH_CANNON",
-                "MOVE_THUNDERBOLT",
-                "MOVE_TRI_ATTACK",
-                "MOVE_METAL_SOUND"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_ROAR",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
             ],
-            "iv_scale": 200,
+            "iv_scale": 236,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STEELIX",
+            "species": "SPECIES_MAGNEZONE",
             "form": 0,
-            "level": 38,
-            "item": "ITEM_NONE",
+            "level": 53,
+            "item": "ITEM_SHUCA_BERRY",
             "moves": [
+                "MOVE_THUNDERBOLT",
                 "MOVE_FLASH_CANNON",
-                "MOVE_ICE_FANG",
-                "MOVE_EARTHQUAKE",
-                "MOVE_SANDSTORM"
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_TRI_ATTACK"
             ],
-            "iv_scale": 200,
+            "iv_scale": 253,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BRONZONG",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_OCCA_BERRY",
+            "moves": [
+                "MOVE_TRICK_ROOM",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_GYRO_BALL",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 246,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAWILE",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_IRON_HEAD",
+                "MOVE_CRUNCH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_FIRE_FANG"
+            ],
+            "iv_scale": 251,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_BASTIODON",
             "form": 0,
-            "level": 41,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 53,
+            "item": "ITEM_CHOPLE_BERRY",
             "moves": [
-                "MOVE_METAL_BURST",
+                "MOVE_TAUNT",
+                "MOVE_TOXIC",
                 "MOVE_STONE_EDGE",
-                "MOVE_IRON_DEFENSE",
-                "MOVE_TAUNT"
+                "MOVE_IRON_TAIL"
             ],
-            "iv_scale": 200,
+            "iv_scale": 255,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_AGGRON",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_STONE_EDGE",
+                "MOVE_SUPERPOWER",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AVALANCHE"
+            ],
+            "iv_scale": 248,
             "ball_seal": 0
         }
     ],

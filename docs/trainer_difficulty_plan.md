@@ -1,0 +1,261 @@
+# Plan: trainer difficulty
+
+Status: **phase 1, the level caps and the post-game unlocks are applied (not tested in game), phase 2 is done; the rest
+is proposed.** Raise enemy trainers to roughly Renegade Platinum's (RP) difficulty,
+within this hack's level caps, moves and types. Wild levels follow afterwards (phase 6).
+
+RP's trainer doc (v1.3.0) lists every area's rosters, plus items, abilities, moves and some natures
+for 437 important Pokémon. Our numbers come from `res/trainers/data/*.json`.
+
+## What the engine allows today
+
+| Per Pokémon | Today | Notes |
+|---|---|---|
+| Species, form, level, moves, held item | Yes | Item and moves are all-or-nothing per party: the first member decides |
+| IVs | One value for all six stats | `iv_scale` 0–255 maps to 0–31 |
+| Nature | Indirectly | Follows from trainer ID, species, level, IVs and class, so changing `iv_scale` changes it |
+| EVs | No | Always 0 |
+| Ability | Slot 1 only | The personality value is always even |
+
+**Decision: no new engine support.** RP's doc lists no EVs, so we don't need them. Instead:
+
+- **Abilities:** put the ability we want trainers to have in slot 1 (phase 1).
+- **Natures:** pick the `iv_scale` that produces the nature we want. With IVs of 28 or more, a boss
+  Pokémon can reach about 14 of the 25 natures on average, and never fewer than 9. Set natures last, because a later level or
+  species change rerolls them.
+
+## The gap
+
+| Boss | Our ace now | Our old cap | RP ace | Our party | RP party |
+|---|---|---|---|---|---|
+| Roark | 14 | 17 | 16 | 3 | 6 |
+| Gardenia | 22 | 24 | 26 | 3 | 6 |
+| Fantina | 26 | 31 | 33 | 3 | 6 |
+| Maylene | 32 | 36 | 39 | 3 | 6 |
+| Wake | 37 | 42 | 44 | 3 | 6 |
+| Byron | 41 | 48 | 53 | 3 | 6 |
+| Candice | 44 | 53 | 56 | 4 | 6 |
+| Volkner | 50 | 58 | 62 | 4 | 6 |
+| Elite Four | 53–59 | 65 | 72–75 | 5 | 6 |
+| Cynthia | 62 | 65 | 78 | 6 | 6 |
+| Rematches (Elite Four / Cynthia) | 69–75 / 78 | 80 | 84–87 / 89 | 5 / 6 | 6 |
+
+- **Bosses sit below even the old caps**: 2 to 9 levels for Gym Leaders, 3 to 12 for the League.
+- **Parties are small.** Our trainers average 2.3 Pokémon and 220 of the 723 in use have only one. RP's most
+  common size is 3. (188 more trainer files are unused dummies with a placeholder Rattata; not counted here.)
+- **AI is mostly basic.** 379 of the 723 have only `AI_FLAG_BASIC`.
+- **Fewer trainers:** we have 539 first battles; RP lists about 640 rows. Both include rival and partner variants.
+
+## Design rules
+
+1. **Levels follow new caps based on RP's curve** (see "Level caps"). RP supplies the teams, sets and curve.
+   - **Bosses who set a level cap have their whole team at one level (decided):** the cap, or above it for Cynthia and
+     the secret bosses. Otherwise players could outlevel most of the team. The ace is the Pokémon the rest of the
+     team is built to support, not the one with the highest level.
+   - Gym trainers = cap − 3 or − 4.
+   - Route trainers rise from about the previous cap to the next cap − 4.
+2. **Fewer trainers means better trainers, not extra ones.** Level caps and the 999 Rare Candies already
+   cover missing EXP. Put the difficulty into party size, sets and AI.
+   - Early routes: 2 Pokémon. From badge 2: 2–3. From badge 5: 3–4. Bosses: 6.
+3. **Keep each trainer's identity.** Start from our roster, then fill slots from RP. Prefer Gen 4 Pokémon
+   and ones buffed in the balance pass.
+4. **Translate RP sets, never copy them blindly.**
+   - Eight RP moves don't exist here: Play Rough, Dazzling Gleam, Moonblast, Hurricane, Wild Charge,
+     Scald, Drill Run and Bulldoze. Replace each with our closest move of a
+     type that still helps the set.
+   - Use Superpower wherever it's the best legal Fighting move, despite its stat drops. Don't pick Focus Punch just for its
+     power (decided). Gardenia's Breloom keeps it for the Spore combo.
+   - Icicle Crash is `MOVE_AVALANCHE` here, renamed and buffed (85 power, 95 accuracy, 30% flinch). Knock Off is 65 power, and
+     1.5× against a target holding an item. See the README for all changed moves.
+   - There is no Fairy type. Recheck coverage wherever RP relied on it, especially against Dragon and Dark.
+   - RP retypes some Pokémon (such as Luxray, Electivire and Mismagius). Use **our** types, abilities,
+     stats and move power (such as 1.5× Normalize and 110-power Attack Order).
+5. **Sets must be legal** by our level-up, TM, tutor or egg data at that level, and evolutions must be
+   possible at that level. Bosses may break this only when noted here and in
+   `EARLY_MOVES` in `check.py`:
+   - Gardenia's Breloom has Spore at 26 (normally 45). Floaroma Mart sells Chesto and Lum Berries before her.
+   - Maylene's Lucario has Extreme Speed at 39 (normally 51), as her ace's priority move after Swords Dance.
+6. **Natures** are chosen for bosses, rivals, commanders and gym trainers, through `iv_scale`. Everyone
+   else keeps whatever they get.
+7. **Abilities are per species.** A set can only use the slot 1 ability, so adapt RP sets that rely on another.
+8. **IVs:** 0–10 for early routes, rising to 20 late; gym trainers 20; bosses 28–31. Go a little lower when
+   that is the only way to get a clearly better nature.
+9. **AI flags:** all trainers get `BASIC` + `EVAL_ATTACK`. Gym trainers and bosses also get `EXPERT`.
+   Others such as `SETUP_FIRST_TURN` go only on teams built for them.
+   - `WEATHER` makes the lead set up weather on the first turn of the battle. It used to give every move the same bonus,
+     so it did nothing; that is fixed. Use it on weather teams whose lead knows the weather move (Wake).
+10. **Nothing that makes the player miss (decided)**, unless the user asks for it. `check.py` reports these as errors:
+    - Accuracy drops: Sand-Attack, SmokeScreen, Flash, Kinesis, Mud-Slap, Mud Bomb, Muddy Water and Mirror Shot.
+    - Allowed: Octazooka (a signature move) and Secret Power.
+    - Evasion boosts: Double Team and Minimize.
+    - Held items: BrightPowder and Lax Incense.
+    - It also covers Pokémon with no set moves, which use their last four level-up moves.
+11. **Every Pokémon gets used (goal, decided).** Each non-legendary, non-mythical Pokémon appears on at least one
+    trainer's team, and two if possible. Evolution stages count separately. `coverage.py` lists what is missing.
+
+## Level caps (applied, not tested in game)
+
+The old caps in `src/level_cap.c` were set for vanilla-sized teams. With RP's teams on our trainers, each part of
+the game gives about twice the EXP (1.9 to 2.7 times). Average level after beating every trainer up to each boss:
+
+| Boss | Old cap | Our teams now | RP teams, 6 Pokémon | RP teams, 4 Pokémon | New cap |
+|---|---|---|---|---|---|
+| Roark | 17 | 9 | 12 | 14 | 17 |
+| Gardenia | 24 | 16 | 20 | 23 | **26** |
+| Fantina | 31 | 22 | 28 | 32 | **33** |
+| Maylene | 36 | 27 | 34 | 38 | **39** |
+| Wake | 42 | 32 | 40 | 46 | **44** |
+| Byron | 48 | 38 | 48 | 55 | **53** |
+| Candice | 53 | 41 | 52 | 59 | **56** |
+| Volkner | 58 | 45 | 57 | 66 | **62** |
+| Elite Four (flat) | 65 | 49 | 63 | 72 | **72** (Cynthia fights at 78) |
+| Post-game, until Charon is arrested | 80 | - | - | - | **84** |
+| Gym Leader rematches and rival, after Charon is arrested | 80 | - | - | - | **90** |
+| League rematch (flat), after beating all 8 leader rematches | 80 | - | - | - | **95** (Cynthia fights at 100) |
+| After beating Cynthia's rematch | none | - | - | - | none |
+
+- "Our teams now" is for 6 Pokémon. Assumes EXP is split evenly, the Medium Fast growth rate, and no wild battles, rematches
+  or Rare Candies. It ignores EXP lost at the cap, and trainers with no RP match keep their current team. Real play lands higher.
+- The gym caps are RP's boss levels, except Roark, where our 17 already covers RP's 16. The first
+  League's 72 is RP's level for Aaron, the first member.
+- **The League cap must stay flat (decided).** With a cap that rises per member, a player could beat one member, lose
+  to the next, and come back levelled past the intended cap for the earlier members. They could also leave a Pokémon just
+  below the cap so it evolves the moment the cap rises. The same goes for the rematches.
+- **Cynthia is the exception and sits above the cap (decided).** Her rematch is the ultimate battle at Lv100, against a
+  cap of 95. Her first fight at 78 (RP's level) is 6 above the cap; that number is a proposal. Elite Four aces are at the cap.
+- **Secret bosses, planned for later, are all Lv100 (decided).** Beating Cynthia's rematch removes the cap, so any the
+  player can reach before that are fought at 95 or lower.
+- **Post-game steps:** 84 until Charon is arrested, then 90, then 95 once all eight Gym Leader rematches are beaten.
+  84 and 90 are easy to change in `sLevelCapRules`. The rival shares the leaders' cap.
+- **The League rematch is locked behind the eight leader rematches (decided)**, together with the 95 cap. All five
+  League rooms check `FLAG_BEAT_ALL_GYM_LEADER_REMATCHES`. Until it is set, players get the first League teams.
+
+## Phases
+
+### 1. Ability slot swaps (applied)
+- Swapped the two abilities in `res/pokemon/<name>/data.json` for the species in the appendix. Whole lines
+  swapped together, so evolving keeps the matching ability. Wormadam's forms got the same change.
+- Wild and gift Pokémon roll either slot 50/50, so the player's odds don't change.
+- Existing saves: a Pokémon that already has one of these abilities can switch to the other when it evolves.
+- **Done when:** `make` passes, and a trainer battle shows a swapped ability such as Shinx's Intimidate.
+
+### 2. Tooling (done)
+In `tools/trainers/`. Run `tools/balance/fetch_references.sh` once first; it now also gets RP's trainer doc.
+- `compare.py` writes `docs/reference/trainer_compare.md` (git-ignored): every area in story order, ours next
+  to RP's. `compare.py --area "Oreburgh Gym"` prints one area with full sets, natures and abilities.
+- `natures.py leader_roark --want 3=adamant,jolly` gives the `iv_scale` for a nature.
+- `check.py` finds broken teams: levels over the cap, impossible evolutions, illegal moves, and items or
+  moves the build would ignore. `--warnings` also lists where a trainer doesn't meet this plan yet.
+  With `--warnings` it also names any attack that has a stronger legal one of the same type and class, using this hack's
+  move data. A warning is a prompt, not an error: a weaker move can be right for its effect or for an early boss.
+  Run it on a draft before proposing it.
+- `coverage.py` lists the Pokémon no trainer uses yet, and those only one trainer uses.
+- `areas.json` holds the story order and the stage (badges owned) of each area. Edit it if a stage is wrong.
+- Today's data has 212 errors in 153 trainers: 129 break rule 10, the rest are mostly moves known too early. They go away as those trainers are redone.
+
+### 3. Bosses, in story order
+Gym Leaders, rival, Mars/Jupiter/Saturn, Cyrus, Elite Four, Cynthia. These define the curve, so they are
+proposed **one at a time** for approval, like the balance pass. Rival teams need all three starter versions.
+
+### 4. Regular trainers, in batches per badge
+Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.
+
+### 5. Rematches and post-game (unlocks applied; teams still to do)
+Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
+Their levels follow the cap at that point. Post-game trainers run from about 74 to 84
+up to Stark Mountain. The Battleground and the rival at the Survival Area come after it, under the caps of 90 and 95.
+- **Gym Leader rematches (decided):** aces at 90. Beating all eight unlocks the 95 cap and the League rematch.
+  - Leaders can be rematched **in their own gyms** once Charon is arrested, as well as at the Battleground. All eight are
+    always in their gyms by then: Wake and Maylene leave during the story, but required events bring them back.
+  - Talking to a leader offers the rematch after any TM they still owe the player. Both places use the same team.
+  - A win in either place counts, and is recorded permanently with the leader's rematch trainer flag.
+    `CommonScript_CheckBeatAllGymLeaderRematches` then sets the flag that unlocks the League rematch. The Battleground's daily flags are shared, so each leader fights once a day.
+  - The Battleground's random line-up stays as it is, since the gyms make every leader available.
+- **The rival rotates teams (decided)** instead of having a final one, all with aces at 90. The 20 League wins
+  check is gone.
+  - He has three Survival Area teams per starter (`rival_survival_area_1` to `_3`; the third used to be unused). He uses
+    them in order and moves to the next each time he loses, tracked in `VAR_SURVIVAL_AREA_RIVAL_TEAM`.
+
+### 6. Wild levels
+Do this once the trainer curve is final. Set each map's average to about 3–5 below its route trainers,
+keep each map's level spread, and recheck evolution stages. Regenerate `docs/encounters_by_level.md`.
+Rod and surf levels are the same everywhere today, so decide whether they should scale by area.
+
+## Testing
+
+- After every batch: validator, `make`, then a playthrough of that badge section by the user.
+- Judge each boss with a team at the cap, Set mode and no items. Record wins, losses and adjustments here.
+- After Gardenia, stop and compare against the target before doing the rest.
+
+## Open decisions
+
+1. Gym Leaders with 6 Pokémon from Roark on, as in RP (recommended, since players can bring 6), or grow
+   from 4 to 6?
+
+## Appendix: ability swaps
+
+51 lines, 92 species, judged on which ability is better for a trainer to have, not on who uses the species
+today. The change shown is for the last species listed.
+
+| Species | Slot 1 before → after |
+|---|---|
+| Azurill, Marill, Azumarill | Thick Fat → Huge Power |
+| Cleffa, Clefairy, Clefable | Cute Charm → Magic Guard |
+| Wigglytuff | Cute Charm → Magic Guard |
+| Croagunk, Toxicroak | Anticipation → Dry Skin |
+| Diglett, Dugtrio | Sand Veil → Arena Trap |
+| Trapinch | Hyper Cutter → Arena Trap |
+| Drifloon, Drifblim | Aftermath → Unburden |
+| Eevee | Run Away → Adaptability |
+| Electrike, Manectric | Static → Lightning Rod |
+| Finneon, Lumineon | Swift Swim → Storm Drain |
+| Shellos, Gastrodon | Sticky Hold → Storm Drain |
+| Geodude, Graveler, Golem | Rock Head → Sturdy |
+| Onix, Steelix | Rock Head → Sturdy |
+| Skarmory | Keen Eye → Sturdy |
+| Magnemite, Magneton, Magnezone | Magnet Pull → Sturdy |
+| Girafarig | Inner Focus → Scrappy |
+| Kangaskhan | Early Bird → Scrappy |
+| Togepi, Togetic, Togekiss | Hustle → Serene Grace |
+| Heracross | Swarm → Guts |
+| Hoothoot, Noctowl | Insomnia → Tinted Lens |
+| Houndour, Houndoom | Early Bird → Flash Fire |
+| Ponyta, Rapidash | Run Away → Flash Fire |
+| Illumise | Oblivious → Tinted Lens |
+| Kricketune | Swarm → Technician |
+| Beedrill | Swarm → Technician |
+| Beautifly | Swarm → Tinted Lens |
+| Mothim | Swarm → Tinted Lens |
+| Wormadam | Anticipation → Filter |
+| Machop, Machoke, Machamp | Guts → No Guard |
+| Mantyke, Mantine | Swift Swim → Water Absorb |
+| Relicanth | Swift Swim → Rock Head |
+| Remoraid, Octillery | Suction Cups → Sniper |
+| Meowth, Persian | Limber → Technician |
+| Munchlax, Snorlax | Immunity → Thick Fat |
+| Murkrow, Honchkrow | Insomnia → Super Luck |
+| Pinsir | Hyper Cutter → Mold Breaker |
+| Ralts, Kirlia, Gardevoir | Synchronize → Trace |
+| Rhyhorn, Rhydon, Rhyperior | Lightning Rod → Solid Rock |
+| Sandslash | Sand Veil → Rough Skin |
+| Scyther, Scizor | Swarm → Technician |
+| Shellder, Cloyster | Shell Armor → Skill Link |
+| Shinx, Luxio, Luxray | Rivalry → Intimidate |
+| Shroomish, Breloom | Effect Spore → Poison Heal |
+| Skitty, Delcatty | Cute Charm → Normalize |
+| Smeargle | Own Tempo → Technician |
+| Spinda | Own Tempo → Iron Fist |
+| Staryu, Starmie | Illuminate → Natural Cure |
+| Stunky, Skuntank | Stench → Aftermath |
+| Venonat, Venomoth | Shield Dust → Tinted Lens |
+| Volbeat | Illuminate → Swarm |
+| Wooper, Quagsire | Damp → Water Absorb |
+
+The Swinub line also changed: Oblivious was replaced by **Thick Fat** in slot 1, with Snow Cloak kept in slot 2.
+
+- **Sturdy** works as in Gen 5 here, so every full-HP Geodude, Onix and Magnemite line member survives one
+  hit. Limit how many go on early teams. **No Guard** on Machamp also makes its opponents' moves always hit.
+- **Need an item to work:** Drifblim (Unburden, a consumable), Breloom (Poison Heal, a Toxic Orb) and
+  Swellow (Guts, a Flame or Toxic Orb).
+- **Kept as they were:** Swellow (Guts), Miltank (Thick Fat), and Kingdra, Kabutops and Omastar (Swift Swim,
+  so use them on rain teams). Unown keeps Levitate, so trainers never get Wonder Guard.

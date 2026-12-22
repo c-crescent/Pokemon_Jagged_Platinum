@@ -6,7 +6,7 @@ R=docs/reference/renegade_platinum
 K=docs/reference/platinum_kaizo
 mkdir -p "$R" "$K"
 # Renegade Platinum: Drayano's original documentation, mirrored by the renegade-platinum-wiki repo.
-for f in "Pokemon Changes" "Move Changes" "Type Changes" "Evolution Changes" "Item Changes" "Changelog" "Trade Changes"; do
+for f in "Pokemon Changes" "Move Changes" "Type Changes" "Evolution Changes" "Item Changes" "Changelog" "Trade Changes" "Trainer Pokemon"; do
     curl -sfL "https://raw.githubusercontent.com/zhenga8533/renegade-platinum-wiki/main/data/documentation/$(echo "$f" | sed 's/ /%20/g').txt" \
         -o "$R/$(echo "$f" | tr ' ' _).txt"
 done

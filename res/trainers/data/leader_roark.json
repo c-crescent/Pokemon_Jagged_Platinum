@@ -15,39 +15,85 @@
         {
             "species": "SPECIES_GEODUDE",
             "form": 0,
-            "level": 12,
-            "item": null,
+            "level": 17,
+            "item": "ITEM_HARD_STONE",
             "moves": [
                 "MOVE_STEALTH_ROCK",
-                "MOVE_ROCK_THROW"
+                "MOVE_ROCK_SLIDE",
+                "MOVE_MAGNITUDE",
+                "MOVE_SUPERPOWER"
             ],
-            "iv_scale": 50,
+            "iv_scale": 242,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_ONIX",
             "form": 0,
-            "level": 12,
-            "item": null,
+            "level": 17,
+            "item": "ITEM_SMOOTH_ROCK",
             "moves": [
-                "MOVE_STEALTH_ROCK",
-                "MOVE_ROCK_THROW",
-                "MOVE_SCREECH"
+                "MOVE_SANDSTORM",
+                "MOVE_SCREECH",
+                "MOVE_ROCK_BLAST",
+                "MOVE_EARTHQUAKE"
             ],
-            "iv_scale": 50,
+            "iv_scale": 243,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LILEEP",
+            "form": 0,
+            "level": 17,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_GIGA_DRAIN",
+                "MOVE_ANCIENT_POWER",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_TOXIC"
+            ],
+            "iv_scale": 254,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ANORITH",
+            "form": 0,
+            "level": 17,
+            "item": "ITEM_MUSCLE_BAND",
+            "moves": [
+                "MOVE_X_SCISSOR",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_BRICK_BREAK",
+                "MOVE_AERIAL_ACE"
+            ],
+            "iv_scale": 242,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LARVITAR",
+            "form": 0,
+            "level": 17,
+            "item": "ITEM_FLAME_ORB",
+            "moves": [
+                "MOVE_PROTECT",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_BITE",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 250,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_CRANIDOS",
             "form": 0,
-            "level": 14,
-            "item": null,
+            "level": 17,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_HEADBUTT",
-                "MOVE_PURSUIT",
-                "MOVE_LEER"
+                "MOVE_SUPERPOWER",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_CRUNCH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 222,
             "ball_seal": 0
         }
     ],
