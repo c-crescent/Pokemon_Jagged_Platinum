@@ -14,11 +14,13 @@
         {
             "species": "SPECIES_PIPLUP",
             "form": 0,
-            "level": 13,
-            "item": null,
+            "level": 15,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_BUBBLE",
-                "MOVE_POUND"
+                "MOVE_WATER_PULSE",
+                "MOVE_PLUCK",
+                "MOVE_ICY_WIND",
+                "MOVE_YAWN"
             ],
             "iv_scale": 30,
             "ball_seal": 0

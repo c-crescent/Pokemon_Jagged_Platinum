@@ -4,47 +4,51 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BUDEW",
+            "species": "SPECIES_GLOOM",
             "form": 0,
-            "level": 15,
-            "item": null,
+            "level": 22,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_ABSORB",
                 "MOVE_STUN_SPORE",
-                "MOVE_WATER_SPORT"
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SYNTHESIS"
             ],
-            "iv_scale": 20,
+            "iv_scale": 160,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUDEW",
+            "species": "SPECIES_IVYSAUR",
             "form": 0,
-            "level": 16,
-            "item": null,
+            "level": 22,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_ABSORB",
-                "MOVE_STUN_SPORE",
-                "MOVE_WATER_SPORT"
+                "MOVE_LEECH_SEED",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ENERGY_BALL",
+                "MOVE_PROTECT"
             ],
-            "iv_scale": 20,
+            "iv_scale": 156,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUDEW",
+            "species": "SPECIES_WEEPINBELL",
             "form": 0,
-            "level": 17,
-            "item": null,
+            "level": 22,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_ABSORB",
-                "MOVE_STUN_SPORE",
-                "MOVE_WATER_SPORT"
+                "MOVE_SUNNY_DAY",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SLEEP_POWDER"
             ],
-            "iv_scale": 20,
+            "iv_scale": 178,
             "ball_seal": 0
         }
     ],

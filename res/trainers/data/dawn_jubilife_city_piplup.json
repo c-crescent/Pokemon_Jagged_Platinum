@@ -14,11 +14,13 @@
         {
             "species": "SPECIES_CHIMCHAR",
             "form": 0,
-            "level": 13,
-            "item": null,
+            "level": 15,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_EMBER",
-                "MOVE_SCRATCH"
+                "MOVE_FIRE_PUNCH",
+                "MOVE_FAKE_OUT",
+                "MOVE_BRICK_BREAK",
+                "MOVE_HELPING_HAND"
             ],
             "iv_scale": 30,
             "ball_seal": 0

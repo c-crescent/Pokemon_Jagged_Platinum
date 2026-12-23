@@ -3,49 +3,51 @@
     "class": "TRAINER_CLASS_BUG_CATCHER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WURMPLE",
-            "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": [
-                "MOVE_TACKLE",
-                "MOVE_STRING_SHOT",
-                "MOVE_POISON_STING"
-            ],
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_SILCOON",
-            "form": 0,
-            "level": 13,
-            "item": null,
-            "moves": [
-                "MOVE_TACKLE",
-                "MOVE_STRING_SHOT",
-                "MOVE_POISON_STING",
-                "MOVE_HARDEN"
-            ],
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
             "species": "SPECIES_BEAUTIFLY",
             "form": 0,
-            "level": 15,
-            "item": null,
+            "level": 19,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_TACKLE",
-                "MOVE_POISON_STING",
-                "MOVE_ABSORB",
-                "MOVE_GUST"
+                "MOVE_SILVER_WIND",
+                "MOVE_AIR_CUTTER",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_STUN_SPORE"
             ],
-            "iv_scale": 20,
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PARAS",
+            "form": 0,
+            "level": 19,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_SEED_BOMB",
+                "MOVE_BUG_BITE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_STUN_SPORE"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SURSKIT",
+            "form": 0,
+            "level": 19,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_WATER_PULSE",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_ICY_WIND",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],
