@@ -3,17 +3,65 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_LUDICOLO",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_LEECH_SEED",
+                "MOVE_SURF",
+                "MOVE_ENERGY_BALL"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_GOLDUCK",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FERALIGATR",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_AVALANCHE",
+                "MOVE_CRUNCH"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MILOTIC",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_DRAGON_PULSE",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],

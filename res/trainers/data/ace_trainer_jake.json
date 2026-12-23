@@ -10,29 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_STARAPTOR",
+            "species": "SPECIES_CLAYDOL",
             "form": 0,
-            "level": 35,
-            "item": null,
+            "level": 47,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_TAKE_DOWN",
-                "MOVE_AERIAL_ACE",
-                "MOVE_ENDEAVOR",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTH_POWER",
+                "MOVE_PSYCHIC",
+                "MOVE_ICE_BEAM"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GIRAFARIG",
             "form": 0,
-            "level": 36,
-            "item": null,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_DOUBLE_HIT",
-                "MOVE_PSYCHIC"
+                "MOVE_PSYCHIC",
+                "MOVE_HYPER_VOICE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ENERGY_BALL"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CHARIZARD",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_WISE_GLASSES",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_AIR_SLASH",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ABSOL",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_SCOPE_LENS",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 150,
             "ball_seal": 0
         }
     ],

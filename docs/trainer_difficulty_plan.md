@@ -454,6 +454,97 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   | Pokemon Mansion | `rich_boy_liam` | 35 | Persian, Chansey |
   | Pokemon Mansion | `lady_celeste` | 35 | Milotic, Chansey |
 
+#### Between Wake and Byron (cap 53, applied, not tested in game)
+
+61 trainers: Routes 210 North, 211 East, 218-221, Fuego Ironworks, Iron Island and the Canalave Gym, plus the later-stage trainers
+on Route 208, Route 210 South and in Oreburgh Gate. Levels rise from 43-45 on the first routes to 47-48 on Iron Island and 49-50 in the gym.
+
+- Sets start from Renegade Platinum's rosters and Smogon's Gen 4 sets, swapped for what each Pokemon can learn by its level here.
+- Three Pokemon each, four for most Ace Trainers and for Zac & Jen's double battle. `fisherman_luc` keeps five ("strength in numbers"),
+  and `worker_gary` has five unevolved Steel types, as in RP.
+- IVs are about 13 on routes, 18 for Ace Trainers and veterans, and 20-26 with chosen natures in the gym.
+- Rain teams with `AI_FLAG_WEATHER`: `fisherman_miguel`, `sailor_skyler`, `tuber_mariel` and `swimmer_jessica`.
+  Pelipper and Politoed bring rain with Drizzle, and Ninetales and Torkoal bring sun with Drought.
+- `riley_iron_island` is the player's partner, so he has no moves that hit the player's Pokemon.
+- New to trainers: Horsea, Chinchou, Cloyster, Omastar, Quilava, Magcargo, Cradily, Clamperl, Huntail and Gorebyss.
+- Rematches are phase 5 and are unchanged.
+
+| Trainer | Pokemon |
+|---|---|
+| **Oreburgh Gate** | |
+| `veteran_grant` | Golem 44, Staraptor 44, Lucario 44 |
+| **Route 208** | |
+| `fisherman_cody` | Octillery 44, Whiscash 44, Gyarados 44 |
+| **Route 210 South** | |
+| `ninja_boy_brennan` | Crobat 43, Ninjask 43, Drapion 43 |
+| `ninja_boy_bruce` | Sableye 43, Shiftry 43, Skuntank 43 |
+| `ninja_boy_fabian` | Ariados 43, Scyther 43, Toxicroak 43 |
+| **Route 210 North** | |
+| `ace_trainer_alyssa` | Ambipom 44, Girafarig 44, Starmie 44, Torterra 44 |
+| `ace_trainer_ernest` | Probopass 44, Xatu 44, Scyther 44, Luxray 44 |
+| `bird_keeper_brianna` | Skarmory 43, Pidgeot 43, Noctowl 44 |
+| `black_belt_adam` | Ursaring 44, Blaziken 44, Machamp 44 |
+| `double_team_zac_and_jen` | Raichu 44, Gyarados 44, Typhlosion 44, Victreebel 44 |
+| `dragon_tamer_patrick` | Altaria 43, Vibrava 43, Dragonair 43, Gabite 44 |
+| `ninja_boy_davido` | Ninetales 43, Mothim 43, Kecleon 43 |
+| `ninja_boy_joel` | Spinda 43, Golbat 43, Drapion 43 |
+| `ninja_boy_nathan` | Dustox 43, Swalot 43, Skuntank 43 |
+| `veteran_brian` | Tangrowth 44, Rapidash 44, Floatzel 44 |
+| **Route 211 East** | |
+| `bird_keeper_katherine` | Fearow 44, Dodrio 44, Noctowl 45 |
+| `black_belt_sean` | Medicham 44, Primeape 44, Toxicroak 44 |
+| `ninja_boy_nick` | Yanmega 44, Ninjask 44, Toxicroak 44 |
+| `ruin_maniac_harry` | Bronzong 44, Aerodactyl 44, Cradily 44 |
+| **Route 218** | |
+| `fisherman_luc` | Remoraid 44, Remoraid 44, Octillery 45, Crawdaunt 45, Gyarados 45 |
+| `fisherman_miguel` | Clamperl 45, Huntail 45, Gorebyss 45 |
+| `guitarist_tony` | Kricketune 45, Magneton 45, Exploud 45 |
+| `sailor_skyler` | Mantine 45, Omastar 45, Kabutops 45 |
+| **Fuego Ironworks** | |
+| `worker_conrad` | Magcargo 45, Rapidash 45, Magmortar 46 |
+| `worker_dillan` | Magmar 45, Machoke 45, Machamp 46 |
+| `worker_holden` | Torkoal 45, Magneton 45, Steelix 46 |
+| **Route 219** | |
+| `tuber_mariel` | Horsea 45, Buizel 45, Azumarill 45 |
+| `tuber_trenton` | Chinchou 45, Gastrodon 45, Tentacruel 45 |
+| **Route 220** | |
+| `swimmer_adrian` | Tentacruel 46, Octillery 46, Slowking 46 |
+| `swimmer_claire` | Dewgong 46, Floatzel 46, Blastoise 46 |
+| `swimmer_erica` | Cloyster 46, Lumineon 46, Corsola 46 |
+| `swimmer_erik` | Politoed 46, Lanturn 46, Tentacruel 46 |
+| `swimmer_jessica` | Luvdisc 46, Seadra 46, Seaking 46 |
+| `swimmer_katelyn` | Seaking 46, Medicham 46, Starmie 46 |
+| `swimmer_vincent` | Pelipper 46, Gastrodon 46, Wailord 46 |
+| **Route 221** | |
+| `ace_trainer_jake` | Claydol 47, Girafarig 47, Charizard 47, Absol 47 |
+| `ace_trainer_shannon` | Lopunny 47, Vileplume 47, Azumarill 47, Nidoqueen 47 |
+| `collector_ivan` | Kangaskhan 47, Blissey 47, Togekiss 47 |
+| `fisherman_cory` | Qwilfish 47, Lumineon 47, Kingler 47 |
+| `swimmer_dillon` | Floatzel 47, Lapras 47, Swampert 47 |
+| `swimmer_vanessa` | Ludicolo 47, Golduck 47, Feraligatr 47, Milotic 47 |
+| **Iron Island** | |
+| `ace_trainer_brenda` | Lopunny 48, Leafeon 48, Medicham 48, Gardevoir 48 |
+| `ace_trainer_jonah` | Hippowdon 48, Armaldo 48, Cradily 48, Quagsire 48 |
+| `battle_girl_tyler` | Hitmontop 48, Primeape 48, Medicham 48 |
+| `black_belt_kendal` | Hariyama 48, Poliwrath 48, Toxicroak 48 |
+| `camper_lawrence` | Ambipom 47, Quilava 47, Floatzel 47 |
+| `hiker_damon` | Probopass 47, Pupitar 47, Steelix 48 |
+| `hiker_maurice` | Sandslash 47, Golem 47, Rhydon 48 |
+| `picnicker_summer` | Fearow 47, Meganium 47, Raichu 47 |
+| `riley_iron_island` | Lucario 49, Absol 48, Metagross 48 |
+| `worker_braden` | Camerupt 47, Electivire 47, Steelix 48 |
+| `worker_brendon` | Graveler 47, Magneton 47, Machamp 47 |
+| `worker_noel` | Metang 47, Donphan 47, Magnezone 48 |
+| `worker_quentin` | Golem 47, Machoke 47, Lairon 47 |
+| **Canalave Gym** | |
+| `ace_trainer_breanna` | Skarmory 50, Bronzong 50, Wormadam (Trash) 50, Mawile 50 |
+| `ace_trainer_cesar` | Empoleon 50, Scizor 50, Metagross 50 |
+| `black_belt_david` | Steelix 50, Machamp 50, Lucario 50 |
+| `black_belt_ricky` | Bastiodon 50, Aggron 50, Steelix 50 |
+| `worker_gary` | Bronzor 49, Shieldon 49, Magnemite 49, Aron 49, Beldum 49 |
+| `worker_gerardo` | Forretress 49, Probopass 49, Magnezone 49 |
+| `worker_jackson` | Magneton 49, Lairon 49, Metang 49 |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84

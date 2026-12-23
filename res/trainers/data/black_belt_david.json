@@ -4,36 +4,51 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_STEELIX",
             "form": 0,
-            "level": 35,
-            "item": null,
+            "level": 50,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_IRON_TAIL",
-                "MOVE_ROCK_SLIDE",
-                "MOVE_SANDSTORM",
-                "MOVE_SCREECH"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTHQUAKE",
+                "MOVE_GYRO_BALL",
+                "MOVE_STONE_EDGE"
             ],
-            "iv_scale": 40,
+            "iv_scale": 172,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STEELIX",
+            "species": "SPECIES_MACHAMP",
             "form": 0,
-            "level": 37,
-            "item": null,
+            "level": 50,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_IRON_TAIL",
-                "MOVE_ROCK_SLIDE",
-                "MOVE_SANDSTORM",
-                "MOVE_SCREECH"
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_BULLET_PUNCH"
             ],
-            "iv_scale": 40,
+            "iv_scale": 187,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LUCARIO",
+            "form": 0,
+            "level": 50,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_CRUNCH",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 199,
             "ball_seal": 0
         }
     ],

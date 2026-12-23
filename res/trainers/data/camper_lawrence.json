@@ -4,27 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EVAL_ATTACK",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_AIPOM",
+            "species": "SPECIES_AMBIPOM",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 47,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_DOUBLE_HIT",
+                "MOVE_KNOCK_OFF",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_QUILAVA",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_WILL_O_WISP",
+                "MOVE_FLAMETHROWER",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_DIG"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_FLOATZEL",
             "form": 0,
-            "level": 36,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 47,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],

@@ -10,42 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CHERRIM",
+            "species": "SPECIES_LOPUNNY",
             "form": 0,
-            "level": 34,
-            "item": null,
+            "level": 47,
+            "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_PETAL_DANCE",
-                "MOVE_MAGICAL_LEAF",
-                "MOVE_LEECH_SEED"
+                "MOVE_FAKE_OUT",
+                "MOVE_STRENGTH",
+                "MOVE_JUMP_KICK",
+                "MOVE_ICE_PUNCH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VILEPLUME",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 150,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_AZUMARILL",
             "form": 0,
-            "level": 34,
-            "item": null,
+            "level": 47,
+            "item": "ITEM_MYSTIC_WATER",
             "moves": [
-                "MOVE_DOUBLE_EDGE",
-                "MOVE_BUBBLE_BEAM",
-                "MOVE_AQUA_RING"
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_ICE_PUNCH",
+                "MOVE_SUPERPOWER"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LOPUNNY",
+            "species": "SPECIES_NIDOQUEEN",
             "form": 0,
-            "level": 35,
-            "item": null,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_JUMP_KICK",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_CHARM"
+                "MOVE_EARTH_POWER",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ICE_BEAM",
+                "MOVE_FLAMETHROWER"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
             "ball_seal": 0
         }
     ],
