@@ -698,6 +698,55 @@ The Galactic fights at Lakes Valor and Verity in the same stretch were done in p
   | Sunyshore Gym | `ace_trainer_zachery` | 59 | Electrode, Manectric, Ampharos, Magnezone |
   | Sunyshore Gym | `ace_trainer_destiny` | 59 | Raichu, Lanturn, Luxray, Jolteon |
 
+#### Between Volkner and the League (cap 72, applied, not tested in game)
+
+27 trainers: Route 223 and Victory Road, up to the League entrance. The eastern part of Victory Road opens after the first League
+win, so it belongs to the post-game group. The rival's fight before the Elite Four was done in phase 3.
+
+- Route 223 is Lv63-64 with IVs of 15-17, and Victory Road is Lv66-68 with IVs of 18-21. Within those ranges, the IV that gives the
+  most useful nature was picked.
+- Rosters start from Renegade Platinum's and keep our Pokemon or their evolutions where they fit. Sets start from Smogon's Gen 4 sets
+  and usage data. RP has one Lv61 Pokemon for Cassandra, Ricardo and Troy; here they have full teams.
+- Three Pokemon each on Route 223, four for Zachariah, Ricardo and Colton. Four each on Victory Road, where RP uses four or five.
+- Tentacool (Ricardo) and Wingull (Colton) would have lost their only trainer. They stay unevolved as extra fourth members, so they
+  are the weak spots on their teams.
+- Neither area has weather. Lumineon sets up rain for Miranda (`AI_FLAG_WEATHER`), Pelipper brings it with Drizzle for Colton and
+  Zachariah, and Ninetales brings sun with Drought for Jo & Pat.
+- Paige and Colton face each other across the same row, so they can battle together. Neither has a move that hits a partner, and the
+  same goes for the two double teams.
+- Dialogue is respected: Bryce sees the future, so his Espeon has Future Sight. Ondrej wonders how to teach the strongest Dragon move,
+  so none of his Pokemon knows Draco Meteor.
+
+| Area | Trainer | Level | Pokemon |
+|---|---|---|---|
+| Route 223 | `swimmer_wesley` | 63 | Floatzel, Sharpedo, Tentacruel |
+| Route 223 | `swimmer_ricardo` | 64 | Tentacruel, Swampert, Dewgong, Tentacool |
+| Route 223 | `swimmer_francisco` | 63 | Relicanth, Golduck, Poliwrath |
+| Route 223 | `swimmer_colton` | 64 | Pelipper, Octillery, Feraligatr, Wingull |
+| Route 223 | `swimmer_troy` | 64 | Gyarados, Walrein, Crawdaunt |
+| Route 223 | `swimmer_oscar` | 63 | Mantine, Blastoise, Whiscash |
+| Route 223 | `swimmer_miranda` | 64 | Lumineon, Cloyster, Kingdra |
+| Route 223 | `swimmer_aubree` | 63 | Bibarel, Azumarill, Quagsire |
+| Route 223 | `swimmer_paige` | 63 | Azumarill, Slowbro, Gorebyss |
+| Route 223 | `swimmer_crystal` | 63 | Seaking, Wailord, Corsola |
+| Route 223 | `swimmer_cassandra` | 64 | Lumineon, Vaporeon, Milotic |
+| Route 223 | `swimmer_gabrielle` | 63 | Golduck, Lapras, Starmie |
+| Route 223 | `sailor_zachariah` | 64 | Pelipper, Machamp, Gastrodon, Kingler |
+| Victory Road | `psychic_bryce` | 66 | Gengar, Gardevoir, Exeggutor, Espeon |
+| Victory Road | `psychic_valencia` | 66 | Dusknoir, Chimecho, Grumpig, Absol |
+| Victory Road | `veteran_edgar` | 68 | Tangrowth, Porygon-Z, Typhlosion, Empoleon |
+| Victory Road | `veteran_clayton` | 68 | Staraptor, Pinsir, Electivire, Lickilicky |
+| Victory Road | `dragon_tamer_ondrej` | 67 | Altaria, Kingdra, Charizard, Salamence |
+| Victory Road | `dragon_tamer_clinton` | 67 | Aerodactyl, Flygon, Gyarados, Dragonite |
+| Victory Road | `bird_keeper_hana` | 66 | Noctowl, Dodrio, Pidgeot, Togekiss |
+| Victory Road | `ace_trainer_henry` | 67 | Honchkrow, Carnivine, Slowking, Rhyperior |
+| Victory Road | `ace_trainer_mariah` | 67 | Glalie, Magnezone, Blissey, Mismagius |
+| Victory Road | `ace_trainer_omar` | 67 | Mamoswine, Mothim, Rapidash, Rampardos |
+| Victory Road | `ace_trainer_sydney` | 67 | Clefable, Tauros, Starmie, Torterra |
+| Victory Road | `black_belt_miles` | 66 | Hitmonlee, Hitmonchan, Poliwrath, Machamp |
+| Victory Road | `double_team_al_and_kay` | 68 | Ambipom, Staraptor, Venusaur, Umbreon |
+| Victory Road | `double_team_jo_and_pat` | 68 | Ninetales, Victreebel, Medicham, Rapidash |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84
