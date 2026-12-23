@@ -63,6 +63,7 @@ typedef struct FieldProcessManager {
     ApplicationManager *child;
     BOOL pause;
     BOOL kill;
+    BOOL keepFieldOverlays; // Leave overlay5 and overlay6 loaded between the maps of a warp
 } FieldProcessManager;
 
 #define MAP_OBJECT_PRELOAD_SENTINEL 0xFFFF

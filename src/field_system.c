@@ -110,7 +110,9 @@ void FieldSystem_StartFieldMapInner(FieldSystem *fieldSystem)
 {
     GF_ASSERT(fieldSystem->processManager->child == NULL);
     GF_ASSERT(fieldSystem->processManager->parent == NULL);
-    Overlay_LoadByID(FS_OVERLAY_ID(overlay5), OVERLAY_LOAD_ASYNC);
+    if (!fieldSystem->processManager->keepFieldOverlays) {
+        Overlay_LoadByID(FS_OVERLAY_ID(overlay5), OVERLAY_LOAD_ASYNC);
+    }
 
     fieldSystem->runningFieldMap = FALSE;
     fieldSystem->processManager->pause = FALSE;
@@ -120,6 +122,28 @@ void FieldSystem_StartFieldMapInner(FieldSystem *fieldSystem)
 void FieldSystem_FlagNotRunningFieldMap(FieldSystem *fieldSystem)
 {
     fieldSystem->runningFieldMap = FALSE;
+}
+
+// Reading the field overlays from the card is one of the slowest parts of a
+// warp. Call this right before finishing the current map if the next thing to
+// run is another field map: the overlays then stay loaded, and the next map
+// clears the flag as it starts.
+void FieldSystem_KeepFieldOverlays(FieldSystem *fieldSystem)
+{
+    // Maps that run without overlay6 have nothing to hand over.
+    if (fieldSystem->mapLoadMode->loadExtOverlay) {
+        fieldSystem->processManager->keepFieldOverlays = TRUE;
+    }
+}
+
+void FieldSystem_StopKeepingFieldOverlays(FieldSystem *fieldSystem)
+{
+    fieldSystem->processManager->keepFieldOverlays = FALSE;
+}
+
+BOOL FieldSystem_IsKeepingFieldOverlays(FieldSystem *fieldSystem)
+{
+    return fieldSystem->processManager->keepFieldOverlays;
 }
 
 BOOL FieldSystem_HasParentProcess(FieldSystem *fieldSystem)
@@ -158,6 +182,7 @@ static FieldSystem *InitFieldSystem(ApplicationManager *appMan)
     fieldSystem->processManager->child = NULL;
     fieldSystem->processManager->pause = FALSE;
     fieldSystem->processManager->kill = FALSE;
+    fieldSystem->processManager->keepFieldOverlays = FALSE;
     fieldSystem->saveData = ((ApplicationArgs *)ApplicationManager_Args(appMan))->saveData;
     fieldSystem->task = NULL;
     fieldSystem->location = FieldOverworldState_GetPlayerLocation(SaveData_GetFieldOverworldState(fieldSystem->saveData));
@@ -212,7 +237,7 @@ static BOOL HandleInputsEventsAndProcesses(FieldSystem *fieldSystem)
     if (fieldSystem->processManager->parent) {
         ExecuteAndCleanupIfDone(&fieldSystem->processManager->parent);
 
-        if (fieldSystem->processManager->parent == NULL) {
+        if (fieldSystem->processManager->parent == NULL && !fieldSystem->processManager->keepFieldOverlays) {
             Overlay_UnloadByID(FS_OVERLAY_ID(overlay5));
         }
     } else if (fieldSystem->processManager->child) {
