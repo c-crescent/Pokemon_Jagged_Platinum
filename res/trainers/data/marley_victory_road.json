@@ -10,17 +10,45 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_CROBAT",
+            "form": 0,
+            "level": 75,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CROSS_POISON",
+                "MOVE_U_TURN",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 211,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WEAVILE",
+            "form": 0,
+            "level": 75,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_KNOCK_OFF",
+                "MOVE_AVALANCHE",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 167,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_ARCANINE",
             "form": 0,
-            "level": 59,
-            "item": null,
+            "level": 75,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
+                "MOVE_FLARE_BLITZ",
                 "MOVE_EXTREME_SPEED",
-                "MOVE_FIRE_FANG",
-                "MOVE_HELPING_HAND",
-                "MOVE_AGILITY"
+                "MOVE_CRUNCH",
+                "MOVE_IRON_HEAD"
             ],
-            "iv_scale": 30,
+            "iv_scale": 162,
             "ball_seal": 0
         }
     ],

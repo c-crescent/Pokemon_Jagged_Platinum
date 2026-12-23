@@ -747,7 +747,7 @@ win, so it belongs to the post-game group. The rival's fight before the Elite Fo
 | Victory Road | `double_team_al_and_kay` | 68 | Ambipom, Staraptor, Venusaur, Umbreon |
 | Victory Road | `double_team_jo_and_pat` | 68 | Ninetales, Victreebel, Medicham, Rapidash |
 
-### 5. Rematches and post-game (unlocks and rematches applied; post-game teams in progress)
+### 5. Rematches and post-game (applied, not tested in game)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84
 up to Stark Mountain. The Battleground and the rival at the Survival Area come after it, under the caps of 90 and 95.
@@ -791,6 +791,117 @@ up to Stark Mountain. The Battleground and the rival at the Survival Area come a
   - He has three Survival Area teams per starter (`rival_survival_area_1` to `_3`; the third used to be unused). He uses
     them in order and moves to the next each time he loses, tracked in `VAR_SURVIVAL_AREA_RIVAL_TEAM`.
 
+#### Post-game first fights (applied, not tested in game)
+
+83 trainers: every ordinary trainer after the first League win (cap 84), the Volkner and Flint double battle, the partners Marley and
+Buck, and the five partners at the Battleground (cap 90).
+
+- Levels rise from 74-75 in Victory Road East to 78-79 at Stark Mountain, next to Mars and Jupiter's 78, and one ace is 80.
+  Volkner and Flint are 76, one above the rival who fights beside the player. The Battleground is 90, like the Gym Leader rematches.
+- Rosters start from Renegade Platinum's and keep each trainer's own Pokemon where it fits. Sets start from Smogon's Gen 4 sets, adapted to
+  this hack's moves, abilities and stats.
+- Four Pokemon each, or five where the fifth is an unevolved Pokemon that would otherwise have no trainer (Slowpoke, Drowzee, Dratini, Taillow, Spheal,
+  Poliwhirl and Gible). In Victory Road East and inside Stark Mountain it is three each, because trainers there stand in pairs and fight together.
+  Ace Trainer Saul also has three, led by the Tauros he calls his partner.
+- IVs are 20 for ordinary trainers. Ace Trainers, veterans, Marley and Buck have 18-25 with chosen natures. Volkner, Flint and the Battleground
+  have 27-31.
+- Trainers who fight in pairs have no moves that hit their partner (Earthquake, Surf, Explosion, Discharge). Marley and Buck have none either,
+  so they never hit the player's Pokemon.
+- **Volkner and Flint** have six Pokemon each. Flint's Ninetales brings sun with Drought. It powers up Fire moves and lets his team, and none of
+  Volkner's, use Solar Beam at once against the Ground, Rock and Water types that beat them.
+- **Route 228 always has a sandstorm in battle.** None of its trainers use a Pokemon with Sand Veil, because it makes the player miss (rule 10).
+- **Victory Road East is foggy until the player uses Defog.** Fog cuts the accuracy of both sides to 60%, as in the original game. The teams there avoid
+  Hi Jump Kick, which hurts the user when it misses.
+- Heracross is gone from Black Belt Willie (rule 12).
+- Dialogue is respected: Dwayne talks about Pickup, Audrey is from Hoenn, Graham has Pokemon that evolve through friendship, Griffin trained under a waterfall,
+  and Monique, who runs out of items, has only berries.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Victory Road East | `ace_trainer_arthur` | 75 | Gastrodon, Beedrill, Ampharos |
+  | Victory Road East | `ace_trainer_brandi` | 75 | Jynx, Marowak, Kangaskhan |
+  | Victory Road East | `ace_trainer_clarice` | 75 | Swalot, Ninetales, Magnezone |
+  | Victory Road East | `ace_trainer_micah` | 75 | Ludicolo, Blaziken, Metagross |
+  | Victory Road East | `bird_keeper_autumn` | 74 | Xatu, Pelipper, Honchkrow |
+  | Victory Road East | `black_belt_eddie` | 74 | Hitmonlee, Primeape, Infernape |
+  | Victory Road East | `black_belt_willie` | 74 | Toxicroak, Poliwrath, Machamp |
+  | Victory Road East | `dragon_tamer_joe` | 75 | Kingdra, Salamence, Dragonite |
+  | Victory Road East | `psychic_deandre` | 74 | Sableye, Grumpig, Dusknoir |
+  | Victory Road East | `psychic_desiree` | 74 | Mr Mime, Hypno, Mismagius |
+  | Victory Road East | `psychic_kendra` | 74 | Chimecho, Wobbuffet, Gengar |
+  | Victory Road East | `psychic_landon` | 74 | Banette, Girafarig, Alakazam |
+  | Victory Road East | `veteran_brenden` | 75 | Forretress, Gyarados, Kabutops |
+  | Victory Road East | `veteran_terrell` | 75 | Parasect, Magmortar, Rhyperior |
+  | Victory Road East | `marley_victory_road` | 75 | Crobat, Weavile, Arcanine |
+  | Route 224 | `psychic_maxwell` | 76 | Mismagius, Solrock, Slowbro, Gengar |
+  | Route 224 | `dragon_tamer_hayden` | 76 | Altaria, Kingdra, Salamence, Dragonite |
+  | Route 224 | `veteran_armando` | 77 | Swampert, Muk, Mightyena, Lickilicky |
+  | Route 224 | `ace_trainer_ruben` | 76 | Politoed, Manectric, Shiftry, Gyarados |
+  | Route 224 | `psychic_brittney` | 76 | Drowzee, Hypno, Medicham, Lunatone, Alakazam |
+  | Route 224 | `ruin_maniac_larry` | 76 | Aerodactyl, Armaldo, Cradily, Relicanth |
+  | Route 224 | `black_belt_carl` | 76 | Hitmontop, Hitmonchan, Hariyama, Hitmonlee |
+  | Route 224 | `ace_trainer_jamie` | 77 | Dugtrio, Roserade, Vaporeon, Metagross |
+  | Fight Area | `leader_volkner_fight_area` | 76 | Raichu, Luxray, Rotom (Mow), Ampharos, Jolteon, Electivire |
+  | Fight Area | `elite_four_flint_fight_area` | 76 | Ninetales, Arcanine, Flareon, Houndoom, Rapidash, Magmortar |
+  | Route 225 | `ranger_dwayne` | 77 | Skarmory, Ambipom, Golduck, Donphan |
+  | Route 225 | `bird_keeper_audrey` | 77 | Taillow, Pelipper, Farfetchd, Swellow, Pidgeot |
+  | Route 225 | `dragon_tamer_geoffrey` | 77 | Gible, Altaria, Flygon, Charizard, Garchomp |
+  | Route 225 | `ranger_ashlee` | 77 | Butterfree, Linoone, Breloom, Arbok |
+  | Route 225 | `ace_trainer_deanna` | 77 | Miltank, Tropius, Lapras, Ampharos |
+  | Route 225 | `ace_trainer_quinn` | 77 | Golem, Lanturn, Exploud, Pinsir |
+  | Route 225 | `ace_trainer_rodolfo` | 77 | Arcanine, Sceptile, Scizor, Starmie |
+  | Route 225 | `psychic_daisy` | 77 | Slowpoke, Exeggutor, Slowbro, Gardevoir, Slowking |
+  | Route 226 | `ace_trainer_graham` | 78 | Crobat, Umbreon, Hitmonchan, Togekiss |
+  | Route 226 | `bird_keeper_geneva` | 78 | Noctowl, Fearow, Xatu, Staraptor |
+  | Route 226 | `dragon_tamer_stanley` | 78 | Dratini, Tropius, Altaria, Dragonite, Kingdra |
+  | Route 226 | `swimmer_lydia` | 78 | Spheal, Dewgong, Wailord, Walrein, Azumarill |
+  | Route 226 | `swimmer_wade` | 78 | Whiscash, Poliwrath, Crawdaunt, Sharpedo |
+  | Route 227 | `ace_trainer_mikayla` | 78 | Seviper, Zangoose, Persian, Absol |
+  | Route 227 | `black_belt_griffin` | 78 | Poliwrath, Breloom, Medicham, Lucario |
+  | Route 227 | `ranger_felicia` | 78 | Camerupt, Jumpluff, Raticate, Lopunny |
+  | Route 227 | `ace_trainer_saul` | 79-80 | Miltank, Rapidash, Tauros |
+  | Route 228 | `psychic_corbin` | 79 | Bronzong, Hypno, Xatu, Gallade |
+  | Route 228 | `ace_trainer_jose` | 79 | Sandslash, Porygon2, Golduck, Manectric |
+  | Route 228 | `ace_trainer_moira` | 79 | Hippowdon, Gastrodon, Claydol, Rhyperior |
+  | Route 228 | `black_belt_davon` | 79 | Hitmontop, Primeape, Hariyama, Machamp |
+  | Route 228 | `dragon_tamer_keegan` | 79 | Salamence, Dragonite, Tyranitar, Flygon |
+  | Route 228 | `ranger_krista` | 79 | Probopass, Gliscor, Aggron, Marowak |
+  | Route 228 | `ace_trainer_meagan` | 79 | Smeargle, Delcatty, Porygon Z, Abomasnow |
+  | Route 228 | `ranger_kyler` | 79 | Exeggutor, Luxray, Zangoose, Empoleon |
+  | Route 229 | `ace_trainer_sandra` | 78 | Ninetales, Vileplume, Raichu, Dugtrio |
+  | Route 229 | `ranger_deshawn` | 78 | Spinda, Carnivine, Kecleon, Granbull |
+  | Route 229 | `ace_trainer_dana` | 78 | Butterfree, Mightyena, Leafeon, Gardevoir |
+  | Route 229 | `ace_trainer_felix` | 78 | Dusknoir, Milotic, Electivire, Salamence |
+  | Route 230 | `swimmer_glenn` | 77 | Poliwhirl, Politoed, Octillery, Lapras, Kabutops |
+  | Route 230 | `swimmer_sam` | 77 | Gastrodon, Seaking, Floatzel, Walrein |
+  | Route 230 | `swimmer_sophia` | 77 | Delibird, Mantine, Vaporeon, Blastoise |
+  | Route 230 | `swimmer_joanna` | 77 | Luvdisc, Corsola, Gorebyss, Lapras |
+  | Route 230 | `swimmer_kurt` | 77 | Kingler, Feraligatr, Machamp, Crawdaunt |
+  | Route 230 | `swimmer_mallory` | 77 | Masquerain, Ludicolo, Starmie, Milotic |
+  | Stark Mountain | `dragon_tamer_darien` | 78-79 | Aerodactyl, Gyarados, Charizard, Dragonite |
+  | Stark Mountain | `dragon_tamer_drake` | 78 | Charizard, Dragonite, Garchomp |
+  | Stark Mountain | `dragon_tamer_kenny` | 78 | Kingdra, Flygon, Salamence |
+  | Stark Mountain | `ace_trainer_monique` | 79 | Luxray, Gliscor, Ursaring |
+  | Stark Mountain | `ace_trainer_natasha` | 79 | Wigglytuff, Medicham, Gardevoir |
+  | Stark Mountain | `ace_trainer_skylar` | 79 | Pelipper, Exploud, Rampardos |
+  | Stark Mountain | `ace_trainer_stefan` | 79 | Tyranitar, Aggron, Torterra |
+  | Stark Mountain | `ace_trainer_abel` | 79 | Glalie, Crobat, Houndoom |
+  | Stark Mountain | `ace_trainer_jasmin` | 79 | Magmortar, Starmie, Drapion |
+  | Stark Mountain | `ace_trainer_kassandra` | 79 | Jumpluff, Steelix, Ampharos |
+  | Stark Mountain | `ace_trainer_keenan` | 79 | Primeape, Banette, Electivire |
+  | Stark Mountain | `bird_keeper_krystal` | 78 | Noctowl, Fearow, Staraptor |
+  | Stark Mountain | `black_belt_jarrett` | 78 | Hitmonchan, Blaziken, Machamp |
+  | Stark Mountain | `black_belt_ray` | 78 | Breloom, Hariyama, Toxicroak |
+  | Stark Mountain | `psychic_chelsey` | 78 | Lunatone, Espeon, Gardevoir |
+  | Stark Mountain | `psychic_sterling` | 78 | Bronzong, Solrock, Gallade |
+  | Stark Mountain | `veteran_harlan` | 79 | Raticate, Drifblim, Shiftry |
+  | Stark Mountain | `buck_stark_mountain` | 79 | Claydol, Torkoal, Dusknoir |
+  | Battleground | `buck_battleground` | 90 | Torkoal, Shuckle, Umbreon, Cloyster, Dusknoir, Claydol |
+  | Battleground | `cheryl_battleground` | 90 | Wobbuffet, Drifblim, Hariyama, Wailord, Snorlax, Blissey |
+  | Battleground | `marley_battleground` | 90 | Electrode, Ninjask, Starmie, Crobat, Weavile, Arcanine |
+  | Battleground | `mira_battleground` | 90 | Gengar, Exeggutor, Magnezone, Porygon Z, Togekiss, Alakazam |
+  | Battleground | `riley_battleground` | 90 | Absol, Ursaring, Metagross, Slaking, Salamence, Lucario |
+
 #### Rematches (applied, not tested in game)
 
 All 190 rematches have new teams: 13 bosses and 177 others. The rival's Survival Area teams were already done.
@@ -811,8 +922,8 @@ All 190 rematches have new teams: 13 bosses and 177 others. The rival's Survival
   | Stark Mountain | 90 | 86 | 20 |
 
 - Teams grow with each rematch: the first fight's Pokemon evolve, and new ones join from RP's rematch rosters. Sets start from Smogon's Gen 4 sets.
-- **No trainer here has Return.** The game gives trainers' Pokemon their species' starting friendship, usually 70, so Return has only 28 power for them.
-  Teams from earlier batches still have it.
+- **No trainer here has Return.** The teams were built while trainers' Pokemon had only their species' starting friendship, usually 70,
+  which gave Return 28 power. They now have full friendship, so Return has its full 102 power on the teams that use it.
 - Weather is respected: Thunder and no Fire attacks in the rain on Route 212 South, Blizzard in the hail on Routes 216 and 217, and Focus Sash
   only on Pokemon that weather doesn't hurt.
 - Gentleman Jeremy keeps a Chatot in his rematches, which all come after Fantina. He now has two or more other Pokemon beside it.

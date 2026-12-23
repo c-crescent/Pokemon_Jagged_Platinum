@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SURSKIT",
+            "species": "SPECIES_MASQUERAIN",
             "form": 0,
-            "level": 52,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STUN_SPORE",
+                "MOVE_BUG_BUZZ",
+                "MOVE_AEROBLAST",
+                "MOVE_SURF"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LOMBRE",
+            "species": "SPECIES_LUDICOLO",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SURF",
+                "MOVE_ENERGY_BALL",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_STARMIE",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MILOTIC",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_DRAGON_PULSE",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

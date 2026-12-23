@@ -10,21 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SKIPLOOM",
+            "species": "SPECIES_CAMERUPT",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_PASSHO_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_FLAMETHROWER",
+                "MOVE_EARTH_POWER",
+                "MOVE_EXPLOSION"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_JUMPLUFF",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEECH_SEED",
+                "MOVE_STUN_SPORE",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RATICATE",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_LOPUNNY",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_RETURN",
+                "MOVE_JUMP_KICK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

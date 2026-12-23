@@ -12,15 +12,43 @@
         {
             "species": "SPECIES_CLAYDOL",
             "form": 0,
-            "level": 63,
-            "item": null,
+            "level": 79,
+            "item": "ITEM_LIGHT_CLAY",
             "moves": [
-                "MOVE_PSYCHIC",
-                "MOVE_ANCIENT_POWER",
+                "MOVE_REFLECT",
                 "MOVE_LIGHT_SCREEN",
-                "MOVE_REFLECT"
+                "MOVE_PSYCHIC",
+                "MOVE_ICE_BEAM"
             ],
-            "iv_scale": 30,
+            "iv_scale": 210,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TORKOAL",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_HEAT_WAVE",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_EARTH_POWER",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 203,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DUSKNOIR",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SHADOW_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_SHADOW_SNEAK"
+            ],
+            "iv_scale": 211,
             "ball_seal": 0
         }
     ],

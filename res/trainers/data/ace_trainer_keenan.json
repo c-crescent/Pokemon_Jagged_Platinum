@@ -12,28 +12,43 @@
         {
             "species": "SPECIES_PRIMEAPE",
             "form": 0,
-            "level": 58,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_ELECTABUZZ",
-            "form": 0,
-            "level": 58,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_CHOICE_SCARF",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_STONE_EDGE",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 210,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_BANETTE",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_WILL_O_WISP",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_GUNK_SHOT"
+            ],
+            "iv_scale": 192,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ELECTIVIRE",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_ICE_PUNCH",
+                "MOVE_FIRE_PUNCH"
+            ],
+            "iv_scale": 194,
             "ball_seal": 0
         }
     ],
