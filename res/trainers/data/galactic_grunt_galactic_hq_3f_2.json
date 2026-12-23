@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_MURKROW",
+            "species": "SPECIES_PINSIR",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_SILVERPOWDER",
+            "moves": [
+                "MOVE_X_SCISSOR",
+                "MOVE_SUPERPOWER",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STUNKY",
+            "species": "SPECIES_HONCHKROW",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_DRILL_PECK",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_HEAT_WAVE",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SWALOT",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ICE_BEAM",
+                "MOVE_SHADOW_BALL",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],

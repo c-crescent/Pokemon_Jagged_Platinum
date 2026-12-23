@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_GOLBAT",
+            "species": "SPECIES_VICTREEBEL",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_MIRACLE_SEED",
+            "moves": [
+                "MOVE_LEAF_BLADE",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SLEEP_POWDER"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_HOUNDOUR",
+            "species": "SPECIES_HOUNDOOM",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_HEAT_WAVE",
+                "MOVE_DARK_PULSE",
+                "MOVE_NASTY_PLOT",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAWILE",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_IRON_HEAD",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],

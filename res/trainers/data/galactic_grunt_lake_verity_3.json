@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_STUNKY",
+            "species": "SPECIES_ZANGOOSE",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 49,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_CRUSH_CLAW",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_HOUNDOUR",
+            "species": "SPECIES_SEVIPER",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 49,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_AQUA_TAIL",
+                "MOVE_CRUNCH",
+                "MOVE_GLARE"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SKUNTANK",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_BLACKGLASSES",
+            "moves": [
+                "MOVE_CRUNCH",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],

@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_HOUNDOUR",
+            "species": "SPECIES_WEAVILE",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 49,
+            "item": "ITEM_NEVERMELTICE",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_KNOCK_OFF",
+                "MOVE_AVALANCHE",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GLAMEOW",
+            "species": "SPECIES_JYNX",
             "form": 0,
-            "level": 36,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 49,
+            "item": "ITEM_TWISTEDSPOON",
+            "moves": [
+                "MOVE_BLIZZARD",
+                "MOVE_PSYCHIC",
+                "MOVE_ENERGY_BALL",
+                "MOVE_LOVELY_KISS"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ARIADOS",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_X_SCISSOR",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_TOXIC_SPIKES"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],

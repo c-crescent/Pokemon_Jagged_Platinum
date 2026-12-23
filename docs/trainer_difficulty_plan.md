@@ -217,38 +217,38 @@ proposed **one at a time** for approval, like the balance pass. Rival teams need
   | `celestic_town` (applied) | 42 | Crobat, Hypno, Nuzleaf |
   | `iron_island_1` (applied) | 46 | Muk, Marowak, Mightyena |
   | `iron_island_2` (applied) | 46 | Aggron, Skuntank, Drapion |
-  | `lake_valor_1` | 49 | Sharpedo, Arbok, Gyarados |
-  | `lake_valor_2` | 49 | Weezing, Primeape, Houndoom, Crobat |
-  | `lake_valor_3` | 49 | Honchkrow, Purugly, Venomoth |
-  | `lake_verity_1` | 49 | Toxicroak, Scyther, Absol |
-  | `lake_verity_2` | 49 | Persian, Nidoqueen, Granbull |
-  | `lake_verity_3` | 49 | Seviper, Zangoose, Skuntank |
-  | `lake_verity_4` | 49 | Jynx, Weavile, Ariados |
-  | `galactic_hq_1f` | 53 | Banette, Muk, Raticate |
-  | `galactic_hq_2f_1` | 53 | Shiftry, Gengar, Slaking |
-  | `galactic_hq_2f_2` | 53 | Nidoking, Fearow, Mightyena |
-  | `galactic_hq_2f_3` | 53 | Houndoom, Victreebel, Mawile |
-  | `galactic_hq_3f_1` | 53 | Skuntank, Hypno, Carnivine |
-  | `galactic_hq_3f_2` | 53 | Honchkrow, Swalot, Pinsir |
-  | `galactic_hq_3f_3` | 53 | Toxicroak, Exploud, Weezing |
-  | `galactic_hq_3f_4` | 53 | Venomoth, Sableye, Bronzong |
-  | `galactic_hq_b2f_1` | 53 | Spiritomb, Dusclops, Crobat |
-  | `galactic_hq_b2f_2` | 53 | Gliscor, Arbok, Mightyena |
-  | `mt_coronet_tunnel_room_1` | 55 | Aggron, Tyranitar, Marowak |
-  | `mt_coronet_tunnel_room_2` | 55 | Beedrill, Drapion, Primeape |
-  | `mt_coronet_tunnel_room_3` | 55 | Mismagius, Purugly, Skuntank |
-  | `mt_coronet_3f_1` | 55 | Houndoom, Gengar, Machamp |
-  | `mt_coronet_3f_2` | 55 | Weavile, Glalie, Muk |
-  | `mt_coronet_4f_1` | 55 | Absol, Crobat, Claydol |
-  | `mt_coronet_4f_2` | 55 | Vileplume, Shiftry, Umbreon |
-  | `mt_coronet_5f_1` | 55 | Jynx, Mightyena, Granbull |
-  | `mt_coronet_5f_2` | 55 | Spiritomb, Nidoqueen, Banette |
-  | `mt_coronet_6f` | 55 | Honchkrow, Sharpedo, Toxicroak |
-  | `spear_pillar_1` | 56 | Toxicroak, Gyarados, Dusknoir |
-  | `spear_pillar_2` | 56 | Skuntank, Purugly, Houndoom |
+  | `lake_valor_1` (applied) | 49 | Sharpedo, Arbok, Gyarados |
+  | `lake_valor_2` (applied) | 49 | Weezing, Primeape, Houndoom, Crobat |
+  | `lake_valor_3` (applied) | 49 | Honchkrow, Purugly, Venomoth |
+  | `lake_verity_1` (applied) | 49 | Toxicroak, Scyther, Absol |
+  | `lake_verity_2` (applied) | 49 | Persian, Nidoqueen, Granbull |
+  | `lake_verity_3` (applied) | 49 | Seviper, Zangoose, Skuntank |
+  | `lake_verity_4` (applied) | 49 | Jynx, Weavile, Ariados |
+  | `galactic_hq_1f` (applied) | 53 | Banette, Muk, Raticate |
+  | `galactic_hq_2f_1` (applied) | 53 | Shiftry, Gengar, Slaking |
+  | `galactic_hq_2f_2` (applied) | 53 | Nidoking, Fearow, Mightyena |
+  | `galactic_hq_2f_3` (applied) | 53 | Houndoom, Victreebel, Mawile |
+  | `galactic_hq_3f_1` (applied) | 53 | Skuntank, Hypno, Carnivine |
+  | `galactic_hq_3f_2` (applied) | 53 | Honchkrow, Swalot, Pinsir |
+  | `galactic_hq_3f_3` (applied) | 53 | Toxicroak, Exploud, Weezing |
+  | `galactic_hq_3f_4` (applied) | 53 | Venomoth, Sableye, Bronzong |
+  | `galactic_hq_b2f_1` (applied) | 53 | Spiritomb, Dusclops, Crobat |
+  | `galactic_hq_b2f_2` (applied) | 53 | Gliscor, Arbok, Mightyena |
+  | `mt_coronet_tunnel_room_1` (applied) | 55 | Aggron, Tyranitar, Marowak |
+  | `mt_coronet_tunnel_room_2` (applied) | 55 | Beedrill, Drapion, Primeape |
+  | `mt_coronet_tunnel_room_3` (applied) | 55 | Mismagius, Purugly, Skuntank |
+  | `mt_coronet_3f_1` (applied) | 55 | Houndoom, Gengar, Machamp |
+  | `mt_coronet_3f_2` (applied) | 55 | Weavile, Glalie, Muk |
+  | `mt_coronet_4f_1` (applied) | 55 | Absol, Crobat, Claydol |
+  | `mt_coronet_4f_2` (applied) | 55 | Vileplume, Shiftry, Umbreon |
+  | `mt_coronet_5f_1` (applied) | 55 | Jynx, Mightyena, Granbull |
+  | `mt_coronet_5f_2` (applied) | 55 | Spiritomb, Nidoqueen, Banette |
+  | `mt_coronet_6f` (applied) | 55 | Honchkrow, Sharpedo, Toxicroak |
+  | `spear_pillar_1` (applied) | 56 | Toxicroak, Gyarados, Dusknoir |
+  | `spear_pillar_2` (applied) | 56 | Skuntank, Purugly, Houndoom |
   | `scientist_travon` (applied) | 23 | Magnemite, Kadabra |
-  | `scientist_fredrick` | 53 | Magnezone, Alakazam, Castform |
-  | `scientist_darrius` | 53 | Porygon2, Electrode, Ditto |
+  | `scientist_fredrick` (applied) | 53 | Magnezone, Alakazam, Castform |
+  | `scientist_darrius` (applied) | 53 | Porygon2, Electrode, Ditto |
 
 ### 4. Regular trainers, in batches per badge
 Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.
