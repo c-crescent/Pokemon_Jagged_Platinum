@@ -10,12 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_HOOTHOOT",
+            "species": "SPECIES_FURRET",
             "form": 0,
-            "level": 22,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_STRENGTH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 66,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ILLUMISE",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_BUG_BUZZ",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 66,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_NOCTOWL",
+            "form": 0,
+            "level": 28,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_AIR_SLASH",
+                "MOVE_PSYCHIC",
+                "MOVE_HYPNOSIS",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
         }
     ],

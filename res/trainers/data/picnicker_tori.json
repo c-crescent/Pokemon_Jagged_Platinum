@@ -10,12 +10,31 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_NIDORINA",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_POISON_BARB",
+            "moves": [
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_BITE"
+            ],
+            "iv_scale": 66,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_PSYDUCK",
             "form": 0,
-            "level": 22,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 28,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC",
+                "MOVE_CONFUSE_RAY"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
         }
     ],

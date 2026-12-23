@@ -322,6 +322,77 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   | `aroma_lady_angela` (applied) | 22 | Skiploom, Bayleef, Roselia |
   | `beauty_lindsay` (applied) | 23 | Sunflora, Tangela, Roselia |
   | `lucas_jubilife_city_...`, `dawn_jubilife_city_...` (applied) | 15 | Turtwig, Chimchar or Piplup |
+#### Between Gardenia and Fantina (applied, not tested in game)
+
+52 trainers under the cap of 33. Routes and caves rise from about 25 to 29, and the gym is 29-30.
+
+| Trainer | Pokemon |
+|---|---|
+| **Route 206** | |
+| `cyclist_axel` | Elekid 25, Pikachu 26 |
+| `cyclist_james` | Flaaffy 25, Ponyta 26 |
+| `cyclist_john` | Staravia 25, Farfetchd 26 |
+| `cyclist_ryan` | Growlithe 25, Luxio 26 |
+| `cyclist_megan` | Staravia 25, Swellow 26 |
+| `cyclist_nicole` | Pidgeotto 25, Doduo 25, Staravia 26 |
+| `cyclist_kayla` | Voltorb 24, Electrike 25, Pikachu 26 |
+| `cyclist_rachel` | Ponyta 25, Jolteon 26 |
+| `hiker_theodore` | Numel 26, Onix 26 |
+| **Route 207** | |
+| `youngster_austin` | Luxio 26, Lombre 26, Gligar 27 |
+| `camper_anthony` | Trapinch 26, Charmeleon 26, Monferno 27 |
+| `picnicker_lauren` | Smoochum 26, Grovyle 26, Pachirisu 27 |
+| `hiker_kevin` | Dunsparce 26, Graveler 27 |
+| `hiker_justin` | Baltoy 26, Nosepass 26, Sandslash 27 |
+| `battle_girl_helen` | Machop 26, Meditite 26, Hariyama 27 |
+| **Wayward Cave** | |
+| `camper_diego` | Nidorino 27, Aipom 28 |
+| `camper_parker` | Volbeat 27, Linoone 27, Floatzel 28 |
+| `collector_terry` | Larvitar 27, Bagon 27, Gabite 28 |
+| `ruin_maniac_gerald` | Bronzor 27, Omanyte 27, Cubone 28 |
+| `lass_cassidy` | Eevee 27, Lopunny 28 |
+| `hiker_reginald` | Graveler 27, Dugtrio 28 |
+| `hiker_lorenzo` | Aron 27, Rhyhorn 28 |
+| `picnicker_tori` | Nidorina 27, Psyduck 28 |
+| `picnicker_ana` | Furret 27, Illumise 27, Noctowl 28 |
+| `youngster_wayne` | Staravia 27, Raticate 27, Shellos 28 |
+| `mira_wayward_cave` | Togetic 27, Porygon2 27, Kadabra 28 |
+| **Route 208** | |
+| `hiker_robert` | Nosepass 27, Marowak 28 |
+| `hiker_jonathan` | Hippopotas 28, Onix 28 |
+| `black_belt_kyle` | Hitmonchan 28, Machoke 28 |
+| `aroma_lady_hannah` | Sunflora 27, Vespiquen 27, Roselia 28 |
+| `artist_william` | Smeargle 27, Mime Jr 27, Sudowoodo 28 |
+| **Hearthome Gym** | |
+| `youngster_donny` | Drifloon 29, Haunter 29 |
+| `school_kid_mackenzie` | Shuppet 29, Drifloon 29 |
+| `school_kid_chance` | Duskull 29, Marowak 29 |
+| `lass_molly` | Duskull 29, Misdreavus 30 |
+| `ace_trainer_allen` | Sableye 29, Shedinja 29, Haunter 30 |
+| `ace_trainer_catherine` | Rotom 29, Misdreavus 29, Froslass 30 |
+| **Route 212 North** | |
+| `rich_boy_jason` | Azumarill 29, Prinplup 29 |
+| `lady_melissa` | Jumpluff 28, Cherrim 29 |
+| `gentleman_jeremy` | Stantler 28, Persian 29 |
+| `socialite_reina` | Delcatty 29, Roselia 29 |
+| `policeman_bobby` | Noctowl 28, Machoke 29 |
+| `policeman_alex` | Machoke 28, Manectric 29 |
+| `policeman_dylan` | Noctowl 28, Arcanine 29 |
+| `policeman_caleb` | Machoke 28, Granbull 29 |
+| **Pokemon Center daily trainers** | |
+| `idol_grace` | Wigglytuff 27, Clefairy 27 |
+| `reporter_kinsey` | Luxio 27, Drifloon 27 |
+| `cameraman_tevin` | Machop 27, Mr Mime 27 |
+| `clown_lee` | Mime Jr 27, Spinda 27 |
+| `interviewers_roxy_and_oli` | Magnemite 27, Kirlia 27 |
+| `guitarist_arturo` | Loudred 27, Kricketune 27 |
+| `poke_kid_ariel` | Plusle 26, Minun 26, Pikachu 27 |
+
+- Sets start from Smogon's Gen 4 sets and usage data, swapped for what each Pokemon can learn by its level here.
+- `lady_melissa` is a sun team: Jumpluff sets up Sunny Day for Cherrim, so she has `AI_FLAG_WEATHER`.
+- `mira_wayward_cave` is the player's partner, so she has no moves that hit the player's Pokemon.
+- The Pokemon Center daily trainers are here because their first battle unlocks at Route 207.
+- `camper_drew` and `picnicker_cheyenne` only stand in the unused Diamond/Pearl version of the gym, so they were left alone.
 
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.

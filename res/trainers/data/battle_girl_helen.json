@@ -4,26 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_MACHOP",
             "form": 0,
-            "level": 21,
-            "item": null,
-            "moves": null,
-            "iv_scale": 20,
+            "level": 26,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_PUNCH",
+                "MOVE_PAYBACK",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 58,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MEDITITE",
             "form": 0,
-            "level": 21,
-            "item": null,
-            "moves": null,
-            "iv_scale": 20,
+            "level": 26,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_FAKE_OUT"
+            ],
+            "iv_scale": 58,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HARIYAMA",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_BLACK_BELT",
+            "moves": [
+                "MOVE_SUPERPOWER",
+                "MOVE_KNOCK_OFF",
+                "MOVE_BULLET_PUNCH",
+                "MOVE_FAKE_OUT"
+            ],
+            "iv_scale": 58,
             "ball_seal": 0
         }
     ],
