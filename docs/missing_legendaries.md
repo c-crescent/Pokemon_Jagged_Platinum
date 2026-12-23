@@ -3,13 +3,13 @@
 The 24 Legendary and Mythical Pokémon that couldn't be obtained in this hack without Mystery Gift, trading or another game.
 The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Special Events` file of its documentation.
 
-## Locked: the map and battle already exist (3 left of 7)
+## Locked: the map and battle already exist (2 left of 7)
 
 - [x] **Regirock** (Rock Peak Ruins on Route 228), **Regice** (Iceberg Ruins in Mt. Coronet) and **Registeel** (Iron Ruins on
   Iron Island). After the credits, step on every tile, then use the statue.
 - [x] **Regigigas** (Snowpoint Temple B5F). After the credits, with the three Regis in the party.
-- [ ] **Darkrai** (Lv50, Newmoon Island). Needs the Member Card and its Mystery Gift flag. RP: Lv68; a woman on Route 217 gives
-  the card after you catch Cresselia and heal the boy in Canalave.
+- [x] **Darkrai** (Newmoon Island). After the credits, wake the sick boy in Canalave with the Lunar Wing from Fullmoon Island,
+  then sleep at the Harbor Inn.
 - [ ] **Shaymin** (Lv30, Flower Paradise). Needs Oak's Letter and its Mystery Gift flag. RP: Lv30; Prof. Oak in Eterna gives the
   letter after the Route 224 battle with Lucas/Dawn.
 - [ ] **Arceus** (Lv80, Hall of Origin). Needs the Azure Flute and its Mystery Gift flag. RP: Lv80, after the credits; the flute is
