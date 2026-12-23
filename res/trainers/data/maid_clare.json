@@ -3,22 +3,23 @@
     "class": "TRAINER_CLASS_MAID",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_CLEFABLE",
             "form": 0,
-            "level": 33,
+            "level": 35,
             "item": null,
             "moves": [
                 "MOVE_METRONOME",
-                "MOVE_BOUNCE",
-                "MOVE_METEOR_MASH",
-                "MOVE_ENDURE"
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLAMETHROWER"
             ],
-            "iv_scale": 0,
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],

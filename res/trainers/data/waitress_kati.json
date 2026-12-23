@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_WAITRESS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_CLEFABLE",
             "form": 0,
-            "level": 25,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 34,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLAMETHROWER",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MILTANK",
+            "form": 0,
+            "level": 34,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_RETURN",
+                "MOVE_EARTHQUAKE",
+                "MOVE_MILK_DRINK",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],

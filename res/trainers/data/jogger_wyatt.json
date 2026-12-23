@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_JOGGER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_PIKACHU",
+            "species": "SPECIES_LEDIAN",
             "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 34,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_BUG_BUZZ",
+                "MOVE_AIR_CUTTER",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ELECTRODE",
+            "form": 0,
+            "level": 34,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_TAUNT",
+                "MOVE_EXPLOSION"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],

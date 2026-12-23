@@ -3,36 +3,37 @@
     "class": "TRAINER_CLASS_YOUNG_COUPLE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_BUNEARY",
+            "species": "SPECIES_VOLBEAT",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_FORESIGHT",
-                "MOVE_JUMP_KICK",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_DEFENSE_CURL"
+                "MOVE_TAIL_GLOW",
+                "MOVE_BUG_BUZZ",
+                "MOVE_THUNDERBOLT",
+                "MOVE_PROTECT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUIZEL",
+            "species": "SPECIES_ILLUMISE",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_AQUA_JET",
-                "MOVE_SWIFT",
-                "MOVE_PURSUIT",
-                "MOVE_SONIC_BOOM"
+                "MOVE_BUG_BUZZ",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_HELPING_HAND"
             ],
-            "iv_scale": 0,
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
