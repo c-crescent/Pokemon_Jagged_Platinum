@@ -11,6 +11,22 @@
         "There is something sparkling where\n",
         "the Pokémon once was..."
       ]
+    },
+    {
+      "id": "FullmoonIslandForest_Text_LatiasCry",
+      "en_US": "Hyaahn!\r"
+    },
+    {
+      "id": "FullmoonIslandForest_Text_LatiasFlewOff",
+      "en_US": "LATIAS flew off somewhere..."
+    },
+    {
+      "id": "FullmoonIslandForest_Text_LatiosCry",
+      "en_US": "Hyuoohn!\r"
+    },
+    {
+      "id": "FullmoonIslandForest_Text_LatiosFlewOff",
+      "en_US": "LATIOS flew off somewhere..."
     }
   ]
 }

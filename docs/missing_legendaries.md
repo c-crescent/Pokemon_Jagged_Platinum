@@ -36,12 +36,11 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 
 ### Hoenn
 
-- [ ] **Latias**. RP: Lv68 on Fullmoon Island after catching Cresselia. Steven gives the Soul Dew for Heatran's Magma Stone.
-- [ ] **Latios**. RP: same place and steps as Latias; you choose which one to battle and can come back for the other.
-- [ ] **Kyogre**. RP: Lv70 in the Mt. Coronet basement after the credits. Show Steven Latias and Latios, then the three Regis,
-  for the Blue Orb.
-- [ ] **Groudon**. RP: Lv70 in Stark Mountain. Same steps as Kyogre, for the Red Orb.
-- [ ] **Rayquaza**. RP: Lv70 outside the Pokémon League. Same steps as Kyogre, for the Jade Orb.
+- [x] **Latias** and **Latios** (Fullmoon Island). After the credits, catch Cresselia, then re-enter the forest. Both are
+  Lv68 and can be battled in either order.
+- [x] **Kyogre** (Mt. Coronet B1F). After catching Latias and Latios, Lv70 on the small island in the lake. Needs Surf.
+- [x] **Groudon** (Stark Mountain). After catching Latias and Latios, Lv70 in the first room, near the way to the next one.
+- [x] **Rayquaza** (Pokémon League). After catching Kyogre and Groudon, Lv70 below the waterfall.
 - [ ] **Jirachi**. RP: Lv40 in Solaceon Ruins. Three people each ask to see something, then a Jigglypuff in the party sings to it.
 - [ ] **Deoxys**. RP: Lv70 in Veilstone City after the credits, by touching the meteorites. Ours already change its form.
 
