@@ -3,7 +3,7 @@
 The 24 Legendary and Mythical Pokémon that couldn't be obtained in this hack without Mystery Gift, trading or another game.
 The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Special Events` file of its documentation.
 
-## Locked: the map and battle already exist (1 left of 7)
+## Locked: the map and battle already exist (all 7 done)
 
 - [x] **Regirock** (Rock Peak Ruins on Route 228), **Regice** (Iceberg Ruins in Mt. Coronet) and **Registeel** (Iron Ruins on
   Iron Island). After the credits, step on every tile, then use the statue.
@@ -12,8 +12,8 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
   Lunar Wing from Fullmoon Island, then sleep at the Harbor Inn.
 - [x] **Shaymin** (Flower Paradise). After the credits and the National Dex upgrade, write on the stone tablet at the top of
   Route 224 with Prof. Oak, then follow Seabreak Path.
-- [ ] **Arceus** (Lv80, Hall of Origin). Needs the Azure Flute and its Mystery Gift flag. RP: Lv80, after the credits; the flute is
-  the reward for all 16 Plates and a completed National Dex (event Pokémon not needed).
+- [x] **Arceus** (Hall of Origin). After the credits and the National Dex upgrade, show all 16 Plates to the elder in Celestic
+  Town's north house for the Azure Flute, then play it at the Spear Pillar entrance. One of each Plate is hidden in Stark Mountain.
 
 ## No encounter at all (17)
 

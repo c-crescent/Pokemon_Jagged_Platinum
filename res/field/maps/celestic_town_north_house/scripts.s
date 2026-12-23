@@ -47,6 +47,33 @@ CelesticTownNorthHouse_Elder:
 
 CelesticTownNorthHouse_IDidSomeResearch:
     SetFlag FLAG_UNLOCKED_DIALGA_PALKIA_SPEAR_PILLAR
+    GetNationalDexEnabled VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, CelesticTownNorthHouse_OnlyResearch
+    CheckItem ITEM_AZURE_FLUTE, 1, VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, CelesticTownNorthHouse_OnlyResearch
+    SetVar VAR_0x8004, ITEM_FLAME_PLATE
+CelesticTownNorthHouse_CheckNextPlate:
+    CheckItem VAR_0x8004, 1, VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, CelesticTownNorthHouse_BookSpeaksOfPlates
+    AddVar VAR_0x8004, 1
+    GoToIfLe VAR_0x8004, ITEM_IRON_PLATE, CelesticTownNorthHouse_CheckNextPlate
+    Message CelesticTownNorthHouse_Text_AllSixteenPlates
+    SetVar VAR_0x8004, ITEM_AZURE_FLUTE
+    SetVar VAR_0x8005, 1
+    CallCommonScript CommonScript_AddItemQuantity
+    Message CelesticTownNorthHouse_Text_PlayAtSpearPillar
+    GoTo CelesticTownNorthHouse_ElderEnd
+    End
+
+CelesticTownNorthHouse_BookSpeaksOfPlates:
+    Message CelesticTownNorthHouse_Text_IDidSomeResearch
+    WaitButton
+    CloseMessage
+    Message CelesticTownNorthHouse_Text_BookSpeaksOfPlates
+    GoTo CelesticTownNorthHouse_ElderEnd
+    End
+
+CelesticTownNorthHouse_OnlyResearch:
     Message CelesticTownNorthHouse_Text_IDidSomeResearch
     GoTo CelesticTownNorthHouse_ElderEnd
     End

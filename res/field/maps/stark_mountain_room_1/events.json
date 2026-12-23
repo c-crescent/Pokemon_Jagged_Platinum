@@ -6,6 +6,27 @@
             "z": 4,
             "y": 0,
             "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_1_SPLASH_PLATE",
+            "x": 11,
+            "z": 3,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_1_ZAP_PLATE",
+            "x": 7,
+            "z": 13,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_1_MEADOW_PLATE",
+            "x": 34,
+            "z": 24,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
         }
     ],
     "object_events": [
