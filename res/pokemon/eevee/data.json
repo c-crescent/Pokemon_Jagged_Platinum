@@ -95,7 +95,7 @@
             "SPECIES_LEAFEON"
         ],
         [ 
-            "EVO_LEVEL_WITH_HELD_ITEM_DAY",
+            "EVO_USE_ITEM",
             "ITEM_NEVERMELTICE",
             "SPECIES_GLACEON" 
         ],
@@ -117,12 +117,12 @@
         [ 
             "EVO_USE_ITEM",
             "ITEM_DUSK_STONE",
-            "SPECIES_ESPEON"
+            "SPECIES_UMBREON"
         ],
         [ 
             "EVO_USE_ITEM",
             "ITEM_DAWN_STONE",
-            "SPECIES_UMBREON"
+            "SPECIES_ESPEON"
         ]
     ],
     "offspring": "SPECIES_EEVEE",

@@ -19,6 +19,8 @@ are listed here.
 
 ### Updated
 
+- NeverMeltIce now works like an evolution stone: use it on Eevee at any time of day to get Glaceon, instead of leveling up Eevee while it holds it by day. It still boosts Ice-type moves when held.
+- Eevee now evolves into Umbreon with a Dusk Stone and Espeon with a Dawn Stone (they were the other way around).
 - New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.
 - Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
 - Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas. They are now level 60 (was 30) and Regigigas is level 70 (was 1).
