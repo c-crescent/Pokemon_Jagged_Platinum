@@ -49,6 +49,14 @@
         "If the soil is lighter in color,\n",
         "water it with your Sprayduck."
       ]
+    },
+    {
+      "id": "Route208_Text_RaikouCry",
+      "en_US": "Rraooh!\r"
+    },
+    {
+      "id": "Route208_Text_RaikouRanOff",
+      "en_US": "RAIKOU ran off somewhere..."
     }
   ]
 }

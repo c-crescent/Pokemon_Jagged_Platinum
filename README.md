@@ -33,10 +33,13 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Rotom's Room, where Rotom changes form, is always open on the first floor of the Galactic Eterna Building. No Secret Key or event is needed.
 - Regirock, Regice, Registeel and Regigigas can be caught without an event. After the credits, catch the first three in their ruins, then bring them to Regigigas in Snowpoint Temple once Prof. Oak has upgraded your Pokédex.
 - No legendary Pokémon roam. Mesprit and Cresselia are battled where you find them. Once Prof. Oak in Eterna City mentions the legendary birds, Articuno is on Mt. Coronet's snowy slopes, Zapdos on the island behind the Valley Windworks and Moltres in Victory Road 1F. They come back until you catch them.
+- Raikou can be caught. After the Distortion World, talk to Prof. Rowan in Sandgem Town, then use Rock Climb at the west end of Route 208. It comes back until you catch it.
+- Suicune can be caught. After you tell Prof. Rowan about the Distortion World, it is on the Rock Climb ledge in the middle of Route 213, and it comes back until you catch it.
 - Darkrai can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, wake the sick boy in Canalave City with the Lunar Wing, then visit the Harbor Inn.
 - Shaymin can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, meet Prof. Oak at the stone tablet on Route 224, then follow Seabreak Path to Flower Paradise.
 - Arceus can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, bring all 16 Plates to the elder in Celestic Town for the Azure Flute, then play it as you enter the Spear Pillar. One of each Plate is also hidden in Stark Mountain, in case you missed or sold any.
 - Manaphy can be obtained without an event. After Prof. Oak's Pokédex upgrade, listen to Mr. Backlot boast about his Trophy Garden at the Pokémon Mansion, and he offers you its Egg. Breed Manaphy with Ditto for Phione.
+- Entei can be caught on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It comes back until you catch it.
 - Running is now the default once you have the Running Shoes. Hold **B** to walk instead.
 - The new-game introduction is much shorter. You can now skip the first battle with the rival and decline going to Lake Verity.
 - The Pokédex has National Dex features from the start. Postgame content still unlocks when Prof. Oak upgrades your Pokédex.

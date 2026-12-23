@@ -418,6 +418,9 @@ field_sprites_textures_two_frame_pokemon = [
     { 'file': 'pokemon/articuno.png' ,'basename': 'articuno' },
     { 'file': 'pokemon/zapdos.png' ,'basename': 'zapdos' },
     { 'file': 'pokemon/moltres.png' ,'basename': 'moltres' },
+    { 'file': 'pokemon/raikou.png' ,'basename': 'raikou' },
+    { 'file': 'pokemon/entei.png' ,'basename': 'entei' },
+    { 'file': 'pokemon/suicune.png' ,'basename': 'suicune' },
 ]
 
 field_sprites_nsbtxs += custom_target(

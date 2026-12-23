@@ -64,6 +64,14 @@
         "Rt. 211\n",
         "Celestic Town"
       ]
+    },
+    {
+      "id": "Route211East_Text_EnteiCry",
+      "en_US": "Gau gau!\r"
+    },
+    {
+      "id": "Route211East_Text_EnteiRanOff",
+      "en_US": "ENTEI ran off somewhere..."
     }
   ]
 }

@@ -124,6 +124,14 @@
         "Dr. Footstep’s House\n",
         "Footprints Reveal All"
       ]
+    },
+    {
+      "id": "Route213_Text_SuicuneCry",
+      "en_US": "Kyuoooon!\r"
+    },
+    {
+      "id": "Route213_Text_SuicuneRanOff",
+      "en_US": "SUICUNE ran off somewhere..."
     }
   ]
 }
