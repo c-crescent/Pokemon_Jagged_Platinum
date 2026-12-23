@@ -67,14 +67,6 @@
     {
       "id": "TeamGalacticEternaBuilding1F_Text_PathLeadsToGlory",
       "en_US": "The path you chose leads to glory."
-    },
-    {
-      "id": "TeamGalacticEternaBuilding1F_Text_PlayerUsedTheSecretKey",
-      "en_US": "{STRVAR_1 3, 0, 0} used the {STRVAR_1 8, 1, 0}!\r"
-    },
-    {
-      "id": "TeamGalacticEternaBuilding1F_Text_EntranceToASecretRoom",
-      "en_US": "It’s the entrance to a secret room!"
     }
   ]
 }
