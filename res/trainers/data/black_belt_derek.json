@@ -4,17 +4,36 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_COMBUSKEN",
             "form": 0,
-            "level": 26,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 35,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_BRICK_BREAK",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_THUNDER_PUNCH"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HITMONLEE",
+            "form": 0,
+            "level": 35,
+            "item": "ITEM_BLACK_BELT",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],

@@ -393,6 +393,59 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 - `mira_wayward_cave` is the player's partner, so she has no moves that hit the player's Pokemon.
 - The Pokemon Center daily trainers are here because their first battle unlocks at Route 207.
 - `camper_drew` and `picnicker_cheyenne` only stand in the unused Diamond/Pearl version of the gym, so they were left alone.
+- **Trainers between Fantina and Maylene (proposed teams, applied, not tested in game):** 43 trainers. Route trainers are
+  Lv32-35 with IVs of 10, aces and the mansion's hosts have IVs of 14-20, and gym trainers are Lv35-36 with IVs of 19-24 and chosen natures.
+  - Heracross is gone from Collector Fernando and Black Belt Jeffery (rule 12).
+  - Each of the mansion's five maids has one Pokemon with no healing or held item. The player must beat all five in exactly 5 to 9
+    turns in total, so bigger teams would make that impossible.
+  - Breeders Albert, Jennifer and Amber have four baby Pokemon each; everyone else keeps to the 1-3 above (rule 2).
+  - Twins, couples and Belle & Pa stay at one Pokemon each, as in RP.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Route 209 | `breeder_albert` | 32 | Tyrogue, Chingling, Mime Jr, Bonsly |
+  | Route 209 | `breeder_jennifer` | 32 | Azurill, Budew, Igglybuff, Smoochum |
+  | Route 209 | `poke_kid_danielle` | 33 | Pichu, Pikachu, Raichu |
+  | Route 209 | `cowgirl_shelley` | 33 | Stantler, Ponyta |
+  | Route 209 | `jogger_raul` | 33 | Staravia, Floatzel |
+  | Route 209 | `jogger_richard` | 33 | Manectric, Dodrio |
+  | Route 209 | `young_couple_ty_and_sue` | 33 | Volbeat, Illumise |
+  | Route 209 | `twins_emma_and_lil` | 33 | Vaporeon, Flareon |
+  | Lost Tower | `roughneck_kirby` | 33 | Clefable, Cubone |
+  | Lost Tower | `pokefan_leonard` | 33 | Pachirisu, Minun, Plusle |
+  | Lost Tower | `pokefan_rebekah` | 33 | Clefairy, Wailmer, Sudowoodo |
+  | Lost Tower | `youngster_oliver` | 33 | Whiscash, Chatot, Mothim |
+  | Lost Tower | `belle_and_pa_beth_and_bob` | 34 | Ponyta, Flaaffy |
+  | Lost Tower | `young_couple_mike_and_nat` | 34 | Murkrow, Misdreavus |
+  | Solaceon Ruins | `ruin_maniac_karl` | 34 | Baltoy, Unown, Graveler |
+  | Route 210 South | `twins_teri_and_tia` | 34 | Furret, Linoone |
+  | Route 210 South | `breeder_kahlil` | 34 | Riolu, Elekid, Munchlax |
+  | Route 210 South | `breeder_amber` | 34 | Mantyke, Magby, Togepi, Wynaut |
+  | Route 210 South | `belle_and_pa_ava_and_matt` | 34 | Tauros, Miltank |
+  | Route 210 South | `rancher_marco` | 34 | Donphan, Ponyta |
+  | Route 210 South | `jogger_wyatt` | 34 | Ledian, Electrode |
+  | Route 210 South | `collector_fernando` | 34 | Omanyte, Kecleon, Dragonair |
+  | Route 210 South | `collector_edwin` | 34 | Vespiquen, Shelgon, Munchlax |
+  | Route 210 South | `waitress_kati` | 34 | Clefable, Miltank |
+  | Route 215 | `black_belt_gregory` | 35 | Primeape, Hitmonchan |
+  | Route 215 | `black_belt_nathaniel` | 35 | Hitmontop, Croagunk, Machoke |
+  | Route 215 | `black_belt_derek` | 35 | Combusken, Hitmonlee |
+  | Route 215 | `jogger_scott` | 35 | Growlithe, Staraptor |
+  | Route 215 | `jogger_craig` | 35 | Luxray, Swellow |
+  | Route 215 | `ruin_maniac_calvin` | 35 | Kabuto, Marowak, Rampardos |
+  | Route 215 | `ace_trainer_dennis` | 35 | Gligar, Gyarados, Drifblim |
+  | Route 215 | `ace_trainer_maya` | 35 | Roserade, Lickitung, Gardevoir |
+  | Veilstone Gym | `black_belt_colby` | 35 | Meditite, Croagunk, Machoke |
+  | Veilstone Gym | `black_belt_darren` | 35 | Machoke, Breloom, Primeape |
+  | Veilstone Gym | `black_belt_rafael` | 35 | Hitmontop, Hitmonlee, Hitmonchan |
+  | Veilstone Gym | `black_belt_jeffery` | 36 | Hariyama, Poliwrath, Gallade |
+  | Pokemon Mansion | `maid_belinda` | 33 | Clefairy |
+  | Pokemon Mansion | `maid_sophie` | 33 | Jigglypuff |
+  | Pokemon Mansion | `maid_emily` | 34 | Delcatty |
+  | Pokemon Mansion | `maid_elena` | 34 | Togetic |
+  | Pokemon Mansion | `maid_clare` | 35 | Clefable |
+  | Pokemon Mansion | `rich_boy_liam` | 35 | Persian, Chansey |
+  | Pokemon Mansion | `lady_celeste` | 35 | Milotic, Chansey |
 
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.

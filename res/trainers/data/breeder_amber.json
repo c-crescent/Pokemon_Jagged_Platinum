@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_BREEDER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_MANTYKE",
+            "form": 0,
+            "level": 34,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_HAZE"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MAGBY",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 34,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_FLARE_BLITZ",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_CROSS_CHOP",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_TOGEPI",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 34,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_PSYCHIC",
+                "MOVE_FLAMETHROWER",
+                "MOVE_WATER_PULSE",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WYNAUT",
+            "form": 0,
+            "level": 34,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_COUNTER",
+                "MOVE_MIRROR_COAT",
+                "MOVE_ENCORE",
+                "MOVE_DESTINY_BOND"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
