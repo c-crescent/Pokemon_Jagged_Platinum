@@ -25,7 +25,8 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 ### Johto
 
 - [x] **Raikou**. After telling Prof. Rowan about the Distortion World, Lv60 on the Rock Climb ledge at the west end of Route 208.
-- [ ] **Entei**. RP: Lv60 on Route 211 (East), after the Distortion World.
+- [x] **Entei** (Route 211 East). After the Distortion World, tell Prof. Rowan in Sandgem Town, then use Rock Smash and
+  Rock Climb to reach the ledge at the top of the route.
 - [ ] **Suicune**. RP: Lv60 on Route 213, after the Distortion World.
 - [ ] **Lugia**. RP: Lv70 on Route 220 after the credits. Show Prof. Oak the three legendary birds for the Silver Wing.
 - [ ] **Ho-Oh**. RP: Lv70 at the top of the Lost Tower after the credits. Get the Silver Wing, then show Prof. Oak Raikou, Entei

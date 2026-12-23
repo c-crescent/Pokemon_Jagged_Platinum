@@ -29,6 +29,7 @@ are listed here.
 - Mesprit (level 50) and Cresselia (level 68, was 50) are battled where they stand, in Verity Cavern and on Fullmoon Island. Cresselia leaves the Lunar Wing behind after the first battle, caught or not.
 - Articuno (Mt. Coronet's snowy slopes), Zapdos (the island behind the Valley Windworks) and Moltres (Victory Road 1F) appear at level 60 once Prof. Oak in Eterna City mentions them, and have new overworld sprites.
 - Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
+- Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 
