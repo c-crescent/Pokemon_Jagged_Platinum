@@ -28,7 +28,7 @@ README, changelog and source searches, not in game.
 - [ ] "What's catchable here" list with caught markers, like a simple DexNav. Largest job.
 - [ ] Register several key items.
 - [ ] No poison damage while walking (Gen 5). It currently drains to 1 HP. Small.
-- [x] Faster egg hatching and production (both now take one step).
+- [x] Faster egg hatching and production (Eggs hatch within 255 steps, and the Day Care has one ready on the next step).
 - [ ] Shiny Charm as a dex completion reward.
 
 ## Suggested first batch

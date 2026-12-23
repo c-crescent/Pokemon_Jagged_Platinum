@@ -25,7 +25,7 @@ are listed here.
 
 ### Updated
 
-- Every Egg now hatches on the first step taken with it, one Egg per step. Flame Body and Magma Armor no longer affect hatching.
+- New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.
 - The Day Care now has an Egg ready on the next step whenever the two Pokémon in it are compatible and no Egg is already waiting.
 - Fixed the descriptions of Double Slap, Fury Swipes, Rapid Spin, Knock Off and Extreme Speed to match what they do.
 - NeverMeltIce now works like an evolution stone: use it on Eevee at any time of day to get Glaceon, instead of leveling up Eevee while it holds it by day. It still boosts Ice-type moves when held.

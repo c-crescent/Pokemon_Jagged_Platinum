@@ -784,6 +784,25 @@ void Daycare_GiveEggFromDaycare(Daycare *daycare, Party *party, TrainerInfo *tra
     Heap_Free(mon);
 }
 
+static int Party_GetEggCyclesToSubtract(Party *party)
+{
+    u8 i;
+    u8 ability;
+    int partyCount = Party_GetCurrentCount(party);
+
+    for (i = 0; i < partyCount; i++) {
+        if (Pokemon_GetValue(Party_GetPokemonBySlotIndex(party, i), MON_DATA_SANITY_IS_EGG, NULL) == FALSE) {
+            ability = Pokemon_GetValue(Party_GetPokemonBySlotIndex(party, i), MON_DATA_ABILITY, NULL);
+
+            if ((ability == ABILITY_MAGMA_ARMOR) || (ability == ABILITY_FLAME_BODY)) {
+                return 2;
+            }
+        }
+    }
+
+    return 1;
+}
+
 static u8 Egg_AreEggGroupsCompatible(u16 *eggGroupSlots1, u16 *eggGroupSlots2)
 {
     int i, j;
@@ -867,9 +886,44 @@ static u8 Daycare_GetCompatibilityScore(Daycare *daycare)
     return BoxMon_GetPairDaycareCompatibilityScore(parents);
 }
 
-BOOL Daycare_Update(Daycare *daycare, Party *party)
+static const u16 sEggCycleSpecialDates[] = {
+    (100 * 1 + 12), // Jan 1st, New Years
+    (100 * 2 + 14), // Feb 14th, Valentine's Day
+    (100 * 3 + 3), // March 3rd
+    (100 * 4 + 1), // April 1st, April Fools
+    (100 * 5 + 1), // May 1st, Emerald US release date
+    (100 * 6 + 11), // June 11th
+    (100 * 7 + 7), // July 7th
+    (100 * 8 + 21), // August 21st
+    (100 * 9 + 7), // September 7th
+    (100 * 9 + 28), // September 28th, Diamond/Pearl JP release date
+    (100 * 11 + 21), // November 21st, Ruby/Sapphire JP release date
+    (100 * 12 + 14), // December 14th, Crystal JP release date
+};
+
+static int Daycare_GetEggCycleLength(FieldSystem *fieldSystem)
 {
-    u32 i, monCount;
+    int date = FieldSystem_GetMonth(fieldSystem) * 100 + FieldSystem_GetDayOfMonth(fieldSystem);
+    int i;
+
+    if (FieldSystem_HasPenalty(fieldSystem)) {
+        return 255;
+    }
+
+    for (i = 0; i < NELEMS(sEggCycleSpecialDates); i++) {
+        if (sEggCycleSpecialDates[i] == date) {
+            return 230;
+        }
+    }
+
+    return 255;
+}
+
+BOOL Daycare_Update(Daycare *daycare, Party *party, FieldSystem *fieldSystem)
+{
+    u32 i, eggCycles, monCount;
+    u32 steps;
+    int toSubtract;
     BoxPokemon *boxMon[NUM_DAYCARE_MONS];
 
     Daycare_CopyDaycareMonToBoxMonArray(daycare, boxMon);
@@ -890,18 +944,35 @@ BOOL Daycare_Update(Daycare *daycare, Party *party)
         }
     }
 
-    // Eggs hatch on the first step taken with them, whatever their species.
-    for (i = 0; i < Party_GetCurrentCount(party); i++) {
-        Pokemon *mon = Party_GetPokemonBySlotIndex(party, i);
+    steps = Daycare_GetStepCounter(daycare);
+    Daycare_SetStepCounter(daycare, ++steps);
 
-        if (Pokemon_GetValue(mon, MON_DATA_IS_EGG, NULL)) {
-            if (Pokemon_GetValue(mon, MON_DATA_CHECKSUM_FAILED, NULL)) {
-                continue;
+    if (steps == Daycare_GetEggCycleLength(fieldSystem)) {
+        Daycare_SetStepCounter(daycare, 0);
+        toSubtract = Party_GetEggCyclesToSubtract(party);
+
+        for (i = 0; i < Party_GetCurrentCount(party); i++) {
+            Pokemon *mon = Party_GetPokemonBySlotIndex(party, i);
+
+            if (Pokemon_GetValue(mon, MON_DATA_IS_EGG, NULL)) {
+                if (Pokemon_GetValue(mon, MON_DATA_CHECKSUM_FAILED, NULL)) {
+                    continue;
+                }
+
+                eggCycles = Pokemon_GetValue(mon, MON_DATA_FRIENDSHIP, NULL);
+
+                if (eggCycles != 0) {
+                    if (eggCycles >= toSubtract) {
+                        eggCycles -= toSubtract;
+                    } else {
+                        eggCycles--;
+                    }
+
+                    Pokemon_SetValue(mon, MON_DATA_FRIENDSHIP, (u8 *)&eggCycles);
+                } else {
+                    return TRUE;
+                }
             }
-
-            u8 eggCycles = 0;
-            Pokemon_SetValue(mon, MON_DATA_FRIENDSHIP, &eggCycles);
-            return TRUE;
         }
     }
 
