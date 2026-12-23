@@ -304,7 +304,7 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 | **Route 212 North** | |
 | `rich_boy_jason` | Azumarill 29, Prinplup 29 |
 | `lady_melissa` | Jumpluff 28, Cherrim 29 |
-| `gentleman_jeremy` | Stantler 28, Chatot 29 |
+| `gentleman_jeremy` | Stantler 28, Persian 29 |
 | `socialite_reina` | Delcatty 29, Roselia 29 |
 | `policeman_bobby` | Noctowl 28, Machoke 29 |
 | `policeman_alex` | Machoke 28, Manectric 29 |

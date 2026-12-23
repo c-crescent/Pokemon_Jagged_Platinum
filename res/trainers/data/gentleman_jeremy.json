@@ -14,7 +14,7 @@
             "species": "SPECIES_STANTLER",
             "form": 0,
             "level": 28,
-            "item": "ITEM_SILK_SCARF",
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
                 "MOVE_TAKE_DOWN",
                 "MOVE_EARTHQUAKE",
@@ -25,18 +25,18 @@
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_CHATOT",
+            "species": "SPECIES_PERSIAN",
             "form": 0,
             "level": 29,
-            "item": "ITEM_SHARP_BEAK",
+            "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_CHATTER",
-                "MOVE_HEAT_WAVE",
-                "MOVE_U_TURN",
-                "MOVE_TAUNT"
+                "MOVE_FAKE_OUT",
+                "MOVE_SLASH",
+                "MOVE_BITE",
+                "MOVE_U_TURN"
             ],
             "iv_scale": 76,
-            "ball_seal": 22
+            "ball_seal": 0
         }
     ],
     "messages": [
