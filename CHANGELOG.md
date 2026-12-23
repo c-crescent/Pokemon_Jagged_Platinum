@@ -28,6 +28,7 @@ are listed here.
 - Stark Mountain now hides one of each Plate: 15 new hidden items join the Flame Plate that was already there.
 - Mesprit (level 50) and Cresselia (level 68, was 50) are battled where they stand, in Verity Cavern and on Fullmoon Island. Cresselia leaves the Lunar Wing behind after the first battle, caught or not.
 - Articuno (Mt. Coronet's snowy slopes), Zapdos (the island behind the Valley Windworks) and Moltres (Victory Road 1F) appear at level 60 once Prof. Oak in Eterna City mentions them, and have new overworld sprites.
+- Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

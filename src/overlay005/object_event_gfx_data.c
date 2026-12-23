@@ -672,6 +672,7 @@ const ObjectEventGfxRendererEntry gObjectEventGfxRenderersTable[] = {
     OBJ_EVENT_RENDERER(ARTICUNO,                              &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(ZAPDOS,                                &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(MOLTRES,                               &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(SUICUNE,                               &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(SENTINEL_ID,                           NULL)
 };
 
@@ -1119,6 +1120,7 @@ const ObjectEventGfxFileEntry gObjectEventGfxTexturesTable[] = {
     OBJ_EVENT_TEXTURE(ARTICUNO,                             articuno_nsbtx),
     OBJ_EVENT_TEXTURE(ZAPDOS,                               zapdos_nsbtx),
     OBJ_EVENT_TEXTURE(MOLTRES,                              moltres_nsbtx),
+    OBJ_EVENT_TEXTURE(SUICUNE,                              suicune_nsbtx),
     OBJ_EVENT_TEXTURE(SENTINEL_ID,                          0)
 };
 
@@ -1783,6 +1785,7 @@ const ObjectEventGfxModelAnimEntry gObjectEventGfxModelAnimsTable[] = {
     OBJ_EVENT_MODEL_ANIM(ARTICUNO,                             GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(ZAPDOS,                               GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(MOLTRES,                              GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(SUICUNE,                              GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(SENTINEL_ID,                          SENTINEL_ID,                SENTINEL_ID,        NULL)
 };
 
@@ -2054,6 +2057,7 @@ const ObjectEventGfxRenderDetailsEntry gObjectEventGfxRenderDetailsTable[] = {
     OBJ_EVENT_DETAILS(ARTICUNO,                             BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(ZAPDOS,                               BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(MOLTRES,                              BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(SUICUNE,                              BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(SENTINEL_ID,                          NONE,       .hasShadow = FALSE, .trackType = TRACK_TYPE_NONE,      .hasReflection = FALSE )
 };
 

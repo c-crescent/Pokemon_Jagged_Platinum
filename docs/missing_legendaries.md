@@ -26,7 +26,8 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 
 - [ ] **Raikou**. RP: Lv60 on Route 208, after the Distortion World.
 - [ ] **Entei**. RP: Lv60 on Route 211 (East), after the Distortion World.
-- [ ] **Suicune**. RP: Lv60 on Route 213, after the Distortion World.
+- [x] **Suicune** (Route 213). After telling Prof. Rowan about the Distortion World, use Rock Climb to reach the grassy
+  ledge in the middle of the route.
 - [ ] **Lugia**. RP: Lv70 on Route 220 after the credits. Show Prof. Oak the three legendary birds for the Silver Wing.
 - [ ] **Ho-Oh**. RP: Lv70 at the top of the Lost Tower after the credits. Get the Silver Wing, then show Prof. Oak Raikou, Entei
   and Suicune for the Rainbow Wing.
