@@ -15,18 +15,18 @@
       ]
     },
     {
-      "id": "MtCoronet1FNorthRoom1_Text_FogIsSoThick",
+      "id": "MtCoronet1FNorthRoom1_Text_CantTellWhichWayToGo",
       "en_US": [
-        "Grunt 1: The fog is so thick ahead\n",
-        "I can’t even see my own hand!\r",
-        "Can you use Defog so we can see?\r"
+        "Grunt 1: This cave goes on and on.\n",
+        "I can’t tell which way to go!\r",
+        "Do you have a map we can use?\r"
       ]
     },
     {
-      "id": "MtCoronet1FNorthRoom1_Text_MyPokemonCantUseDefog",
+      "id": "MtCoronet1FNorthRoom1_Text_MapDoesntShowThisPlace",
       "en_US": [
-        "Grunt 2: Hah? The Pokémon they gave me\n",
-        "can’t use Defog, either.\r",
+        "Grunt 2: Hah? The map they gave me\n",
+        "doesn’t show this place, either.\r",
         "I think we’re stuck.\n",
         "Let’s wait till the others get here.\r"
       ]

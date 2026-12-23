@@ -810,8 +810,8 @@ Buck, and the five partners at the Battleground (cap 90).
 - **Volkner and Flint** have six Pokemon each. Flint's Ninetales brings sun with Drought. It powers up Fire moves and lets his team, and none of
   Volkner's, use Solar Beam at once against the Ground, Rock and Water types that beat them.
 - **Route 228 always has a sandstorm in battle.** None of its trainers use a Pokemon with Sand Veil, because it makes the player miss (rule 10).
-- **Victory Road East is foggy until the player uses Defog.** Fog cuts the accuracy of both sides to 60%, as in the original game. The teams there avoid
-  Hi Jump Kick, which hurts the user when it misses.
+- **Victory Road East no longer has fog.** Fog was removed from every map later, so battles there run at normal accuracy. The teams were built while
+  fog still cut accuracy to 60%, so they avoid Hi Jump Kick, which hurts the user when it misses.
 - Heracross is gone from Black Belt Willie (rule 12).
 - Dialogue is respected: Dwayne talks about Pickup, Audrey is from Hoenn, Graham has Pokemon that evolve through friendship, Griffin trained under a waterfall,
   and Monique, who runs out of items, has only berries.
