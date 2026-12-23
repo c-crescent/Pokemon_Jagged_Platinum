@@ -35,6 +35,20 @@
             ],
             "iv_scale": 40,
             "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MUDKIP",
+            "form": 0,
+            "level": 18,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_WATERFALL",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_ICY_WIND",
+                "MOVE_SECRET_POWER"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
         }
     ],
     "messages": [

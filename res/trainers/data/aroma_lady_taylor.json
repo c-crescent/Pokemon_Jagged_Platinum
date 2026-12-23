@@ -36,6 +36,20 @@
             ],
             "iv_scale": 40,
             "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ODDISH",
+            "form": 0,
+            "level": 16,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_GIGA_DRAIN",
+                "MOVE_ACID",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
         }
     ],
     "messages": [

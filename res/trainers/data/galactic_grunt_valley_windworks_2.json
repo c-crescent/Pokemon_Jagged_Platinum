@@ -35,6 +35,20 @@
             ],
             "iv_scale": 0,
             "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PINECO",
+            "form": 0,
+            "level": 17,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_BUG_BITE",
+                "MOVE_RAPID_SPIN",
+                "MOVE_PAYBACK"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
         }
     ],
     "messages": [
