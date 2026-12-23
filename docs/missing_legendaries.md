@@ -29,9 +29,8 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
   Rock Climb to reach the ledge at the top of the route.
 - [x] **Suicune** (Route 213). After telling Prof. Rowan about the Distortion World, use Rock Climb to reach the grassy
   ledge in the middle of the route.
-- [ ] **Lugia**. RP: Lv70 on Route 220 after the credits. Show Prof. Oak the three legendary birds for the Silver Wing.
-- [ ] **Ho-Oh**. RP: Lv70 at the top of the Lost Tower after the credits. Get the Silver Wing, then show Prof. Oak Raikou, Entei
-  and Suicune for the Rainbow Wing.
+- [x] **Lugia** (Route 220, southern island). After the credits, catch Articuno, Zapdos and Moltres, then tell Prof. Oak in Eterna City.
+- [x] **Ho-Oh** (Lost Tower 5F). After the credits, catch Raikou, Entei and Suicune, then tell Prof. Oak in Eterna City.
 - [ ] **Celebi**. RP: Lv40 in Eterna Forest. Take the GS Ball from the Celestic Town shrine, then win eight small battles at portals.
 
 ### Hoenn

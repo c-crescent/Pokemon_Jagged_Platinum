@@ -421,6 +421,8 @@ field_sprites_textures_two_frame_pokemon = [
     { 'file': 'pokemon/raikou.png' ,'basename': 'raikou' },
     { 'file': 'pokemon/entei.png' ,'basename': 'entei' },
     { 'file': 'pokemon/suicune.png' ,'basename': 'suicune' },
+    { 'file': 'pokemon/lugia.png' ,'basename': 'lugia' },
+    { 'file': 'pokemon/ho_oh.png' ,'basename': 'ho_oh' },
 ]
 
 field_sprites_nsbtxs += custom_target(

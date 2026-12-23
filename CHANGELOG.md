@@ -32,6 +32,7 @@ are listed here.
 - Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
 - Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
 - Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
+- Lugia (Route 220) and Ho-Oh (top floor of the Lost Tower) can be caught at level 70 after the credits. Prof. Oak in Eterna City mentions Lugia once you have caught the three legendary birds, and Ho-Oh once you have caught Raikou, Entei and Suicune. Both have new overworld sprites and come back until you catch them.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

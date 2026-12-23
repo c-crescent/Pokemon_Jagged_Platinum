@@ -71,9 +71,48 @@
         "How goes it?\r",
         "What’s that? You’ve caught ARTICUNO,\n",
         "ZAPDOS, and MOLTRES?!\r",
-        "Now that is incredible!\r",
-        "Well, then, allow me to examine your\n",
-        "Pokédex.\r"
+        "Now that is incredible!\r"
+      ]
+    },
+    {
+      "id": "EternaCitySouthHouse_Text_SightingOfLugia",
+      "en_US": [
+        "Oak: I’ve also heard a curious rumor.\r",
+        "A great silver Pokémon was seen on\n",
+        "Route 220, resting on a small island\f",
+        "near the southern edge.\r",
+        "It can only be LUGIA! They say it\n",
+        "watches over the legendary birds.\r",
+        "Perhaps it wants to see the Trainer\n",
+        "who won their trust!"
+      ]
+    },
+    {
+      "id": "EternaCitySouthHouse_Text_LugiaReminder",
+      "en_US": [
+        "Oak: LUGIA was seen on a small island\n",
+        "on the southern side of Route 220.\r"
+      ]
+    },
+    {
+      "id": "EternaCitySouthHouse_Text_SightingOfHoOh",
+      "en_US": [
+        "Oak: What’s that? You’ve caught\n",
+        "RAIKOU, ENTEI, and SUICUNE?!\r",
+        "Legend says that HO-OH gave those\n",
+        "three their lives, long ago.\r",
+        "And I’ve heard that a rainbow-colored\n",
+        "Pokémon was seen in the Lost Tower,\f",
+        "on the top floor!\r",
+        "Perhaps HO-OH has followed them to\n",
+        "Sinnoh. You should go and see!"
+      ]
+    },
+    {
+      "id": "EternaCitySouthHouse_Text_HoOhReminder",
+      "en_US": [
+        "Oak: HO-OH was seen on the top floor\n",
+        "of the Lost Tower on Route 209.\r"
       ]
     }
   ]

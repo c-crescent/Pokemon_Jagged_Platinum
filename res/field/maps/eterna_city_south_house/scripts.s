@@ -11,11 +11,59 @@ EternaCitySouthHouse_ProfOak:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     FacePlayer
-    GoToIfSet FLAG_CAUGHT_LEGENDARY_BIRDS, EternaCitySouthHouse_PokedexRatingsCheckOak2
+    GoToIfUnset FLAG_RECEIVED_ETERNA_CITY_SOUTH_HOUSE_UPGRADE, EternaCitySouthHouse_GiveUpgrade
+    GoToIfUnset FLAG_GAME_COMPLETED, EternaCitySouthHouse_LegendaryBirds
+    GoToIfSet FLAG_HO_OH_APPEARED, EternaCitySouthHouse_CheckLugia
+    GoToIfUnset FLAG_CAUGHT_RAIKOU, EternaCitySouthHouse_CheckLugia
+    GoToIfUnset FLAG_CAUGHT_ENTEI, EternaCitySouthHouse_CheckLugia
+    GoToIfUnset FLAG_CAUGHT_SUICUNE, EternaCitySouthHouse_CheckLugia
+    SetFlag FLAG_HO_OH_APPEARED
+    Message EternaCitySouthHouse_Text_SightingOfHoOh
+    GoTo EternaCitySouthHouse_ProfOakEnd
+    End
+
+EternaCitySouthHouse_CheckLugia:
+    GoToIfSet FLAG_LUGIA_APPEARED, EternaCitySouthHouse_Reminders
+    GoToIfSet FLAG_CAUGHT_LEGENDARY_BIRDS, EternaCitySouthHouse_LugiaAppears
+    GoTo EternaCitySouthHouse_Reminders
+    End
+
+EternaCitySouthHouse_LugiaAppears:
+    SetFlag FLAG_LUGIA_APPEARED
+    Message EternaCitySouthHouse_Text_SightingOfLugia
+    GoTo EternaCitySouthHouse_ProfOakEnd
+    End
+
+EternaCitySouthHouse_Reminders:
+    Call EternaCitySouthHouse_LugiaReminder
+    Call EternaCitySouthHouse_HoOhReminder
+    GoTo EternaCitySouthHouse_LegendaryBirds
+    End
+
+EternaCitySouthHouse_LugiaReminder:
+    GoToIfUnset FLAG_LUGIA_APPEARED, EternaCitySouthHouse_ReminderEnd
+    GoToIfSet FLAG_CAUGHT_LUGIA, EternaCitySouthHouse_ReminderEnd
+    Message EternaCitySouthHouse_Text_LugiaReminder
+    Return
+
+EternaCitySouthHouse_HoOhReminder:
+    GoToIfUnset FLAG_HO_OH_APPEARED, EternaCitySouthHouse_ReminderEnd
+    GoToIfSet FLAG_CAUGHT_HO_OH, EternaCitySouthHouse_ReminderEnd
+    Message EternaCitySouthHouse_Text_HoOhReminder
+    Return
+
+EternaCitySouthHouse_ReminderEnd:
+    Return
+
+EternaCitySouthHouse_LegendaryBirds:
+    GoToIfSet FLAG_CAUGHT_LEGENDARY_BIRDS, EternaCitySouthHouse_PokedexRatingsCheckOak
     Call EternaCitySouthHouse_CheckCaughtAllLegendaryBirds
     GoToIfEq VAR_RESULT, TRUE, EternaCitySouthHouse_CaughtAllLegendaryBirds
     GoToIfSet FLAG_LEGENDARY_BIRDS_APPEARED, EternaCitySouthHouse_LegendaryBirdsReminder
-    GoToIfSet FLAG_RECEIVED_ETERNA_CITY_SOUTH_HOUSE_UPGRADE, EternaCitySouthHouse_PokedexRatingsCheckOak
+    GoTo EternaCitySouthHouse_PokedexRatingsCheckOak
+    End
+
+EternaCitySouthHouse_GiveUpgrade:
     BufferPlayerName 0
     Message EternaCitySouthHouse_Text_HowIsYourPokedex
     CloseMessage
@@ -55,11 +103,8 @@ EternaCitySouthHouse_LegendaryBirdsReminder:
 EternaCitySouthHouse_CaughtAllLegendaryBirds:
     Message EternaCitySouthHouse_Text_YouveCaughtLegendaryBirds
     SetFlag FLAG_CAUGHT_LEGENDARY_BIRDS
+    GoToIfSet FLAG_GAME_COMPLETED, EternaCitySouthHouse_LugiaAppears
     CallCommonScript PokedexRatings_CheckNationalDex
-    End
-
-EternaCitySouthHouse_PokedexRatingsCheckOak2:
-    CallCommonScript PokedexRatings_CheckOak
     End
 
 EternaCitySouthHouse_CheckCaughtAllLegendaryBirds:
