@@ -4,12 +4,8 @@
     {
       "id": "CanalaveCityEastHouse_Text_ImTheMoveDeleter",
       "en_US": [
-        "Um...\n",
-        "Who did you say I was again?\r",
-        "...\n",
-        "...\r",
-        "Oh, yes, I remember now!\n",
-        "I’m the Move Deleter!\r"
+        "Um... Who am I? ...Oh, yes! I’m the\n",
+        "Move Deleter!\r"
       ]
     },
     {
@@ -61,9 +57,8 @@
     {
       "id": "CanalaveCityEastHouse_Text_ForgotMoveCompletely",
       "en_US": [
-        "It worked perfectly!\r",
-        "Your Pokémon has forgotten the move\n",
-        "{STRVAR_1 6, 0, 0} completely."
+        "It worked perfectly! The move\n",
+        "{STRVAR_1 6, 0, 0} is forgotten."
       ]
     }
   ]

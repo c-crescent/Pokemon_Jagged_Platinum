@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Team Galactic will take control of\n",
-                "everything!\r",
-                "You can try all you want, but you\n",
-                "can’t do anything alone!\r"
+                "Team Galactic will control everything!\n",
+                "You can’t do anything alone!\r"
             ]
         },
         {

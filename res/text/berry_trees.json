@@ -140,9 +140,7 @@
       "id": "BerryTrees_Text_PlayerPutBerriesInPocket",
       "en_US": [
         "{STRVAR_1 3, 0, 0} put away the {STRVAR_1 8, 1, 0}\n",
-        "in the Bag’s {STRVAR_1 18, 3, 0} Pocket.\r",
-        "The soil returned to its soft and\n",
-        "earthy state."
+        "in the {STRVAR_1 18, 3, 0} Pocket."
       ]
     },
     {

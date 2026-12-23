@@ -56,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What, were you just dawdling around\n",
-                "hoping I’d notice you for a battle?\r",
-                "You know you’re going to get whupped\n",
-                "here, don’t you?\r"
+                "Were you hoping I’d notice you? You’ll\n",
+                "get whupped!\r"
             ]
         },
         {

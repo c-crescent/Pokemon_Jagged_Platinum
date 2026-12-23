@@ -66,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "They were going to close this place\n",
-                "up so no one could get in.\r",
-                "But, they left it open so people and\n",
-                "Pokémon can get together here."
+                "This place was left open so people and\n",
+                "Pokémon can gather."
             ]
         }
     ]

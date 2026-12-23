@@ -18,9 +18,8 @@
     {
       "id": "SafariGame_Text_OutOfRoomForPokemon",
       "en_US": [
-        "Ding-dong!\n",
-        "You’re out of room for more Pokémon.\r",
-        "Your Safari Game is over!"
+        "Ding-dong! You’re out of room! Your\n",
+        "Safari Game is over!"
       ]
     },
     {

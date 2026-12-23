@@ -56,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We spend all our time battling in the\n",
-                "blizzards of Snowpoint City.\r",
-                "We’ll show you how it’s toughened\n",
-                "us up!\r"
+                "Snowpoint City’s blizzards toughened us\n",
+                "up! We’ll show you!\r"
             ]
         },
         {

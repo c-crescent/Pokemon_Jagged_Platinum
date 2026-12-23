@@ -110,9 +110,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What was that about?!\r",
-                "I’m going to get tougher, though!\n",
-                "Tougher with these guys!\n"
+                "What was that about?! I’ll get tougher\n",
+                "with these guys!\n"
             ]
         }
     ]

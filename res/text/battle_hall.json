@@ -4,11 +4,8 @@
     {
       "id": "BattleHall_Text_WelcomeToSingleDoubleChallenge",
       "en_US": [
-        "Welcome to the Battle Hall!\r",
-        "I am your guide to the Single and\n",
-        "Double Battle challenges.\r",
-        "Please be aware that these challenges\n",
-        "are designed for a single Trainer.\r"
+        "Welcome to the Battle Hall! This desk is\n",
+        "for Single and Double Battles.\r"
       ]
     },
     {
@@ -18,37 +15,22 @@
     {
       "id": "BattleHall_Text_ExplainSingleDoubleChallenge",
       "en_US": [
-        "At the Battle Hall, you may take Single\n",
-        "or Double Battle challenges alone.\r",
-        "For the Single Battle challenge, you\n",
-        "enter one Pokémon of at least Lv. 30.\r",
-        "The Double Battle Challenge requires\n",
-        "you to enter two of the same kind of\f",
-        "Pokémon that are at least Lv. 30 each.\r",
-        "Winning-streak records are kept for\n",
-        "individual kinds of Pokémon.\r",
-        "That makes it possible for any kind of\n",
-        "Pokémon to aim for no. 1.\r",
-        "When you enter the Hall, you will be\n",
-        "asked to choose the type and rank of\f",
-        "the Pokémon you want to battle.\r",
-        "If you manage to win ten matches in\n",
-        "a row, you will earn Battle Points (BP).\r",
-        "If you want to interrupt your\n",
-        "challenge, please save the game.\r",
-        "If you don’t save, you will be\n",
-        "disqualified from your challenge.\r",
-        "Please be aware of that!\r"
+        "Enter one Pokémon of Lv.\r",
+        "30 or higher, or two of the same kind\n",
+        "for Double Battles.\r",
+        "You choose the opponent’s type and\n",
+        "rank.\r",
+        "Streaks are kept for each kind of\n",
+        "Pokémon.\r",
+        "Win ten in a row to earn BP. Save if you\n",
+        "stop partway, or you’ll be disqualified!\r"
       ]
     },
     {
       "id": "BattleHall_Text_WelcomeToMultiChallenge",
       "en_US": [
-        "Welcome to the Battle Hall!\r",
-        "I am your guide to the Multi Battle\n",
-        "challenge.\r",
-        "Please be aware that this challenge\n",
-        "requires two Trainers.\r"
+        "Welcome to the Battle Hall! This desk is\n",
+        "for two-player Multi Battles.\r"
       ]
     },
     {
@@ -61,17 +43,12 @@
     {
       "id": "BattleHall_Text_ExplainMultiChallenge",
       "en_US": [
-        "You may team up with a friend for a\n",
-        "Multi Battle challenge using the\r",
-        "same kind of Pokémon that are at\n",
-        "least Lv. 30 each.\r",
-        "When you enter the Hall, you will be\n",
-        "asked to choose the type and rank of\f",
-        "the Pokémon you want to battle.\r",
-        "If you manage to win ten matches in\n",
-        "a row, you will earn Battle Points (BP).\r",
-        "Please note: a Battle Hall Multi Battle\n",
-        "challenge can’t be interrupted.\r"
+        "You and a friend each enter the same\n",
+        "kind of Pokémon, Lv. 30 or higher.\r",
+        "You choose the opponent’s type and\n",
+        "rank. Win ten in a row to earn BP.\r",
+        "A Multi Battle challenge can’t be\n",
+        "interrupted.\r"
       ]
     },
     {
@@ -97,27 +74,22 @@
     {
       "id": "BattleHall_Text_MustSaveBeforeResuming",
       "en_US": [
-        "We’ve missed you!\r",
-        "You must save the game before you\n",
-        "resume your challenge. Please wait."
+        "Welcome back! We must save before you\n",
+        "resume."
       ]
     },
     {
       "id": "BattleHall_Text_DidntSaveBeforeQuit",
       "en_US": [
-        "Excuse me!\r",
-        "You didn’t save before you quit your\n",
-        "challenge last time.\r",
-        "Because of that, you have been\n",
-        "disqualified from your challenge!\r"
+        "You didn’t save before you quit, so\n",
+        "you’ve been disqualified!\r"
       ]
     },
     {
       "id": "BattleHall_Text_PrintForVictory",
       "en_US": [
-        "Congratulations!\r",
-        "In honor of your victory, we present\n",
-        "you this commemorative print!\r"
+        "Congratulations! Please take this\n",
+        "commemorative print!\r"
       ]
     },
     {
@@ -193,10 +165,8 @@
     {
       "id": "BattleHall_Text_BecomeLeaderOrJoinGroup",
       "en_US": [
-        "One Trainer should select\n",
-        "“BECOME LEADER.”\r",
-        "The other Trainer must select\n",
-        "“JOIN GROUP.”"
+        "One Trainer picks “BECOME LEADER,” the\n",
+        "other “JOIN GROUP.”"
       ]
     },
     {
@@ -223,27 +193,19 @@
     {
       "id": "BattleHall_Text_DeleteOngoingStreak",
       "en_US": [
-        "There is an ongoing winning streak\n",
-        "saved for {STRVAR_1 0, 0, 0}.\r",
-        "Delete this record and start a new\n",
-        "challenge with {STRVAR_1 0, 1, 0}?"
+        "{STRVAR_1 0, 0, 0} has a streak saved.\r",
+        "Delete it and start with {STRVAR_1 0, 1, 0}?"
       ]
     },
     {
       "id": "BattleHall_Text_NeedOneLvl30Pokemon",
-      "en_US": [
-        "Excuse me!\r",
-        "You don’t have a single eligible Pokémon\n",
-        "of at least Lv. 30!\r"
-      ]
+      "en_US": "You need a Pokémon of at least Lv. 30!\r"
     },
     {
       "id": "BattleHall_Text_NeedTwoLvl30Pokemon",
       "en_US": [
-        "Excuse me!\r",
-        "For Double Battles, you must have two\n",
-        "of the same kind of Pokémon that are\f",
-        "at least Lv. 30 each.\r"
+        "You need two of the same kind of\n",
+        "Pokémon, both at least Lv. 30.\r"
       ]
     },
     {
@@ -448,11 +410,8 @@
     {
       "id": "BattleHall_Text_MultiChallengeMustUseSamePokemon",
       "en_US": [
-        "The Battle Hall Multi Battle challenge\n",
-        "requires both partners to enter the\f",
-        "same kind of Pokémon.\r",
-        "Please confer with your friend and\n",
-        "choose the same kind of Pokémon.\r"
+        "Both partners must enter the same kind\n",
+        "of Pokémon.\r"
       ]
     },
     {
@@ -462,33 +421,22 @@
     {
       "id": "BattleHall_Text_StartWithHardMatchups",
       "en_US": [
-        "When it comes to food, this Hiker\n",
-        "chows down on the favorites first.\r",
-        "But here, I start with types that my\n",
-        "Pokémon doesn’t like. Why?\r",
-        "Because the opposition goes up in level\n",
-        "as you progress."
+        "Opponents’ levels rise, so I start with\n",
+        "the types my Pokémon dislikes."
       ]
     },
     {
       "id": "BattleHall_Text_TryForARecord",
       "en_US": [
-        "That opulent stage!\n",
-        "Every Pokémon can get up there.\r",
-        "Yes! You can try for a record with\n",
-        "your one favorite Pokémon.\r",
-        "Even a Pokémon that’s not considered a\n",
-        "good battler can make a challenge."
+        "Any Pokémon can shine on that stage,\n",
+        "even one that’s no great battler!"
       ]
     },
     {
       "id": "BattleHall_Text_PachirisusACutie",
       "en_US": [
-        "Pachipachi...\r",
-        "My PACHIRISU is a cutie, but he’s even\n",
-        "battled the Brain here.\r",
-        "The Brain will take your Pokémon on at\n",
-        "the same level, to be fair."
+        "My PACHIRISU battled the Brain! The\n",
+        "Brain matches your Pokémon’s level."
       ]
     },
     {
@@ -498,84 +446,57 @@
     {
       "id": "BattleHall_Text_TryDifferentPokemon",
       "en_US": [
-        "You should try the Battle Hall with\n",
-        "different kinds of Pokémon, too.\r",
-        "Doing that, you’ll be building your\n",
-        "overall record as well."
+        "Use many kinds of Pokémon to build your\n",
+        "overall record, too."
       ]
     },
     {
       "id": "BattleHall_Text_TrySameSpeciesDifferentMoves",
       "en_US": [
-        "There’s a key point to keep in mind\n",
-        "here.\r",
-        "If it’s the same kind of Pokémon, you\n",
-        "can enter different ones.\r",
-        "That means you can have different ones\n",
-        "knowing different types of moves.\r",
-        "That could make it easier to win against\n",
-        "certain types."
+        "You can bring another of the same kind,\n",
+        "with moves for a certain type."
       ]
     },
     {
       "id": "BattleHall_Text_CroagunkHasTwoTypes",
       "en_US": [
-        "You know how CROAGUNK has two types:\n",
-        "Poison and Fighting?\r",
-        "That means it can appear as a Poison\n",
-        "type and as a Fighting type."
+        "CROAGUNK is Poison and Fighting, so it\n",
+        "can appear as either type."
       ]
     },
     {
       "id": "BattleHall_Text_MysteriousMaid",
       "en_US": [
-        "Ohoho! Ohohohoho!\n",
-        "I’m the mysterious maid!\r",
-        "And what is mysterious about me is the\n",
-        "mysterious part!\r",
-        "And now, a piece of advice.\r",
-        "At the Battle Hall, the opposing\n",
-        "Pokémon are matched in level to yours.\r",
-        "That way, you can make challenges\n",
-        "without worrying about levels."
+        "I’m the mysterious maid! Opponents\n",
+        "here match your Pokémon’s level."
       ]
     },
     {
       "id": "BattleHall_Text_CompeteWithAFriend",
       "en_US": [
-        "There’s this game that I’m totally into\n",
-        "right now.\r",
-        "My friend and I started challenges\n",
-        "with identical conditions.\r",
-        "We’re competing over who can stretch\n",
-        "their win streak the longest. It’s fun!"
+        "My friend and I are racing for the\n",
+        "longest win streak. It’s fun!"
       ]
     },
     {
       "id": "BattleHall_Text_RecordKeeperIntro",
       "en_US": [
-        "I keep track of the total number of\n",
-        "wins from your longest Single Battle\f",
-        "win streaks at the Battle Hall.\r",
-        "To explain, I add only the longest win\n",
-        "streaks of each kind of Pokémon."
+        "I add up the longest Single Battle win\n",
+        "streak of each kind of Pokémon."
       ]
     },
     {
       "id": "BattleHall_Text_StreakRecordIsX",
       "en_US": [
-        "When your total win-streak record hits\n",
-        "certain figures, you will earn BP as\f",
-        "rewards.\r",
-        "{STRVAR_1 3, 0, 0}, your total win-streak\n",
-        "record is presently {STRVAR_1 55, 1, 0}.\r"
+        "Your total earns you BP at certain\n",
+        "marks.\r",
+        "{STRVAR_1 3, 0, 0}, it’s now {STRVAR_1 55, 1, 0}.\r"
       ]
     },
     {
       "id": "BattleHall_Text_BPRewardForStreak",
       "en_US": [
-        "Your total win-streak record has\n",
-        "reached {STRVAR_1 55, 2, 0}.\f",
+        "Your total has reached {STRVAR_1 55, 2, 0}.\n",
         "Here is your BP reward.\r"
       ]
     },
@@ -594,295 +515,195 @@
       "id": "BattleHall_Text_RecordStandsAtX",
       "en_US": [
         "{STRVAR_1 3, 0, 0}, your total win-streak\n",
-        "record stands at {STRVAR_1 55, 1, 0}.\r"
+        "record is {STRVAR_1 55, 1, 0}.\r"
       ]
     },
     {
       "id": "BattleHall_Text_FantasticRecord",
       "en_US": [
         "{STRVAR_1 3, 0, 0}, your total win-streak\n",
-        "record stands at {STRVAR_1 55, 1, 0}.\r",
-        "...My goodness!\n",
-        "That’s a fantastic record!"
+        "record is {STRVAR_1 55, 1, 0}.\r",
+        "That’s fantastic!"
       ]
     },
     {
       "id": "BattleHall_Text_Winston0Species",
       "en_US": [
-        "Winston: The Battle Hall’s been kind of\n",
-        "boring lately.\r",
-        "There haven’t been any dazzling\n",
-        "challengers who can electrify crowds.\r",
-        "The kind of challenger who can beat the\n",
-        "Brain... Aren’t there any around?"
+        "Winston: No dazzling challengers lately.\n",
+        "Can’t anyone beat the Brain?"
       ]
     },
     {
       "id": "BattleHall_Text_Winston1Species",
       "en_US": [
-        "Winston: Let me take a wild guess.\n",
-        "Are you getting into the Battle Hall?\f",
-        "It’s addictively fun, huh?\r",
+        "Winston: Getting into the Battle Hall?\r",
         "The more you win, the more kinds of\n",
-        "Pokémon you get to see, too."
+        "Pokémon you see."
       ]
     },
     {
       "id": "BattleHall_Text_Winston11Species",
       "en_US": [
-        "Winston: ...\n",
-        "...Oh, sorry for staring!\r",
-        "I saw you on stage the last time.\n",
-        "You’ve got some star quality.\r",
-        "I think I’m going to keep an eye on you.\n",
-        "There’s real charisma there."
+        "Winston: Oh, sorry for staring! You’ve\n",
+        "got star quality on stage."
       ]
     },
     {
       "id": "BattleHall_Text_Winston31Species",
       "en_US": [
-        "Winston: I check you out every time\n",
-        "you get up on stage.\r",
-        "You’re fun to watch, let me tell you.\r",
-        "Now I’m always looking forward to\n",
-        "seeing the combo of you and your\f",
-        "Pokémon on stage."
+        "Winston: I always look forward to\n",
+        "seeing you on stage."
       ]
     },
     {
       "id": "BattleHall_Text_Winston51Species",
       "en_US": [
-        "Winston: Hey, there!\n",
-        "What are you going to do this time?\r",
-        "Which Pokémon are you going for a\n",
-        "record with next?\r",
-        "When I get to thinking about that,\n",
-        "I get too wound up to sleep at night.\r",
-        "That’s why I’ve been sleeping in lately!"
+        "Winston: Which Pokémon is next? I’m too\n",
+        "wound up to sleep!"
       ]
     },
     {
       "id": "BattleHall_Text_Winston101Species",
       "en_US": [
-        "Winston: Awesome!\n",
-        "Seriously awesome!\f",
-        "You’re beyond awesome, even!\r",
-        "The love you show so many Pokémon...\n",
-        "It’s no easy feat, I can tell ya!"
+        "Winston: You’re beyond awesome! You\n",
+        "show so many Pokémon love!"
       ]
     },
     {
       "id": "BattleHall_Text_Winston151Species",
       "en_US": [
-        "Winston: I’ve never seen Pokémon\n",
-        "battle as enjoyably as yours do.\r",
-        "You’re the first of a kind for me as\n",
-        "Trainers go.\r",
-        "You know, I brag about you to everyone\n",
-        "who’s willing to listen.\r",
-        "I was saying that you’re going to be a\n",
-        "star before you even got a record!"
+        "Winston: Your battles are the most\n",
+        "fun! I tell everyone you’ll be a star!"
       ]
     },
     {
       "id": "BattleHall_Text_Winston251Species",
       "en_US": [
-        "Winston: Go, {STRVAR_1 3, 0, 0}, go!\n",
-        "Go, {STRVAR_1 3, 0, 0}, go!\r",
-        "I’m thinking up some dance steps and\n",
-        "cheers I can do to support you.\r",
-        "If you want to see them, you’ll need to\n",
-        "keep working on your records!"
+        "Winston: Go, {STRVAR_1 3, 0, 0}, go! I’m working\n",
+        "on a cheer for you!"
       ]
     },
     {
       "id": "BattleHall_Text_Winston351Species",
       "en_US": [
-        "Winston: You’re phenomenal.\n",
-        "All the battles you waged on stage...\f",
-        "All those moments of glory...\r",
-        "Your star burns so bright and huge!\n",
-        "I can barely open my eyes around you!"
+        "Winston: You’re phenomenal! Your star\n",
+        "burns so bright!"
       ]
     },
     {
       "id": "BattleHall_Text_Winston475Species",
       "en_US": [
-        "Winston: The love for Pokémon you\n",
-        "exhibited at the Battle Hall is as\f",
-        "infinitely deep as it is wide...\r",
-        "You can count on me, Winston, to be\n",
-        "your lifelong fan.\r",
-        "Just as you love Pokémon, I love you\n",
-        "as the Pokémon superstar!"
+        "Winston: You love every Pokémon. I’ll\n",
+        "be your lifelong fan!"
       ]
     },
     {
       "id": "BattleHall_Text_Serena0Species",
       "en_US": [
-        "Serena: It’s about the Battle Hall...\n",
-        "It hasn’t excited me lately.\r",
-        "There’s been no gorgeous sort of\n",
-        "challenger who can dazzle me.\r",
-        "The kind of challenger who can make me\n",
-        "a fan... Aren’t there any around?"
+        "Serena: The Battle Hall hasn’t excited\n",
+        "me lately. No one dazzles me."
       ]
     },
     {
       "id": "BattleHall_Text_Serena1Species",
       "en_US": [
-        "Serena: Um... Excuse me?\r",
-        "If you don’t mind me asking, are you\n",
-        "getting into the Battle Hall?\r",
-        "It’s fun in an engrossing way, isn’t it?\n",
-        "Did you know?\r",
-        "The more you win, the more kinds of\n",
-        "Pokémon appear."
+        "Serena: Um... Are you into the Battle\n",
+        "Hall?\r",
+        "The more you win, the more Pokémon\n",
+        "appear."
       ]
     },
     {
       "id": "BattleHall_Text_Serena11Species",
       "en_US": [
-        "Serena: Um... Excuse me?\r",
-        "I watched you when you were on stage.\n",
-        "It made me feel all tingly seeing you.\r",
-        "Um... You won’t mind if I cheer for you\n",
-        "from now on, will you? Please, may I?"
+        "Serena: Um... Seeing you on stage made\n",
+        "me tingly. May I cheer for you?"
       ]
     },
     {
       "id": "BattleHall_Text_Serena31Species",
       "en_US": [
-        "Serena: Um... Excuse me?\r",
-        "I cheer for you the best I can.\r",
-        "I can’t get up on stage with you, but\n",
-        "I want to lend my support to your\f",
-        "Pokémon and you for trying so hard."
+        "Serena: Um... I cheer for you and your\n",
+        "Pokémon the best I can."
       ]
     },
     {
       "id": "BattleHall_Text_Serena51Species",
       "en_US": [
-        "Serena: Um... Excuse me?\r",
-        "Can you tell me what kind of Pokémon\n",
-        "you’re going for a record with next?\r",
-        "When I start thinking about that, I get\n",
-        "sort of all choked up.\r",
-        "I have trouble sleeping at night when\n",
-        "I get that way."
+        "Serena: Um... Which Pokémon is next? I\n",
+        "can’t sleep for wondering."
       ]
     },
     {
       "id": "BattleHall_Text_Serena101Species",
       "en_US": [
-        "Serena: Um... Excuse me?\r",
-        "Fantastic! It’s fantastic!\n",
-        "You’re fabulously fantastic!\r",
-        "The love you show so many Pokémon...\n",
-        "It must take extraordinary effort."
+        "Serena: Um... You’re fabulously\n",
+        "fantastic! You love so many Pokémon!"
       ]
     },
     {
       "id": "BattleHall_Text_Serena151Species",
       "en_US": [
-        "Serena: I’ve never seen Pokémon\n",
-        "battle as enjoyably as yours do.\r",
-        "You’re the first Trainer ever who’s\n",
-        "done that.\r",
-        "I... I brag about you to all my friends.\n",
-        "I hope you don’t mind.\r",
-        "I tell them I wish I could be as\n",
-        "wonderful a Trainer as you!"
+        "Serena: Your battles are the most fun!\n",
+        "I brag about you to all my friends."
       ]
     },
     {
       "id": "BattleHall_Text_Serena251Species",
       "en_US": [
-        "Serena: Hurray, hurray, {STRVAR_1 3, 0, 0}!\n",
-        "Go, Pokémon, go!\r",
-        "...Oh! Um... Excuse me.\r",
-        "I was working on cheers and a dance\n",
-        "routine for you.\r",
-        "B-but, I’m sorry for being so silly and\n",
-        "giddy and..."
+        "Serena: Hurray, {STRVAR_1 3, 0, 0}! ...Oh!\r",
+        "Sorry, I was working on a cheer for\n",
+        "you."
       ]
     },
     {
       "id": "BattleHall_Text_Serena351Species",
       "en_US": [
-        "Serena: You’re so inspiring to me.\r",
-        "All the glory you earned while battling\n",
-        "so often on that shining stage...\r",
-        "Just seeing you makes me feel all\n",
-        "happy inside. ♫"
+        "Serena: You’re so inspiring. Just\n",
+        "seeing you makes me happy. ♫"
       ]
     },
     {
       "id": "BattleHall_Text_Serena475Species",
       "en_US": [
-        "Serena: Your Pokémon love that you’ve\n",
-        "shown at the Battle Hall is as infinitely\f",
-        "deep as it is wide...\r",
-        "It’s amazing, but you love every kind of\n",
-        "Pokémon there is.\r",
-        "I love you for being so amazing and\n",
-        "dedicated!"
+        "Serena: You love every kind of Pokémon.\n",
+        "I love you for being so dedicated!"
       ]
     },
     {
       "id": "BattleHall_Text_Dawn",
       "en_US": [
-        "Dawn: Hi, {STRVAR_1 3, 0, 0}.\n",
-        "Do you know what I’ve been doing?\r",
-        "I go looking for the Pokémon that take\n",
-        "the stage with you.\r",
-        "I catch them, too!\n",
-        "My Pokédex is filling up from it.\r",
-        "I guess I can thank you for that,\n",
-        "{STRVAR_1 3, 0, 0}. So, thank you!"
+        "Dawn: I catch the Pokémon you bring on\n",
+        "stage. My Pokédex is filling up!\r",
+        "Thank you!"
       ]
     },
     {
       "id": "BattleHall_Text_Lucas",
       "en_US": [
-        "Lucas: These stage battles are lots\n",
-        "of fun just to watch!\r",
-        "You get to see so many different kinds\n",
-        "of Pokémon. It’s cool."
+        "Lucas: So many kinds of Pokémon on\n",
+        "stage! It’s cool."
       ]
     },
     {
       "id": "BattleHall_Text_Mom",
       "en_US": [
-        "Mom: {STRVAR_1 3, 0, 0}!\r",
-        "When I come here, I cheer for everyone\n",
-        "on stage. I can’t help myself.\r",
-        "But when I see you win, it does feel\n",
-        "different.\r",
-        "It’s not just about feeling happy.\n",
-        "It evokes something in me."
+        "Mom: {STRVAR_1 3, 0, 0}! I cheer for everyone,\n",
+        "but seeing you win is special."
       ]
     },
     {
       "id": "BattleHall_Text_Oak",
       "en_US": [
-        "Oak: You keep amazing me over and over.\n",
-        "What a Trainer you turned out to be!\r",
-        "It’s not enough that you caught\n",
-        "Pokémon in numbers beyond belief.\r",
-        "That alone is fantastic enough, but\n",
-        "you’ve battled with them as well.\r",
-        "You’re what all Trainers should aspire\n",
-        "to be!"
+        "Oak: You catch Pokémon beyond number,\n",
+        "and battle with them, too! Amazing!"
       ]
     },
     {
       "id": "BattleHall_Text_Jasmine",
       "en_US": [
-        "Jasmine: I love showy events like\n",
-        "Battle Hall challenges and Contests.\r",
-        "They show me aspects of Pokémon that\n",
-        "I didn’t know about."
+        "Jasmine: Battle Halls and Contests show\n",
+        "me new sides of Pokémon."
       ]
     }
   ]

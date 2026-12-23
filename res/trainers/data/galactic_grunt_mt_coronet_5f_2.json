@@ -55,12 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "...Our boss is going to do something\n",
-                "huge at the summit.\r",
-                "But here I am dealing with some pesky\n",
-                "intruder.\r",
-                "You’re spoiling the atmosphere.\n",
-                "You can lose quickly, right?\r"
+                "Our boss is busy at the summit, and I\n",
+                "get you. Lose quickly, right?\r"
             ]
         },
         {
@@ -73,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "All my excitement’s gone now...\r",
                 "This whole Mt. Coronet trip is too\n",
-                "rough, long, and draining...\n"
+                "draining...\n"
             ]
         }
     ]

@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "They call me an Ace Trainer.\r",
-                "Allow me to demonstrate the talent\n",
-                "that makes me so!\r"
+                "They call me an Ace Trainer. Let me\n",
+                "show you why!\r"
             ]
         },
         {
@@ -92,10 +91,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Last time, I stumbled before I could\n",
-                "showcase my talent.\r",
-                "This time, I’ll conclusively demonstrate\n",
-                "the might of an Ace Trainer!\r"
+                "I stumbled last time. Now I’ll show you\n",
+                "an Ace Trainer’s might!\r"
             ]
         }
     ]

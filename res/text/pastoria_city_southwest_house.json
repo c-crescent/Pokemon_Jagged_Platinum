@@ -4,29 +4,19 @@
     {
       "id": "PastoriaCitySouthwestHouse_Text_PlantThisBerry",
       "en_US": [
-        "I’ve been hiking all around the\n",
-        "Sinnoh region.\r",
-        "I love planting Berries wherever\n",
-        "I go.\r",
-        "I’ll give you a Berry, too.\n",
-        "Please plant it somewhere.\r"
+        "I plant Berries wherever I go.\n",
+        "Please plant this one!\r"
       ]
     },
     {
       "id": "PastoriaCitySouthwestHouse_Text_PlantingIsGood",
-      "en_US": [
-        "Planting Berries is good for Pokémon.\r",
-        "It provides them with more things to\n",
-        "eat in the wild."
-      ]
+      "en_US": "Planting Berries feeds wild Pokémon."
     },
     {
       "id": "PastoriaCitySouthwestHouse_Text_SisterGathersBerries",
       "en_US": [
         "My sister gathers Berries every day!\n",
-        "Please come visit again!\r",
-        "We cook the Berries, too!\n",
-        "We mix them up! They’re yummy!"
+        "Please come again!"
       ]
     }
   ]

@@ -115,14 +115,9 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I won’t accept this!\n",
-                "This can’t be!\r",
-                "Not after all the sacrifices we’ve made\n",
-                "to get this far!\r",
-                "What of my new world?!\n",
-                "Of my new galaxy?!\r",
-                "Was this all a dream to be swept away\n",
-                "by your reality?!\n"
+                "This can’t be! After all our sacrifices!\r",
+                "What of my new world?! Was it all just a\n",
+                "dream?!\n"
             ]
         }
     ]

@@ -78,10 +78,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I failed my Pokémon!\n",
-                "I wasn’t prepared enough to lead it!\r",
-                "I don’t ever want my precious Pokémon\n",
-                "to be humiliated again!\n"
+                "I failed my Pokémon! It will never be\n",
+                "humiliated again!\n"
             ]
         },
         {

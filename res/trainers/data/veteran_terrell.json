@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What it means to battle...\n",
-                "Its joys, its sorrows...\f",
-                "I’ve experienced it all!\r"
+                "I know all the joys and sorrows of\n",
+                "battle!\r"
             ]
         },
         {

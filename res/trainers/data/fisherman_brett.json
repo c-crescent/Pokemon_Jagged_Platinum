@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Well, I am fishing, but...\r",
-                "Very well!\n",
-                "I accept your challenge!\r"
+                "Well, I’m fishing, but... I accept your\n",
+                "challenge!\r"
             ]
         },
         {
@@ -74,9 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Well, just as before, I’m fishing, but...\r",
-                "Very well!\n",
-                "I accept your challenge!\r"
+                "I’m still fishing, but... I accept your\n",
+                "challenge!\r"
             ]
         }
     ]

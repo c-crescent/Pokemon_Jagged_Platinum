@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This is a place where tough Trainers\n",
-                "naturally congregate.\r",
-                "It’s ideal for training!\r"
+                "Tough Trainers gather here. It’s ideal\n",
+                "for training!\r"
             ]
         },
         {

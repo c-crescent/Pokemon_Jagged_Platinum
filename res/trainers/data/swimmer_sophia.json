@@ -84,9 +84,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Did your Pokémon grow any more?\r",
-                "My Pokémon?\n",
-                "Mine are doing awesome!\r"
+                "Did your Pokémon grow? Mine are doing\n",
+                "awesome!\r"
             ]
         }
     ]

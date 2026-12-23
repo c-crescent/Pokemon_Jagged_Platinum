@@ -12,10 +12,8 @@
     {
       "id": "TurnbackCaveGiratinaRoom_Text_GoToDistortionWorld",
       "en_US": [
-        "It’s a portal leading to the\n",
-        "Distortion World...\r",
-        "Would you like to leap into the portal\n",
-        "and go to the Distortion World?"
+        "This portal leads to the Distortion\n",
+        "World. Leap into it?"
       ]
     },
     {
@@ -25,10 +23,8 @@
     {
       "id": "TurnbackCaveGiratinaRoom_Text_PlaceWhereWorldsOverlap",
       "en_US": [
-        "This is...\r",
-        "That where life sparkles...\n",
-        "That where life has faded...\r",
-        "A place where two worlds overlap..."
+        "This is... A place where life and\n",
+        "death, and two worlds, overlap..."
       ]
     }
   ]

@@ -66,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Actually, when you’re up in the\n",
-                "mountains, a simple hi’d do if\f",
-                "you walk past someone.\r",
-                "Oh, and this isn’t the mountains.\n"
+                "In the mountains, just say hi. But this\n",
+                "isn’t the mountains.\n"
             ]
         }
     ]

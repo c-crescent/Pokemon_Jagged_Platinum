@@ -8,8 +8,8 @@
     {
       "id": "Route206CyclingRoadSouthGate_Text_OpenOnlyToCyclists",
       "en_US": [
-        "Cycling Road is open only to cyclists.\n",
-        "You must be on a Bicycle.\r"
+        "You must be on a Bicycle to use\n",
+        "Cycling Road.\r"
       ]
     },
     {
@@ -22,20 +22,15 @@
     {
       "id": "Route206CyclingRoadSouthGate_Text_HaveAFlag",
       "en_US": [
-        "What’s a Bicycle without this?\r",
-        "You’ve got to have a Flag!\n",
-        "It’s a Pokémon Accessory!\r"
+        "A Bicycle needs a Flag! It’s a\n",
+        "Pokémon Accessory!\r"
       ]
     },
     {
       "id": "Route206CyclingRoadSouthGate_Text_GoThroughMtCoronet",
       "en_US": [
-        "Go through Mt. Coronet from here,\n",
-        "and you can get to Hearthome City.\r",
-        "Hearthome is where they hold Pokémon\n",
-        "Contests.\r",
-        "You should dress up your Pokémon for\n",
-        "Contests with your Accessories."
+        "Hearthome City, home of Contests, is\n",
+        "past Mt. Coronet."
       ]
     }
   ]

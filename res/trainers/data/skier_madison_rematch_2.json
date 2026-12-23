@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You really must like snow.\r",
-                "After all, if you didn’t, I doubt that\n",
-                "you’d come here so often!\r"
+                "You come here so often, you must really\n",
+                "like snow!\r"
             ]
         },
         {

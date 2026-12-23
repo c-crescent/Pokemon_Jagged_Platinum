@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I had to come to the Lost Tower on\n",
-                "a dare...\r",
-                "I have to go to the top and use Defog\n",
-                "there...\n"
+                "I’m at the Lost Tower on a dare... I\n",
+                "have to go to the top...\n"
             ]
         }
     ]

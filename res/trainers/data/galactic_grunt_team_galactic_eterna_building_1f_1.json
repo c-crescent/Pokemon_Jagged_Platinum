@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We are acquiring Pokémon for a most\n",
-                "astonishing undertaking!\r",
-                "Your meddling won’t be tolerated!\r"
+                "We need Pokémon for an astonishing\n",
+                "undertaking! Don’t meddle!\r"
             ]
         },
         {
@@ -67,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Our astonishing undertaking is\n",
-                "most certainly breathtaking.\r",
-                "If you ever hope to see its glorious\n",
-                "unveiling, then don’t meddle with us!\n"
+                "If you want to see our astonishing\n",
+                "undertaking, don’t meddle!\n"
             ]
         }
     ]

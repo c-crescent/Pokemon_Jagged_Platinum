@@ -11,44 +11,31 @@
     {
       "id": "OreburghCityNorthHouse2F_Text_FavoriteAbilityIsPickup",
       "en_US": [
-        "My favorite Pokémon ability is my\n",
-        "PACHIRISU’s Pickup.\r",
-        "My darling picks up a lot of dropped\n",
-        "items without me noticing!"
+        "My PACHIRISU’s Pickup ability finds\n",
+        "lots of dropped items!"
       ]
     },
     {
       "id": "OreburghCityNorthHouse2F_Text_ShowMeGeodude",
       "en_US": [
-        "The view is good from the second floor,\n",
-        "but it’s a pain going outside.\r",
-        "If you don’t mind, how about showing me\n",
-        "a Pokémon called GEODUDE?"
+        "It’s a pain going outside. Would you\n",
+        "show me a GEODUDE?"
       ]
     },
     {
       "id": "OreburghCityNorthHouse2F_Text_TokenOfMyThanks",
       "en_US": [
-        "The view is good from the second floor,\n",
-        "but it’s a pain going outside.\r",
-        "If you don’t mind, how about showing me\n",
-        "a Pokémon called GEODUDE?\r",
-        "Oh! That Pokémon!\n",
-        "That’s a GEODUDE!\r",
-        "Wow, that’s cool...\n",
-        "It’s so cute...\r",
-        "That does it!\n",
-        "I’ll go out and catch Pokémon, too!\r",
-        "Thank you, my friend!\n",
-        "This is a token of my thanks!\r"
+        "It’s a pain going outside. Would you\n",
+        "show me a...\r",
+        "Oh! That’s a GEODUDE! So cute! Here’s\n",
+        "a token of my thanks!\r"
       ]
     },
     {
       "id": "OreburghCityNorthHouse2F_Text_SoManyKindsOfPokemon",
       "en_US": [
-        "Yeah, there are so many kinds of\n",
-        "Pokémon out in the world.\r",
-        "I want to see them all now!"
+        "I want to see every kind of Pokémon\n",
+        "now!"
       ]
     }
   ]

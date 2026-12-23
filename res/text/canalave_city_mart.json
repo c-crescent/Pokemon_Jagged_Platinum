@@ -4,19 +4,15 @@
     {
       "id": "CanalaveCityMart_Text_ThatsTheRepeatBall",
       "en_US": [
-        "A Poké Ball that makes it easy to\n",
-        "catch the same kinds of Pokémon...\r",
-        "Well, that’s the Repeat Ball!"
+        "The Repeat Ball works well on kinds\n",
+        "you’ve caught before!"
       ]
     },
     {
       "id": "CanalaveCityMart_Text_ShouldTakeReviveToIronIsland",
       "en_US": [
-        "I should take a Revive out to\n",
-        "everyone training on Iron Island.\r",
-        "I’m sure they’d appreciate it.\r",
-        "It can be rough out there, especially\n",
-        "since there’s no Pokémon Center."
+        "Iron Island has no Pokémon Center. A\n",
+        "Revive would help there."
       ]
     }
   ]

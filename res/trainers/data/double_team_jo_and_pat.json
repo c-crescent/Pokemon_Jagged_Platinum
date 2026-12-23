@@ -84,9 +84,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
             "en_US": [
-                "Pat: The combination of you and\n",
-                "your awesome Pokémon...\r",
-                "It’s the ultimate tag team!\n"
+                "Pat: You and your Pokémon are the\n",
+                "ultimate tag team!\n"
             ]
         },
         {
@@ -99,9 +98,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Jo: We form a combination that’s\n",
-                "in perfect sync!\r",
-                "How do you expect to counter that?\r"
+                "Jo: We’re in perfect sync! Can you\n",
+                "counter that?\r"
             ]
         },
         {
@@ -114,19 +112,15 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",
             "en_US": [
-                "Jo: Yup, the way you battle is\n",
-                "fantastic!\r",
-                "You should try to take the Elite Four\n",
-                "right now--not later!\n"
+                "Jo: You’re fantastic! Go and take on\n",
+                "the Elite Four!\n"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_2",
             "en_US": [
-                "Jo: We want to have a battle\n",
-                "without an advantage.\r",
-                "Please come back when you have\n",
-                "at least two Pokémon!\n"
+                "Jo: To be fair, come back with at least\n",
+                "two Pokémon!\n"
             ]
         }
     ]

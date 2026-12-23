@@ -4,44 +4,36 @@
     {
       "id": "HearthomeCityPokecenter1F_Text_HaveYouCheckedGlobalTerminal",
       "en_US": [
-        "Have you checked out the Global\n",
-        "Terminal in Jubilife City?\r",
-        "It uses Nintendo Wi-Fi Connection!\n",
-        "I can’t explain it, but it’s wicked!"
+        "The Global Terminal in Jubilife City\n",
+        "uses Nintendo Wi-Fi Connection!"
       ]
     },
     {
       "id": "HearthomeCityPokecenter1F_Text_DoYouHaveAPoffinCase",
       "en_US": [
-        "Hello, do you have a Poffin Case?\r",
-        "If you haven’t got one, you really\n",
-        "must visit the Pokémon Fan Club."
+        "No Poffin Case? Visit the Pokémon Fan\n",
+        "Club."
       ]
     },
     {
       "id": "HearthomeCityPokecenter1F_Text_FeedYourPokemonPoffinsToEnterContests",
       "en_US": [
-        "If you feed your Pokémon Poffins\n",
-        "routinely, you’ll be able to enter\f",
-        "Contests whenever you like."
+        "Feed your Pokémon Poffins to get them\n",
+        "ready for Contests."
       ]
     },
     {
       "id": "HearthomeCityPokecenter1F_Text_FantinaLikesContestsToo",
       "en_US": [
         "Fantina, the Gym Leader, likes\n",
-        "Contests, too.\r",
-        "That lady has a huge appetite for\n",
-        "experiencing everything in life!"
+        "Contests, too!"
       ]
     },
     {
       "id": "HearthomeCityPokecenter1F_Text_FantinaLikesContestsToo2",
       "en_US": [
         "Fantina, the Gym Leader, likes\n",
-        "Contests, too.\r",
-        "That lady has a huge appetite for\n",
-        "experiencing everything in life!"
+        "Contests, too!"
       ]
     },
     {
@@ -65,18 +57,15 @@
     {
       "id": "HearthomeCityPokecenter1F_Text_KinseyPostBattle_Unused",
       "en_US": [
-        "Why Trainers choose certain kinds of\n",
-        "Pokémon and their feelings about it...\r",
-        "That’s what we’re investigating."
+        "We’re asking Trainers why they choose\n",
+        "their Pokémon."
       ]
     },
     {
       "id": "HearthomeCityPokecenter1F_Text_TevinIntro_Unused",
       "en_US": [
-        "I felt a flash of inspiration when I laid\n",
-        "eyes on you.\r",
-        "I’d really love to capture you on\n",
-        "camera while you’re battling."
+        "You’d look great on camera! May I film\n",
+        "you battling?"
       ]
     },
     {
@@ -89,9 +78,8 @@
     {
       "id": "HearthomeCityPokecenter1F_Text_TevinBattleDEclined_Unused",
       "en_US": [
-        "That’s a downer...\r",
-        "I thought I’d found a Trainer and\n",
-        "Pokémon who’d shine on camera."
+        "That’s a downer... You’d have shone\n",
+        "on camera."
       ]
     },
     {

@@ -76,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I just got through Mt. Coronet,\n",
-                "and who do I see?\r",
-                "A Trainer who we’ve battled before!\r"
+                "I just got through Mt. Coronet, and\n",
+                "it’s you again!\r"
             ]
         }
     ]

@@ -62,9 +62,8 @@
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_1",
             "en_US": [
-                "Ty: I don’t want to do anything\n",
-                "without Sue...\r",
-                "Bring two Pokémon at least, OK?\n"
+                "Ty: Not without Sue... Bring at least\n",
+                "two Pokémon, OK?\n"
             ]
         },
         {
@@ -77,9 +76,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Sue: Huh?\n",
-                "You want to battle with me?\r",
-                "I will if I can team with Ty!\r"
+                "Sue: You want to battle? I will if I can\n",
+                "team with Ty!\r"
             ]
         },
         {
@@ -96,9 +94,8 @@
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_2",
             "en_US": [
-                "Sue: I only want to battle next to my\n",
-                "sweet Ty.\r",
-                "Don’t you have two Pokémon?\n"
+                "Sue: I only battle next to Ty. Don’t\n",
+                "you have two Pokémon?\n"
             ]
         },
         {

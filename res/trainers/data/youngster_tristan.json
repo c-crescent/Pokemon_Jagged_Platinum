@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Don’t be shy about talking to\n",
-                "Trainers you’d like to battle.\r",
-                "Pokémon grow stronger and stronger\n",
-                "from battling."
+                "Talk to Trainers you’d like to battle.\n",
+                "Battling makes Pokémon stronger."
             ]
         },
         {

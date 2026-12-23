@@ -11,22 +11,15 @@
     {
       "id": "Route212South_Text_ImNotStuck",
       "en_US": [
-        "...Am I stuck in the bog?\r",
-        "Of course not. How silly!\n",
-        "This is a full-body mud pack.\r",
-        "If it weren’t, I would be squirming\n",
-        "and struggling to get out!"
+        "...Am I stuck? How silly! This is a\n",
+        "full-body mud pack."
       ]
     },
     {
       "id": "Route212South_Text_HowAboutPokemonMansion",
       "en_US": [
-        "You’ve been to the Great Marsh?\n",
-        "How about the Pokémon Mansion?\r",
-        "Wherever I go, I get to meet new and\n",
-        "different Pokémon.\r",
-        "I feel so privileged and happy about\n",
-        "that."
+        "I get to meet different Pokémon\n",
+        "wherever I go!"
       ]
     },
     {
@@ -54,12 +47,9 @@
       "id": "Route212South_Text_TrainerTipsBog",
       "en_US": [
         "Trainer Tips\r",
-        "If you get stuck in the bog, you can\n",
-        "count on being there a while.\r",
-        "There’s no need to panic.\n",
-        "Just struggle and squirm for a bit.\r",
-        "Bicycles cannot be ridden on marshy\n",
-        "ground, incidentally."
+        "If you get stuck in the bog, just\n",
+        "struggle and squirm.\r",
+        "You can’t ride a Bicycle there."
       ]
     }
   ]

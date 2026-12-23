@@ -63,10 +63,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The Pokémon here has already been\n",
-                "taken to our HQ in Veilstone.\r",
-                "So, you see?\n",
-                "A child like you can’t touch us!\n"
+                "The Pokémon here is already at our HQ\n",
+                "in Veilstone!\n"
             ]
         }
     ]

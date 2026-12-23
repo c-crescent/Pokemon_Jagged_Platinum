@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tough Pokémon...\n",
-                "Tough Trainers...\r",
-                "You tell me, where else can I find\n",
-                "a place as good as this to train?\r"
+                "Tough Pokémon, tough Trainers... It’s\n",
+                "the best place to train!\r"
             ]
         },
         {
@@ -86,11 +84,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Tough Pokémon...\n",
-                "Tough Trainers...\r",
-                "Their strength comes from their bond.\n",
-                "And that’s something that can be\f",
-                "made stronger anywhere.\n"
+                "Their strength is their bond. You can\n",
+                "build that anywhere.\n"
             ]
         }
     ]

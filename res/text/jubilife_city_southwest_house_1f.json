@@ -4,15 +4,10 @@
     {
       "id": "JubilifeCitySouthwestHouse1F_Text_GotPikachuThroughTrade",
       "en_US": [
-        "I got my PIKACHU through a trade from\n",
-        "someone somewhere in the world.\r",
-        "It grows quickly, so its level goes up\n",
-        "quickly, too.\r",
-        "But it doesn’t always listen to me...\r",
-        "That’s because I only have one\n",
-        "Gym Badge.\r",
-        "We don’t always have an easy time,\n",
-        "but it’s still my irreplaceable partner!"
+        "My traded PIKACHU grows quickly, but\n",
+        "doesn’t always listen.\r",
+        "That’s because I only have one Gym\n",
+        "Badge."
       ]
     },
     {
@@ -22,10 +17,8 @@
     {
       "id": "JubilifeCitySouthwestHouse1F_Text_IfEveryoneHadPokemon",
       "en_US": [
-        "If everyone around the world had\n",
-        "Pokémon...\r",
-        "Then everyone around the world could\n",
-        "communicate!"
+        "With Pokémon, everyone around the\n",
+        "world could communicate!"
       ]
     }
   ]

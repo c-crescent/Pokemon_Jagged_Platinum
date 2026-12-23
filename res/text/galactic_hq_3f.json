@@ -4,11 +4,8 @@
     {
       "id": "GalacticHQ3F_Text_DoorsOpenWithSpecialKey",
       "en_US": [
-        "The locked doors only open with\n",
-        "a special key.\r",
-        "Now, if I was a comedy relief sort\n",
-        "of bad guy, I’d tell you...\r",
-        "But I really don’t know!"
+        "The locked doors need a special key.\n",
+        "I don’t know where it is!"
       ]
     },
     {
@@ -21,9 +18,8 @@
     {
       "id": "GalacticHQ3F_Text_UseGalacticKey",
       "en_US": [
-        "The door is locked.\n",
-        "A special key is needed.\r",
-        "Use the Galactic Key?"
+        "The door is locked. Use the Galactic\n",
+        "Key?"
       ]
     },
     {
@@ -33,10 +29,8 @@
     {
       "id": "GalacticHQ3F_Text_TeamGalacticCredo",
       "en_US": [
-        "The Team Galactic credo!\n",
-        "Everything belongs to Team Galactic!\r",
-        "Look beyond the world--space will\n",
-        "become Team Galactic’s!"
+        "Everything belongs to Team Galactic!\n",
+        "Even space!"
       ]
     }
   ]

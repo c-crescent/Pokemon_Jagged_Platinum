@@ -35,18 +35,13 @@
     {
       "id": "AmitySquare_Text_OkWouldYouLikeToGoForAStrollWithYourPokemon",
       "en_US": [
-        "In Amity Square, you may go for\n",
-        "a stroll with a cute Pokémon.\r",
-        "OK? Would you like to go for\n",
-        "a stroll with your {STRVAR_1 1, 0, 0}?"
+        "Would you like to go for a stroll with\n",
+        "your {STRVAR_1 1, 0, 0}?"
       ]
     },
     {
       "id": "AmitySquare_Text_PleaseDoEnjoyYourTimeTogether",
-      "en_US": [
-        "Please do enjoy your time together,\n",
-        "just the two of you! OK?\r"
-      ]
+      "en_US": "Please enjoy your time together!\r"
     },
     {
       "id": "AmitySquare_Text_OhOkThenYouWouldRatherGoForAStrollWithYourPokemon",
@@ -58,59 +53,47 @@
     {
       "id": "AmitySquare_Text_ISeePleaseComeBack",
       "en_US": [
-        "I see. Please come back if you happen\n",
-        "to have a change of heart. OK?\r"
+        "I see. Please come back if you change\n",
+        "your mind!\r"
       ]
     },
     {
       "id": "AmitySquare_Text_AreYouFeelingRefreshedPleaseComeAgainOk",
-      "en_US": [
-        "Are you feeling refreshed?\n",
-        "Please come again! OK?\r"
-      ]
+      "en_US": "Feeling refreshed? Please come again!\r"
     },
     {
       "id": "AmitySquare_Text_YourPokemonLooksQuitePleasedFollowingYouAround",
       "en_US": [
         "Your {STRVAR_1 1, 0, 0} looks quite pleased\n",
-        "following you around.\r",
-        "It really is adorable!"
+        "following you around."
       ]
     },
     {
       "id": "AmitySquare_Text_OkTheOwnerOfAmitySquare",
       "en_US": [
-        "OK? The owner of Amity Square?\r",
-        "I’m sure the owner is somewhere on\n",
-        "the grounds.\r",
-        "Seeing Trainers with their Pokémon\n",
-        "makes our owner happy."
+        "The owner of Amity Square is somewhere\n",
+        "on the grounds."
       ]
     },
     {
       "id": "AmitySquare_Text_YouMayFindUsefulItemsOnTheGround",
       "en_US": [
-        "You may find useful items on the ground.\r",
-        "They’re quite small, however.\n",
-        "Your Pokémon may find them.\r",
-        "You should try talking to your\n",
-        "Pokémon every so often. OK?"
+        "Talk to your Pokémon. It may find small\n",
+        "items on the ground."
       ]
     },
     {
       "id": "AmitySquare_Text_AreYouEnjoyingYourStroll",
       "en_US": [
-        "Are you enjoying your stroll?\r",
-        "You should try talking to your\n",
-        "Pokémon. It will be happy you did."
+        "Talk to your Pokémon every so often.\n",
+        "It will be happy you did."
       ]
     },
     {
       "id": "AmitySquare_Text_ItMakesMeHappySeeingAllTheCutePokemon",
       "en_US": [
-        "It makes me happy seeing all the\n",
-        "cute Pokémon and their kind\f",
-        "Trainers."
+        "I love seeing cute Pokémon and their\n",
+        "kind Trainers."
       ]
     },
     {
@@ -217,12 +200,7 @@
     },
     {
       "id": "AmitySquare_Text_IComeHereWithMyHappinyEverySingleDay",
-      "en_US": [
-        "I come here with my HAPPINY\n",
-        "every single day!\r",
-        "I can let it run free without any\n",
-        "worries at all."
-      ]
+      "en_US": "My HAPPINY can run free here!"
     },
     {
       "id": "AmitySquare_Text_HappinyAppearsToBeDrowsy",
@@ -231,11 +209,7 @@
     {
       "id": "AmitySquare_Text_OohIJustCantBelieveIt",
       "en_US": [
-        "Ooh, I just can’t believe it!\n",
-        "I’m so overjoyed with my PIKACHU!\r",
-        "Wherever I go, my PIKACHU follows\n",
-        "me without hesitation!\r",
-        "Ahaha! It’s just the two of us!\n",
+        "My PIKACHU follows me everywhere!\n",
         "Woohoo!"
       ]
     },
@@ -260,13 +234,8 @@
     {
       "id": "AmitySquare_Text_HelloHowDoYouDoILoveThisPark",
       "en_US": [
-        "Hello, how do you do!\r",
-        "I love this park.\n",
-        "It’s why I try to keep it neat and tidy.\r",
-        "I don’t mind the cleaning at all.\n",
-        "I find all sorts of items doing so.\r",
-        "It’s quite fun, even exciting.\n",
-        "Oh, I know.\r"
+        "I keep this park tidy, and find all\n",
+        "sorts of items! Oh, I know.\r"
       ]
     },
     {

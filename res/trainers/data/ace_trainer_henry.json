@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Victory Road... Somehow, it feels as\n",
-                "if my journey is now coming to an end.\r",
-                "But, before the final chapter is\n",
-                "written, I must pen your defeat!\r"
+                "My journey’s final chapter is near!\n",
+                "First, I’ll pen your defeat!\r"
             ]
         },
         {
@@ -86,10 +84,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If you don’t give up, you can reach\n",
-                "your goal.\r",
-                "That perseverance is what’s important\n",
-                "to Trainers. That’s in my book, too."
+                "Don’t give up, and you can reach your\n",
+                "goal."
             ]
         }
     ]

@@ -32,12 +32,9 @@
     {
       "id": "MoveReminder_Text_Reminder_AskMoreThanFourMoves",
       "en_US": [
-        "{STRVAR_1 1, 0, 0} is trying to learn\n",
-        "{STRVAR_1 6, 1, 0}.\r",
-        "But {STRVAR_1 1, 0, 0} can’t learn more\n",
-        "than four moves.\r",
-        "Delete an older move to make\n",
-        "room for {STRVAR_1 6, 1, 0}?"
+        "{STRVAR_1 1, 0, 0} already knows four\n",
+        "moves.\r",
+        "Delete one for {STRVAR_1 6, 1, 0}?"
       ]
     },
     {
@@ -112,12 +109,9 @@
     {
       "id": "MoveReminder_Text_Tutor_AskMoreThanFourMoves",
       "en_US": [
-        "{STRVAR_1 1, 0, 0} wants to remember\n",
-        "the move {STRVAR_1 6, 1, 0}.\r",
-        "But {STRVAR_1 1, 0, 0} can’t learn more\n",
-        "than four moves.\r",
-        "Delete an existing move to make\n",
-        "room for {STRVAR_1 6, 1, 0}?"
+        "{STRVAR_1 1, 0, 0} already knows four\n",
+        "moves.\r",
+        "Delete one for {STRVAR_1 6, 1, 0}?"
       ]
     },
     {

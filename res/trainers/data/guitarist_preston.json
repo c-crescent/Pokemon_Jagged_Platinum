@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Spark!\r",
-                "This is what our Gym Leader did\n",
-                "to the Gym out of boredom!\r"
+                "Spark! Our Gym Leader did this to the\n",
+                "Gym out of boredom!\r"
             ]
         },
         {
@@ -68,9 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "We were lacking energy...\r",
-                "No, we lacked more than that. We\n",
-                "didn’t want the win enough.\n"
+                "We lacked energy... We didn’t want the\n",
+                "win enough.\n"
             ]
         }
     ]

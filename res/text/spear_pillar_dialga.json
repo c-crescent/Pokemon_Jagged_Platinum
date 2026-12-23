@@ -4,10 +4,8 @@
     {
       "id": "SpearPillarDialga_Text_WillYouChallengeDialga",
       "en_US": [
-        "On the other side of the rift...\n",
-        "In a fantastically bizarre place...\f",
-        "It’s DIALGA!\r",
-        "Will you challenge DIALGA?"
+        "It’s DIALGA, beyond the rift! Will\n",
+        "you challenge it?"
       ]
     },
     {
@@ -17,9 +15,8 @@
     {
       "id": "SpearPillarDialga_Text_TimeEmanatesFromRift",
       "en_US": [
-        "An overwhelming feeling of time\n",
-        "powerfully emanates from this rift...\r",
-        "Where does it lead to?"
+        "A feeling of time emanates from this\n",
+        "rift..."
       ]
     },
     {

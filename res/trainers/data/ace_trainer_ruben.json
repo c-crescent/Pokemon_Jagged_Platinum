@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There’s something about you...\n",
-                "You’re not just anybody.\r",
-                "I challenge you!\r"
+                "You’re not just anybody. I challenge\n",
+                "you!\r"
             ]
         },
         {
@@ -92,9 +91,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "There’s something about you...\n",
-                "You still remain extraordinary.\r",
-                "I challenge you again!\r"
+                "You’re still extraordinary. I challenge\n",
+                "you again!\r"
             ]
         }
     ]

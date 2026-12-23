@@ -78,10 +78,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I feel invigorated from that battle,\n",
-                "even though we lost.\r",
-                "After all, we gave it everything we\n",
-                "had."
+                "We lost, but we gave it our all. I feel\n",
+                "invigorated."
             ]
         },
         {

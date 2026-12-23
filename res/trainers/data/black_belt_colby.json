@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for love with my\n",
-                "fist! Hiyah, looooooooove!\r"
+                "We’re the Karate Quads! I strike for\n",
+                "love! Hiyah, looooooooove!\r"
             ]
         },
         {
@@ -68,9 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Your Pokémon sure are tough!\r",
-                "But our Gym Leader Maylene will\n",
-                "break you like a stack of bricks!\n"
+                "You’re tough! But Maylene will break\n",
+                "you like bricks!\n"
             ]
         }
     ]

@@ -120,11 +120,8 @@
             "type": "TRMSG_DEFEAT",
             "en_US": [
                 "You’ve got me beat...\r",
-                "Your desire and the noble way\n",
-                "your Pokémon battled for you...\r",
-                "I even felt thrilled during our\n",
-                "match.\r",
-                "That was a very good battle.\n"
+                "I even felt thrilled. That was a very\n",
+                "good battle.\n"
             ]
         }
     ]

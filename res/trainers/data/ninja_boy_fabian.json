@@ -66,18 +66,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "My cover is blown, so what should\n",
-                "I do?\r",
-                "Maybe I’ll go catch some Contests in\n",
-                "Hearthome City. Maybe I’ll do that.\n"
+                "My cover is blown. Maybe I’ll watch\n",
+                "Contests in Hearthome City.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Do you remember me?\n",
-                "I am one of the Ninja Trio!\f",
-                "Being discovered means I must battle!\r"
+                "Remember me? I am one of the Ninja\n",
+                "Trio! I must battle!\r"
             ]
         }
     ]

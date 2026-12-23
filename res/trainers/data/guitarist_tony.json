@@ -76,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Rock ’n’ roll!\n",
-                "We’ll beat it out again!\f",
-                "Our rhythm of battle!\r"
+                "Rock ’n’ roll! We’ll beat out our\n",
+                "rhythm again!\r"
             ]
         }
     ]

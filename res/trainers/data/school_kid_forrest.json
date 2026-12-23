@@ -58,9 +58,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This is the toughest Gym in Sinnoh.\r",
-                "That’s why I’m here--to learn the\n",
-                "best battle techniques around!\r"
+                "I came to Sinnoh’s toughest Gym to\n",
+                "learn the best techniques!\r"
             ]
         },
         {
@@ -70,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You just showed me that there’s\n",
-                "still lots I need to learn.\r",
-                "The world of Pokémon is deep!\n"
+                "I still have lots to learn. The world of\n",
+                "Pokémon is deep!\n"
             ]
         }
     ]

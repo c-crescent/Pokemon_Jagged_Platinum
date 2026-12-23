@@ -4,73 +4,54 @@
     {
       "id": "CounterpartTalk_Text_DawnDialgaOrPalkiaAtSpearPillar",
       "en_US": [
-        "Dawn: Hey, {STRVAR_1 3, 0, 0}?\n",
-        "The professor told me something.\r",
-        "It’s possible that either DIALGA or\n",
-        "PALKIA will appear at the Spear Pillar!"
+        "Dawn: {STRVAR_1 3, 0, 0}! DIALGA or PALKIA may\n",
+        "appear at the Spear Pillar!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnElderHasSomethingToTell",
       "en_US": [
-        "Dawn: Hi, {STRVAR_1 3, 0, 0}!\r",
-        "You’re friends with the elder of\n",
-        "Celestic Town, aren’t you?\r",
-        "She told me that she had something\n",
-        "important to tell you."
+        "Dawn: {STRVAR_1 3, 0, 0}! The elder of Celestic\n",
+        "Town has something to tell you."
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnSeenEverySinnohPokemon",
       "en_US": [
-        "Dawn: Hi, {STRVAR_1 3, 0, 0}!\n",
-        "May I see your Pokédex?\r",
-        "...\r",
-        "Oh, my gosh! You’ve seen every kind\n",
-        "of Pokémon in Sinnoh!\r",
-        "Hey, let’s go show your Pokédex to\n",
-        "Prof. Rowan!"
+        "Dawn: You’ve seen every Sinnoh\n",
+        "Pokémon!\r",
+        "Let’s go show your Pokédex to Prof.\n",
+        "Rowan!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnHaveYouChattedWithMySister",
       "en_US": [
-        "Dawn: Hey, {STRVAR_1 3, 0, 0}, have you\n",
-        "ever chatted with my kid sister?"
+        "Dawn: Have you ever chatted with my\n",
+        "kid sister, {STRVAR_1 3, 0, 0}?"
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnAreYouAcquaintedWithBebe",
       "en_US": [
-        "Dawn: Oh, {STRVAR_1 3, 0, 0}, are you\n",
-        "acquainted with Bebe?\r",
-        "She lives in Hearthome City.\r",
-        "Every Trainer should make it a point\n",
-        "to pay Bebe a visit.\r",
-        "She’s the administrator of the Pokémon\n",
-        "Storage System.\r",
+        "Dawn: {STRVAR_1 3, 0, 0}, visit Bebe in\n",
+        "Hearthome City.\r",
+        "She runs the Pokémon Storage System.\n",
         "She’s awesome!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnHelpingWithNationalPokedex",
       "en_US": [
-        "Dawn: So, {STRVAR_1 3, 0, 0}.\r",
-        "I’m also helping the professor put\n",
-        "together the National Pokédex.\r",
-        "Catching Pokémon can be really\n",
-        "challenging, can’t it?\r",
-        "But, it’s also so much fun!"
+        "Dawn: {STRVAR_1 3, 0, 0}, I’m filling the\n",
+        "National Pokédex, too. It’s fun!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnCompletedNationalDex",
       "en_US": [
-        "Dawn: {STRVAR_1 3, 0, 0}!\r",
-        "{STRVAR_1 3, 0, 0}, {STRVAR_1 3, 0, 0},\n",
-        "{STRVAR_1 3, 0, 0}!\r",
-        "Congratulations for completing\n",
-        "the National Pokédex!"
+        "Dawn: {STRVAR_1 3, 0, 0}! You completed the\n",
+        "National Pokédex! Congratulations!"
       ]
     },
     {
@@ -82,57 +63,39 @@
     },
     {
       "id": "CounterpartTalk_Text_DawnCongratulations",
-      "en_US": [
-        "Dawn: Giggle...\n",
-        "Congratulations, {STRVAR_1 3, 0, 0}!\f",
-        "And many more happy returns!"
-      ]
+      "en_US": "Dawn: Congratulations, {STRVAR_1 3, 0, 0}!"
     },
     {
       "id": "CounterpartTalk_Text_DawnWhatMadeMeThinkBirthday",
       "en_US": [
-        "Dawn: Oh, it isn’t?\r",
-        "I wonder what made me think that\n",
-        "today was your birthday?"
+        "Dawn: Oh, it isn’t? I wonder why I\n",
+        "thought so."
       ]
     },
     {
       "id": "CounterpartTalk_Text_DawnCongratulationsChamp",
-      "en_US": [
-        "Dawn: {STRVAR_1 3, 0, 0}!\n",
-        "I heard from the professor!\r",
-        "Congratulations, Champ!"
-      ]
+      "en_US": "Dawn: Congratulations, Champ!"
     },
     {
       "id": "CounterpartTalk_Text_LucasDialgaOrPalkiaAtSpearPillar",
       "en_US": [
-        "Lucas: Hey, {STRVAR_1 3, 0, 0}!\n",
-        "The prof told me something cool.\r",
-        "He thinks that either DIALGA or\n",
-        "PALKIA will appear at the Spear Pillar!"
+        "Lucas: {STRVAR_1 3, 0, 0}! DIALGA or PALKIA\n",
+        "may appear at the Spear Pillar!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_LucasElderHasSomethingToTell",
       "en_US": [
-        "Lucas: Hi, {STRVAR_1 3, 0, 0}!\r",
-        "You know the elder of Celestic Town,\n",
-        "right?\r",
-        "She told me she had something\n",
-        "to tell you."
+        "Lucas: {STRVAR_1 3, 0, 0}! Celestic Town’s\n",
+        "elder has something to tell you."
       ]
     },
     {
       "id": "CounterpartTalk_Text_LucasSeenEverySinnohPokemon",
       "en_US": [
-        "Lucas: Hey, {STRVAR_1 3, 0, 0}!\n",
-        "Let me take a look at your Pokédex.\r",
-        "...\r",
-        "Awesome! You’ve seen every kind\n",
-        "of Pokémon in Sinnoh!\r",
-        "You have to show this Pokédex to\n",
-        "Prof. Rowan!"
+        "Lucas: You’ve seen every Sinnoh\n",
+        "Pokémon!\r",
+        "You have to show Prof. Rowan!"
       ]
     },
     {
@@ -145,34 +108,23 @@
     {
       "id": "CounterpartTalk_Text_LucasHaveYouMetBebe",
       "en_US": [
-        "Lucas: Hey, {STRVAR_1 3, 0, 0}, have you\n",
-        "met Bebe?\r",
-        "She lives out in Hearthome City.\r",
-        "If you’re a Trainer, you owe it to\n",
-        "yourself to visit her.\r",
-        "After all, she’s the administrator of\n",
-        "the Pokémon Storage System."
+        "Lucas: {STRVAR_1 3, 0, 0}, visit Bebe in\n",
+        "Hearthome City.\r",
+        "She runs the Pokémon Storage System."
       ]
     },
     {
       "id": "CounterpartTalk_Text_LucasHelpingWithNationalPokedex",
       "en_US": [
-        "Lucas: So, {STRVAR_1 3, 0, 0}.\r",
-        "I’m also helping the professor out\n",
-        "with the National Pokédex.\r",
-        "Catching Pokémon can be really\n",
-        "challenging, can’t it?\r",
-        "But I also have a ton of fun doing it!"
+        "Lucas: {STRVAR_1 3, 0, 0}, I’m filling the\n",
+        "National Pokédex, too. It’s fun!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_LucasCompletedNationalDex",
       "en_US": [
-        "Lucas: {STRVAR_1 3, 0, 0}!\r",
-        "Wow! I don’t know what to say!\n",
-        "I mean, it’s so awesome and all...\r",
-        "Sincerely, congratulations for\n",
-        "completing the National Pokédex!"
+        "Lucas: {STRVAR_1 3, 0, 0}! You completed the\n",
+        "National Pokédex! Congratulations!"
       ]
     },
     {
@@ -185,44 +137,30 @@
     {
       "id": "CounterpartTalk_Text_LucasCongratulations",
       "en_US": [
-        "Lucas: I thought so!\n",
-        "Congratulations, {STRVAR_1 3, 0, 0}!\f",
-        "You know, I’m glad we’re friends!"
+        "Lucas: I thought so! Congratulations,\n",
+        "{STRVAR_1 3, 0, 0}!"
       ]
     },
     {
       "id": "CounterpartTalk_Text_LucasWhatMadeMeThinkBirthday",
-      "en_US": [
-        "Lucas: Huh?\n",
-        "It isn’t?\r",
-        "Now, what made me think it was\n",
-        "your birthday? Freaky weird."
-      ]
+      "en_US": "Lucas: It isn’t? Freaky weird."
     },
     {
       "id": "CounterpartTalk_Text_LucasCongratulationsChamp",
-      "en_US": [
-        "Lucas: {STRVAR_1 3, 0, 0}!\n",
-        "The professor told me the news!\r",
-        "Congratulations, Champ!"
-      ]
+      "en_US": "Lucas: Congratulations, Champ!"
     },
     {
       "id": "CounterpartTalk_Text_DawnYouMetCreatorsOfSinnoh",
       "en_US": [
-        "Dawn: So, I was thinking...\n",
-        "Those Pokémon you met, {STRVAR_1 3, 0, 0}...\r",
-        "Were they the ones said to be the\n",
-        "creators of the Sinnoh region?"
+        "Dawn: {STRVAR_1 3, 0, 0}, did those Pokémon\n",
+        "create Sinnoh?"
       ]
     },
     {
       "id": "CounterpartTalk_Text_LucasYouMetCreatorsOfSinnoh",
       "en_US": [
-        "Lucas: So, I was thinking...\n",
-        "Those Pokémon you met, {STRVAR_1 3, 0, 0}...\r",
-        "Were they the ones said to be the\n",
-        "creators of the Sinnoh region?"
+        "Lucas: {STRVAR_1 3, 0, 0}, did those Pokémon\n",
+        "create Sinnoh?"
       ]
     }
   ]

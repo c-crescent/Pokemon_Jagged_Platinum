@@ -73,9 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hmm?! \n",
-                "You loom before me again?!\r",
-                "You’re like Mt. Coronet that way!\r"
+                "You loom before me again?! You’re like\n",
+                "Mt. Coronet!\r"
             ]
         }
     ]

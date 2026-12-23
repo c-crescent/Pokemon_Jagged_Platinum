@@ -53,10 +53,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ancient ruins rife with the UNOWN...\n",
-                "There has to be a meaning!\r",
-                "But its significance eludes me, and\n",
-                "that’s gotten me cranky!\r"
+                "Ruins rife with UNOWN... What does it\n",
+                "mean? It makes me cranky!\r"
             ]
         },
         {
@@ -66,11 +64,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The significance of the ancient ruins...\r",
-                "Only Pokémon that look like the letters\n",
-                "of some strange language...\r",
-                "Can they be trying to convey a message\n",
-                "to us?\n"
+                "Do these letter-shaped Pokémon have a\n",
+                "message for us?\n"
             ]
         }
     ]

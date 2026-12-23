@@ -76,10 +76,7 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": [
-                "I see...\r",
-                "So that’s what it was...\n"
-            ]
+            "en_US": "I see... So that’s what it was...\n"
         }
     ]
 }

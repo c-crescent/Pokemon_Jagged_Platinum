@@ -4,10 +4,8 @@
     {
       "id": "HearthomeCity_Text_ThankGoodnessYoureHere",
       "en_US": [
-        "Oh, thank goodness that you happened\n",
-        "to be there!\r",
-        "If it weren’t for you, who knows how\n",
-        "far away my BUNEARY could have run...\r"
+        "Thank goodness! My BUNEARY could have\n",
+        "run far away...\r"
       ]
     },
     {
@@ -20,122 +18,77 @@
     {
       "id": "HearthomeCity_Text_ImKeira",
       "en_US": [
-        "I’m Keira!\n",
-        "I’m a Pokémon Contest Judge.\r",
-        "Be sure to drop by the Contest Hall\n",
-        "so I can thank you properly!\r"
+        "I’m Keira, a Contest Judge. Drop by\n",
+        "the Contest Hall for your thanks!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ComeBackAnotherTime",
       "en_US": [
-        "Hey, there!\n",
-        "How’s it going, Trainer?\r",
-        "You being here tells me you’re going\n",
-        "to challenge the Gym Leader.\r",
-        "Well... I hate to break it to you, but\n",
-        "that’s impossible.\r",
-        "You’re questioning why, and the answer\n",
-        "is: she’s not here.\r",
-        "Not to worry, though.\n",
-        "We know she’s at the Contest Hall.\r",
-        "Come back another time, OK?\n",
-        "I’ll be waiting right here."
+        "Here to challenge the Gym Leader?\n",
+        "She’s at the Contest Hall.\r",
+        "Come back another time, OK?"
       ]
     },
     {
       "id": "HearthomeCity_Text_LetsGetTheShowStarted",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Ta-daah!\n",
-        "Kept me waiting again, {STRVAR_1 3, 1, 0}!\r",
-        "Let’s see how much tougher you and\n",
-        "I have gotten, right here and now!\r",
-        "Hey, you’re a Trainer now. You’re\n",
-        "expected to be ready for a battle.\r",
-        "No whining! No waiting!\n",
-        "Let’s get the show started!\r"
+        "{STRVAR_1 3, 0, 0}: Ta-daah! {STRVAR_1 3, 1, 0}! Let’s\n",
+        "battle right here and now! No whining!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_WaaahILostAgain",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Waaah!\n",
-        "What are you saying? I lost again?!\r",
-        "It goes to show my surefire winning\n",
-        "strategy doesn’t work.\r",
-        "Say, hey, {STRVAR_1 3, 1, 0}.\n",
-        "Remember what I told you before?\r",
-        "Make sure all your attacks hit!\n",
-        "Avoid every enemy attack!\r",
-        "I thought that was a wicked strategy,\n",
-        "but it doesn’t work worth beans.\r",
-        "I guess I have to grind it out and\n",
-        "toughen up the team a bit at a time.\r",
-        "Anyway!\n",
-        "Where to next?\r",
-        "The closest place is Solaceon Town,\n",
-        "I think?\r",
-        "That’ll do! I’m off to Solaceon Town!\n",
-        "See ya, {STRVAR_1 3, 1, 0}!\r",
-        "You’ll be shocked by my growth the\n",
-        "next time we meet!\r"
+        "{STRVAR_1 3, 0, 0}: Waaah! I lost again?! My\n",
+        "invincible strategy doesn’t work!\r",
+        "I’m off to Solaceon Town! See ya,\n",
+        "{STRVAR_1 3, 1, 0}!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_FoundAnEggAtDayCare",
       "en_US": [
-        "Did you know?\r",
         "They found an Egg at the Day Care in\n",
-        "Solaceon Town past here."
+        "Solaceon Town!"
       ]
     },
     {
       "id": "HearthomeCity_Text_EggsInJohtoToo",
       "en_US": [
-        "Did you know?\r",
-        "They find Eggs in the far-off Johto\n",
-        "region, too."
+        "They find Eggs in the Johto region,\n",
+        "too."
       ]
     },
     {
       "id": "HearthomeCity_Text_EitherTheGymOrAContest",
       "en_US": [
-        "You’re a Trainer, are you?\r",
-        "You’ve got two choices of challenges,\n",
-        "either the Gym or a Contest, right?"
+        "Will you challenge the Gym or a\n",
+        "Contest?"
       ]
     },
     {
       "id": "HearthomeCity_Text_PeopleUnburdenThemselves",
       "en_US": [
-        "At the Lost Tower, people unburden\n",
-        "themselves of unbearable sorrow...\r",
-        "You’ll understand what I mean if you\n",
-        "visit the Lost Tower on Route 209."
+        "People ease their sorrow at the Lost\n",
+        "Tower on Route 209."
       ]
     },
     {
       "id": "HearthomeCity_Text_ThisPlaceIsBeautiful",
       "en_US": [
-        "This place is beautiful.\n",
-        "Perhaps even too much so.\r",
         "Pokémon, people, and nature are in\n",
         "perfect harmony here."
       ]
     },
     {
       "id": "HearthomeCity_Text_ICantDecideWhatAccessories",
-      "en_US": [
-        "I can’t decide what Accessories I\n",
-        "should dress up Pokémon with.\r",
-        "There are just so many kinds."
-      ]
+      "en_US": "So many Accessories! I can’t decide."
     },
     {
       "id": "HearthomeCity_Text_HowManyPokemonAreThere",
       "en_US": [
-        "I get to see Pokémon all day long,\n",
-        "but there sure are many kinds.\r",
+        "There sure are many kinds of Pokémon.\n",
         "How many are there now?"
       ]
     },
@@ -149,24 +102,14 @@
     {
       "id": "HearthomeCity_Text_ShowYouToContestHall",
       "en_US": [
-        "I’m visiting here all the way from\n",
-        "the Hoenn region.\r",
-        "I had been hoping to find the Contest\n",
-        "Hall, but being new, I lost my way.\r",
-        "Fortunately, the local people very\n",
-        "kindly led me to my destination.\r",
-        "I was impressed by their kindness and\n",
-        "generosity to a complete stranger.\r",
-        "Now, may I offer you the courtesy\n",
-        "of showing you to the Contest Hall?"
+        "The kind locals helped me find the\n",
+        "Contest Hall.\r",
+        "May I show you there, too?"
       ]
     },
     {
       "id": "HearthomeCity_Text_PleaseFollowMe",
-      "en_US": [
-        "Ah.\n",
-        "Please follow me.\r"
-      ]
+      "en_US": "Ah. Please follow me.\r"
     },
     {
       "id": "HearthomeCity_Text_ThisIsTheContestHall",
@@ -192,10 +135,8 @@
     {
       "id": "HearthomeCity_Text_INoticeThingsLikeStairs",
       "en_US": [
-        "When I take my baby out in his stroller,\n",
-        "I see the town in a different way.\r",
-        "I notice things like stairs and bumps\n",
-        "in the sidewalk."
+        "With a stroller, I notice all the stairs\n",
+        "and bumps."
       ]
     },
     {
@@ -205,12 +146,8 @@
     {
       "id": "HearthomeCity_Text_StrollWithPachirisu",
       "en_US": [
-        "I went for a stroll in Amity Square\n",
-        "with my PACHIRISU today.\r",
-        "We came across a Pokémon feather\n",
-        "while we walked.\r",
-        "Do you think it’d make my PACHIRISU\n",
-        "look any cuter?"
+        "We found a Pokémon feather in Amity\n",
+        "Square. Cute, no?"
       ]
     },
     {
@@ -220,25 +157,16 @@
     {
       "id": "HearthomeCity_Text_SometimesEggsAtDayCare",
       "en_US": [
-        "I have a professor friend, and this is\n",
-        "what he told me.\r",
-        "If you leave a pair of Pokémon with the\n",
-        "Day Care, sometimes Eggs are found.\r",
-        "Or things that are like Eggs, anyway.\r",
-        "I wonder how my pal Prof. Elm is doing\n",
-        "these days?\r",
-        "He was always a quiet sort and didn’t\n",
-        "really stand out."
+        "A pair of Pokémon left at the Day Care\n",
+        "can lead to Eggs.\r",
+        "My pal Prof. Elm told me so."
       ]
     },
     {
       "id": "HearthomeCity_Text_TheyCallMeMrGoods",
       "en_US": [
-        "They call me Mr. Goods.\r",
-        "No one knows my real name.\n",
-        "No, not even I do...\r",
-        "I dedicate myself to seeking rarities.\n",
-        "It’s what I live for.\r"
+        "They call me Mr. Goods. I live for\n",
+        "rarities.\r"
       ]
     },
     {
@@ -255,10 +183,8 @@
     {
       "id": "HearthomeCity_Text_TalkToMeSomeOtherTime",
       "en_US": [
-        "I was going to give you something,\n",
-        "but I just gave a rare thing away.\r",
-        "I’ll find something else for you,\n",
-        "so just talk to me some other time."
+        "I just gave something away. I’ll have\n",
+        "another next time."
       ]
     },
     {
@@ -272,10 +198,8 @@
     {
       "id": "HearthomeCity_Text_YourUndergroundPCIsFull",
       "en_US": [
-        "Oh? Your underground PC appears\n",
-        "to be full.\r",
-        "I’ll hold your gift until you make\n",
-        "room for it. Tell me when, OK?"
+        "Your underground PC is full. Tell me\n",
+        "when you’ve made room, OK?"
       ]
     },
     {
@@ -292,164 +216,106 @@
     {
       "id": "HearthomeCity_Text_YourAdventureHasGoneGlobal",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "Your adventure has gone global in\n",
-        "scale, has it?\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! Your adventure has gone global? I\n",
+        "have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ConqueredAllGyms",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve conquered all the Gyms,\n",
-        "have you?\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve conquered all the Gyms? I\n",
+        "have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ConqueredMasterRankCuteContest",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally conquered the Master\n",
-        "Rank of the Cute Contest!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve won the Master Rank Cute\n",
+        "Contest? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ConqueredMasterRankCoolContest",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally conquered the Master\n",
-        "Rank of the Cool Contest!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve won the Master Rank Cool\n",
+        "Contest? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ConqueredMasterRankBeautyContest",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally conquered the Master\n",
-        "Rank of the Beauty Contest!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve won the Master Rank Beauty\n",
+        "Contest? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ConqueredMasterRankToughContest",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally conquered the Master\n",
-        "Rank of the Tough Contest!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve won the Master Rank Tough\n",
+        "Contest? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_ConqueredMasterRankSmartContest",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally conquered the Master\n",
-        "Rank of the Smart Contest!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve won the Master Rank Smart\n",
+        "Contest? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveMetManyPeopleUnderground",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve met so very many people\n",
-        "in the Underground!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve met so many people\n",
+        "Underground? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveGivenAwayManyItemsUnderground",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve given away many items to\n",
-        "people in the Underground!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve given many items\n",
+        "Underground? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveDugUpManyFossilsUnderground",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve dug up so many Fossils in\n",
-        "the Underground!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve dug up so many Fossils? I\n",
+        "have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveSetManyTrapsUnderground",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve set many Traps in the\n",
-        "Underground!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! You’ve set many Underground\n",
+        "Traps? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveBeaten10TrainersInARowBattleTower",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally beaten 10 Trainers in\n",
-        "a row at the Battle Tower!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! 10 wins in a row at the Battle\n",
+        "Tower? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveBeaten50TrainersInARowBattleTower",
       "en_US": [
-        "Oh!\n",
-        "How impressive!\r",
-        "You’ve finally beaten 50 Trainers in\n",
-        "a row at the Battle Tower!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! 50 wins in a row at the Battle\n",
+        "Tower? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_YouveBeaten100TrainersInARowBattleTower",
       "en_US": [
-        "Oh!\n",
-        "How incredible!\r",
-        "You’ve finally beaten 100 Trainers in\n",
-        "a row at the Battle Tower!\r",
-        "For a Trainer like you, I have just\n",
-        "the thing!\r"
+        "Oh! 100 wins in a row at the Battle\n",
+        "Tower? I have just the thing!\r"
       ]
     },
     {
       "id": "HearthomeCity_Text_WhatWillMyChildBefriend",
       "en_US": [
-        "I can feel the baby stroller getting\n",
-        "heavier each and every day.\r",
-        "I wonder what kind of Pokémon my\n",
-        "child will become friends with first?"
+        "What Pokémon will my baby befriend\n",
+        "first?"
       ]
     },
     {
@@ -459,30 +325,22 @@
     {
       "id": "HearthomeCity_Text_ILivedInTotalSeclusion",
       "en_US": [
-        "I lived in total seclusion up in\n",
-        "the mountains for thirty years!\r",
-        "I’m going to clean up some Contests\n",
-        "with a dance move I came up with!"
+        "My new dance move will clean up some\n",
+        "Contests!"
       ]
     },
     {
       "id": "HearthomeCity_Text_IdLikeToLiveInHearthome",
       "en_US": [
-        "I’d like to live in Hearthome when\n",
-        "I get married.\r",
-        "But my boyfriend wants to live in\n",
-        "Veilstone ’cause of its Game Corner..."
+        "I love Hearthome, but my boyfriend\n",
+        "wants to live near a Game Corner..."
       ]
     },
     {
       "id": "HearthomeCity_Text_UsedVsSeekerALot",
       "en_US": [
-        "I put my Vs. Seeker through its paces\n",
-        "a lot.\r",
-        "I battled this one intriguing Trainer\n",
-        "over and over using it.\r",
-        "She asked me, “Do you like me?”\n",
-        "Like, oops! Hahahahah!"
+        "I kept rematching one Trainer with my\n",
+        "Vs. Seeker. She asked if I like her!"
       ]
     },
     {

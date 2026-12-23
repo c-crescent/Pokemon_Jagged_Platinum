@@ -88,9 +88,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Do you remember my slogan?\n",
-                "People! Nature! Pokémon!\r",
-                "That’s right, harmony is essential!\r"
+                "Remember? People! Nature! Pokémon!\n",
+                "Harmony is essential!\r"
             ]
         }
     ]

@@ -95,18 +95,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "A Dragon Tamer Champion...\r",
-                "I’ll need to train so much more to\n",
-                "even come close to coming close...\n"
+                "A Dragon Tamer Champion... I’m not\n",
+                "even close to coming close...\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’ve cranked up my dragon Pokémon’s\n",
-                "potential!\r",
-                "I’ve been looking forward to seeing\n",
-                "you again!\r"
+                "I’ve cranked up my dragon Pokémon!\n",
+                "I’ve been waiting for you!\r"
             ]
         }
     ]

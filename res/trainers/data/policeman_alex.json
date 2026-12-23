@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Any shady-looking characters around?\n",
-                "I’m always on the lookout for punks.\r",
-                "Expecting some shady dude to actually\n",
-                "pop up... Does that make me weird?\r"
+                "I’m always looking for shady\n",
+                "characters. Does that make me weird?\r"
             ]
         }
     ]

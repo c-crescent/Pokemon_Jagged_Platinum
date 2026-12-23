@@ -4,20 +4,15 @@
     {
       "id": "SandgemTownHouse_Text_GrowStrongerFromBattling",
       "en_US": [
-        "Pokémon grow steadily stronger from\n",
-        "battling against other Pokémon.\r",
-        "At first, you should take it easy,\n",
-        "though.\r",
-        "Heal your Pokémon regularly at Pokémon\n",
-        "Centers while you’re leveling them up."
+        "Pokémon grow by battling. Heal them\n",
+        "often at Pokémon Centers."
       ]
     },
     {
       "id": "SandgemTownHouse_Text_GoodTrainerTakesCare",
       "en_US": [
-        "A good Trainer is one that takes care\n",
-        "not to let their Pokémon faint from\f",
-        "losing HP."
+        "A good Trainer doesn’t let their\n",
+        "Pokémon faint."
       ]
     }
   ]

@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Whether there are problems or not, or\n",
-                "if crimes have been committed or not,\f",
-                "I still go out on patrol.\r"
+                "Crime or no crime, I still go out on\n",
+                "patrol.\r"
             ]
         },
         {

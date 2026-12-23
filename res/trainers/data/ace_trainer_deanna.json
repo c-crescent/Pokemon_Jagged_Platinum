@@ -84,19 +84,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "How much you believe in your\n",
-                "Pokémon...\r",
-                "That’s a critical factor in how a\n",
-                "battle will turn out.\n"
+                "How much you believe in your Pokémon\n",
+                "can decide a battle.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "We’ve faced many challengers since\n",
-                "we met, but they were all weak...\r",
-                "I relish the tough resistance that\n",
-                "only you can provide!\r"
+                "The challengers since you were all\n",
+                "weak... I relish this!\r"
             ]
         }
     ]

@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Dig for Fossils in the Underground.\r",
-                "The mining museum might be able to\n",
-                "bring back the ancient Pokémon!\n"
+                "Dig up Fossils underground! The\n",
+                "Oreburgh museum may revive them!\n"
             ]
         },
         {

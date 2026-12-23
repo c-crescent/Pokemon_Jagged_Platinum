@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I just startled you!\r",
-                "While you’re still struggling to\n",
-                "recover, I’ll already be the winner!\r"
+                "I startled you! I’ll win before you\n",
+                "recover!\r"
             ]
         },
         {
@@ -77,10 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You just saw me, and I bet you\n",
-                "thought, “Long time no see.”\r",
-                "While you’re still thinking that, I’ll\n",
-                "already be the winner!\r"
+                "Thinking “long time no see”? I’ll win\n",
+                "before you’re done!\r"
             ]
         }
     ]

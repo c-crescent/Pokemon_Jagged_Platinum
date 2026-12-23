@@ -40,9 +40,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I spy, with my little eye...\n",
-                "A Trainer!\r",
-                "A battle, please!\r"
+                "I spy, with my little eye... A Trainer! A\n",
+                "battle, please!\r"
             ]
         },
         {
@@ -62,9 +61,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, hi!\n",
-                "I remember you, Trainer!\r",
-                "A battle, please!\r"
+                "Oh, hi! I remember you! A battle,\n",
+                "please!\r"
             ]
         }
     ]

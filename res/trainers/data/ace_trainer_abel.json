@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The Trainers and Pokémon that gather\n",
-                "here aren’t pushovers.\f",
-                "They all have tricks up their sleeves!\r"
+                "No one here is a pushover. We all have\n",
+                "tricks up our sleeves!\r"
             ]
         },
         {

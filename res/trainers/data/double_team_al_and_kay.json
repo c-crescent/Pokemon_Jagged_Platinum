@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Al: I intend to perfect my Double\n",
-                "Battle technique.\r",
-                "That will make me better all around.\r"
+                "Al: Perfecting Double Battles will make\n",
+                "me better.\r"
             ]
         },
         {
@@ -85,25 +84,22 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
             "en_US": [
-                "Al: Your mastery over several\n",
-                "Pokémon at once...\r",
-                "You’re a remarkable Trainer!\n"
+                "Al: You handle several Pokémon at\n",
+                "once... Remarkable!\n"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_1",
             "en_US": [
-                "Al: You have but one Pokémon?\r",
-                "I would say that you are taking\n",
-                "Victory Road too lightly, kid.\n"
+                "Al: Just one Pokémon? You’re taking\n",
+                "Victory Road too lightly.\n"
             ]
         },
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Kay: I want to improve my doubles\n",
-                "technique as much as I can.\r",
-                "That will improve me as a Trainer.\r"
+                "Kay: Double Battles will improve me as a\n",
+                "Trainer.\r"
             ]
         },
         {
@@ -116,9 +112,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",
             "en_US": [
-                "Kay: Depending on the combinations,\n",
-                "every kind of Pokémon can excel.\r",
-                "At least, that’s what I think.\n"
+                "Kay: In the right combination, every\n",
+                "Pokémon can excel.\n"
             ]
         },
         {

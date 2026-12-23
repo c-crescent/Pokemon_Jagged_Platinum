@@ -61,11 +61,7 @@
         },
         {
             "type": "TRMSG_REMATCH",
-            "en_US": [
-                "Wahaha!\r",
-                "Laughter brings good fortune!\n",
-                "Forgetting your gloves brings a cold!\r"
-            ]
+            "en_US": "Wahaha! Laughter brings good fortune!\r"
         }
     ]
 }

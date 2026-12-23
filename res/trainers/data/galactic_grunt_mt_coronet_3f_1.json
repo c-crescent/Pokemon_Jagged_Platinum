@@ -66,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It’s too late!\r",
-                "No amount of desperation from a kid\n",
-                "like you will make a difference!\n"
+                "It’s too late! A kid like you won’t make\n",
+                "a difference!\n"
             ]
         }
     ]

@@ -3,22 +3,15 @@
   "messages": [
     {
       "id": "OreburghMineB2F_Text_StandBackAndWatch",
-      "en_US": [
-        "OK, stand back and watch this.\r",
-        "Using the hidden move Rock Smash,\n",
-        "a boulder blocking your way...\r"
-      ]
+      "en_US": "Stand back and watch Rock Smash.\r"
     },
     {
       "id": "OreburghMineB2F_Text_BouldersNeedToBeSmashed",
       "en_US": [
-        "Fallen boulders need to be smashed\n",
-        "so they’re out of the way.\r",
-        "If you could get the Badge from\n",
-        "the Gym in town, you’d be able\f",
-        "to do this too.\r",
-        "Of course, you’d have to beat the\n",
-        "Gym Leader first. That’d be me!\r"
+        "Win the Badge from the Gym in town,\n",
+        "and you can do this, too.\r",
+        "I’m the Gym Leader you’ll have to\n",
+        "beat!\r"
       ]
     },
     {
@@ -36,9 +29,8 @@
     {
       "id": "OreburghMineB2F_Text_IMetMachopOnRoute207",
       "en_US": [
-        "I met these MACHOP on Route 207.\r",
-        "They’ve now become my most trusted\n",
-        "partners!"
+        "I met these MACHOP on Route 207.\n",
+        "They’re my trusted partners!"
       ]
     }
   ]

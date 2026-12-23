@@ -41,10 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I get my get-up-and-go from my\n",
-                "Pokémon!\r",
-                "Here we go!\n",
-                "KRICKETOT! ZUBAT!\r"
+                "My Pokémon give me my get-up-and-go!\n",
+                "Here we go!\r"
             ]
         },
         {
@@ -54,9 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Keep out of the grass or dodge the\n",
-                "eyes of Trainers...?\r",
-                "I always have a tough time choosing.\n"
+                "Avoid the grass or avoid Trainers...?\n",
+                "It’s a tough choice.\n"
             ]
         },
         {

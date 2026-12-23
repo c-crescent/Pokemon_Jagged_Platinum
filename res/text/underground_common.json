@@ -38,19 +38,15 @@
     {
       "id": "UndergroundCommon_Text_IllShowTrainerCaseAsWell",
       "en_US": [
-        "You’re going to show me your Trainer\n",
-        "Case?\r",
-        "I’ll show you my Trainer Case as\n",
-        "well!"
+        "You’ll show me your Trainer Case?\n",
+        "Here’s mine as well!"
       ]
     },
     {
       "id": "UndergroundCommon_Text_CantFindMyTrainerCase",
       "en_US": [
-        "Huh? I can’t seem to find my Trainer\n",
-        "Case.\r",
-        "Sorry about that!\n",
-        "Maybe next time."
+        "Huh? I can’t find my Trainer Case.\n",
+        "Sorry! Maybe next time."
       ]
     },
     {
@@ -81,17 +77,15 @@
     {
       "id": "UndergroundCommon_Text_ICantTakeThatFromYou",
       "en_US": [
-        "Thanks, but no.\n",
-        "I can’t take that from you.\r",
-        "Maybe another time!"
+        "Thanks, but I can’t take that from\n",
+        "you."
       ]
     },
     {
       "id": "UndergroundCommon_Text_GiftWasGiven",
       "en_US": [
-        "Thank you!\r",
-        "Your {STRVAR_1 25, 2, 0}\n",
-        "was given to {STRVAR_1 3, 0, 0}."
+        "Thank you! {STRVAR_1 3, 0, 0} received your\n",
+        "{STRVAR_1 25, 2, 0}."
       ]
     },
     {
@@ -115,10 +109,8 @@
     {
       "id": "UndergroundCommon_Text_TrapFoundPlayerDisengaged",
       "en_US": [
-        "{STRVAR_1 25, 3, 0} was\n",
-        "found in the ground!\r",
-        "{STRVAR_1 3, 1, 0} disengaged\n",
-        "the {STRVAR_1 25, 3, 0}!"
+        "{STRVAR_1 3, 1, 0} found and disengaged the\n",
+        "{STRVAR_1 25, 3, 0}!"
       ]
     },
     {
@@ -153,8 +145,8 @@
     {
       "id": "UndergroundCommon_Text_ExchangeTrainerCasePrompt",
       "en_US": [
-        "I’ll let you see my Trainer Case.\r",
-        "May I see your Trainer Case?"
+        "May I see your Trainer Case? I’ll\n",
+        "show you mine."
       ]
     },
     {
@@ -179,8 +171,7 @@
       "id": "UndergroundCommon_Text_YouCanHaveThisGift",
       "en_US": [
         "Oh, right! You can have this\n",
-        "{STRVAR_1 25, 2, 0}!\r",
-        "I’d really like you to have it."
+        "{STRVAR_1 25, 2, 0}!"
       ]
     },
     {
@@ -193,16 +184,13 @@
     {
       "id": "UndergroundCommon_Text_LinkDoesntHaveRoom",
       "en_US": [
-        "Oh? You don’t have room for it in\n",
-        "your Bag.\r",
-        "OK, next time, then!"
+        "Your Bag has no room. OK, next time,\n",
+        "then!"
       ]
     },
     {
       "id": "UndergroundCommon_Text_YouReceivedGift",
       "en_US": [
-        "OK, here you go!\n",
-        "Take care of it!\r",
         "You received {STRVAR_1 3, 0, 0}’s\n",
         "{STRVAR_1 25, 2, 0}!"
       ]
@@ -304,9 +292,8 @@
     {
       "id": "UndergroundCommon_Text_EscapedToAvoidDanger",
       "en_US": [
-        "It’s an earthquake!\r",
-        "Escaped into the corridor\n",
-        "to avoid danger!"
+        "An earthquake! You escaped into the\n",
+        "corridor!"
       ]
     },
     {
@@ -393,9 +380,8 @@
     {
       "id": "UndergroundCommon_Text_TakeFlagPrompt",
       "en_US": [
-        "This appears to be {STRVAR_1 3, 0, 0}’s\n",
-        "Secret Base.\r",
-        "Take the Trainer’s Flag?"
+        "This is {STRVAR_1 3, 0, 0}’s Secret Base. Take\n",
+        "the Trainer’s Flag?"
       ]
     },
     {
@@ -423,10 +409,8 @@
     {
       "id": "UndergroundCommon_Text_ImDiggingRightNow",
       "en_US": [
-        "I’m digging for Treasure right now.\n",
-        "Want to dig with me?\r",
-        "There just might be another dig spot\n",
-        "close by..."
+        "I’m digging for Treasure. There may\n",
+        "be another dig spot close by..."
       ]
     },
     {
@@ -507,18 +491,12 @@
     {
       "id": "UndergroundCommon_Text_MiningTutorial",
       "en_US": [
-        "...\r",
-        "Oh? There is a note tucked inside\n",
-        "the Explorer Kit.\r",
-        "“Digging for Treasure and Spheres!”\r",
-        "I’ve put a sledgehammer and pickax\n",
-        "in your Explorer Kit!\r",
-        "Use them, and you’ll be able to touch\n",
-        "walls to dig out all sorts of stuff!\r",
-        "I’m sure you can dig them out before\n",
-        "the wall comes tumbling down!\r",
-        "You can do it!\n",
-        "Good luck, youngster!"
+        "There’s a note in the Explorer Kit.\n",
+        "“Digging for Treasure and Spheres!\r",
+        "Touch walls to dig with the\n",
+        "sledgehammer and pickax in the kit!\r",
+        "Dig things out before the wall comes\n",
+        "tumbling down! Good luck!”"
       ]
     },
     {
@@ -538,9 +516,8 @@
     {
       "id": "UndergroundCommon_Text_WallCrumbledCantEnter",
       "en_US": [
-        "...\r",
-        "The wall started to crumble.\n",
-        "It’s too dangerous to go in."
+        "The wall started to crumble. It’s\n",
+        "too dangerous to go in."
       ]
     },
     {
@@ -790,8 +767,8 @@
     {
       "id": "UndergroundCommon_Text_IHaveAnswerWhatsYours_Male",
       "en_US": [
-        "Yeah, I guess I have an answer.\r",
-        "What would your answer be?"
+        "Yeah, I have an answer. What’s\n",
+        "yours?"
       ]
     },
     {
@@ -804,21 +781,15 @@
     {
       "id": "UndergroundCommon_Text_ResponseAnswer_Male",
       "en_US": [
-        "Oh, really?\n",
-        "{STRVAR_1 30, 5, 0}?\r",
-        "Well, for me...\n",
+        "{STRVAR_1 30, 5, 0}? Mine is...\n",
         "{STRVAR_1 30, 6, 0}!\r"
       ]
     },
     {
       "id": "UndergroundCommon_Text_ResponseSameAnswer_Male",
       "en_US": [
-        "Oh, really?\n",
-        "{STRVAR_1 30, 5, 0}?\r",
-        "Well, for me...\n",
-        "{STRVAR_1 30, 6, 0}!\r",
-        "...Oh!\n",
-        "It’s the same answer!\r"
+        "{STRVAR_1 30, 5, 0}? Mine is...\n",
+        "{STRVAR_1 30, 6, 0}! ...Oh! It’s the same!\r"
       ]
     },
     {
@@ -827,10 +798,7 @@
     },
     {
       "id": "UndergroundCommon_Text_MayIAskQuestion_Male",
-      "en_US": [
-        "Hi, may I ask you a question?\r",
-        "Let’s see...\r"
-      ]
+      "en_US": "Hi, may I ask you a question?\r"
     },
     {
       "id": "UndergroundCommon_Text_WhatsYourChoice_Male",
@@ -848,32 +816,21 @@
     },
     {
       "id": "UndergroundCommon_Text_YouveDecidedLetMeThink_Male",
-      "en_US": [
-        "You’ve decided?\r",
-        "Well, let me see...\n",
-        "If it were me..."
-      ]
+      "en_US": "You’ve decided? If it were me..."
     },
     {
       "id": "UndergroundCommon_Text_Answer_Male",
       "en_US": [
-        "{STRVAR_1 30, 5, 0} would be\n",
-        "my answer, I guess.\r",
-        "What did you choose?\r",
-        "...\n",
-        "{STRVAR_1 30, 6, 0}! OK!\r"
+        "{STRVAR_1 30, 5, 0}, I guess. And you?\r",
+        "... {STRVAR_1 30, 6, 0}! OK!\r"
       ]
     },
     {
       "id": "UndergroundCommon_Text_SameAnswer_Male",
       "en_US": [
-        "{STRVAR_1 30, 5, 0} would be\n",
-        "my answer, I guess.\r",
-        "What did you choose?\r",
-        "...\n",
-        "{STRVAR_1 30, 6, 0}! OK!\r",
-        "Oh, right.\n",
-        "It’s the same as me!\r"
+        "{STRVAR_1 30, 5, 0}, I guess. And you?\r",
+        "... {STRVAR_1 30, 6, 0}! OK! It’s the same\n",
+        "as me!\r"
       ]
     },
     {
@@ -883,8 +840,8 @@
     {
       "id": "UndergroundCommon_Text_ThanksForAnswering_Male",
       "en_US": [
-        "Thanks for answering!\r",
-        "I hope to see you around!\r"
+        "Thanks for answering! See you\n",
+        "around!\r"
       ]
     },
     {
@@ -919,11 +876,7 @@
     },
     {
       "id": "UndergroundCommon_Text_IHaveAnswerWhatsYours_Female",
-      "en_US": [
-        "Yes, I’ve decided!\r",
-        "If it were you, what would you\n",
-        "choose?"
-      ]
+      "en_US": "I’ve decided! What would you choose?"
     },
     {
       "id": "UndergroundCommon_Text_ICantDecide_Female",
@@ -935,21 +888,15 @@
     {
       "id": "UndergroundCommon_Text_ResponseAnswer_Female",
       "en_US": [
-        "Is that right?\n",
-        "{STRVAR_1 30, 5, 0}?\r",
-        "My answer would be...\n",
+        "{STRVAR_1 30, 5, 0}? Mine is...\n",
         "{STRVAR_1 30, 6, 0}!\r"
       ]
     },
     {
       "id": "UndergroundCommon_Text_ResponseSameAnswer_Female",
       "en_US": [
-        "Is that right?\n",
-        "{STRVAR_1 30, 5, 0}?\r",
-        "My answer would be...\n",
-        "{STRVAR_1 30, 6, 0}!\r",
-        "...Oh!\n",
-        "It’s the same answer!\r"
+        "{STRVAR_1 30, 5, 0}? Mine is...\n",
+        "{STRVAR_1 30, 6, 0}! ...Oh! It’s the same!\r"
       ]
     },
     {
@@ -958,10 +905,7 @@
     },
     {
       "id": "UndergroundCommon_Text_MayIAskQuestion_Female",
-      "en_US": [
-        "Hi, may I ask you a question?\r",
-        "Let’s see...\r"
-      ]
+      "en_US": "Hi, may I ask you a question?\r"
     },
     {
       "id": "UndergroundCommon_Text_WhatsYourChoice_Female",
@@ -979,30 +923,21 @@
     },
     {
       "id": "UndergroundCommon_Text_YouveDecidedLetMeThink_Female",
-      "en_US": [
-        "You’ve decided?\r",
-        "Well, let me think...\n",
-        "If it were me..."
-      ]
+      "en_US": "You’ve decided? If it were me..."
     },
     {
       "id": "UndergroundCommon_Text_Answer_Female",
       "en_US": [
-        "{STRVAR_1 30, 5, 0}, maybe?\r",
-        "What did you choose?\r",
-        "...\n",
-        "{STRVAR_1 30, 6, 0}! OK!\r"
+        "{STRVAR_1 30, 5, 0}, I guess. And you?\r",
+        "... {STRVAR_1 30, 6, 0}! OK!\r"
       ]
     },
     {
       "id": "UndergroundCommon_Text_SameAnswer_Female",
       "en_US": [
-        "{STRVAR_1 30, 5, 0}, maybe?\r",
-        "What did you choose?\r",
-        "...\n",
-        "{STRVAR_1 30, 6, 0}! OK!\r",
-        "Oh, right.\n",
-        "It’s the same as me!\r"
+        "{STRVAR_1 30, 5, 0}, I guess. And you?\r",
+        "... {STRVAR_1 30, 6, 0}! OK! It’s the same\n",
+        "as me!\r"
       ]
     },
     {
@@ -1012,8 +947,8 @@
     {
       "id": "UndergroundCommon_Text_ThanksForAnswering_Female",
       "en_US": [
-        "Thanks for answering!\r",
-        "I hope to see you around!\r"
+        "Thanks for answering! See you\n",
+        "around!\r"
       ]
     }
   ]

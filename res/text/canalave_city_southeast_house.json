@@ -4,32 +4,22 @@
     {
       "id": "CanalaveCitySoutheastHouse_Text_IFoundThis",
       "en_US": [
-        "Hello, Trainer!\n",
-        "This is something I found.\r",
-        "It was mixed in with a load of cargo\n",
-        "from another country.\r",
-        "It’s not anything that I can use,\n",
-        "so I think you should take it.\r"
+        "I found this in foreign cargo. You\n",
+        "should take it.\r"
       ]
     },
     {
       "id": "CanalaveCitySoutheastHouse_Text_ExplainSkillSwap",
       "en_US": [
-        "You know how Pokémon have their\n",
-        "own abilities?\r",
-        "Well, the move Skill Swap exchanges\n",
-        "the user’s ability with that of its\f",
-        "target Pokémon.\r",
-        "How you use Skill Swap is a measure\n",
-        "of your expertise as a Trainer."
+        "Skill Swap exchanges the abilities of\n",
+        "its user and target."
       ]
     },
     {
       "id": "CanalaveCitySoutheastHouse_Text_OtherLandsPopulated",
       "en_US": [
-        "Somewhere far beyond the vast sea...\r",
-        "There are other lands populated by\n",
-        "Pokémon and Trainers."
+        "There are other lands of Pokémon and\n",
+        "Trainers beyond the sea."
       ]
     }
   ]

@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "It makes no difference where we are.\r",
-                "If you have Pokémon with you,\n",
-                "I reckon you ought to battle.\r"
+                "If you have Pokémon, I reckon you\n",
+                "ought to battle anywhere.\r"
             ]
         },
         {
@@ -56,10 +55,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
             "en_US": [
-                "Over a long life, you’ll be certain\n",
-                "to have some sad farewells.\r",
-                "But I reckon there are also some\n",
-                "new beginnings.\n"
+                "Life has sad farewells, but new\n",
+                "beginnings, too.\n"
             ]
         },
         {
@@ -83,10 +80,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",
             "en_US": [
-                "Them graves here in Lost Tower...\n",
-                "Right’n here, inside my heart...\r",
-                "Those are the places where my\n",
-                "Pokémon remain...\n"
+                "My Pokémon remain in Lost Tower, and\n",
+                "here in my heart...\n"
             ]
         },
         {

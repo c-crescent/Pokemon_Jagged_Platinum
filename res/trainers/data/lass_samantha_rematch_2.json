@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, thank you for the last battle.\r",
-                "May I please trouble you for\n",
-                "another one?\r"
+                "Thank you for that last battle. May I\n",
+                "have another?\r"
             ]
         },
         {

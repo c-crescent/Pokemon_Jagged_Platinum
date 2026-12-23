@@ -68,10 +68,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Bug Pokémon grow quickly, and they do\n",
-                "stuff like poison and paralyze, and\f",
-                "they’re cute and yet cool.\r",
-                "You gotta believe me. They’re good!\n"
+                "Bug Pokémon grow fast, poison,\n",
+                "paralyze, and look cool!\n"
             ]
         },
         {

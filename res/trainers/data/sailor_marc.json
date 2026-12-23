@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh, we’ll ride upon the sea,\n",
-                "in a boat, just you and me!\r",
-                "That’s the way of the Sailor!\n",
-                "Way of the Sailor. Sing it!\r"
+                "We’ll ride upon the sea, just you and\n",
+                "me! Sing it!\r"
             ]
         },
         {
@@ -71,19 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You ought to think about becoming\n",
-                "a Sailor yourself.\r",
-                "It’s been great to be able to visit\n",
-                "different places around the world.\n"
+                "Why not become a Sailor? You get to see\n",
+                "the world.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, we’ll ride upon the sea,\n",
-                "in a boat, just you and me!\r",
-                "That’s the way of the Sailor!\n",
-                "Way of the Sailor. You sing, too!\r"
+                "We’ll ride upon the sea, just you and\n",
+                "me! You sing, too!\r"
             ]
         }
     ]

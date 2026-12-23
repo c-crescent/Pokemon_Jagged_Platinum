@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Steel represents an unbending spirit!\r",
-                "If one refuses to accept defeat,\n",
-                "the path to victory reveals itself!\r"
+                "Steel is an unbending spirit! Never\n",
+                "accept defeat!\r"
             ]
         },
         {

@@ -4,8 +4,8 @@
     {
       "id": "Route212House_Text_WantToTeachMove",
       "en_US": [
-        "I can teach your Pokémon some moves,\n",
-        "free of charge.\rWould you like me to teach a move?"
+        "I teach Pokémon moves for free. Would\n",
+        "you like one?"
       ]
     },
     {
@@ -52,12 +52,9 @@
     {
       "id": "Route212House_Text_DeleteOlderMove",
       "en_US": [
-        "{STRVAR_1 1, 0, 0} is trying to learn\n",
-        "{STRVAR_1 6, 1, 0}.\r",
-        "But {STRVAR_1 1, 0, 0} can’t learn more\n",
-        "than four moves.\r",
-        "Delete an older move to make\n",
-        "room for {STRVAR_1 6, 1, 0}?"
+        "{STRVAR_1 1, 0, 0} already knows four moves.\r",
+        "Delete one to make room for\n",
+        "{STRVAR_1 6, 1, 0}?"
       ]
     },
     {
@@ -85,9 +82,8 @@
     {
       "id": "Route212House_Text_PokemonForgotMove",
       "en_US": [
-        "{STRVAR_1 1, 0, 0} forgot how to\n",
-        "use {STRVAR_1 6, 1, 0}.\r",
-        "And..."
+        "{STRVAR_1 1, 0, 0} forgot how to use\n",
+        "{STRVAR_1 6, 1, 0}. And..."
       ]
     },
     {
@@ -104,22 +100,22 @@
     {
       "id": "Route212House_Text_DaddyTeachesMoves",
       "en_US": [
-        "My daddy teaches moves to\n",
-        "Pokémon for free.\rHe knows lots of them!"
+        "My daddy knows lots of moves, and\n",
+        "teaches them for free!"
       ]
     },
     {
       "id": "Route212House_Text_OtherTutors",
       "en_US": [
-        "There are other people who teach\n",
-        "moves in Sinnoh.\rOne of them lives in Snowpoint City."
+        "Another move tutor lives in Snowpoint\n",
+        "City."
       ]
     },
     {
       "id": "Route212House_Text_MoveDiary",
       "en_US": [
-        "Today I taught a Pokémon Thunder\n",
-        "Punch. It was so happy!\rTeaching moves is the best!"
+        "I taught a Pokémon Thunder Punch\n",
+        "today! Teaching is the best!"
       ]
     }
   ]

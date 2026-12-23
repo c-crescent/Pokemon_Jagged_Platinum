@@ -80,9 +80,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The wings of freedom...\r",
-                "I know I’ll find them if I can win\n",
-                "my way through the Pokémon League...\n"
+                "I’ll find the wings of freedom at the\n",
+                "Pokémon League...\n"
             ]
         }
     ]

@@ -97,9 +97,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You ride atop the waves while riding on\n",
-                "a Pokémon!\r",
-                "And you rode right over me!\n"
+                "You ride the waves on a Pokémon, and\n",
+                "rode right over me!\n"
             ]
         },
         {

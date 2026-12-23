@@ -41,10 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon were taken from me...\n",
-                "Team Galactic did it...\r",
-                "Ever since, I’ve never forgiven\n",
-                "their faces...\r"
+                "Team Galactic took my Pokémon... I’ll\n",
+                "never forgive them...\r"
             ]
         },
         {
@@ -54,10 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m not doing my Pokémon any favors\n",
-                "by ruining its memory like this...\r",
-                "I can’t be wallowing around forever.\n",
-                "I gotta move on and turn the page."
+                "Wallowing does my Pokémon no favors. I\n",
+                "gotta move on."
             ]
         }
     ]

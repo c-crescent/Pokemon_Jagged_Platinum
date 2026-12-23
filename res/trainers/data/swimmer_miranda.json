@@ -67,10 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Losing won’t make me quit.\n",
-                "I mean, this is my dream!\r",
-                "The Pokémon League isn’t going\n",
-                "anywhere, either.\n"
+                "Losing won’t stop my dream! The\n",
+                "Pokémon League isn’t going anywhere.\n"
             ]
         },
         {

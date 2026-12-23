@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Yes, I know I can surf, but I’d\n",
-                "rather swim instead.\r",
-                "It does seem weird, I agree.\r"
+                "I know I can surf, but I’d rather swim.\n",
+                "It’s weird, I agree.\r"
             ]
         },
         {

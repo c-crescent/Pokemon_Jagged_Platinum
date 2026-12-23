@@ -4,19 +4,15 @@
     {
       "id": "RowanIntro_Text_HelloThere",
       "en_US": [
-        "Hello there!\n",
-        "It’s so very nice to meet you!\r",
+        "Hello there!\r",
         "Welcome to the world of Pokémon!\r"
       ]
     },
     {
       "id": "RowanIntro_Text_MyNameRowan",
       "en_US": [
-        "My name is Rowan.\r",
-        "However, everyone just calls me\n",
-        "the Pokémon Professor.\r",
-        "Now, why don’t you tell me\n",
-        "a little bit about yourself?\r"
+        "I’m Rowan, the Pokémon Professor.\r",
+        "Tell me about yourself.\r"
       ]
     },
     {
@@ -155,9 +151,8 @@
     {
       "id": "RowanIntro_Text_HavePokeBall",
       "en_US": [
-        "Here, I have a Poké Ball.\r",
         "Touch the button on the middle of\n",
-        "the Poké Ball, if you’d please.{YESNO 0}"
+        "this Poké Ball.{YESNO 0}"
       ]
     },
     {
@@ -170,25 +165,14 @@
     {
       "id": "RowanIntro_Text_LiveAlongsidePokemon",
       "en_US": [
-        "We humans live alongside Pokémon\n",
-        "as friends.\r",
-        "At times we play together,\n",
-        "and at other times we\f",
-        "work together.\r",
-        "Some people use their Pokémon\n",
-        "to battle and develop\f",
-        "closer bonds with them.\r",
-        "What do I do?\r",
-        "I conduct research so that we may\n",
-        "learn more about Pokémon.\r"
+        "We live, work and battle alongside\n",
+        "Pokémon.\r",
+        "I study them.\r"
       ]
     },
     {
       "id": "RowanIntro_Text_AboutYourself",
-      "en_US": [
-        "Now, why don’t you tell me\n",
-        "a little bit about yourself?\r"
-      ]
+      "en_US": "Now, tell me about yourself.\r"
     },
     {
       "id": "RowanIntro_Text_GenderDialogue",
@@ -199,15 +183,15 @@
     },
     {
       "id": "RowanIntro_Text_ConfirmBoy",
-      "en_US": "All right, so you’re a boy?\r"
+      "en_US": "So you’re a boy?\r"
     },
     {
       "id": "RowanIntro_Text_ConfirmGirl",
-      "en_US": "All right, so you’re a girl?\r"
+      "en_US": "So you’re a girl?\r"
     },
     {
       "id": "RowanIntro_Text_NameDialogue",
-      "en_US": "Tell me, what is your name?\r"
+      "en_US": "What is your name?\r"
     },
     {
       "id": "RowanIntro_Text_ConfirmNameMale",
@@ -220,31 +204,23 @@
     {
       "id": "RowanIntro_Text_SoYoure",
       "en_US": [
-        "OK...\n",
-        "So, you’re {STRVAR_1 3, 0, 0}?\r",
-        "A fine name that is!\r",
-        "Now, this girl here...\n",
-        "I believe she’s your friend.\r"
+        "{STRVAR_1 3, 0, 0}, a fine name!\r",
+        "Now, this girl is your friend.\r"
       ]
     },
     {
       "id": "RowanIntro_Text_RivalNameDialogue",
-      "en_US": "What might her name be?\r"
+      "en_US": "What is her name?\r"
     },
     {
       "id": "RowanIntro_Text_ConfirmRivalName",
-      "en_US": [
-        "{STRVAR_1 3, 1, 0}, is it?\n",
-        "That’s your friend’s name?\r"
-      ]
+      "en_US": "Your friend’s name is {STRVAR_1 3, 1, 0}?\r"
     },
     {
       "id": "RowanIntro_Text_EndDialogue",
       "en_US": [
-        "All right, {STRVAR_1 3, 0, 0}, the time\n",
-        "has come.\r",
-        "Now, go on, leap into the world of\n",
-        "Pokémon!\r"
+        "All right, {STRVAR_1 3, 0, 0}, leap into the\n",
+        "world of Pokémon!\r"
       ]
     },
     {

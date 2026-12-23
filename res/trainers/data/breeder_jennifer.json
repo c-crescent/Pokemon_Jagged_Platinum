@@ -90,10 +90,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You’re that Trainer who treats Pokémon\n",
-                "with a lot of love!\r",
-                "Please, let me battle the Pokémon\n",
-                "you’ve raised again!\r"
+                "You treat Pokémon with love! Let’s\n",
+                "battle again!\r"
             ]
         }
     ]

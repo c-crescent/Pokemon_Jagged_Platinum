@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’d better get on back to work...\r",
-                "You know, I’d rather be traveling\n",
-                "around with Pokémon the way you do.\n"
+                "Back to work... I’d rather travel with\n",
+                "Pokémon like you.\n"
             ]
         }
     ]

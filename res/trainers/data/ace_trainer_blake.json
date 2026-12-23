@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’d rather be asleep in the lodge’s\n",
-                "bed...\r",
-                "I can’t take this cold...\n"
+                "I can’t take this cold... I’d rather be\n",
+                "in the lodge’s bed...\n"
             ]
         },
         {

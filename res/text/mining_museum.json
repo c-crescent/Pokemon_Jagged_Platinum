@@ -10,12 +10,7 @@
     },
     {
       "id": "MiningMuseum_Text_FossilResearcherGreeting",
-      "en_US": [
-        "Hello, hello!\n",
-        "How are you?\r",
-        "I study Pokémon Fossils!\n",
-        "Me! Right here and now!\r"
-      ]
+      "en_US": "Hello, hello! I study Pokémon Fossils!\r"
     },
     {
       "id": "MiningMuseum_Text_ShallIReviveFossil",
@@ -48,19 +43,15 @@
     {
       "id": "MiningMuseum_Text_ExtractingPokemonLeave",
       "en_US": [
-        "I am in the process of extracting\n",
-        "your Pokémon from a Fossil.\r",
-        "You go outside, yes, please. Now!\n",
-        "Time alone is what I now need. NOW!!!"
+        "I am extracting your Pokémon. You go\n",
+        "outside. NOW!!!"
       ]
     },
     {
       "id": "MiningMuseum_Text_ThisIsRevivedPokemon",
       "en_US": [
-        "You were gone too long!\n",
-        "You kept us waiting! Unacceptable!\r",
-        "This is your {STRVAR_1 0, 0, 0}!\n",
-        "You be good to it, OK!\r"
+        "You were gone too long! Here is your\n",
+        "{STRVAR_1 0, 0, 0}!\r"
       ]
     },
     {
@@ -80,10 +71,8 @@
     {
       "id": "MiningMuseum_Text_PartyFull",
       "en_US": [
-        "But, no, I cannot do this!\n",
-        "You have too many Pokémon with you!\r",
-        "I must hold it for you, so come back,\n",
-        "you, and take it away, please."
+        "You have too many Pokémon with you!\n",
+        "Come back later, please."
       ]
     },
     {
@@ -96,19 +85,15 @@
     {
       "id": "MiningMuseum_Text_NotYetReady",
       "en_US": [
-        "On the verge of a breakthrough, I am,\n",
-        "to achieve extraction from Fossils.\r",
-        "From Fossils I can extract Pokémon,\n",
-        "but not yet, not yet."
+        "Soon, soon, I will extract Pokémon from\n",
+        "Fossils."
       ]
     },
     {
       "id": "MiningMuseum_Text_CoalExhibit1",
       "en_US": [
-        "Whoa! So this is coal?\n",
-        "I never expected something this big!\r",
-        "And that color!\n",
-        "It really is as black as they say!"
+        "Whoa! This coal is big, and as black as\n",
+        "they say!"
       ]
     },
     {
@@ -121,67 +106,53 @@
     {
       "id": "MiningMuseum_Text_MineExtendsUnderSea",
       "en_US": [
-        "Well, how about that!\r",
-        "The Oreburgh Mine extends under\n",
-        "the seafloor!"
+        "The Oreburgh Mine extends under the\n",
+        "seafloor!"
       ]
     },
     {
       "id": "MiningMuseum_Text_UndergroundManInfo",
       "en_US": [
-        "It’s a little far from here, but there\n",
-        "is a city called Eterna City.\r",
-        "I’ve heard a curious person named the\n",
-        "Underground Man lives there.\r",
-        "With a name like that, he must be an\n",
-        "authority on the Underground."
+        "A man in Eterna City is an authority on\n",
+        "the Underground."
       ]
     },
     {
       "id": "MiningMuseum_Text_MiningRequiresStrongMind",
       "en_US": [
-        "Mining must take a strong mind, not\n",
-        "just a tough body.\r",
-        "Think about it. You’re in darkness,\n",
-        "digging desperately through rock."
+        "Mining in the dark must take a strong\n",
+        "mind."
       ]
     },
     {
       "id": "MiningMuseum_Text_MineHistory",
       "en_US": [
-        "The history of Oreburgh Mine...\r",
-        "You could call it a history of effort and\n",
-        "friendship between people and Pokémon."
+        "Oreburgh Mine was built on friendship\n",
+        "between people and Pokémon."
       ]
     },
     {
       "id": "MiningMuseum_Text_HowCoalIsMade1",
       "en_US": [
-        "How Coal Is Made   1\r",
-        "“In a time long before history,\n",
-        "vegetative matter was swept along\r",
-        "by rain and rivers. It came to be\n",
-        "buried under the ground.”"
+        "How Coal Is Made 1\r",
+        "“Long ago, plant matter was buried\n",
+        "under the ground.”"
       ]
     },
     {
       "id": "MiningMuseum_Text_HowCoalIsMade2",
       "en_US": [
-        "How Coal Is Made   2\r",
-        "“The buried plant matter was\n",
-        "forced ever deeper under the ground\r",
-        "due to tremors and fissures caused\n",
-        "by the shifting landmasses.”"
+        "How Coal Is Made 2\r",
+        "“Shifting landmasses forced it ever\n",
+        "deeper.”"
       ]
     },
     {
       "id": "MiningMuseum_Text_HowCoalIsMade3",
       "en_US": [
-        "How Coal Is Made   3\r",
-        "“Deep under the ground, the\n",
-        "plant matter was subjected to heavy\r",
-        "pressure and the heat of magma.\n",
-        "It gradually turned into coal.”"
+        "How Coal Is Made 3\r",
+        "“Pressure and heat gradually turned it\n",
+        "into coal.”"
       ]
     },
     {
@@ -201,19 +172,15 @@
     {
       "id": "MiningMuseum_Text_MiningLamps",
       "en_US": [
-        "Different kinds of lamps are\n",
-        "displayed.\r",
-        "They appear to have been worn\n",
-        "on someone’s head while underground."
+        "Different kinds of headlamps are\n",
+        "displayed."
       ]
     },
     {
       "id": "MiningMuseum_Text_MiningTools",
       "en_US": [
-        "Badly scarred wooden tools are\n",
-        "displayed.\r",
-        "They apparently dug out coal using\n",
-        "these tools in the olden days."
+        "Badly scarred wooden mining tools are\n",
+        "displayed."
       ]
     },
     {

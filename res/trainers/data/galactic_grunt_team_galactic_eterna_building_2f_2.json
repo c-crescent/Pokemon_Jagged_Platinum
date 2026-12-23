@@ -66,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Wimpy little Pokémon...\r",
-                "When I get promoted, I’ll demand\n",
-                "better stolen Pokémon.\n"
+                "Wimpy Pokémon... Once promoted, I’ll\n",
+                "demand better stolen ones.\n"
             ]
         }
     ]

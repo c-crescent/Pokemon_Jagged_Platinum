@@ -141,7 +141,6 @@ RotomsRoom_GetRotomForRecall:
 
 RotomsRoom_RecallRotom:
     BufferPartyMonNickname 0, LOCAL_VAR_PARTY_SLOT
-    Message RotomsRoom_Text_PokemonEmergedFromTheMotor
     SetRotomForm LOCAL_VAR_PARTY_SLOT, 0, 0, ROTOM_FORM_BASE
     FadeScreenOut
     WaitFadeScreen
@@ -271,7 +270,6 @@ RotomsRoom_SetVarMoveNone:
 
 RotomsRoom_PokemonEnteredMotor:
     BufferPartyMonNickname 0, LOCAL_VAR_PARTY_SLOT
-    Message RotomsRoom_Text_PokemonEnteredMotor
     GoTo RotomsRoom_SetRotomForm
     End
 

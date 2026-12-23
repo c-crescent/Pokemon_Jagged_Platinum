@@ -83,18 +83,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Here’s good advice from the Echo Man!\r",
-                "If you’re at a loss as to where you\n",
-                "should be going, check the Town Map!\n"
+                "Lost? Check the Town Map! That’s the\n",
+                "Echo Man’s advice!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, hi there! Remember us?\n",
-                "I’m the Echo Man!\r",
-                "Let’s have another battle!\n",
-                "Yahoo!\r"
+                "Remember me, the Echo Man? Let’s\n",
+                "battle again! Yahoo!\r"
             ]
         }
     ]

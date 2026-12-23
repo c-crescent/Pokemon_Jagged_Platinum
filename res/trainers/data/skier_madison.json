@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Rainy days make me feel blue...\r",
-                "But the instant it starts to snow,\n",
-                "I’m as happy as can be!\r"
+                "Rain makes me blue, but snow makes me\n",
+                "happy!\r"
             ]
         },
         {
@@ -74,9 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You really must like snow.\r",
-                "After all, if you didn’t, I doubt that\n",
-                "you’d come here so often!\r"
+                "You come here so often, you must really\n",
+                "like snow!\r"
             ]
         }
     ]

@@ -4,34 +4,24 @@
     {
       "id": "SandgemTown_Text_DawnTheProfessorIsWaiting",
       "en_US": [
-        "Dawn: Oh! There you are!\n",
-        "Please, come with me!\f",
-        "The professor is waiting!\r"
+        "Dawn: There you are! Come with me! The\n",
+        "professor is waiting!\r"
       ]
     },
     {
       "id": "SandgemTown_Text_DawnThisIsItOurLab",
-      "en_US": [
-        "This is it!\n",
-        "Our Pokémon Research Lab!\r",
-        "Let’s go...\r"
-      ]
+      "en_US": "This is our Pokémon Research Lab!\r"
     },
     {
       "id": "SandgemTown_Text_LucasTheProfsWaitingToSeeYou",
       "en_US": [
-        "Lucas: Hi! I’ve been waiting for you!\n",
-        "Please, come with me.\f",
-        "The prof’s waiting to see you.\r"
+        "Lucas: There you are! Come with me.\n",
+        "The prof’s waiting!\r"
       ]
     },
     {
       "id": "SandgemTown_Text_LucasThisIsItOurLab",
-      "en_US": [
-        "See? This is our Pokémon Research\n",
-        "Lab.\r",
-        "We’ll just go ahead and...\r"
-      ]
+      "en_US": "This is our Pokémon Research Lab.\r"
     },
     {
       "id": "SandgemTown_Text_BigThud",
@@ -39,16 +29,11 @@
     },
     {
       "id": "SandgemTown_Text_OhItsYouPlayer",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: What the...\r",
-        "Oh, it’s you, {STRVAR_1 3, 1, 0}!\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: Oh, it’s you, {STRVAR_1 3, 1, 0}!\r"
     },
     {
       "id": "SandgemTown_Text_DawnLetsGoInside",
-      "en_US": [
-        "Dawn: Wow, what was that?\r"
-      ]
+      "en_US": "Dawn: Wow, what was that?\r"
     },
     {
       "id": "SandgemTown_Text_LucasLetsGoIn",
@@ -62,172 +47,95 @@
     },
     {
       "id": "SandgemTown_Text_TakeThisAsWell",
-      "en_US": [
-        "Rowan: I have something good here.\n",
-        "You should take this as well.\r"
-      ]
+      "en_US": "Rowan: Take this as well.\r"
     },
     {
       "id": "SandgemTown_Text_ContainsTheMoveReturn",
       "en_US": [
-        "Rowan: That is a Technical Machine.\n",
-        "That one contains the move Return.\r"
-      ]
-    },
-    {
-      "id": "SandgemTown_Text_DawnIDidntKnowProfessorHadTMs",
-      "en_US": [
-        "Dawn: Oh, wow.\n",
-        "I didn’t know the professor had TMs.\r",
-        "Was he a Trainer when he was\n",
-        "young...?\r"
-      ]
-    },
-    {
-      "id": "SandgemTown_Text_LucasWellIllBeProfessorHadTMs",
-      "en_US": [
-        "Lucas: Well, I’ll be...\n",
-        "The professor had TMs...?\r",
-        "Next thing, he’ll tell me he battled\n",
-        "when he was young.\r"
+        "Rowan: That Technical Machine contains\n",
+        "the move Return.\r"
       ]
     },
     {
       "id": "SandgemTown_Text_DawnIllActAsYourMentor",
       "en_US": [
-        "OK, {STRVAR_1 3, 1, 0}, I’ll act as\n",
-        "your mentor.\r",
-        "I’ve got a bit more experience than\n",
-        "you as a Trainer and as the professor’s\f",
-        "assistant.\r",
-        "OK, follow me!\r"
+        "OK, {STRVAR_1 3, 1, 0}, I’ll show you around.\n",
+        "Follow me!\r"
       ]
     },
     {
       "id": "SandgemTown_Text_DawnThisIsThePokemonCenter",
       "en_US": [
-        "This building with the red roof is\n",
-        "the Pokémon Center.\r",
-        "It’s the place that heals Pokémon\n",
-        "that have been hurt in battle.\r",
-        "You can find a Pokémon Center in\n",
-        "most towns.\r"
+        "The red roof is the Pokémon Center. It\n",
+        "heals your Pokémon.\r"
       ]
     },
     {
       "id": "SandgemTown_Text_DawnThisIsThePokeMart",
       "en_US": [
-        "The building with the blue roof over\n",
-        "here is the Poké Mart.\r",
-        "It’s a shop where you can buy and\n",
-        "sell items and medicine.\r",
-        "{STRVAR_1 3, 0, 0}, since you’re a novice\n",
-        "Trainer, you won’t be able to buy\f",
-        "many kinds of merchandise.\r",
-        "Don’t let it bother you!\r"
+        "The blue roof is the Poké Mart. It buys\n",
+        "and sells items.\r"
       ]
     },
     {
       "id": "SandgemTown_Text_DawnLetYourFamilyKnow",
       "en_US": [
-        "Oh, that’s right!\n",
-        "{STRVAR_1 3, 0, 0}...\r",
-        "Don’t you need to let your family\n",
-        "know that you’re going to be helping\f",
-        "Prof. Rowan with the Pokédex?\r",
-        "You may need to go far away, so I\n",
-        "think you should let someone know.\r",
-        "Oh, but before you go, heal up your\n",
-        "Pokémon at the Pokémon Center.\r",
-        "It will be a lot less scary that way.\n",
+        "{STRVAR_1 3, 0, 0}, tell your family you’re\n",
+        "helping Prof. Rowan.\r",
+        "But first, heal at the Pokémon Center.\n",
         "OK, bye now!\r"
       ]
     },
     {
       "id": "SandgemTown_Text_LucasShowYouAFewThings",
       "en_US": [
-        "Hey, {STRVAR_1 3, 1, 0}!\n",
-        "I want to show you a few things.\f",
-        "So, follow me!\r"
+        "Hey, {STRVAR_1 3, 1, 0}! I’ll show you around.\n",
+        "Follow me!\r"
       ]
     },
     {
       "id": "SandgemTown_Text_LucasThisIsThePokemonCenter",
       "en_US": [
-        "This building with the red roof is\n",
-        "the Pokémon Center.\r",
-        "You can get your Pokémon healed if\n",
-        "it’s been hurt in battle.\r",
-        "You’ll find a Pokémon Center in most\n",
-        "towns.\r"
+        "The red roof is the Pokémon Center. It\n",
+        "heals your Pokémon.\r"
       ]
     },
     {
       "id": "SandgemTown_Text_LucasThisIsThePokeMart",
       "en_US": [
-        "Over here, the building with the blue\n",
-        "roof is the Poké Mart.\r",
-        "It’s a shop where you can buy and\n",
-        "sell all sorts of items.\r",
-        "{STRVAR_1 3, 0, 0}, since you’re a rookie\n",
-        "Trainer, you won’t be able to buy\f",
-        "very much stuff.\r",
-        "Don’t worry about it, OK?\r"
+        "The blue roof is the Poké Mart. It buys\n",
+        "and sells items.\r"
       ]
     },
     {
       "id": "SandgemTown_Text_LucasLetYourFamilyKnow",
       "en_US": [
-        "Oh, yeah, right!\n",
-        "{STRVAR_1 3, 0, 0}...\r",
-        "You should let your family know\n",
-        "you’re helping Prof. Rowan put\f",
-        "together his Pokédex.\r",
-        "Sometimes, you have to go far away,\n",
-        "so you should let someone know.\r",
-        "Oh, but first, go heal up your\n",
-        "Pokémon at the Pokémon Center.\r",
-        "You’ll be safe then.\n",
-        "OK, be seeing you!\r"
+        "{STRVAR_1 3, 0, 0}, tell your family you’re\n",
+        "helping Prof. Rowan.\r",
+        "But first, heal at the Pokémon Center.\n",
+        "Be seeing you!\r"
       ]
     },
     {
       "id": "SandgemTown_Text_PokemonAreSoCool",
-      "en_US": [
-        "Oh, wow!\n",
-        "Pokémon are so cool!\r",
-        "You can make yours battle and make\n",
-        "them stronger!\r",
-        "I wish I had some!\n",
-        "It’s so cool!"
-      ]
+      "en_US": "Pokémon are so cool! I wish I had some!"
     },
     {
       "id": "SandgemTown_Text_ItsAPokedexIsntIt",
-      "en_US": [
-        "That thing you have!\r",
-        "It’s a Pokédex, isn’t it?!\r",
-        "You’re off to see all kinds of\n",
-        "Pokémon now! Lucky you!"
-      ]
+      "en_US": "Is that a Pokédex?! Lucky you!"
     },
     {
       "id": "SandgemTown_Text_IdBetterSaveThis",
       "en_US": [
-        "So I don’t forget what’s happened,\n",
-        "till now, I’d better save this...\r",
-        "There!\n",
-        "Now I can take a break."
+        "I’d better save... There! Now I can\n",
+        "take a break."
       ]
     },
     {
       "id": "SandgemTown_Text_RowansComeBack",
       "en_US": [
-        "Professor Rowan’s come back to town!\r",
-        "It must be, like, four years since\n",
-        "he left.\r",
-        "They say he was doing his research\n",
-        "somewhere else all this time."
+        "Professor Rowan’s back in town after\n",
+        "four years of research!"
       ]
     },
     {

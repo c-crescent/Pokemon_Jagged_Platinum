@@ -4,26 +4,17 @@
     {
       "id": "SnowpointGym_Text_CandiceIntro",
       "en_US": [
-        "You want to challenge Candice?\r",
-        "Sure thing!\n",
-        "I was waiting for someone tough!\r",
-        "But I should tell you, I’m tough\n",
-        "because I know how to focus.\r",
-        "Pokémon, fashion, romance...\n",
-        "It’s all about focus!\r",
-        "I’ll show you just what I mean.\n",
-        "Get ready to lose!\r"
+        "You want to challenge Candice? Sure\n",
+        "thing!\r",
+        "I’m tough because I know how to\n",
+        "focus! Get ready to lose!\r"
       ]
     },
     {
       "id": "SnowpointGym_Text_BeatCandice",
       "en_US": [
-        "Wow! You’re great!\n",
-        "You’ve earned my respect!\r",
-        "I think your focus and will bowled\n",
-        "us over totally.\r",
-        "Oh, that’s right!\n",
-        "I’m supposed to give you this!\r"
+        "Wow! You’re great! Your focus\n",
+        "bowled us over! Take this!\r"
       ]
     },
     {
@@ -36,10 +27,8 @@
     {
       "id": "SnowpointGym_Text_CandiceExplainIcicleBadge",
       "en_US": [
-        "That Icicle Badge I just gave you?\r",
-        "Because you have it, you can use the\n",
-        "hidden move Rock Climb anytime, even\f",
-        "when you’re not in a battle.\r",
+        "That Icicle Badge lets you use Rock\n",
+        "Climb outside of battle.\r",
         "Oh, and take this, too.\r"
       ]
     },
@@ -48,47 +37,31 @@
       "en_US": [
         "{STRVAR_1 8, 0, 0} contains the move\n",
         "{STRVAR_1 6, 1, 0}.\r",
-        "If the user takes damage, the move’s\n",
-        "power is doubled!\r",
-        "Can you imagine what sort of focus\n",
-        "you’d need to pull it off?"
+        "Its power doubles if the user takes\n",
+        "damage!"
       ]
     },
     {
       "id": "SnowpointGym_Text_CandiceAfterBadge",
       "en_US": [
-        "Do you think I should try to act\n",
-        "more like an Ice-type Gym Leader?\r",
-        "Like, do you think I should be more\n",
-        "cool and distant?\r",
-        "That sort of thing I have trouble\n",
-        "with."
+        "Should an Ice-type Gym Leader be\n",
+        "more cool and distant?"
       ]
     },
     {
       "id": "SnowpointGym_Text_GymGuideBeforeBadge",
       "en_US": [
-        "Hey, there!\n",
-        "How’s it going, Champ-to-be?\r",
-        "Do you see the big snowballs placed\n",
-        "here and there?\r",
-        "You need to slide on the ice with\n",
-        "enough momentum to crush them.\r",
-        "The Gym Leader is a user of\n",
-        "Ice-type Pokémon.\r",
-        "Melt her defenses with scorching-\n",
-        "hot Fire-type moves!\r",
-        "It’s all about focus with this Gym.\n",
-        "Bear down and focus!"
+        "Hey, Champ-to-be! Slide fast on the\n",
+        "ice to crush the snowballs.\r",
+        "The Leader uses Ice-type Pokémon.\n",
+        "Fire melts them!"
       ]
     },
     {
       "id": "SnowpointGym_Text_GymGuideAfterBadge",
       "en_US": [
-        "Oh! {STRVAR_1 3, 0, 0}!\n",
-        "You’ve beaten the Gym Leader!\r",
-        "You were more focused than her,\n",
-        "and your Pokémon picked up on it!"
+        "{STRVAR_1 3, 0, 0}! You’ve beaten the Gym\n",
+        "Leader! What focus!"
       ]
     },
     {
@@ -113,10 +86,8 @@
     {
       "id": "SnowpointGym_Text_CandiceRematchAsk",
       "en_US": [
-        "Hiya! Candice has been working hard\n",
-        "on her focus!\r",
-        "You’ll have a rematch with me,\n",
-        "won’t you?"
+        "Hiya! I’ve been working on my focus!\n",
+        "Up for a rematch?"
       ]
     },
     {
@@ -136,8 +107,8 @@
     {
       "id": "SnowpointGym_Text_CandiceRematchWon",
       "en_US": [
-        "Awww! You’re just too good!\r",
-        "I’ll focus even harder next time!"
+        "Awww! You’re too good! I’ll focus\n",
+        "even harder!"
       ]
     }
   ]

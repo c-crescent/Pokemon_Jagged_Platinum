@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "What took you so long?\n",
-                "We’ve waited here a long time for\f",
-                "a rematch with you!\r"
+                "What took you so long? We’ve been\n",
+                "waiting for a rematch!\r"
             ]
         },
         {

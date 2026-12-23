@@ -11,37 +11,29 @@
     {
       "id": "VisualCompetition_Text_EntryNumberOne",
       "en_US": [
-        "Dexter: Entry number 1!\n",
-        "{STRVAR_1 3, 0, 0}!\r",
-        "{STRVAR_1 3, 0, 0} has entered the Contest\n",
-        "with {STRVAR_1 0, 1, 0}!\r"
+        "Dexter: Number 1! {STRVAR_1 3, 0, 0}, with\n",
+        "{STRVAR_1 0, 1, 0}!\r"
       ]
     },
     {
       "id": "VisualCompetition_Text_EntryNumberTwo",
       "en_US": [
-        "Dexter: Entry number 2!\n",
-        "{STRVAR_1 3, 0, 0}!\r",
-        "{STRVAR_1 3, 0, 0} enters our Contest with\n",
+        "Dexter: Number 2! {STRVAR_1 3, 0, 0}, with\n",
         "{STRVAR_1 0, 1, 0}!\r"
       ]
     },
     {
       "id": "VisualCompetition_Text_EntryNumberThree",
       "en_US": [
-        "Dexter: Entry number 3!\n",
-        "{STRVAR_1 3, 0, 0}!\r",
-        "{STRVAR_1 3, 0, 0} is in the Contest with\n",
+        "Dexter: Number 3! {STRVAR_1 3, 0, 0}, with\n",
         "{STRVAR_1 0, 1, 0}!\r"
       ]
     },
     {
       "id": "VisualCompetition_Text_EntryNumberFour",
       "en_US": [
-        "Dexter: Entry number 4!\n",
-        "{STRVAR_1 3, 0, 0}!\r",
-        "{STRVAR_1 3, 0, 0}’s Contest hopes ride\n",
-        "with {STRVAR_1 0, 1, 0}!\r"
+        "Dexter: Number 4! {STRVAR_1 3, 0, 0}, with\n",
+        "{STRVAR_1 0, 1, 0}!\r"
       ]
     },
     {
@@ -98,12 +90,9 @@
     {
       "id": "VisualCompetition_Text_PracticeSession",
       "en_US": [
-        "OK, let’s watch the reactions of the\n",
-        "audience toward the Pokémon involved\f",
-        "in this practice session!\r",
-        "I’ll pass over the MC duties to\n",
-        "Dexter and call this a rehearsal!\f",
-        "Dexter: Sure thing! I’ve got it!\r"
+        "Let’s see the audience’s reactions!\n",
+        "Dexter, take over!\r",
+        "Dexter: Sure thing!\r"
       ]
     }
   ]

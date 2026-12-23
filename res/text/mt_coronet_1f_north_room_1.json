@@ -4,31 +4,22 @@
     {
       "id": "MtCoronet1FNorthRoom1_Text_NoWayToPeakFromThisSide",
       "en_US": [
-        "There’s no way of getting to the\n",
-        "peak of Mt. Coronet from this side!\r",
-        "Uh-oh... Was I supposed to go up from\n",
-        "the Oreburgh City side?\r",
-        "Maybe I wasn’t supposed to climb from\n",
-        "the Eterna City side?\r",
-        "Oh, didn’t I need hidden moves like\n",
-        "Surf, too?"
+        "You can’t reach the peak from this\n",
+        "side! And I needed Surf, too..."
       ]
     },
     {
       "id": "MtCoronet1FNorthRoom1_Text_CantTellWhichWayToGo",
       "en_US": [
-        "Grunt 1: This cave goes on and on.\n",
-        "I can’t tell which way to go!\r",
-        "Do you have a map we can use?\r"
+        "Grunt 1: This cave goes on and on. Do\n",
+        "you have a map?\r"
       ]
     },
     {
       "id": "MtCoronet1FNorthRoom1_Text_MapDoesntShowThisPlace",
       "en_US": [
-        "Grunt 2: Hah? The map they gave me\n",
-        "doesn’t show this place, either.\r",
-        "I think we’re stuck.\n",
-        "Let’s wait till the others get here.\r"
+        "Grunt 2: This place isn’t on it. Let’s\n",
+        "wait for the others.\r"
       ]
     }
   ]

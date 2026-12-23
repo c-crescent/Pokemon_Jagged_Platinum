@@ -83,10 +83,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Most of the time, my Pokémon return\n",
-                "to their Poké Balls right away.\r",
-                "But sometimes, they just fall asleep\n",
-                "on top of my head. That gets messy."
+                "Sometimes, my Pokémon fall asleep on my\n",
+                "head. It gets messy."
             ]
         },
         {

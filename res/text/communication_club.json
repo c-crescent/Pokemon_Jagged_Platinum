@@ -18,49 +18,43 @@
     {
       "id": "CommunicationClub_Text_TrainerCaseNormalCard",
       "en_US": [
-        "Let’s check out {STRVAR_1 3, 0, 0}’s\n",
-        "Trainer Case...\r",
-        "...It’s a Normal Card!"
+        "{STRVAR_1 3, 0, 0}’s Trainer Case... It’s a\n",
+        "Normal Card!"
       ]
     },
     {
       "id": "CommunicationClub_Text_TrainerCaseBronzeCard",
       "en_US": [
-        "Let’s check out {STRVAR_1 3, 0, 0}’s\n",
-        "Trainer Case...\r",
-        "...It’s a Bronze Card!"
+        "{STRVAR_1 3, 0, 0}’s Trainer Case... It’s a\n",
+        "Bronze Card!"
       ]
     },
     {
       "id": "CommunicationClub_Text_TrainerCaseCopperCard",
       "en_US": [
-        "Let’s check out {STRVAR_1 3, 0, 0}’s\n",
-        "Trainer Case...\r",
-        "...It’s a Copper Card!"
+        "{STRVAR_1 3, 0, 0}’s Trainer Case... It’s a\n",
+        "Copper Card!"
       ]
     },
     {
       "id": "CommunicationClub_Text_TrainerCaseSilverCard",
       "en_US": [
-        "Let’s check out {STRVAR_1 3, 0, 0}’s\n",
-        "Trainer Case...\r",
-        "...It’s a Silver Card!"
+        "{STRVAR_1 3, 0, 0}’s Trainer Case... It’s a\n",
+        "Silver Card!"
       ]
     },
     {
       "id": "CommunicationClub_Text_TrainerCaseGoldCard",
       "en_US": [
-        "Let’s check out {STRVAR_1 3, 0, 0}’s\n",
-        "Trainer Case...\r",
-        "...It’s a Gold Card!"
+        "{STRVAR_1 3, 0, 0}’s Trainer Case... It’s a\n",
+        "Gold Card!"
       ]
     },
     {
       "id": "CommunicationClub_Text_TrainerCaseBlackCard",
       "en_US": [
-        "Let’s check out {STRVAR_1 3, 0, 0}’s\n",
-        "Trainer Case...\r",
-        "...It’s a Black Card!"
+        "{STRVAR_1 3, 0, 0}’s Trainer Case... It’s a\n",
+        "Black Card!"
       ]
     },
     {
@@ -129,11 +123,8 @@
     {
       "id": "CommunicationClub_Text_ExplainMixBattle",
       "en_US": [
-        "In a Mix Battle, you and your\n",
-        "opponent first choose one of each\f",
-        "other’s Pokémon.\r",
-        "Then, you exchange the chosen\n",
-        "Pokémon and battle.\r"
+        "You and your opponent swap one\n",
+        "Pokémon each, then battle.\r"
       ]
     },
     {

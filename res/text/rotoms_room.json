@@ -4,13 +4,8 @@
     {
       "id": "RotomsRoom_Text_TryingToLearnMove",
       "en_US": [
-        "{STRVAR_1 0, 0, 0} entered the motor.\r",
-        "{STRVAR_1 0, 0, 0} is trying to\n",
-        "learn {STRVAR_1 6, 1, 0}.\r",
-        "But {STRVAR_1 0, 0, 0} can’t learn\n",
-        "more than four moves.\r",
-        "Delete a move to make\n",
-        "room for {STRVAR_1 6, 1, 0}?"
+        "{STRVAR_1 0, 0, 0} already knows four moves.\n",
+        "Delete one for {STRVAR_1 6, 1, 0}?"
       ]
     },
     {
@@ -24,8 +19,7 @@
       "id": "RotomsRoom_Text_DidNotLearnMoveEmergedFromMotor",
       "en_US": [
         "{STRVAR_1 0, 0, 0} did not learn\n",
-        "{STRVAR_1 6, 1, 0}.\r",
-        "{STRVAR_1 0, 0, 0} emerged from the motor."
+        "{STRVAR_1 6, 1, 0}, and left the motor."
       ]
     },
     {
@@ -67,24 +61,14 @@
       "en_US": "That Pokémon can’t enter a motor."
     },
     {
-      "id": "RotomsRoom_Text_PokemonEnteredMotor",
-      "en_US": "{STRVAR_1 0, 0, 0} entered the motor.\r"
-    },
-    {
-      "id": "RotomsRoom_Text_PokemonEmergedFromTheMotor",
-      "en_US": "{STRVAR_1 0, 0, 0} emerged from the motor.\r"
-    },
-    {
       "id": "RotomsRoom_Text_Dummy12",
       "garbage": 24
     },
     {
       "id": "RotomsRoom_Text_RevertRotomToOriginalForm",
       "en_US": [
-        "Oh? ROTOM appears as if it wants to\n",
-        "revert to its original form.\r",
-        "Would you like to recall it from\n",
-        "the motor?"
+        "ROTOM seems to want to change back.\n",
+        "Recall it from the motor?"
       ]
     },
     {
@@ -120,11 +104,8 @@
     {
       "id": "RotomsRoom_Text_AllowRotomEnterMicrowave",
       "en_US": [
-        "It’s a microwave oven.\n",
-        "It has an odd-shaped motor on it.\r",
-        "Oh? ROTOM appears as if it wants\n",
-        "to go into the motor.\r",
-        "Allow it to enter the motor?"
+        "A microwave oven with an odd motor. Let\n",
+        "ROTOM go in?"
       ]
     },
     {
@@ -144,11 +125,8 @@
     {
       "id": "RotomsRoom_Text_AllowRotomEnterRefrigerator",
       "en_US": [
-        "It’s a refrigerator.\n",
-        "It has an odd-shaped motor on it.\r",
-        "Oh? ROTOM appears as if it wants\n",
-        "to go into the motor.\r",
-        "Allow it to enter the motor?"
+        "A refrigerator with an odd motor. Let\n",
+        "ROTOM go in?"
       ]
     },
     {
@@ -168,11 +146,8 @@
     {
       "id": "RotomsRoom_Text_AllowRotomEnterWashingMachine",
       "en_US": [
-        "It’s a washing machine.\n",
-        "It has an odd-shaped motor on it.\r",
-        "Oh? ROTOM appears as if it wants\n",
-        "to go into the motor.\r",
-        "Allow it to enter the motor?"
+        "A washing machine with an odd motor.\n",
+        "Let ROTOM go in?"
       ]
     },
     {
@@ -192,11 +167,8 @@
     {
       "id": "RotomsRoom_Text_AllowRotomEnterFan",
       "en_US": [
-        "It’s a rotary fan.\n",
-        "It has an odd-shaped motor on it.\r",
-        "Oh? ROTOM appears as if it wants\n",
-        "to go into the motor.\r",
-        "Allow it to enter the motor?"
+        "A rotary fan with an odd motor. Let\n",
+        "ROTOM go in?"
       ]
     },
     {
@@ -216,11 +188,8 @@
     {
       "id": "RotomsRoom_Text_AllowRotomEnterLawnMower",
       "en_US": [
-        "It’s a lawn mower.\n",
-        "It has an odd-shaped motor on it.\r",
-        "Oh? ROTOM appears as if it wants\n",
-        "to go into the motor.\r",
-        "Allow it to enter the motor?"
+        "A lawn mower with an odd motor. Let\n",
+        "ROTOM go in?"
       ]
     },
     {
@@ -233,218 +202,120 @@
     {
       "id": "RotomsRoom_Text_InformationAboutRotom",
       "en_US": [
-        "There is a mysterious notebook here.\n",
-        "Its age is impossible to tell.\r",
-        "“It was by pure chance that I obtained\n",
-        "information about the Pokémon ROTOM.\r",
-        "“Remarkably, ROTOM has the ability to\n",
-        "enter and merge with special motors.\r",
-        "“It’s now known that ROTOM can stay\n",
-        "inside a motor almost indefinitely.\r",
-        "“However, it will emerge if it enters a\n",
-        "Union Room or a Wi-Fi Club.\r",
-        "“ROTOM will also emerge from the motor\n",
-        "if it is left at the Day Care.\r",
-        "“ROTOM may also forget certain moves\n",
-        "when it leaves a motor.\r",
-        "“This Pokémon requires exhaustive\n",
-        "observation and analysis.\r",
-        "“To ensure I get all the credit, my\n",
-        "ROTOM research must be kept secret.\r",
-        "“They will come to recognize me as the\n",
-        "scientific genius Char...”\r",
-        "The rest of the notebook is blank."
+        "There is a mysterious old notebook\n",
+        "here.\r",
+        "“ROTOM can enter special motors and\n",
+        "stay in them almost indefinitely.\r",
+        "“It comes out in a Union Room, a Wi-Fi\n",
+        "Club, or the Day Care.\r",
+        "“It may forget certain moves when it\n",
+        "leaves a motor.\r",
+        "“My research must stay secret! I, the\n",
+        "scientific genius Char...”"
       ]
     },
     {
       "id": "RotomsRoom_Text_ImagineFindingYouHere",
       "en_US": [
-        "Rowan: Ah, imagine finding you here!\r",
-        "You must be eager to fill your Pokédex\n",
-        "to be searching even here.\r",
-        "What am I doing?\r",
-        "I visit a professor I know in Eterna\n",
-        "every so often.\r",
-        "He tells me intriguing rumors of rare\n",
-        "Pokémon sightings and such.\r"
+        "Rowan: Ah, imagine finding you here! I’m\n",
+        "visiting a professor I know.\r"
       ]
     },
     {
       "id": "RotomsRoom_Text_PokemonThatSlipsIntoAppliances",
       "en_US": [
-        "A Pokémon that slips into electric\n",
-        "appliances, you say...\r",
-        "Hmm...\r",
-        "That is somewhat off from what I’ve\n",
-        "heard about it.\r",
-        "Hmm...\n",
-        "This is what I’ve heard.\r",
-        "Long ago, there was a Pokémon that\n",
-        "merged with a toy robot.\r",
-        "Should that Pokémon be recognized as a\n",
-        "new species or not...\r",
-        "Debates over the issue were about to\n",
-        "start when they were rendered moot.\r",
-        "The very topic of discussion--the\n",
-        "Pokémon-infused robot--disappeared...\r"
+        "A Pokémon that slips into appliances,\n",
+        "you say... I’ve heard of one.\r",
+        "Long ago, a Pokémon merged with a toy\n",
+        "robot. But the robot disappeared...\r"
       ]
     },
     {
       "id": "RotomsRoom_Text_RotomInterestingPokemon",
       "en_US": [
-        "Anyway, this ROTOM...\n",
-        "What an interesting Pokémon.\r",
-        "So, you say it enters an appliance and\n",
-        "essentially merges with the device.\r",
-        "In the process, it may also learn new\n",
-        "moves.\r",
-        "In a way, I suppose it could be thought\n",
-        "of as a mechanical Pokémon.\r",
-        "Hmm...!\r",
-        "Though it is utterly unique, it is\n",
-        "undeniably a form of Pokémon.\r",
-        "Fine, fine, so be it!\r",
-        "No matter how old one gets, there will\n",
-        "always be new Pokémon discoveries!\r",
-        "Take care, {STRVAR_1 3, 0, 0}!\r"
+        "So this ROTOM enters appliances and\n",
+        "learns new moves.\r",
+        "There will always be new Pokémon\n",
+        "discoveries! Take care, {STRVAR_1 3, 0, 0}!\r"
       ]
     },
     {
       "id": "RotomsRoom_Text_ReadOldNotebook",
       "en_US": [
-        "It’s an old notebook.\n",
-        "There’s no telling how old it is.\r",
-        "Would you like to read it?"
+        "It’s an old notebook. Would you like to\n",
+        "read it?"
       ]
     },
     {
       "id": "RotomsRoom_Text_PokemonEmergedFromLawnMower",
       "en_US": [
-        "“Our encounter was a sudden one.\r",
-        "“It was when I found my toy robot,\n",
-        "one that I had earlier misplaced.\r",
-        "“At that instant, a Pokémon startlingly\n",
-        "emerged from the lawn mower’s motor!\r",
-        "“Clutching my robot, I stared,\n",
-        "transfixed by the peculiar Pokémon.”\r",
+        "“I found my lost toy robot, and a\n",
+        "Pokémon burst from a lawn mower!”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_PokemonHoveredInTheAir",
       "en_US": [
-        "“The Pokémon hovered in the air, held\n",
-        "aloft by a power unseen.\r",
-        "“As if curious and unafraid of my\n",
-        "presence, it floated toward me.\r",
-        "“Crackling sounds accompanied it, as \n",
-        "if from static electricity in the air.\r",
-        "“Remarkably, it seemed the Pokémon\n",
-        "was the source of this power!\r",
-        "“In alarm, I flinched, certain that my\n",
-        "face would be subjected to a shock.\r",
-        "“Much to my surprise, the Pokémon\n",
-        "seemed to favor me with a smile.”\r",
+        "“It floated toward me, crackling. I\n",
+        "flinched, but it seemed to smile.”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_INameThisRotom",
       "en_US": [
-        "“Finally, I came to realize that the\n",
-        "Pokémon only wished to be friends.\r",
-        "“I have decided to name this most\n",
-        "wondrous Pokémon ’ROTOM.’\r",
-        "“Simple though it may be, ROTOM emerged\n",
-        "to me from the motor of a lawn mower.\r",
-        "“Motor and ROTOM...\n",
-        "Surely the link is obvious?”\r",
+        "“It only wished to be friends. I named\n",
+        "it ROTOM, after the motor.”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_AbilityToEnterMachinery",
       "en_US": [
-        "“ROTOM is a Pokémon that is simply\n",
-        "sensational.\r",
-        "“The fact that it can turn invisible is\n",
-        "simply the beginning.\r",
-        "“What makes ROTOM unique is its ability\n",
-        "to enter and operate machinery!”\r",
-        "...This is about halfway through.\n",
-        "Would you like to keep reading?"
+        "“ROTOM can turn invisible, and enter\n",
+        "and operate machinery!”\r",
+        "...This is about halfway through. Would\n",
+        "you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_RotomAndIBecameFriends",
       "en_US": [
-        "“ROTOM and I became fast friends.\n",
-        "We were perpetual companions.\r",
-        "“The electricity from its body forbade\n",
-        "contact, however.\r",
-        "“We could not touch, let alone hug or\n",
-        "hold hands, but we cared not.\r",
-        "“For we were bonded on a much deeper,\n",
-        "incorporeal level.”\r",
+        "“We became fast friends, though its\n",
+        "electricity kept us from touching.”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_FeelingOfMischief",
       "en_US": [
-        "“A feeling of mischief got the better\n",
-        "of me one day.\r",
-        "“Seeing ROTOM hovering, I decided to\n",
-        "startle it--normally I would not.\r",
-        "“Perhaps frightened, ROTOM discharged\n",
-        "power beyond its usual range.\r",
-        "“I fell, stunned, into the arms of\n",
-        "unconsciousness...”\r",
+        "“One day, I startled ROTOM. Its power\n",
+        "knocked me out...”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_RotomDisappeared",
       "en_US": [
-        "“When I came to, to my horror I\n",
-        "realized that ROTOM had disappeared.\r",
-        "“I searched high and low for my friend\n",
-        "in dismay and desperation.\r",
-        "“’Don’t chastise yourself.’\r",
-        "“’The fault is mine. No harm done.’\r",
-        "“’Let us play as we always have.’\r",
-        "“Though my words poured out, my friend\n",
-        "could not be found to hear them...”\r",
+        "“When I came to, ROTOM was gone. ’The\n",
+        "fault is mine,’ I called out...”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_SearchForRotom",
       "en_US": [
-        "“My search for ROTOM carried me far\n",
-        "from home.\r",
-        "“It was in the town’s rubbish heap that\n",
-        "I again found my old toy robot.\r",
-        "“Curiously, our eyes met, then the\n",
-        "robot waved a hand as if in greeting.\r",
-        "“I knew then that I had found my lost\n",
-        "friend.\r",
-        "“I ran to it and hugged ROTOM tight,\n",
-        "talking on and on.”\r",
+        "“In a rubbish heap, I found my toy\n",
+        "robot. It waved. It was ROTOM!”\r",
         "...Would you like to keep reading?"
       ]
     },
     {
       "id": "RotomsRoom_Text_NotebookEnds",
       "en_US": [
-        "“The robot’s eyes lit up happily as\n",
-        "I held it.\r",
-        "“I’m certain that, within it, ROTOM was \n",
-        "emitting lots of electricity.\r",
-        "“Somehow, I felt I could understand\n",
-        "ROTOM’s thoughts better than before.\r",
-        "“Also, I realized that we would remain\n",
-        "friends throughout our lives...”\r",
+        "“I hugged the robot, and knew we’d be\n",
+        "friends for life...”\r",
         "...The notebook ends with this page..."
       ]
     },

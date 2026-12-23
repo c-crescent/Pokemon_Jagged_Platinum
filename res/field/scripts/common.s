@@ -897,7 +897,6 @@ CommonScript_PC:
     PlaySE SEQ_SE_DP_PC_ON_sseq
     Call CommonScript_PCBootUpAnimation
     BufferPlayerName 0
-    Message CommonStrings_Text_BootedUpThePC
     GoTo CommonScript_AccessWhichPC
 
 CommonScript_PCBootUpAnimation:
@@ -1040,7 +1039,6 @@ CommonScript_PCFadeInAccessWhichPC:
 CommonScript_PlayersPC:
     PlaySE SEQ_SE_DP_PC_LOGIN_sseq
     BufferPlayerName 0
-    Message CommonStrings_Text_AccessedPlayersPC
     GoTo CommonScript_PlayersPCMenu
 
 CommonScript_PlayersPCMenu:

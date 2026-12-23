@@ -4,20 +4,15 @@
     {
       "id": "FloaromaTownMart_Text_DressUpPokemonWithAccessories",
       "en_US": [
-        "I’m going to dress up my Pokémon with\n",
-        "cute Accessories and take it to the\f",
-        "TV station in Jubilife City.\r",
-        "That way, everyone in the region\n",
-        "will be able to see my Pokémon!"
+        "I’ll dress up my Pokémon and take it\n",
+        "to the TV station in Jubilife City!"
       ]
     },
     {
       "id": "FloaromaTownMart_Text_CantBuyBerriesAtMarts",
       "en_US": [
-        "You can’t buy Berries or Accessories\n",
-        "at Poké Marts.\r",
-        "It’s better for me that way.\n",
-        "I won’t waste money impulse shopping."
+        "Poké Marts don’t sell Berries or\n",
+        "Accessories. It saves me money!"
       ]
     }
   ]

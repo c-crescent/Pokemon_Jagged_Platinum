@@ -281,7 +281,6 @@ TwinleafTownPlayerHouse1F_MotherTurnAwayNorth:
     End
 
 TwinleafTownPlayerHouse1F_RivalsMomEnters:
-    Message TwinleafTownPlayerHouse1F_Text_IWishICouldGoInstead
     FacePlayer
     BufferPlayerName 0
     Message TwinleafTownPlayerHouse1F_Text_GoEnjoyYourAdventure
@@ -345,7 +344,6 @@ TwinleafTownPlayerHouse1F_PlayerAndMomFaceEachOtherEast:
     End
 
 TwinleafTownPlayerHouse1F_WontYouPlayer:
-    Message TwinleafTownPlayerHouse1F_Text_WontYouPlayer
     CloseMessage
     GoToIfEq VAR_0x8007, DIR_NORTH, TwinleafTownPlayerHouse1F_PlayerAndRivalsMomFaceEachOtherNorth
     GoToIfEq VAR_0x8007, DIR_SOUTH, TwinleafTownPlayerHouse1F_PlayerAndRivalsMomFaceEachOtherSouth

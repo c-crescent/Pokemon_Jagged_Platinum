@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I dress this way so I can get a feel for\n",
-                "how electric Pokémon think.\r",
-                "Would you like to try, too?\n"
+                "This outfit shows me how electric\n",
+                "Pokémon think. Try it?\n"
             ]
         }
     ]

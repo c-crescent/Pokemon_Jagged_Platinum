@@ -56,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I was born in Floaroma Town.\n",
-                "I’m sure thrilled to be here.\r",
-                "It took a long time to get here.\n",
-                "We’re not going to lose again!\r"
+                "I came a long way from Floaroma Town.\n",
+                "We won’t lose again!\r"
             ]
         },
         {
@@ -72,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You can level all you want, but that\n",
-                "won’t guarantee you any wins.\r",
-                "But we keep trying to get better.\n",
-                "That’s what makes us Trainers.\n"
+                "Levels don’t guarantee wins. But\n",
+                "Trainers keep trying.\n"
             ]
         }
     ]

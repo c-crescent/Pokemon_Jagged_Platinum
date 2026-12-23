@@ -107,7 +107,6 @@ FightArea_BattleVolknerFlint:
 FightArea_PostBattleVolknerFlint:
     ApplyMovement LOCALID_VOLKNER, FightArea_Movement_VolknerWalkOnSpotWest
     WaitMovement
-    Message FightArea_Text_FlintEllipses
     Message FightArea_Text_DontBurnOut
     ApplyMovement LOCALID_VOLKNER, FightArea_Movement_VolknerWalkOnSpotSouth2
     WaitMovement

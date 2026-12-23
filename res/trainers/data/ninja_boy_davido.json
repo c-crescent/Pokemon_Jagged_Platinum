@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "There’s a ninja Gym Leader somewhere\n",
-                "far away.\r",
-                "I should become a devotee of theirs.\n"
+                "I should join the ninja Gym Leader\n",
+                "who’s far away.\n"
             ]
         },
         {

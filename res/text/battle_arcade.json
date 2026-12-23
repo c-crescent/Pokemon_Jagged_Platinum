@@ -4,11 +4,8 @@
     {
       "id": "BattleArcade_Text_WelcomeToSingleDoubleChallenge",
       "en_US": [
-        "Welcome to the Battle Arcade!\r",
-        "I am your guide to the Single and\n",
-        "Double Battle challenges.\r",
-        "Please be aware that these challenges\n",
-        "are designed for a single Trainer.\r"
+        "Welcome to the Battle Arcade! This\n",
+        "desk is for Single and Double Battles.\r"
       ]
     },
     {
@@ -18,35 +15,19 @@
     {
       "id": "BattleArcade_Text_ExplainSingleDoubleChallenge",
       "en_US": [
-        "At the Battle Arcade, you may take a\n",
-        "Single or Double Battle challenge.\r",
-        "Here, a game board is activated\n",
-        "before every match.\r",
-        "Depending on what comes up on the\n",
-        "game board, an event takes place.\r",
-        "Some events will be good for the\n",
-        "challenger, while others won’t be.\r",
-        "The objective is to keep a winning\n",
-        "streak alive as long as possible.\r",
-        "During your challenge, any items held by\n",
-        "your Pokémon will be kept in storage.\r",
-        "If you manage to win seven matches in\n",
-        "a row, you will earn Battle Points (BP).\r",
-        "If you want to interrupt your\n",
-        "challenge, please save the game.\r",
-        "If you don’t save, you will be\n",
-        "disqualified from your challenge.\r",
-        "Please be aware of that!\r"
+        "A game board sets off a random event\n",
+        "before every match, good or bad.\r",
+        "Your held items are stored. Win seven in\n",
+        "a row to earn BP.\r",
+        "Save if you stop partway, or you’ll be\n",
+        "disqualified!\r"
       ]
     },
     {
       "id": "BattleArcade_Text_WelcomeToMultiChallenge",
       "en_US": [
-        "Welcome to the Battle Arcade!\r",
-        "I am your guide to the Multi Battle\n",
-        "challenge.\r",
-        "Please be aware that this challenge\n",
-        "requires two Trainers.\r"
+        "Welcome to the Battle Arcade! This\n",
+        "desk is for two-player Multi Battles.\r"
       ]
     },
     {
@@ -59,22 +40,12 @@
     {
       "id": "BattleArcade_Text_ExplainMultiChallenge",
       "en_US": [
-        "You may team up with a friend for a\n",
-        "Multi Battle challenge.\r",
-        "Here, a game board is activated\n",
-        "before every match.\r",
-        "Depending on what comes up on the\n",
-        "game board, an event takes place.\r",
-        "The events may have great impact on\n",
-        "the match’s outcome, good or bad.\r",
-        "The objective is to keep a winning\n",
-        "streak alive as long as possible.\r",
-        "During your challenge, any items held by\n",
-        "your Pokémon will be kept in storage.\r",
-        "If you manage to win seven matches in\n",
-        "a row, you will earn Battle Points (BP).\r",
-        "Please note: a Battle Arcade Multi\n",
-        "Battle challenge can’t be interrupted.\r"
+        "A game board sets off a random event\n",
+        "before every match, good or bad.\r",
+        "Your held items are stored. Win seven in\n",
+        "a row to earn BP.\r",
+        "A Multi Battle challenge can’t be\n",
+        "interrupted.\r"
       ]
     },
     {
@@ -91,9 +62,7 @@
     {
       "id": "BattleArcade_Text_NotEnoughEligiblePokemon",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 1, 0} different Pokémon\n",
+        "You need {STRVAR_1 50, 1, 0} different eligible Pokémon\n",
         "to enter.\r"
       ]
     },
@@ -299,19 +268,16 @@
     {
       "id": "BattleArcade_Text_BothTrainersChoseThisPokemon",
       "en_US": [
-        "Both Trainers have chosen the\n",
-        "Pokémon {STRVAR_1 0, 0, 0}.\r",
-        "Please confer with the other Trainer\n",
-        "and choose different Pokémon.\r"
+        "You both chose {STRVAR_1 0, 0, 0}. Please\n",
+        "choose different Pokémon.\r"
       ]
     },
     {
       "id": "BattleArcade_Text_BothTrainersChoseThesePokemon",
       "en_US": [
-        "Both Trainers have chosen the Pokémon\n",
-        "{STRVAR_1 0, 0, 0} and {STRVAR_1 0, 1, 0}.\r",
-        "Please confer with the other Trainer\n",
-        "and choose different Pokémon.\r"
+        "You both chose {STRVAR_1 0, 0, 0} and\n",
+        "{STRVAR_1 0, 1, 0}.\r",
+        "Please choose different Pokémon.\r"
       ]
     },
     {
@@ -325,27 +291,22 @@
     {
       "id": "BattleArcade_Text_MustSaveBeforeResuming",
       "en_US": [
-        "We’ve missed you!\r",
-        "You must save the game before you\n",
-        "resume your challenge. Please wait."
+        "Welcome back! We must save before you\n",
+        "resume."
       ]
     },
     {
       "id": "BattleArcade_Text_DidntSaveBeforeQuit",
       "en_US": [
-        "Excuse me!\r",
-        "You didn’t save before you quit your\n",
-        "challenge last time.\r",
-        "Because of that, you have been\n",
-        "disqualified from your challenge!\r"
+        "You didn’t save before you quit, so\n",
+        "you’ve been disqualified!\r"
       ]
     },
     {
       "id": "BattleArcade_Text_PrintForVictory",
       "en_US": [
-        "Congratulations!\r",
-        "In honor of your victory, we present\n",
-        "you with this commemorative print!\r"
+        "Congratulations! Please take this\n",
+        "commemorative print!\r"
       ]
     },
     {
@@ -385,10 +346,8 @@
     {
       "id": "BattleArcade_Text_BecomeLeaderOrJoinGroup",
       "en_US": [
-        "One Trainer should select\n",
-        "“BECOME LEADER.”\r",
-        "The other Trainer must select\n",
-        "“JOIN GROUP.”"
+        "One Trainer picks “BECOME LEADER,” the\n",
+        "other “JOIN GROUP.”"
       ]
     },
     {
@@ -408,18 +367,15 @@
     {
       "id": "BattleArcade_Text_RuleGameBoard",
       "en_US": [
-        "Those who rule the game board reign\n",
-        "at the Battle Arcade!\r",
-        "It sounds sort of profound, but it’s\n",
-        "actually no-kidding obvious!"
+        "Rule the game board, and you rule the\n",
+        "Arcade!"
       ]
     },
     {
       "id": "BattleArcade_Text_ComesDownToLuck",
       "en_US": [
-        "It all comes down to luck here...\r",
-        "My cute Pokémon...\n",
-        "They were helplessly frozen."
+        "It all comes down to luck... My Pokémon\n",
+        "were helplessly frozen."
       ]
     },
     {
@@ -432,59 +388,41 @@
     {
       "id": "BattleArcade_Text_DontBeAwestruck",
       "en_US": [
-        "Don’t be awestruck watching the\n",
-        "motion of the game board.\r",
-        "If you don’t stop it in 30 seconds, it\n",
-        "will stop by itself."
+        "The game board stops by itself after 30\n",
+        "seconds."
       ]
     },
     {
       "id": "BattleArcade_Text_PeculiarFashionSense",
       "en_US": [
-        "The Brain has a peculiar fashion sense.\n",
-        "She flits around oddly, too.\r",
-        "Kind of like this.\n",
-        "A little bump, a wiggle...\r",
-        "...Please don’t look at me that way.\n",
-        "It’s not nice."
+        "The Brain has odd fashion sense, and\n",
+        "flits around like this...\r",
+        "...Please don’t look at me that way."
       ]
     },
     {
       "id": "BattleArcade_Text_StartBattlesWithTrickRoom",
       "en_US": [
-        "Yikes, they can even start battles\n",
-        "with the move Trick Room in effect?\r",
-        "A strategy built around Speed could\n",
-        "backfire right in your face!"
+        "Battles can start with Trick Room in\n",
+        "effect! Speed could backfire on you!"
       ]
     },
     {
       "id": "BattleArcade_Text_ThrilledByUnknownHand",
-      "en_US": [
-        "Be thrilled by the unknown hand of\n",
-        "luck!\r",
-        "Leap into battles ruled by fickle fate!\r",
-        "That’s how you enjoy the Battle\n",
-        "Arcade!"
-      ]
+      "en_US": "Leap into battles ruled by fickle fate!"
     },
     {
       "id": "BattleArcade_Text_BlamingGameBoardIsPitiful",
       "en_US": [
-        "Blaming the game board for losing\n",
-        "is pitiful. It’s poor form.\r",
-        "The game board will show better choices\n",
-        "the greater the wins you achieve."
+        "Don’t blame the game board. It shows\n",
+        "better choices the more you win."
       ]
     },
     {
       "id": "BattleArcade_Text_FigureThisOneOut",
       "en_US": [
-        "Did you figure this one out?\r",
-        "Poisoning or freezing events can be\n",
-        "made ineffective.\r",
-        "...If the Pokémon’s type or ability\n",
-        "protects it from such status problems."
+        "Poison or freeze events do nothing if a\n",
+        "Pokémon’s type or Ability protects it."
       ]
     },
     {

@@ -84,10 +84,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "How do you do?\n",
-                "I’m Stanley, and I’m a Dragon Tamer.\r",
-                "What do you say we let our Pokémon\n",
-                "have it out? Sound OK to you?\r"
+                "I’m Stanley, a Dragon Tamer. What do\n",
+                "you say to a battle?\r"
             ]
         },
         {
@@ -100,20 +98,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It seems to me, there’s this certain\n",
-                "image that goes with a Dragon Tamer.\r",
-                "But me, I’d much sooner take it easy,\n",
-                "take it slow, and take it my own way.\r",
-                "I figure there’s more than my style\n",
-                "that I need to work on first.\n"
+                "I’m not your typical Dragon Tamer. I\n",
+                "take it slow and easy.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hey, how do you do again?\r",
-                "What do you say we let our Pokémon\n",
-                "have at it again? Sound OK to you?\r"
+                "Hey, how do you do again? Another\n",
+                "battle?\r"
             ]
         }
     ]

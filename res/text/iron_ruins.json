@@ -4,9 +4,8 @@
     {
       "id": "IronRuins_Text_ItsAStatueOfAPokemon",
       "en_US": [
-        "It’s a statue of a Pokémon.\n",
-        "It seems to exude power...\r",
-        "From somewhere, something spoke out.\r",
+        "The statue seems to exude power...\n",
+        "Something spoke.\r",
         "“Upon every lighted tile you must\n",
         "tread.”"
       ]
@@ -14,9 +13,8 @@
     {
       "id": "IronRuins_Text_SomethingChangedInTheAir",
       "en_US": [
-        "Something changed in the air...\r",
-        "An indescribable power is emanating\n",
-        "from the Pokémon statue..."
+        "Power is emanating from the Pokémon\n",
+        "statue..."
       ]
     },
     {
@@ -33,12 +31,10 @@
     {
       "id": "IronRuins_Text_BecomeStrongerYouMust",
       "en_US": [
-        "It’s a statue of a Pokémon.\n",
-        "It seems to exude power...\r",
-        "From somewhere, something spoke out.\r",
-        "“Human, pay heed...\r",
-        "“Become stronger you must.\n",
-        "So much the others cannot but notice.”"
+        "The statue seems to exude power...\n",
+        "Something spoke.\r",
+        "“Human... Become much stronger you\n",
+        "must.”"
       ]
     }
   ]

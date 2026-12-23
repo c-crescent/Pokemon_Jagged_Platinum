@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The closer you are to the peak,\n",
-                "the closer you are to space!\r",
-                "Soon, Team Galactic will... Uh...\n",
-                "Team Galactic will achieve greatness!\n"
+                "The peak is closer to space! Soon,\n",
+                "we’ll... Uh... achieve greatness!\n"
             ]
         }
     ]

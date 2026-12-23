@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you feeling all run-down?\r",
-                "But a good Trainer is one who wins no\n",
-                "matter the situation!\r"
+                "Feeling run-down? A good Trainer wins\n",
+                "no matter what!\r"
             ]
         },
         {
@@ -71,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The Trainer’s feelings...\n",
-                "The Pokémon’s feelings...\r",
-                "If they are one and the same, you\n",
-                "will never lose.\n"
+                "If a Trainer and Pokémon feel as one,\n",
+                "they’ll never lose.\n"
             ]
         }
     ]

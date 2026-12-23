@@ -83,9 +83,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "We’re Team Galactic!\n",
-                "The no. 1 syndicate in the world!\r",
-                "To defy us is to defy the universe!\n"
+                "To defy Team Galactic is to defy the\n",
+                "universe!\n"
             ]
         }
     ]

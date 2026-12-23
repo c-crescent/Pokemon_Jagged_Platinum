@@ -66,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Our boss always had plans for\n",
-                "the three lakes...\r",
-                "While you were blissfully ignorant,\n",
-                "our work went ahead...\n"
+                "Our boss always had plans for the\n",
+                "three lakes...\n"
             ]
         }
     ]

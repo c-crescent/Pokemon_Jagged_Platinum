@@ -4,9 +4,8 @@
     {
       "id": "ScratchOffCards_Text_WouldYouLikeCards",
       "en_US": [
-        "Welcome!\r",
-        "Would you like some Scratch-Off Cards?\n",
-        "They’re three for {STRVAR_1 50, 0, 0} BP.\r"
+        "Welcome! Would you like three\n",
+        "Scratch-Off Cards for {STRVAR_1 50, 0, 0} BP?\r"
       ]
     },
     {
@@ -32,14 +31,10 @@
     {
       "id": "ScratchOffCards_Text_ScratchOffCardsInfo",
       "en_US": [
-        "You may buy three Scratch-Off Cards\n",
-        "for {STRVAR_1 50, 0, 0} BP.\r",
-        "Hidden on each Scratch-Off Card are\n",
-        "icons of Pokémon.\r",
-        "You may scratch the film off a card\n",
+        "Three cards cost {STRVAR_1 50, 0, 0} BP. Scratch a card\n",
         "three times.\r",
-        "If the same icon appears three times,\n",
-        "you will win a prize, like a Berry!\r"
+        "Match three Pokémon icons to win a\n",
+        "prize!\r"
       ]
     },
     {
@@ -67,8 +62,8 @@
     {
       "id": "ScratchOffCards_Text_YouWonOnXCards",
       "en_US": [
-        "Congratulations!\r",
-        "You won on {STRVAR_1 50, 0, 0} Scratch-Off Card(s)!\r"
+        "Congratulations! You won on {STRVAR_1 50, 0, 0}\n",
+        "card(s)!\r"
       ]
     },
     {
@@ -92,19 +87,11 @@
     {
       "id": "ScratchOffCards_Text_IntroduceScratchOffCards",
       "en_US": [
-        "Welcome!\n",
-        "Would you like some Scratch-Off Cards?\r",
-        "You may buy three Scratch-Off Cards\n",
-        "for {STRVAR_1 50, 0, 0} BP.\r",
-        "Hidden on each Scratch-Off Card are\n",
-        "icons of Pokémon.\r",
-        "You may scratch the obscuring film off \n",
-        "a card three times.\r",
-        "If the same icon appears three times,\n",
-        "you will win a prize, like a Berry.\r",
-        "Also, DITTO’s icon can transform into\n",
-        "any other Pokémon.\r",
-        "Good luck matching Pokémon icons!\r"
+        "Welcome! Three Scratch-Off Cards\n",
+        "cost {STRVAR_1 50, 0, 0} BP.\r",
+        "Scratch a card three times.\r",
+        "Match three Pokémon icons to win a\n",
+        "prize! DITTO matches any icon!\r"
       ]
     }
   ]

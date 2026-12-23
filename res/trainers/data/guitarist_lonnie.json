@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Whether you’re a Trainer or a\n",
-                "Guitarist, it takes dedication to\f",
-                "improve your mad skills!\r"
+                "It takes dedication to improve your mad\n",
+                "skills!\r"
             ]
         },
         {
@@ -71,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The way you battle, I can feel the\n",
-                "very heart of rock and roll.\r",
-                "Tell me, are you maybe a fan of\n",
-                "rocking out?\n"
+                "I feel rock and roll in how you battle.\n",
+                "Are you a fan?\n"
             ]
         }
     ]

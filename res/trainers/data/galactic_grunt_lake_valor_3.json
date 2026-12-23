@@ -66,13 +66,10 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I played you for a child, and paid\n",
-                "a stiff price for my arrogance...\r",
-                "However, you’re much too late.\r",
-                "Team Galactic has already found the\n",
-                "sunken island under the lake.\r",
-                "And the Pokémon that lay in it?\n",
-                "Well, what do you think?\n"
+                "I underestimated you... But you’re\n",
+                "much too late.\r",
+                "We already found the sunken island, and\n",
+                "the Pokémon in it!\n"
             ]
         }
     ]

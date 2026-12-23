@@ -117,10 +117,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "...Just a few minutes ago, you were\n",
-                "the most powerful challenger.\r",
-                "And just now, you became the most\n",
-                "powerful of all the Trainers.\r",
+                "...You’re the most powerful of all the\n",
+                "Trainers.\r",
                 "You are now our newest Champion!\n"
             ]
         }

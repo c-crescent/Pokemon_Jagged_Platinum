@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Nothing beats being fit and healthy!\r",
-                "Come on, won’t you run with me?\n",
-                "To a better tomorrow!\n"
+                "Come on, run with me! To a better\n",
+                "tomorrow!\n"
             ]
         },
         {
@@ -67,10 +66,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "When I go on my jogs, I pass by lots\n",
-                "of people.\r",
-                "I have trouble remembering faces,\n",
-                "but we did meet before, right?\r"
+                "I pass by lots of people, but we did\n",
+                "meet before, right?\r"
             ]
         }
     ]

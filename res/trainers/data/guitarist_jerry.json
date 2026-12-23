@@ -56,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I want to win!\n",
-                "That desire I pour into my guitar!\r",
-                "I want to win!\n",
-                "That passion compels my Pokémon!\r"
+                "I want to win! My guitar and my Pokémon\n",
+                "feel it!\r"
             ]
         },
         {
@@ -72,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The Trainer’s desire to win!\r",
-                "If you don’t lose that, there’s\n",
-                "no limit on what you can become!\n"
+                "Keep your desire to win, and there’s no\n",
+                "limit for you!\n"
             ]
         }
     ]

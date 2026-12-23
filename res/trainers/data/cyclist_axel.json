@@ -52,9 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "This Cycling Road is one fine place--\n",
-                "great bikes, superb Pokémon,\f",
-                "and awesome Trainers all around!\n"
+                "Cycling Road has great bikes, superb\n",
+                "Pokémon, and awesome Trainers!\n"
             ]
         },
         {

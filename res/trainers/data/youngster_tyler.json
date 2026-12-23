@@ -53,9 +53,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Who gave you your first Pokémon?\r",
-                "Your first Pokémon is the one with\n",
-                "the most fond memories, I think.\n"
+                "I think your first Pokémon gives you\n",
+                "the fondest memories.\n"
             ]
         },
         {

@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "After enjoying a meal at the hotel\n",
-                "restaurant, one has a battle.\r",
-                "That’s the social etiquette.\r"
+                "After a meal at the restaurant, one\n",
+                "has a battle.\r"
             ]
         },
         {
@@ -74,10 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I only seem to run into you after\n",
-                "I go to the restaurant.\r",
-                "Etiquette calls for a battle after a\n",
-                "meal. Shall we?\r"
+                "I always meet you after my meals. Shall\n",
+                "we battle?\r"
             ]
         }
     ]

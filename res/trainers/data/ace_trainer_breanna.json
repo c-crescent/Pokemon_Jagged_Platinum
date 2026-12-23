@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "By focusing on only one type, you can\n",
-                "really see the strengths and\f",
-                "weaknesses of that Pokémon.\r"
+                "Focus on one type to see its strengths\n",
+                "and weaknesses.\r"
             ]
         },
         {
@@ -82,10 +81,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Start by becoming friendly with your\n",
-                "Pokémon. I mean really friendly.\r",
-                "If you do that, you’ll learn naturally\n",
-                "how you should battle with it.\n"
+                "Become friends with your Pokémon, and\n",
+                "you’ll learn how to battle.\n"
             ]
         }
     ]

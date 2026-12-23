@@ -44,8 +44,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Eek! That’s so bright!\r",
-                "Surprise attack!\r"
+                "Eek! That’s so bright! Surprise\n",
+                "attack!\r"
             ]
         },
         {

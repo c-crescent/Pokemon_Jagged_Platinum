@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "In our HQ, we get around by taking\n",
-                "warp panels.\r",
-                "I’d like to see you figure out how\n",
-                "they connect.\n"
+                "Our HQ uses warp panels. Try and figure\n",
+                "out how they connect!\n"
             ]
         }
     ]

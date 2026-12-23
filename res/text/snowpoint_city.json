@@ -4,57 +4,45 @@
     {
       "id": "SnowpointCity_Text_OnlyChosenMayEnterTemple",
       "en_US": [
-        "Only the chosen may enter\n",
-        "the Snowpoint Temple.\r",
-        "I’m sorry, but you will have to\n",
-        "leave.\r"
+        "Only the chosen may enter the\n",
+        "Snowpoint Temple. Please leave.\r"
       ]
     },
     {
       "id": "SnowpointCity_Text_OnlyChosenMayEnterTemple2",
       "en_US": [
-        "Only the chosen may enter\n",
-        "the Snowpoint Temple.\r",
-        "I’m sorry, but you will have to\n",
-        "leave."
+        "Only the chosen may enter the\n",
+        "Snowpoint Temple. Please leave."
       ]
     },
     {
       "id": "SnowpointCity_Text_BuiltInAncientTimes",
       "en_US": [
-        "The temple is said to have been\n",
-        "built in ancient times.\r",
-        "It pays homage to the Pokémon of rock,\n",
-        "ice, and steel that shape the land.\r",
-        "So it is told."
+        "The temple honors the Pokémon of rock,\n",
+        "ice, and steel."
       ]
     },
     {
       "id": "SnowpointCity_Text_LetThatPersonIn",
       "en_US": [
-        "Candice: It’s OK!\n",
-        "You can let that person in.\r"
+        "Candice: It’s OK! You can let that\n",
+        "person in.\r"
       ]
     },
     {
       "id": "SnowpointCity_Text_EnjoyYourExploring",
       "en_US": [
-        "I heard from Cynthia.\r",
-        "You’re working on a Pokédex,\n",
-        "aren’t you?\r",
-        "There should be many rare Pokémon\n",
-        "in the temple.\r",
-        "Enjoy your exploring!"
+        "Cynthia says you’re working on a\n",
+        "Pokédex.\r",
+        "There are rare Pokémon in the temple.\n",
+        "Enjoy!"
       ]
     },
     {
       "id": "SnowpointCity_Text_TownIsFreezingCold",
       "en_US": [
-        "Brrr... This snowbound town is always\n",
-        "freezing cold.\r",
-        "But the spirits of the Trainers and\n",
-        "their Pokémon burn hot and bright.\r",
-        "Especially the Gym Leader."
+        "It’s freezing here, but our Trainers\n",
+        "burn hot!"
       ]
     },
     {
@@ -67,26 +55,21 @@
     {
       "id": "SnowpointCity_Text_IWantToLookAroundTemple",
       "en_US": [
-        "I want to take a look around in the\n",
-        "Snowpoint Temple.\r",
-        "But only really tough Trainers are\n",
-        "allowed inside."
+        "Only really tough Trainers may enter\n",
+        "the Snowpoint Temple."
       ]
     },
     {
       "id": "SnowpointCity_Text_PokemonDraggedCityHere",
       "en_US": [
-        "Pokémon are said to have dragged\n",
-        "Snowpoint City here.\r",
-        "The Snowpoint Temple is their resting\n",
-        "place, they say."
+        "The Pokémon that dragged Snowpoint\n",
+        "City here rest in the temple."
       ]
     },
     {
       "id": "SnowpointCity_Text_CandiceIsTeachingMe",
       "en_US": [
-        "Candice is teaching me about Pokémon.\r",
-        "She says I have to start by making\n",
+        "Candice says I should start by making\n",
         "friends with Pokémon."
       ]
     },
@@ -107,70 +90,44 @@
     {
       "id": "SnowpointCity_Text_YouCantGoUsingSurf",
       "en_US": [
-        "What is it?\n",
-        "The Battle Zone’s rough to get to.\r",
-        "The sea around it is always roiling\n",
-        "with choppy waves.\r",
-        "You can’t go there using Surf,\n",
-        "that’s for sure."
+        "The sea around the Battle Zone is too\n",
+        "rough for Surf."
       ]
     },
     {
       "id": "SnowpointCity_Text_ILookForwardToAGreatTrainer",
       "en_US": [
-        "A great Trainer recognized by\n",
-        "the Pokémon League...\r",
-        "I look forward to carrying someone\n",
-        "like that on this ship!"
+        "I’d love to carry a Trainer recognized\n",
+        "by the Pokémon League!"
       ]
     },
     {
       "id": "SnowpointCity_Text_NothingExceptionalHere",
       "en_US": [
-        "There is nothing exceptional here.\n",
-        "That makes Snowpoint unique.\r",
-        "There’s nothing exceptional about me.\n",
-        "That’s what makes me stand out!"
+        "Nothing here is exceptional. That makes\n",
+        "Snowpoint unique!"
       ]
     },
     {
       "id": "SnowpointCity_Text_ImGladIWaited",
-      "en_US": [
-        "Cynthia: I thought you would come.\n",
-        "I’m glad I waited for you!\r"
-      ]
+      "en_US": "Cynthia: I’m glad I waited for you!\r"
     },
     {
       "id": "SnowpointCity_Text_GoodThatOurWorldChanges",
       "en_US": [
-        "Cynthia: I think it’s good that our\n",
-        "world is constantly changing.\r",
-        "Of course, I don’t want it to become\n",
-        "what only one person wants.\r",
-        "A world like Cyrus envisions...\n",
-        "No one would want that.\r",
-        "The kind of world I want to see is where\n",
-        "everyone can share their joy.\r",
-        "Where Pokémon and the people around\n",
-        "them can be happy for each other.\r",
-        "I want the world to become a place\n",
-        "where everyone is smiling.\r",
-        "The world could be so much better\n",
-        "if we all tried to make it that way.\r"
+        "Cynthia: The world should not be one\n",
+        "person’s, like Cyrus wanted.\r",
+        "I want a world where everyone is\n",
+        "smiling.\r"
       ]
     },
     {
       "id": "SnowpointCity_Text_TravelToFarOffPlaces",
       "en_US": [
-        "I want you to keep traveling to many\n",
-        "far-off places.\r",
-        "I want you to keep meeting all kinds of\n",
-        "people and Pokémon.\r",
-        "I came all the way here just so I could\n",
-        "say that to you.\r",
-        "Your horizons will expand again if you\n",
-        "visit the Fight Area as well.\r",
-        "I hope our paths cross again!\r"
+        "Keep traveling and meeting people and\n",
+        "Pokémon!\r",
+        "Visit the Fight Area, too. I hope our\n",
+        "paths cross again!\r"
       ]
     },
     {

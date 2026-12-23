@@ -4,8 +4,7 @@
     {
       "id": "VeilstoneCityPrizeExchange_Text_ExchangeCoinsForPrizes",
       "en_US": [
-        "Welcome!\r",
-        "You may exchange your Coins for\n",
+        "Welcome! Exchange your Coins for\n",
         "fabulous prizes here!\r"
       ]
     },
@@ -52,32 +51,22 @@
     {
       "id": "VeilstoneCityPrizeExchange_Text_ICanTellHiddenPowerTypes",
       "en_US": [
-        "I woke up and realized my potential!\r",
-        "So, what potential was woken in me?\n",
-        "What’s my hidden power, you ask?\r",
-        "It’s a power that lets me see the\n",
-        "Hidden Power of a Pokémon.\r",
-        "When they learn that move, I can tell\n",
-        "what type the move will be.\r",
-        "So, want me to use my hidden power?\r",
-        "I’ll tell you what type your Pokémon’s\n",
-        "Hidden Power will be."
+        "I can tell what type your Pokémon’s\n",
+        "Hidden Power will be. Want to know?"
       ]
     },
     {
       "id": "VeilstoneCityPrizeExchange_Text_IllTellHiddenPowerTypes",
       "en_US": [
-        "I’ll tell you what type your Pokémon’s\n",
-        "Hidden Power will be.\r",
-        "My own hidden power lets me do that."
+        "I can tell what type your Pokémon’s\n",
+        "Hidden Power will be. Want to know?"
       ]
     },
     {
       "id": "VeilstoneCityPrizeExchange_Text_PokemonsHiddenPowerWouldBeType",
       "en_US": [
-        "If this Pokémon were to learn\n",
-        "Hidden Power, the move’s type\f",
-        "would be {STRVAR_1 15, 0, 0}."
+        "This Pokémon’s Hidden Power would be\n",
+        "{STRVAR_1 15, 0, 0}."
       ]
     },
     {

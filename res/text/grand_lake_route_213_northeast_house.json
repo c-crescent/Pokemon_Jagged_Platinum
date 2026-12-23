@@ -4,21 +4,15 @@
     {
       "id": "GrandLakeRoute213NortheastHouse_Text_ReservationsWereFull",
       "en_US": [
-        "The reservations were full up,\n",
-        "but they managed to get us in here.\r",
-        "We’re finally alone, the two of us,\n",
-        "if you’d leave, that is.\r",
-        "This is something we don’t need\n",
-        "anymore. Will you take it?\r"
+        "We’re finally alone, if you’d leave.\n",
+        "Will you take this?\r"
       ]
     },
     {
       "id": "GrandLakeRoute213NortheastHouse_Text_CoinTossForDecisions",
       "en_US": [
-        "I’ve always relied on the old\n",
-        "Coin Toss to make any decision.\r",
-        "It gives me courage because I’m not\n",
-        "accountable for my decisions."
+        "The Coin Toss app makes all my\n",
+        "decisions for me."
       ]
     },
     {
@@ -31,10 +25,8 @@
     {
       "id": "GrandLakeRoute213NortheastHouse_Text_WantedJustUsTwo",
       "en_US": [
-        "We wanted to be together alone so\n",
-        "we could talk without being disturbed.\r",
-        "We really need this time together,\n",
-        "just the two of us."
+        "We’d really like to be alone, just the\n",
+        "two of us."
       ]
     }
   ]

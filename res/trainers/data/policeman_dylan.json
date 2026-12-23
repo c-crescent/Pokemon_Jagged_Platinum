@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Still training this late?\r",
-                "That makes you either a bad kid or\n",
-                "a good Trainer. Which one is it?\r"
+                "Training this late? Are you a bad kid or\n",
+                "a good Trainer?\r"
             ]
         }
     ]

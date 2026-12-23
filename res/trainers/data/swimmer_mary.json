@@ -69,18 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "There aren’t many sea routes that\n",
-                "you can swim in Sinnoh.\r",
-                "It makes me want to take a vacation\n",
-                "in the Hoenn region.\n"
+                "Sinnoh has few sea routes. I want a\n",
+                "vacation in Hoenn.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "When I see people surfing, I don’t\n",
-                "feel jealous or anything.\r",
-                "I just simply love to swim!\r"
+                "I’m not jealous of people surfing. I\n",
+                "just love to swim!\r"
             ]
         }
     ]

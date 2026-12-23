@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "To be ready to answer any call!\n",
-                "To be ready to accept any challenge!\r",
-                "That is the way of a Trainer!\r"
+                "A Trainer is ready to accept any\n",
+                "challenge!\r"
             ]
         },
         {
@@ -71,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You can make all the preparations in\n",
-                "the world, but if it doesn’t work, it\f",
-                "doesn’t work.\n"
+                "You can prepare all you want, and still\n",
+                "fail.\n"
             ]
         },
         {

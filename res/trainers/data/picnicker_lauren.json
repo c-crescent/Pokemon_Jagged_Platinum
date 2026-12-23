@@ -70,19 +70,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I think we’ll visit the TV station in\n",
-                "Jubilife City next.\r",
-                "Or maybe we should go to the Global\n",
-                "Terminal?\n"
+                "Shall we visit the TV station or the\n",
+                "Global Terminal in Jubilife?\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Umm, aren’t you that Trainer who beat\n",
-                "us before?\r",
-                "We feel good today, so we’ll be happy\n",
-                "to face you again!\r"
+                "Aren’t you that Trainer who beat us?\n",
+                "Let’s battle again!\r"
             ]
         }
     ]

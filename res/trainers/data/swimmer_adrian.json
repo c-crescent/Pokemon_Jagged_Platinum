@@ -76,10 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hey, didn’t you teach me what’s so fun\n",
-                "about Pokémon?\r",
-                "Teach me more.\n",
-                "I’m eager to learn!\r"
+                "You taught me Pokémon are fun, right?\n",
+                "Teach me more!\r"
             ]
         }
     ]

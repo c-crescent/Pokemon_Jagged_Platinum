@@ -4,20 +4,15 @@
     {
       "id": "Route225GateToFightArea_Text_NorthSurvivalArea",
       "en_US": [
-        "To the north is the Survival Area and\n",
-        "then Stark Mountain.\r",
-        "The road there is too tough for me to\n",
-        "travel, though."
+        "North is the Survival Area and then\n",
+        "Stark Mountain. It’s a tough road."
       ]
     },
     {
       "id": "Route225GateToFightArea_Text_InterestingPokemon",
       "en_US": [
-        "Are you stocked up on Poké Balls?\r",
-        "In the tall grass past here, you’ll find\n",
-        "interesting Pokémon.\r",
-        "Like, Pokémon you never see anywhere\n",
-        "else in Sinnoh!"
+        "Got Poké Balls? The grass here has\n",
+        "Pokémon you won’t see elsewhere!"
       ]
     }
   ]

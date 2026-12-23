@@ -52,18 +52,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Sticking to one’s own goal is more\n",
-                "important than it seems.\r",
-                "If you match your goal with someone\n",
-                "else, you’ll lose your identity.\n"
+                "Stick to your own goal, or you’ll lose\n",
+                "your identity.\n"
             ]
         },
         {
             "type": "TRMSG_NOT_MORNING_UNUSED",
             "en_US": [
-                "Well, yes, sometimes I do walk.\n",
-                "I even stop on occasion.\r",
-                "I am human, after all.\n"
+                "Well, yes, sometimes I walk. I am human,\n",
+                "after all.\n"
             ]
         },
         {

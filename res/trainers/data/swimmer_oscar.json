@@ -55,8 +55,7 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I train at a Pokémon Gym, too.\r",
-                "Don’t think you’re going to win\n",
+                "I train at a Pokémon Gym. You won’t win\n",
                 "easily!\r"
             ]
         },

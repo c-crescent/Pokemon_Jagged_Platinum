@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Why, thank you!\r",
-                "We love it when people come to us\n",
-                "to donate their Pokémon!\r"
+                "Why, thank you! We love it when people\n",
+                "donate their Pokémon!\r"
             ]
         },
         {
@@ -67,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You can catch Pokémon anywhere.\n",
-                "What’s so special about them?\r",
-                "Trainers that lose theirs should\n",
-                "quit whining and catch some more!\n"
+                "Trainers that lose Pokémon should just\n",
+                "catch some more!\n"
             ]
         }
     ]

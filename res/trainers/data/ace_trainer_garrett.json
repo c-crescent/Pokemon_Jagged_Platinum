@@ -91,10 +91,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "When I lost to you last time, I was\n",
-                "battling for keeps.\r",
-                "But this time, I really mean it.\n",
-                "This is seriously for keeps!\r"
+                "Last time was for keeps. This time is\n",
+                "seriously for keeps!\r"
             ]
         }
     ]

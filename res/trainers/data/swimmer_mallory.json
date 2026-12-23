@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m a mermaid drifting among the\n",
-                "waves...\r",
-                "And a high-spirited gal who battles with\n",
-                "Pokémon!\r"
+                "I’m a mermaid adrift, and a\n",
+                "high-spirited battler!\r"
             ]
         },
         {
@@ -89,10 +87,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m still a mermaid drifting among the\n",
-                "waves...\r",
-                "And a high-spirited gal who battles with\n",
-                "Pokémon!\r"
+                "I’m still a mermaid adrift, and a\n",
+                "high-spirited battler!\r"
             ]
         }
     ]

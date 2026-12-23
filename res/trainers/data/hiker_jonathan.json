@@ -55,19 +55,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Sigh... I feel even hungrier...\n",
-                "Maybe I’ll chow down some Berries...\r",
-                "But that’s kind of gross.\n",
-                "What am I, a Pokémon?\n"
+                "Sigh... I’m hungry... Maybe I’ll eat\n",
+                "some Berries... What am I, a Pokémon?\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I, uh, chowed down my packed lunch\n",
-                "before we started climbing.\r",
-                "If I beat you this time, share some\n",
-                "food with me!\r"
+                "I already ate my lunch. If I win, share\n",
+                "some food with me!\r"
             ]
         }
     ]

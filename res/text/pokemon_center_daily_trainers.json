@@ -4,10 +4,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_KinseyJubilife_Intro",
       "en_US": [
-        "Hi, can we feature you in a news piece\n",
-        "we’re doing?\r",
-        "All you have to do is battle with me.\n",
-        "Will you do that?"
+        "Can we feature you in the news? Just\n",
+        "battle me!"
       ]
     },
     {
@@ -24,10 +22,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_KinseyJubilife_PostBattle",
       "en_US": [
-        "To get people to open up, we approach\n",
-        "them honestly with no hidden tricks.\r",
-        "It’s like the relationship between\n",
-        "Pokémon and Trainers, isn’t it?"
+        "We’re honest with people we interview,\n",
+        "like Trainers with Pokémon."
       ]
     },
     {
@@ -47,25 +43,19 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_TevinJubilife_BattleDeclined",
       "en_US": [
-        "That’s a downer...\r",
-        "I thought I’d found a Trainer and\n",
-        "Pokémon who’d shine on camera."
+        "What a downer... I thought you’d shine\n",
+        "on camera."
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_TevinJubilife_PostBattle",
-      "en_US": [
-        "The lively expressions on you and your\n",
-        "Pokémon’s faces...\r",
-        "It sure makes for some great TV!"
-      ]
+      "en_US": "Your lively faces make for great TV!"
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_LeeHearthome_Intro",
       "en_US": [
-        "Are we all ready to have some fun?\n",
-        "I sure am! Aren’t you having fun?!\f",
-        "Let’s make it fun! OK?!"
+        "Ready to have some fun? Let’s make it\n",
+        "fun! OK?!"
       ]
     },
     {
@@ -85,9 +75,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_LeeHearthome_PostBattle",
       "en_US": [
-        "A clown’s makeup is a face that’s\n",
-        "crying while laughing. Mwahahah!\r",
-        "It defines what we do!"
+        "A clown’s makeup cries while it laughs.\n",
+        "Mwahahah!"
       ]
     },
     {
@@ -121,9 +110,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_GraceOreburgh_Intro",
       "en_US": [
-        "Hi, I’m Grace, the Idol! I’m just back\n",
-        "from a show in Oreburgh Mine!\r",
-        "So, shall we battle?"
+        "I’m Grace, the Idol! I’m back from\n",
+        "Oreburgh Mine! Shall we battle?"
       ]
     },
     {
@@ -143,19 +131,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_GraceOreburgh_PostBattle",
       "en_US": [
-        "Well, that’s me and my Pokémon!\n",
-        "I hope you’ll support us!\r",
-        "Just so you know, our latest single is\n",
-        "titled “Jigglin’ Pokémon Wub”!"
+        "I hope you’ll support us! Our new\n",
+        "single is “Jigglin’ Pokémon Wub”!"
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_OliEterna_NotEnoughPokemon",
       "en_US": [
-        "Two Pokémon!\n",
-        "That’s what we need.\r",
-        "We’re looking for a Trainer who’s\n",
-        "traveling with at least two Pokémon."
+        "We’re looking for a Trainer with at\n",
+        "least two Pokémon."
       ]
     },
     {
@@ -182,19 +166,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_OliEterna_PostBattle",
       "en_US": [
-        "Whee!\n",
-        "Wasn’t that battle smoking hot?\r",
-        "You should make a Battle Video of it and\n",
-        "share it with the world!"
+        "Whee! That was hot! You should make a\n",
+        "Battle Video of it!"
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_RoxyEterna_NotEnoughPokemon",
       "en_US": [
-        "Oh, dear!\n",
-        "You only have one Pokémon with you?\r",
-        "That’s very commendable, but we can’t\n",
-        "battle with you that way."
+        "Only one Pokémon? We can’t battle you\n",
+        "that way."
       ]
     },
     {
@@ -221,18 +201,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_RoxyEterna_PostBattle",
       "en_US": [
-        "That was a good match.\r",
-        "It adds flair and drama when many\n",
-        "eager Pokémon get involved."
+        "Good match! Many eager Pokémon add\n",
+        "drama."
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_KinseyHearthome_Intro",
       "en_US": [
         "We’re doing a news piece on Trainers.\n",
-        "Can we get you to participate?\r",
-        "If we can, we’d like to see how strong\n",
-        "you are in a battle!"
+        "Will you battle us?"
       ]
     },
     {
@@ -252,18 +229,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_KinseyHearthome_PostBattle",
       "en_US": [
-        "Why Trainers choose certain kinds of\n",
-        "Pokémon and their feelings about it...\r",
-        "That’s what we’re investigating."
+        "We’re investigating why Trainers choose\n",
+        "their Pokémon."
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_TevinHearthome_Intro",
       "en_US": [
-        "I felt a flash of inspiration when I laid\n",
-        "eyes on you.\r",
-        "I’d really love to capture you on\n",
-        "camera while you’re battling."
+        "I felt inspired when I saw you. Can I\n",
+        "film you battling?"
       ]
     },
     {
@@ -276,9 +250,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_TevinHearthome_BattleDeclined",
       "en_US": [
-        "That’s a downer...\r",
-        "I thought I’d found a Trainer and\n",
-        "Pokémon who’d shine on camera."
+        "What a downer... I thought you’d shine\n",
+        "on camera."
       ]
     },
     {
@@ -312,10 +285,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_GracePastoria_PostBattle",
       "en_US": [
-        "Well, that’s me and my Pokémon!\n",
-        "I hope you’ll support us!\r",
-        "Just so you know, our latest single is\n",
-        "titled “Jigglin’ Pokémon Wub”!"
+        "I hope you’ll support us! Our new\n",
+        "single is “Jigglin’ Pokémon Wub”!"
       ]
     },
     {
@@ -370,9 +341,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_ArturoPastoria_PostBattle",
       "en_US": [
-        "Rock is about your spirit!\n",
-        "Battling is about spirit, too!\f",
-        "That’s why a battle is rock!"
+        "Rock is spirit! Battling is spirit, too!\n",
+        "That’s why battles rock!"
       ]
     },
     {
@@ -469,19 +439,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_ArturoSunyshore_PostBattle",
       "en_US": [
-        "For Trainers, Pokémon!\r",
-        "For my girl, sweet kisses!\r",
-        "That’s the perfect world for this\n",
-        "guitarist!"
+        "Pokémon for Trainers! Sweet kisses for\n",
+        "my girl! A perfect world!"
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_GraceSnowpoint_Intro",
       "en_US": [
-        "Thank you for coming to Grace’s live\n",
-        "show in Snowpoint!\r",
-        "I’m so happy you came to see me!\n",
-        "I’ll battle you as my thank-you!"
+        "Thanks for coming to Grace’s show in\n",
+        "Snowpoint! I’ll battle you as thanks!"
       ]
     },
     {
@@ -501,20 +467,16 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_GraceSnowpoint_PostBattle",
       "en_US": [
-        "My dream is to be the top Idol!\r",
-        "To win everyone’s heart, I’ll sing my\n",
-        "heart out in snowy Snowpoint!\r",
-        "...To a crowd of none.\n",
-        "...This is Grace. Thanks for listening..."
+        "I’ll be the top Idol! I’ll sing my heart\n",
+        "out in snowy Snowpoint!\r",
+        "...To a crowd of none..."
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_KinseyFightArea_Intro",
       "en_US": [
-        "We’re doing a feature on tough Trainers\n",
-        "in the Battle Zone.\r",
-        "That’s where you come in.\n",
-        "We need you to battle us!"
+        "We’re filming tough Trainers in the\n",
+        "Battle Zone. Battle us!"
       ]
     },
     {
@@ -531,10 +493,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_KinseyFightArea_PostBattle",
       "en_US": [
-        "I go after interviews like my favorite\n",
-        "Pokémon move--I tackle them!\r",
-        "Of course, I don’t use Tackle in\n",
-        "battles, though."
+        "I tackle interviews! I don’t use Tackle\n",
+        "in battles, though."
       ]
     },
     {
@@ -568,9 +528,8 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_ArielFloaroma_Intro",
       "en_US": [
-        "Po-Po-Pokémon!\r",
-        "I want to become more like a PIKACHU!\n",
-        "Will you battle me?"
+        "Po-Po-Pokémon! I want to be like\n",
+        "PIKACHU! Will you battle me?"
       ]
     },
     {
@@ -584,18 +543,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_ArielFloaroma_PostBattle",
       "en_US": [
-        "I can make static electricity, but I’m\n",
-        "not very much like a Pokémon yet.\r",
-        "Don’t give up, me!\n",
-        "Become a Pokémon, me!"
+        "I can make static, but I’m no Pokémon\n",
+        "yet. Don’t give up, me!"
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_ArielSolaceon_Intro",
       "en_US": [
-        "Pikachu!\r",
-        "I want to become more like a PIKACHU!\n",
-        "Will you battle me?"
+        "Pikachu! I want to be like PIKACHU! Will\n",
+        "you battle me?"
       ]
     },
     {
@@ -609,18 +565,15 @@
     {
       "id": "PokemonCenterDailyTrainers_Text_ArielSolaceon_PostBattle",
       "en_US": [
-        "I need to find a way to get more into\n",
-        "the character of a Pokémon...\r",
-        "Maybe I should get the Day Care to\n",
-        "raise me?"
+        "Maybe the Day Care could raise me to be\n",
+        "a Pokémon?"
       ]
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_LeeCelestic_Intro",
       "en_US": [
-        "As a clown, I like to show off Pokémon\n",
-        "that are a little out of the ordinary.\r",
-        "Want to battle and see for yourself?"
+        "I like to show off unusual Pokémon.\n",
+        "Want to battle and see?"
       ]
     },
     {
@@ -639,18 +592,13 @@
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_LeeCelestic_PostBattle",
-      "en_US": [
-        "Here’s a piece of useless trivia.\n",
-        "Fear of clowns is also known as\f",
-        "coulrophobia!"
-      ]
+      "en_US": "Fear of clowns is called coulrophobia!"
     },
     {
       "id": "PokemonCenterDailyTrainers_Text_ArielResortArea_Intro",
       "en_US": [
-        "Po-Po-Pokémon!\r",
-        "I want to become more like a PIKACHU!\n",
-        "Will you battle me?"
+        "Po-Po-Pokémon! I want to be like\n",
+        "PIKACHU! Will you battle me?"
       ]
     },
     {
@@ -665,9 +613,7 @@
       "id": "PokemonCenterDailyTrainers_Text_ArielResortArea_PostBattle",
       "en_US": [
         "But I just had my team pampered at the\n",
-        "Ribbon Syndicate!\r",
-        "I have to get more into the character\n",
-        "of a Pokémon..."
+        "Ribbon Syndicate!"
       ]
     }
   ]

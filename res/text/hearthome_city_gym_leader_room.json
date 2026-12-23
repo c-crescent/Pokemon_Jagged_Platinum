@@ -5,29 +5,17 @@
       "id": "HearthomeGym_Text_FantinaIntro",
       "en_US": [
         "{SIZE 200}Ohohoho!!{SIZE 100}\r",
-        "Finally, you have arrived!\r",
-        "Since I came to this country, always\n",
-        "I try to learn new things.\r",
-        "They hold Contests in this city?\n",
-        "I say to myself, enfin, I will excel.\r",
-        "That is why I dress this way.\n",
-        "C’est une performance!\r",
-        "Also, I study Pokémon very much.\n",
-        "I have come to be Gym Leader.\r",
-        "And, uh, so it shall be that you\n",
-        "challenge me.\r",
-        "But I shall win.\n",
-        "That is what a Gym Leader does, non?\r"
+        "Finally, you have arrived! I dress\n",
+        "so because c’est une performance!\r",
+        "I shall win. That is what a Gym\n",
+        "Leader does, non?\r"
       ]
     },
     {
       "id": "HearthomeGym_Text_BeatFantina",
       "en_US": [
-        "I am dumbfounded!\r",
-        "So very, very strong!\n",
-        "You, your Pokémon, so strong!\r",
-        "Your power is admirable!\n",
-        "I shall honor it with this Gym Badge!\r"
+        "I am dumbfounded! So very strong! I\n",
+        "honor you with this Gym Badge!\r"
       ]
     },
     {
@@ -40,32 +28,23 @@
     {
       "id": "HearthomeGym_Text_FantinaExplainRelicBadge",
       "en_US": [
-        "That Badge is the proof that you\n",
-        "have defeated me in battle.\r",
         "Also, you can make use of this\n",
-        "Technical Machine.\r",
-        "That is what I think.\r"
+        "Technical Machine.\r"
       ]
     },
     {
       "id": "HearthomeGym_FantinaExplainTM65",
       "en_US": [
-        "That {STRVAR_1 8, 0, 0}...\n",
-        "It contains {STRVAR_1 6, 1, 0}.\r",
-        "A very startling move it is.\n",
+        "That {STRVAR_1 8, 0, 0}... It contains\n",
+        "{STRVAR_1 6, 1, 0}.\r",
         "Its hits turn critical often!"
       ]
     },
     {
       "id": "HearthomeGym_Text_FantinaAfterBadge",
       "en_US": [
-        "Three Gym Badges...\r",
-        "But you must not forget this.\n",
-        "There are many other Trainers.\r",
-        "Strong Trainers, too.\n",
-        "There are many more in Sinnoh.\r",
-        "Have patience! You must become\n",
-        "stronger, one at a time."
+        "Three Gym Badges... Have patience!\n",
+        "Many strong Trainers remain."
       ]
     },
     {
@@ -83,9 +62,8 @@
     {
       "id": "HearthomeGym_Text_FantinaRematchAsk",
       "en_US": [
-        "You have returned to me!\n",
-        "I am so very much stronger now.\r",
-        "You shall challenge me again, yes?"
+        "You have returned! I am stronger\n",
+        "now. Another battle, yes?"
       ]
     },
     {
@@ -104,9 +82,8 @@
     {
       "id": "HearthomeGym_Text_FantinaRematchWon",
       "en_US": [
-        "Fantastique! You dazzle me again!\r",
-        "I shall practice, and you shall see\n",
-        "an even finer Fantina!"
+        "Fantastique! You dazzle me again! I\n",
+        "shall practice!"
       ]
     }
   ]

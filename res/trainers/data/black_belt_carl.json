@@ -80,17 +80,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Hmm...\r",
-                "Gazing out over the sea doesn’t do a\n",
-                "thing for toughening up my Pokémon!\n"
+                "Hmm... Gazing at the sea doesn’t\n",
+                "toughen up my Pokémon!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Ah, it’s been a long time!\r",
-                "I have been toughening my fists\n",
-                "against the sea, just as before!\r"
+                "It’s been a long time! I’m still\n",
+                "toughening my fists!\r"
             ]
         }
     ]

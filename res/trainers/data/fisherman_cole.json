@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "If I stare at the water’s surface\n",
-                "for too long, I begin to forget what\f",
-                "I was doing in the first place.\r"
+                "When I stare at the water, I forget\n",
+                "what I was doing.\r"
             ]
         },
         {
@@ -74,10 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "When I looked up from staring at the\n",
-                "water’s surface, I saw your face.\r",
-                "I’m not sure about what I was just\n",
-                "doing, but do you want to battle?\r"
+                "What was I doing? Whatever. Do you\n",
+                "want to battle?\r"
             ]
         }
     ]

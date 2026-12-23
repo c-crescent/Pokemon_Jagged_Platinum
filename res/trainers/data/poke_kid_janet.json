@@ -63,9 +63,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Pika...\r",
-                "I’ll need a lot more practice to\n",
-                "become a real PIKACHU...\n"
+                "Pika... I need more practice to be a\n",
+                "real PIKACHU...\n"
             ]
         }
     ]

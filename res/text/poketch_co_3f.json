@@ -4,29 +4,22 @@
     {
       "id": "PoketchCo3F_Text_TheresGenderedModels",
       "en_US": [
-        "Do you have a Pokétch?\r",
-        "There’s a girl’s model and a boy’s\n",
-        "model, each in different colors."
+        "The girl’s and boy’s Pokétch come in\n",
+        "different colors."
       ]
     },
     {
       "id": "PoketchCo3F_Text_MyHusbandsThePresident",
       "en_US": [
-        "My husband’s the president.\r",
-        "We started out in a small workshop\n",
-        "where he made what he liked.\r",
-        "Now we’re making something that makes\n",
-        "the world happy. Imagine that!"
+        "My husband went from a small workshop\n",
+        "to making the world happy!"
       ]
     },
     {
       "id": "PoketchCo3F_Text_PeopleEverywhereMakeApps",
       "en_US": [
-        "People everywhere make Pokétch apps.\r",
-        "You’ll be able to get new apps from\n",
-        "surprising sources.\r",
-        "The PCs here have guides on the\n",
-        "various Pokétch apps."
+        "People everywhere make Pokétch apps.\n",
+        "These PCs explain them."
       ]
     },
     {
@@ -88,226 +81,180 @@
     {
       "id": "PoketchCo3F_Text_DescriptionDigitalWatch",
       "en_US": [
-        "The Digital Watch displays the\n",
-        "current time.\r",
-        "Don’t be late for meetings with\n",
-        "your friends!\r"
+        "The Digital Watch displays the current\n",
+        "time.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionAnalogWatch",
       "en_US": [
-        "The Analog Watch displays the\n",
-        "current time.\r",
-        "The short hand indicates the hour,\n",
-        "and the long hand shows the minute!\r"
+        "The Analog Watch displays the current\n",
+        "time.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionAlarmClock",
       "en_US": [
-        "The Alarm Clock can be set to sound\n",
-        "every 24 hours.\r",
-        "Set the alarm time with the lower\n",
-        "button. The top button turns it on.\r"
+        "The Alarm Clock sounds every 24\n",
+        "hours.\r",
+        "The lower button sets the time. The\n",
+        "top button turns it on.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionStopwatch",
       "en_US": [
-        "The Stopwatch is used for measuring\n",
-        "time precisely.\r",
-        "How quickly can you zip through\n",
-        "the Cycling Road?\r"
+        "The Stopwatch measures time\n",
+        "precisely.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionKitchenTimer",
       "en_US": [
-        "The Kitchen Timer can count down from\n",
-        "up to 99 minutes, but not precisely.\r",
-        "Set the time with the center button,\n",
-        "then start the countdown.\r"
+        "The Kitchen Timer counts down from up\n",
+        "to 99 minutes.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionCalendar",
       "en_US": [
-        "Use the monthly Calendar to make\n",
-        "a note of important dates.\r",
-        "Touch any date to change its color.\n",
-        "Touch it again to turn it back.\r"
+        "The Calendar marks important dates.\n",
+        "Touch one to change its color.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionCalculator",
       "en_US": [
-        "The Calculator can handle up to\n",
-        "ten digits.\r",
-        "It’s perfect for figuring out math\n",
-        "questions that might pop up.\r"
+        "The Calculator can handle up to ten\n",
+        "digits.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionPokemonList",
       "en_US": [
-        "The Pokémon List indicates the\n",
-        "statuses of your team’s Pokémon.\r",
-        "Touch them to hear their cries.\n",
-        "Their HP bar is also displayed.\r"
+        "The Pokémon List shows your team’s\n",
+        "status. Touch one to hear its cry.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionFriendshipChecker",
       "en_US": [
-        "The Friendship Checker indicates how\n",
-        "friendly your Pokémon are to you.\r",
-        "Touch the screen. The Pokémon that\n",
-        "like you will come closer.\r"
+        "The Friendship Checker: touch the\n",
+        "screen.\r",
+        "Pokémon that like you will come\n",
+        "closer.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionDayCareChecker",
       "en_US": [
-        "The Day-Care Checker shows the\n",
-        "Pokémon you have in the Day Care.\r",
-        "Check and see how your Pokémon are\n",
-        "doing with the Day-Care Couple.\r"
+        "The Day-Care Checker shows your\n",
+        "Pokémon in the Day Care.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionMatchupChecker",
       "en_US": [
-        "The Matchup Checker tests the\n",
-        "attraction between Pokémon.\r",
-        "The greater the number of hearts,\n",
-        "the better likelihood of Eggs.\r"
+        "The Matchup Checker: more hearts\n",
+        "mean Eggs are more likely.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionPokemonHistory",
       "en_US": [
-        "The Pokémon History keeps track of\n",
-        "the Pokémon you have obtained.\r",
-        "It shows the last twelve kinds of\n",
-        "Pokémon you obtained.\r"
+        "The Pokémon History shows the last\n",
+        "twelve kinds you obtained.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionBerrySearcher",
       "en_US": [
-        "The Berry Searcher is a map that\n",
-        "shows the locations of Berries.\r",
-        "It indicates the presence of Berries\n",
-        "in areas you have already visited.\r"
+        "The Berry Searcher shows Berries in\n",
+        "areas you’ve visited.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionMemoPad",
       "en_US": [
-        "The Memo Pad is useful for jotting\n",
-        "down a note, or just doodling.\r",
-        "There’s an eraser, too, just in case\n",
-        "you make a mistake.\r"
+        "The Memo Pad is for jotting down\n",
+        "notes or doodling.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionDotArtist",
       "en_US": [
-        "The Dot Artist lets you draw pictures\n",
-        "in a mosaic style.\r",
-        "Touching the same dot makes its\n",
-        "color turn darker.\r"
+        "The Dot Artist draws mosaics. Touch a\n",
+        "dot again to darken it.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionColorChanger",
       "en_US": [
-        "The Color Changer changes the\n",
-        "Pokétch’s display color.\r",
-        "Slide the switch to select one\n",
-        "of eight colors.\r"
+        "The Color Changer switches the\n",
+        "display between eight colors.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionMarkingMap",
       "en_US": [
-        "The Marking Map lets you mark\n",
-        "intriguing locations.\r",
-        "Drag marks to places on the map\n",
-        "that you want to remember.\r"
+        "The Marking Map lets you drag marks\n",
+        "to places to remember.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionRoulette",
       "en_US": [
-        "The Roulette features a wheel\n",
-        "that can be written on.\r",
-        "Draw numbers, items, or whatever on\n",
-        "the wheel and give it a spin!\r"
+        "The Roulette has a wheel to write on\n",
+        "and spin!\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionCoinToss",
       "en_US": [
-        "The Coin Toss flips a coin that\n",
-        "comes up heads or tails.\r",
-        "If you can’t choose between two\n",
-        "choices, a coin toss might be handy.\r"
+        "The Coin Toss flips a coin to help you\n",
+        "choose.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionPedometer",
       "en_US": [
-        "The Pedometer keeps a count of\n",
-        "the number of steps traveled.\r",
-        "It automatically counts steps.\n",
+        "The Pedometer counts your steps.\n",
         "Touch the button to reset it.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionDowsingMachine",
       "en_US": [
-        "The Dowsing Machine searches for\n",
-        "hidden or obscured items.\r",
-        "Touch the radar screen. If there is\n",
-        "an item nearby, it will respond.\r"
+        "The Dowsing Machine finds hidden items\n",
+        "nearby. Touch the radar.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionCounter",
       "en_US": [
-        "The Counter is used for counting\n",
-        "things one at a time.\r",
-        "Touch the button and count whatever\n",
-        "needs counting.\r"
+        "The Counter counts each touch of the\n",
+        "button.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionTrainerCounter",
       "en_US": [
-        "The Trainer Counter tracks your\n",
-        "encounter streaks.\r",
-        "It shows how often you have met\n",
-        "the same kind of Pokémon in a row.\r"
+        "The Trainer Counter tracks how often\n",
+        "in a row you meet the same Pokémon.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionLinkSearcher",
       "en_US": [
-        "The Link Searcher searches for\n",
-        "players on wireless communications.\r",
-        "Touch the screen to get a list of\n",
-        "people using wireless communications.\r"
+        "The Link Searcher finds nearby\n",
+        "wireless players.\r"
       ]
     },
     {
       "id": "PoketchCo3F_Text_DescriptionMoveTester",
       "en_US": [
-        "The Move Tester checks how effective\n",
-        "moves are by type.\r",
-        "Switch the attacker and defender\n",
-        "types to see what is effective.\r"
+        "The Move Tester shows how effective\n",
+        "moves are by type.\r"
       ]
     }
   ]

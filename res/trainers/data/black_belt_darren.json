@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for courage with\n",
-                "my fist! Hiyah, couraaaaaaaaaaage!\r"
+                "We’re the Karate Quads! I strike for\n",
+                "courage! Hiyah, couraaaage!\r"
             ]
         },
         {
@@ -68,10 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "To overwhelm by force...\n",
-                "That is my ideal beat-down style.\r",
-                "It doesn’t seem to work that way\n",
-                "with Pokémon, however.\n"
+                "Overwhelming by force doesn’t seem to\n",
+                "work with Pokémon.\n"
             ]
         }
     ]

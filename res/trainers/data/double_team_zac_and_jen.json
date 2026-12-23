@@ -84,18 +84,15 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
             "en_US": [
-                "Zac: I don’t care if I get to meet\n",
-                "the greatest Trainer in the region...\f",
-                "I’d still rather learn from Jen.\n"
+                "Zac: I’d rather learn from Jen than\n",
+                "any great Trainer.\n"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_1",
             "en_US": [
-                "Zac: Would you be interested in battling\n",
-                "the two of us at the same time?\r",
-                "What I mean is, do you have two or more\n",
-                "Pokémon with you?\n"
+                "Zac: Want to battle us both? Do you\n",
+                "have two Pokémon?\n"
             ]
         },
         {

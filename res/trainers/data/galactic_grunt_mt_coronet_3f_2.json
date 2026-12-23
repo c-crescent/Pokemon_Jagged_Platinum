@@ -55,11 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We Grunts have two jobs.\r",
-                "One, ensure the success of our\n",
-                "operation at the summit.\r",
-                "Two, utterly destroy any intruders\n",
-                "to stop their meddling!\r"
+                "We guard the operation at the summit,\n",
+                "and destroy intruders!\r"
             ]
         },
         {
@@ -72,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Join Team Galactic and then abide\n",
-                "by our rules.\r",
-                "That would solve all our problems!\n"
+                "Join Team Galactic, and all our problems\n",
+                "are solved!\n"
             ]
         }
     ]

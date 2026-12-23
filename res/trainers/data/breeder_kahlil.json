@@ -66,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The Veilstone Department Store is\n",
-                "pretty impressive!\r",
-                "Did you know they even sell Poffins?\n"
+                "The Veilstone Department Store even\n",
+                "sells Poffins!\n"
             ]
         },
         {
