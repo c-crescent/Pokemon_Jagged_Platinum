@@ -3,9 +3,8 @@
     "description": [
         "Obstacles are moved,\n",
         "reducing the foe’s\n",
-        "evasion stat. It can\n",
-        "also be used to\n",
-        "clear deep fog, etc."
+        "evasion stat. It also\n",
+        "blows away hazards."
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FLYING",

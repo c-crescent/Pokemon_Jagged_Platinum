@@ -3,9 +3,7 @@
     "description": [
         "The user flashes a\n",
         "light that cuts the\n",
-        "foe’s accuracy.\n",
-        "It can also be used\n",
-        "to illuminate caves."
+        "foe’s accuracy."
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_NORMAL",

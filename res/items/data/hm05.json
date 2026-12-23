@@ -4,8 +4,8 @@
   "article": "an",
   "description": [
     "Obstacles are moved, reducing the\n",
-    "foe’s evasion stat. It can also be\n",
-    "used to clear deep fog."
+    "foe’s evasion stat. It also blows\n",
+    "away hazards."
   ],
   "icon": {
     "sprite": "hm_NCGR",

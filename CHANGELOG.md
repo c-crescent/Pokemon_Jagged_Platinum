@@ -9,6 +9,18 @@ This project is based on the [pret/pokeplatinum](https://github.com/pret/pokepla
 decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
 are listed here.
 
+## [Unreleased]
+
+### Removed
+
+- Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
+- Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
+
+### Updated
+
+- The two old women at the top of the Lost Tower give their items right away, without Defog.
+- Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
+
 ## [0.4.0]
 
 ### Updated
