@@ -428,6 +428,11 @@ field_sprites_textures_two_frame_pokemon = [
     { 'file': 'pokemon/deoxys.png' ,'basename': 'deoxys' },
     { 'file': 'pokemon/lugia.png' ,'basename': 'lugia' },
     { 'file': 'pokemon/ho_oh.png' ,'basename': 'ho_oh' },
+    { 'file': 'pokemon/latias.png' ,'basename': 'latias' },
+    { 'file': 'pokemon/latios.png' ,'basename': 'latios' },
+    { 'file': 'pokemon/kyogre.png' ,'basename': 'kyogre' },
+    { 'file': 'pokemon/groudon.png' ,'basename': 'groudon' },
+    { 'file': 'pokemon/rayquaza.png' ,'basename': 'rayquaza' },
 ]
 
 field_sprites_nsbtxs += custom_target(

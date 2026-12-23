@@ -2,7 +2,7 @@
   "areaData": "area_data_069",
   "mapGroup": "MtCoronet_B1F",
   "locationName": "LocationNames_Text_MtCoronet",
-  "textBank": "TEXT_BANK_JUBILIFE_CITY",
+  "textBank": "TEXT_BANK_MT_CORONET_B1F",
   "popupStyle": "MAP_LABEL_WINDOW_CAVE",
   "weather": "OVERWORLD_WEATHER_CLEAR",
   "cameraType": "CAMERA_TYPE_DEFAULT",

@@ -15,6 +15,14 @@
     {
       "id": "PokemonLeague_Text_VictoryRoadAhead",
       "en_US": "Victory Road Ahead"
+    },
+    {
+      "id": "PokemonLeague_Text_RayquazaCry",
+      "en_US": "Kiririririii!\r"
+    },
+    {
+      "id": "PokemonLeague_Text_RayquazaFlewOff",
+      "en_US": "RAYQUAZA flew off somewhere..."
     }
   ]
 }

@@ -342,6 +342,11 @@ static u32 EncEffects_WildPokemonEffect(Party *wildParty, int mapHeaderID)
     case SPECIES_DEOXYS:
     case SPECIES_LUGIA:
     case SPECIES_HO_OH:
+    case SPECIES_LATIAS:
+    case SPECIES_LATIOS:
+    case SPECIES_KYOGRE:
+    case SPECIES_GROUDON:
+    case SPECIES_RAYQUAZA:
         if (mapHeaderID != ZONE_ID_PAL_PARK) {
             result = ENCEFF_MINOR_LEGENDARIES;
         }

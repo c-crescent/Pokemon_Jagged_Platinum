@@ -115,6 +115,14 @@
       "en_US": [
         "Your Pokémon were fully healed!\r"
       ]
+    },
+    {
+      "id": "StarkMountainRoom1_Text_GroudonCry",
+      "en_US": "Grrrooaar!\r"
+    },
+    {
+      "id": "StarkMountainRoom1_Text_GroudonStompedOff",
+      "en_US": "GROUDON stomped off somewhere..."
     }
   ]
 }
