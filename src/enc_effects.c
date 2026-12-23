@@ -331,6 +331,11 @@ static u32 EncEffects_WildPokemonEffect(Party *wildParty, int mapHeaderID)
             result = ENCEFF_KANTO_BIRDS;
         }
         break;
+    case SPECIES_RAIKOU:
+        if (mapHeaderID != ZONE_ID_PAL_PARK) {
+            result = ENCEFF_MINOR_LEGENDARIES;
+        }
+        break;
     default:
         break;
     }
