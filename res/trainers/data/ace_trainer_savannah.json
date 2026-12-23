@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Is the Gym’s trick floor making you\n",
-                "a little hot under the collar?\r",
-                "If you can’t maintain your cool in\n",
-                "battle, you’ll freeze up.\r"
+                "Is the trick floor getting to you? Stay\n",
+                "cool, or you’ll freeze up.\r"
             ]
         },
         {

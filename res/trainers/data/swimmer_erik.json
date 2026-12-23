@@ -55,8 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "On your marks, get set, go!\r",
-                "...When I say that, let’s start.\r"
+                "On your marks, get set, go! ...When I\n",
+                "say that, let’s start.\r"
             ]
         },
         {

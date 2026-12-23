@@ -4,11 +4,8 @@
     {
       "id": "VeilstoneCitySouthwestHouse_Text_ICanMassagePokemon",
       "en_US": [
-        "Oh, looking a little tired?\n",
-        "...Oh, no, not you.\f",
-        "I meant your Pokémon.\r",
-        "If you’d like, I can give a massage\n",
-        "to a Pokémon. Would you like that?"
+        "Your Pokémon looks tired. Would you\n",
+        "like a massage for one?"
       ]
     },
     {
@@ -24,10 +21,7 @@
     },
     {
       "id": "VeilstoneCitySouthwestHouse_Text_LetsGetStarted",
-      "en_US": [
-        "Giggle... OK, let’s get started.\n",
-        "OK, sweetie, just relax...\r"
-      ]
+      "en_US": "Giggle... OK, sweetie, just relax...\r"
     },
     {
       "id": "VeilstoneCitySouthwestHouse_Text_PokemonLooksContent",
@@ -50,27 +44,22 @@
     {
       "id": "VeilstoneCitySouthwestHouse_Text_IFoundThis",
       "en_US": [
-        "When I was massaging your Pokémon,\n",
-        "I found this.\r"
+        "I found this while massaging your\n",
+        "Pokémon.\r"
       ]
     },
     {
       "id": "VeilstoneCitySouthwestHouse_Text_ComeBackTomorrow",
       "en_US": [
-        "Oh? You want me to show you how to\n",
-        "massage Pokémon?\r",
-        "Tehehe...\r",
-        "It’s a secret, of course!\r",
-        "Come back again tomorrow!"
+        "How do I do it? It’s a secret! Come\n",
+        "back tomorrow!"
       ]
     },
     {
       "id": "VeilstoneCitySouthwestHouse_Text_MyInLawIsScarfGuy",
       "en_US": [
-        "My sister’s boyfriend is the Scarf\n",
-        "Guy in Pastoria City.\r",
-        "They send Mail to each other by\n",
-        "letting Pokémon deliver it."
+        "My sister and the Scarf Guy in\n",
+        "Pastoria City send each other Mail."
       ]
     },
     {

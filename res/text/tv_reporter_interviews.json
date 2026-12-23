@@ -4,10 +4,8 @@
     {
       "id": "TVReporterInterviews_Text_MayIDoQuickInterview",
       "en_US": [
-        "Hello!\n",
-        "I’m with Jubilife TV!\r",
-        "May I hit you up for a quick\n",
-        "interview?"
+        "Hello! I’m with Jubilife TV! May I\n",
+        "interview you?"
       ]
     },
     {
@@ -20,12 +18,8 @@
     {
       "id": "TVReporterInterviews_Text_ThanksForSharingThoughts",
       "en_US": [
-        "Thank you for sharing your thoughts\n",
-        "with us.\r",
-        "We’ll be featuring this interview in\n",
-        "an upcoming TV program.\r",
-        "Please do tune in and see how you\n",
-        "look on TV!"
+        "Thank you! Watch for this interview on\n",
+        "TV!"
       ]
     },
     {
@@ -35,11 +29,8 @@
     {
       "id": "TVReporterInterviews_Text_BattleTowerCorner",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "So, may I hear about your Battle Tower\n",
-        "challenge?\r",
-        "Can you tell me what you’re feeling now?\r"
+        "Thank you! How do you feel about your\n",
+        "Battle Tower challenge?\r"
       ]
     },
     {
@@ -49,12 +40,8 @@
     {
       "id": "TVReporterInterviews_Text_YourPokemonCorner",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "Your {STRVAR_1 0, 0, 0} is quite appealing,\n",
-        "isn’t it?\r",
-        "May I have your comment on your\n",
-        "{STRVAR_1 0, 0, 0}?\r"
+        "Thank you! May I have your comment on\n",
+        "your {STRVAR_1 0, 0, 0}?\r"
       ]
     },
     {
@@ -64,25 +51,17 @@
     {
       "id": "TVReporterInterviews_Text_ThePoketchWatch",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "May I ask you which Pokétch app you\n",
+        "Thank you! Which Pokétch app do you\n",
         "use the most?\r",
-        "...The {STRVAR_1 24, 0, 0}...\n",
-        "I see!\r",
-        "May I have your comment on\n",
-        "the {STRVAR_1 24, 0, 0}?\r"
+        "The {STRVAR_1 24, 0, 0}... May I have your\n",
+        "comment on it?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_ContestHall",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "So, may I hear about your Contest\n",
-        "challenge?\r",
-        "Can you tell me what you’re feeling\n",
-        "now?\r"
+        "Thank you! How do you feel about your\n",
+        "Contest challenge?\r"
       ]
     },
     {
@@ -92,28 +71,22 @@
     {
       "id": "TVReporterInterviews_Text_RightOnPhotoCorner",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "May I have your comment on the finished\n",
-        "photograph?\r"
+        "Thank you! May I have your comment on\n",
+        "the finished photo?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_StreetCornerPersonalityCheckup",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "Please select your favorite Pokémon\n",
-        "type from this list.\r"
+        "Thank you! Please choose your favorite\n",
+        "Pokémon type.\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_ThreeCheersForPoffinCorner",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "Can you describe your feelings about\n",
-        "preparing Poffins?\r"
+        "Thank you! How do you feel about making\n",
+        "Poffins?\r"
       ]
     },
     {
@@ -123,71 +96,51 @@
     {
       "id": "TVReporterInterviews_Text_AmitySquareWatch",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "I’d like to hear about your stroll\n",
-        "with your {STRVAR_1 0, 0, 0}.\r",
-        "Can you tell me what you’re feeling\n",
-        "now?\r"
+        "Thank you! How was your stroll with\n",
+        "your {STRVAR_1 0, 0, 0}?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_BattleFrontierFrontlineNews_Single",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "How do you think your {STRVAR_1 0, 0, 0}\n",
-        "feels now?\r",
-        "Can you tell me what you think?\r"
+        "Thank you! How do you think your\n",
+        "{STRVAR_1 0, 0, 0} feels now?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_InYourFaceInterview_Question1",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "If you were to become a Gym Leader,\n",
+        "Thank you! If you were a Gym Leader,\n",
         "what would you name your Gym?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_InYourFaceInterview_Question2",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "If you had to compare your mother to a\n",
-        "Pokémon, what kind would it be?\r"
+        "Thank you! Which Pokémon is your\n",
+        "mother most like?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_InYourFaceInterview_Question3",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "What would you consider to be the\n",
-        "third most important thing in your life?\r"
+        "Thank you! What’s the third most\n",
+        "important thing in your life?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_InYourFaceInterview_Question4",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "Let’s imagine that you’ve slept in, and\n",
-        "you’re running to make an appointment.\r",
-        "You dash around a corner and collide\n",
-        "with someone.\r",
+        "Thank you! You’re running late, and\n",
+        "collide with someone at a corner.\r",
         "What sort of person would this be?\r"
       ]
     },
     {
       "id": "TVReporterInterviews_Text_BattleFrontierFrontlineNews_Multi",
       "en_US": [
-        "Thank you very much!\n",
-        "Let’s not waste any time...\r",
-        "You partnered with the Trainer\n",
-        "{STRVAR_1 3, 0, 0} for a Multi Battle.\r",
-        "How would you describe this Trainer?\r"
+        "Thank you! How would you describe your\n",
+        "Multi Battle partner, {STRVAR_1 3, 0, 0}?\r"
       ]
     },
     {

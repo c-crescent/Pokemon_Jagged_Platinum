@@ -77,8 +77,7 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Wah!\n",
-                "That thing curled around your neck!\r",
+                "Wah! That thing around your neck!\n",
                 "...Nice scarf, kid!\r"
             ]
         }

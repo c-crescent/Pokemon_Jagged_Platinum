@@ -66,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It’s so cold here, but here you are,\n",
-                "so full of energy.\r",
-                "I guess you kids are made tougher\n",
-                "than people my age.\n"
+                "So full of energy in this cold! Kids are\n",
+                "tougher than us.\n"
             ]
         },
         {

@@ -4,121 +4,78 @@
     {
       "id": "ResortArea_Text_TraveledLongWay",
       "en_US": [
-        "I’ve traveled a long way to make my\n",
-        "beloved Pokémon even more beautiful.\r",
-        "That will make it love me even more.\n",
-        "Giggle!"
+        "I’ve come a long way to make my\n",
+        "Pokémon even more beautiful!"
       ]
     },
     {
       "id": "ResortArea_Text_NothingTooGood",
-      "en_US": [
-        "Nothing is too good for my Pokémon.\n",
-        "There’s no mountain too high to climb.\f",
-        "That’s how I look at it."
-      ]
+      "en_US": "Nothing is too good for my Pokémon!"
     },
     {
       "id": "ResortArea_Text_LongToBecomeMember",
       "en_US": [
         "Oh, how I long to become a member of\n",
-        "the Ribbon Syndicate.\r",
-        "My dearest Pokémon will be treated to\n",
-        "dreamy experiences!"
+        "the Ribbon Syndicate."
       ]
     },
     {
       "id": "ResortArea_Text_YouAreAMember",
       "en_US": [
-        "A member of the Ribbon Syndicate?\n",
-        "You are? Really?\r",
-        "How did you manage to collect so many\n",
-        "Pokémon Ribbons?"
+        "You’re a Ribbon Syndicate member? How\n",
+        "did you get so many Ribbons?"
       ]
     },
     {
       "id": "ResortArea_Text_DigUpCoolStuff",
       "en_US": [
-        "You know how you can dig up cool\n",
-        "stuff in the Underground?\r",
-        "People are saying they’re digging up\n",
-        "new, different stuff."
+        "People are digging up new stuff in the\n",
+        "Underground."
       ]
     },
     {
       "id": "ResortArea_Text_SomethingLurks",
       "en_US": [
-        "Nobody believes me, but something\n",
-        "lurks in the Resort Area.\r",
-        "It’s the hidden ruler of the area!\n",
-        "You have to believe me!\r",
-        "If you believe me, whip out your\n",
-        "Super Rod and go fishing.\r",
-        "Who knows, you may just catch the\n",
-        "mind-blowing ruler!"
+        "The hidden ruler of the Resort Area\n",
+        "lurks here!\r",
+        "Fish with your Super Rod to catch it!"
       ]
     },
     {
       "id": "ResortArea_Text_HaveThisVilla",
       "en_US": [
-        "Psst, hey, traveler! Yes, you!\n",
-        "I want you to have this Villa!\r",
-        "Oh, wait, no, no, no!\n",
-        "It’s not what you’re thinking!\r",
-        "This is no scam, see.\n",
-        "In fact, you’ll be doing me a favor!\r",
-        "See, I was given this Villa. But, to\n",
-        "be honest, I don’t need it, either.\r",
-        "So don’t say a word.\n",
-        "Just nod and this Villa is yours!"
+        "Psst, traveler! I want you to have this\n",
+        "Villa!\r",
+        "It’s no scam. I just don’t need it.\n",
+        "Just nod, and it’s yours!"
       ]
     },
     {
       "id": "ResortArea_Text_LoadOffMyMind",
       "en_US": [
-        "Whew, that’s a load off my mind.\r",
-        "The original owner was from Hoenn,\n",
-        "see?\r",
-        "The owner collected up all the rare\n",
-        "stones of Sinnoh and went back home.\r",
-        "I somehow got saddled with this place\n",
-        "as if it were some gift.\r",
-        "There’s no figuring what rich folks\n",
-        "will think of next.\r",
-        "Still, I thank you for helping me out.\n",
+        "Whew! The original owner went home to\n",
+        "Hoenn and stuck me with it.\r",
         "Come with me, will you?\r"
       ]
     },
     {
       "id": "ResortArea_Text_StillStrikeAsShady",
       "en_US": [
-        "What, I still strike you as shady?\n",
-        "I daresay I can’t blame you, though.\r",
-        "An offer to get a Villa for free...\n",
-        "That does throw up red flags, I agree.\r"
+        "What, I still strike you as shady? A\n",
+        "free Villa does sound odd.\r"
       ]
     },
     {
       "id": "ResortArea_Text_StepInside",
-      "en_US": [
-        "None too shabby, you have to agree.\n",
-        "Step inside for a look-see.\r"
-      ]
+      "en_US": "None too shabby, eh? Step inside.\r"
     },
     {
       "id": "ResortArea_Text_RowanAskVisit",
-      "en_US": [
-        "Rowan: Hm! I happened to be in the\n",
-        "area on a small errand.\f",
-        "I’d like to take a rest if you’d allow it."
-      ]
+      "en_US": "Rowan: Hm! May I take a rest here?"
     },
     {
       "id": "ResortArea_Text_RowanAcceptedVisit",
-      "en_US": [
-        "Rowan: Hm!\n",
-        "I appreciate your hospitality.\r"
-      ]
+      "en_US": "Rowan: Hm! Thank you.\r"
     },
     {
       "id": "ResortArea_Text_RowanDeclinedVisit",
@@ -187,17 +144,13 @@
     {
       "id": "ResortArea_Text_ByronAskVisit",
       "en_US": [
-        "Byron: Guhahahaha!\r",
-        "How’s your Villa?\n",
-        "Can you give me a tour?"
+        "Byron: Guhahahaha! Can you give me a\n",
+        "tour of your Villa?"
       ]
     },
     {
       "id": "ResortArea_Text_ByronAcceptedVisit",
-      "en_US": [
-        "Byron: All right!\n",
-        "Let’s have a look, then!\r"
-      ]
+      "en_US": "Byron: All right! Let’s have a look!\r"
     },
     {
       "id": "ResortArea_Text_ByronDeclinedVisit",

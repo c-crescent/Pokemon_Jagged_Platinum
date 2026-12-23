@@ -65,11 +65,7 @@
         },
         {
             "type": "TRMSG_POST_BATTLE",
-            "en_US": [
-                "Listen, I have something important to\n",
-                "say to you.\r",
-                "Don’t drown in your own talent.\n"
-            ]
+            "en_US": "Listen. Don’t drown in your own talent.\n"
         },
         {
             "type": "TRMSG_REMATCH",

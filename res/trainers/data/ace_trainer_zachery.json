@@ -71,10 +71,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Wow! I’m surprised you’ve come this\n",
-                "far, but you’ll have to turn back.\r",
-                "There isn’t any chance that you\n",
-                "could ever beat me!\r"
+                "You’ve come far, but turn back. You’ll\n",
+                "never beat me!\r"
             ]
         },
         {

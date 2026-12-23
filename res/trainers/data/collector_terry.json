@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m very picky, so I want to collect\n",
-                "every Pokémon without anyone’s help.\r",
-                "...I do have friends, though.\n",
-                "No, seriously! I do!\n"
+                "I want to collect every Pokémon alone.\n",
+                "...I do have friends! Really!\n"
             ]
         }
     ]

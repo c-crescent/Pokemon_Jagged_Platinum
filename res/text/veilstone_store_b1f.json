@@ -5,85 +5,63 @@
       "id": "VeilstoneStoreB1F_Text_RageCandyBarsAreTooPopular",
       "en_US": [
         "Prof. Rowan: Hmm... Rage Candy Bars\n",
-        "are too popular, it seems.\r"
+        "are sold out.\r"
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_DoesLifeContinueToThrillYou",
       "en_US": [
-        "Ah, {STRVAR_1 3, 0, 0}, it’s you.\r",
-        "Does life continue to thrill you?\n",
-        "It does for me.\r",
-        "For example, I recently discovered\n",
-        "some Pokémon evolve only in certain\f",
-        "locations.\r",
-        "When I learned that, I felt thrilled!"
+        "Ah, {STRVAR_1 3, 0, 0}. Some Pokémon evolve\n",
+        "only in certain locations. Thrilling!"
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_BoughtAllRageCandyBars",
       "en_US": [
-        "I didn’t expect to find paradise in the\n",
-        "department store’s basement.\r",
-        "I got carried away and bought up all\n",
-        "the Rage Candy Bars!"
+        "I bought up all the Rage Candy Bars!\n",
+        "Paradise!"
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_HopelessAtCookingPoffins",
       "en_US": [
         "I’m hopeless at cooking Poffins, so I\n",
-        "buy them here.\r",
-        "I wish I could feed my babies Poffins\n",
-        "that I made myself, though."
+        "buy them here."
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_FlavorsAffectCondition",
       "en_US": [
-        "Pay attention, please.\r",
-        "The flavors of Poffins affect the\n",
-        "condition of Pokémon.\r",
-        "Spicy Poffins enhance coolness.\r",
-        "Dry Poffins enhance beauty.\r",
-        "Sweet Poffins enhance cuteness.\r",
-        "Bitter Poffins enhance smartness.\r",
-        "And Sour Poffins enhance toughness.\r",
-        "Sigh...\n",
-        "Poffins are wonderful, aren’t they?"
+        "Poffins improve condition by flavor.\r",
+        "Spicy: coolness. Dry: beauty.\r",
+        "Sweet: cuteness. Bitter: smartness.\n",
+        "Sour: toughness."
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_Welcome",
       "en_US": [
-        "Welcome to the basement--the food and\n",
-        "produce section.\r",
-        "We offer a fine and pleasing selection\n",
-        "of Pokémon food and treats."
+        "Welcome to the food section. We sell\n",
+        "Pokémon food and treats."
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_WeHaveBerriesOnSale",
       "en_US": [
-        "Have you ever planted Berries, then\n",
-        "promptly forgotten about them?\r",
-        "If that’s you, we have Berries on sale,\n",
-        "too."
+        "Forgot where you planted your\n",
+        "Berries? We have some on sale."
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_AllSoldOut",
       "en_US": [
-        "Hello!\n",
-        "Rage Candy Bars...\r",
-        "I’m all sold out.\n",
-        "I’m terribly sorry."
+        "Hello! The Rage Candy Bars are sold\n",
+        "out. I’m terribly sorry."
       ]
     },
     {
       "id": "VeilstoneStoreB1F_Text_WouldYouLikeSomeLavaCookies",
       "en_US": [
-        "Hello, there.\r",
         "Would you like some Lava Cookies?\n",
         "They’re $200 each."
       ]
@@ -135,10 +113,8 @@
     {
       "id": "VeilstoneStoreB1F_Text_ISellPoffins",
       "en_US": [
-        "Hello!\n",
-        "I sell Poffins.\r",
-        "The ones I sell go for $6,400 each.\n",
-        "Would you like one?"
+        "Hello! Poffins are $6,400 each. Would\n",
+        "you like one?"
       ]
     },
     {
@@ -177,9 +153,8 @@
     {
       "id": "VeilstoneStoreB1F_Text_YouNeedAPoffinCase",
       "en_US": [
-        "I’m so sorry.\r",
-        "We can’t sell Poffins if you don’t have\n",
-        "a Poffin Case for them."
+        "I’m so sorry. You need a Poffin Case to\n",
+        "buy Poffins."
       ]
     },
     {

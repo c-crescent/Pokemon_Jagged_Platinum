@@ -74,10 +74,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hard to starboard!\n",
-                "That’s a sharp turn to the right!\r",
-                "Hard to port!\n",
-                "And that’s a sharp turn to the left!\r"
+                "Hard to starboard, turn right! Hard to\n",
+                "port, turn left!\r"
             ]
         }
     ]

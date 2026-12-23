@@ -4,30 +4,22 @@
     {
       "id": "LakeVerity_Text_YouveGotToHelpDawn",
       "en_US": [
-        "Rowan: Ah, {STRVAR_1 3, 0, 0}!\n",
-        "What timing!\r",
-        "Those Team Galactic scoundrels are\n",
+        "Rowan: {STRVAR_1 3, 0, 0}! Team Galactic is\n",
         "after the legendary Pokémon!\r",
-        "You’ve got to help Dawn!"
+        "Help Dawn!"
       ]
     },
     {
       "id": "LakeVerity_Text_YouveGotToHelpLucas",
       "en_US": [
-        "Rowan: Ah, {STRVAR_1 3, 0, 0}!\n",
-        "What timing!\r",
-        "Those Team Galactic scoundrels are\n",
+        "Rowan: {STRVAR_1 3, 0, 0}! Team Galactic is\n",
         "after the legendary Pokémon!\r",
-        "{STRVAR_1 3, 0, 0}, help us!\n",
-        "You’ve got to help Lucas!"
+        "Help Lucas!"
       ]
     },
     {
       "id": "LakeVerity_Text_HowDareYou",
-      "en_US": [
-        "Rowan: How dare you!\n",
-        "You misguided thugs!\r"
-      ]
+      "en_US": "Rowan: How dare you! Thugs!\r"
     },
     {
       "id": "LakeVerity_Text_DawnNeedsYourHelp",
@@ -38,10 +30,7 @@
     },
     {
       "id": "LakeVerity_Text_HowDareYou_Unused",
-      "en_US": [
-        "Rowan: How dare you!\n",
-        "You misguided thugs!\r"
-      ]
+      "en_US": "Rowan: How dare you! Thugs!\r"
     },
     {
       "id": "LakeVerity_Text_LucasNeedsYourHelp",
@@ -60,128 +49,74 @@
     {
       "id": "LakeVerity_Text_DawnICouldntBeatThisPerson",
       "en_US": [
-        "Dawn: {STRVAR_1 3, 0, 0}!\n",
-        "It’s T-Team Galactic!\r",
-        "They’re taking the Pokémon of the\n",
-        "lake...\r",
-        "I...\n",
-        "I couldn’t beat this person..."
+        "Dawn: {STRVAR_1 3, 0, 0}! Team Galactic is\n",
+        "taking the Pokémon of the lake..."
       ]
     },
     {
       "id": "LakeVerity_Text_LucasILostToHerButJustBarely",
       "en_US": [
-        "Lucas: It’s Team Galactic!\n",
-        "They took the Pokémon of the lake...\r",
-        "This woman...\n",
-        "I lost to her, but just barely!"
+        "Lucas: Team Galactic took the lake’s\n",
+        "Pokémon... I barely lost to her!"
       ]
     },
     {
       "id": "LakeVerity_Text_MarsIntro",
       "en_US": [
-        "Mars: That face...!\n",
-        "It brings back bad memories!\r",
-        "I’m talking about the windworks!\r",
-        "I caught a whole lot of trouble\n",
-        "for that little incident.\r",
-        "What’s with that look on your face?\n",
-        "You do remember me, don’t you?\r",
-        "Fine, whatever.\n",
-        "I’ll tell you who I am again!\r",
-        "I’m Mars, one of Team Galactic’s\n",
-        "Commanders.\r",
-        "So, what is it? Are you some\n",
-        "lovey-dovey couple to the rescue?\r",
-        "Not a chance! Not even a teeny one!\n",
-        "You’re all going down!\r"
+        "Mars: You! The windworks brat!\r",
+        "I’m Mars, Commander of Team\n",
+        "Galactic. You’re going down!\r"
       ]
     },
     {
       "id": "LakeVerity_Text_MarsDefeat",
       "en_US": [
         "I lost again...\r",
-        "So, first the windworks, and now\n",
-        "Lake Verity that I owe you for!\r",
-        "This shouldn’t be happening to Team\n",
-        "Galactic’s Commander...\r",
-        "...Calm down, Mars...\n",
-        "I’ve done my part in all of this...\r",
-        "My mission was to transport the\n",
-        "lake’s Pokémon to our HQ...\r",
-        "...That’s right! I accomplished my\n",
-        "mission without a problem!\r"
+        "But I got the lake’s Pokémon to our\n",
+        "HQ. Mission accomplished!\r"
       ]
     },
     {
       "id": "LakeVerity_Text_WerePullingOut",
-      "en_US": [
-        "Team! We’re pulling out!\n",
-        "The boss is waiting at the HQ!\r"
-      ]
+      "en_US": "Team! We’re pulling out!\r"
     },
     {
       "id": "LakeVerity_Text_NowWeveGotAllLakePokemon",
       "en_US": [
-        "The Pokémon of the three lakes are\n",
-        "connected somehow.\r",
-        "Thanks to Saturn’s grandstanding at\n",
-        "Lake Valor, a cavern appeared here.\r",
-        "It was the cavern where the Pokémon\n",
-        "MESPRIT slept.\r",
-        "MESPRIT appeared, too, probably to\n",
-        "go help its friends.\r",
-        "That worked out well for us.\n",
-        "It was super easy to catch.\r",
-        "So, now we’ve got them all:\n",
-        "MESPRIT, “The Being of Emotion.”\f",
-        "AZELF, “The Being of Willpower.”\f",
-        "UXIE, “The Being of Intelligence.”\r",
-        "Now that we have them all...\r",
-        "You can look forward to what plans\n",
-        "Team Galactic has for them!\r"
+        "We’ve caught all three lake Pokémon:\n",
+        "MESPRIT, AZELF and UXIE.\r",
+        "Look forward to what Team Galactic\n",
+        "has planned for them!\r"
       ]
     },
     {
       "id": "LakeVerity_Text_WhatIsHappeningAtLakeAcuity",
       "en_US": [
-        "Rowan: I see...\n",
-        "This also occurred at Lake Valor...\r",
-        "Another legendary Pokémon was taken\n",
-        "away by Team Galactic...\r",
-        "Both of you went up against\n",
-        "full-fledged criminals...\r",
-        "The fact that you’re unharmed is\n",
-        "reason enough to celebrate.\r",
-        "...But what about {STRVAR_1 3, 0, 0}?\r",
-        "What is happening at Lake Acuity?\n",
-        "Is {STRVAR_1 3, 0, 0} safe?"
+        "Rowan: So they took this one, too...\n",
+        "At least you’re both unharmed.\r",
+        "But is {STRVAR_1 3, 0, 0} safe at Lake Acuity?"
       ]
     },
     {
       "id": "LakeVerity_Text_GoToLakeAcuity",
       "en_US": [
-        "Rowan: {STRVAR_1 3, 0, 0}, I need you to\n",
-        "go to Lake Acuity right away.\r",
+        "Rowan: {STRVAR_1 3, 0, 0}, go to Lake Acuity\n",
+        "right away.\r",
         "I’m worried about {STRVAR_1 3, 1, 0}."
       ]
     },
     {
       "id": "LakeVerity_Text_DawnWhatIsTeamGalacticUpTo",
       "en_US": [
-        "Dawn: {STRVAR_1 3, 0, 0}, what is Team\n",
-        "Galactic up to?\r",
-        "Are the abducted Pokémon of the\n",
-        "lakes going to be OK?"
+        "Dawn: {STRVAR_1 3, 0, 0}, will the Pokémon of\n",
+        "the lakes be OK?"
       ]
     },
     {
       "id": "LakeVerity_Text_LucasWhatsGalacticUpTo",
       "en_US": [
-        "Lucas: {STRVAR_1 3, 0, 0}, what’s Team\n",
-        "Galactic up to?\r",
-        "They’d better not harm the Pokémon\n",
-        "they took from the lakes..."
+        "Lucas: {STRVAR_1 3, 0, 0}, they’d better not\n",
+        "harm those Pokémon..."
       ]
     }
   ]

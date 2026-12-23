@@ -90,10 +90,8 @@
     {
       "id": "BattleTowerMultiBattleRoom_Text_YouHaveClearedYourSeventhMatch",
       "en_US": [
-        "You have cleared your seventh match!\n",
-        "Congratulations!\r",
-        "In honor of your talent, we present\n",
-        "you BP!\r"
+        "Seven wins in a row! Congratulations!\n",
+        "Here is your BP!\r"
       ]
     },
     {

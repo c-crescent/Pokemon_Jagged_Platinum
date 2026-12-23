@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The water rising and falling is tricky,\n",
-                "but don’t let it annoy you.\r",
-                "If you lose sight of yourself, that’s\n",
-                "when you’re set to lose.\n"
+                "The rising and falling water is tricky.\n",
+                "Keep your cool.\n"
             ]
         }
     ]

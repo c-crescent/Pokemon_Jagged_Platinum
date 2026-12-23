@@ -42,10 +42,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey, now!\n",
-                "You’re not even close to the door yet.\r",
-                "You have to beat me before you can\n",
-                "go, you know?\r"
+                "Hey, now! You have to beat me before\n",
+                "you can go!\r"
             ]
         },
         {

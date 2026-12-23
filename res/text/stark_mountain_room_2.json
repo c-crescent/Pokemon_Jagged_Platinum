@@ -4,12 +4,8 @@
     {
       "id": "StarkMountainRoom2_Text_LetsTeamUp",
       "en_US": [
-        "Buck: Hey, {STRVAR_1 3, 0, 0}, wait up!\n",
-        "So, what’s going on?\r",
-        "...What?!\n",
-        "Team Galactic’s here?\r",
-        "Gotcha!\n",
-        "Let’s team up and go together.\r"
+        "Buck: Hey, {STRVAR_1 3, 0, 0}, wait up! Team\n",
+        "Galactic’s here? Let’s team up!\r"
       ]
     },
     {
@@ -36,19 +32,15 @@
     {
       "id": "StarkMountainRoom2_Text_IllStickAround",
       "en_US": [
-        "Buck: Whoa! Hold up!\r",
-        "If you go back, you’ll leave me all by\n",
-        "my lonesome here!\r",
-        "Well, if you gotta go, you gotta go.\n",
-        "I’ll stick around here for you.\r"
+        "Buck: You’re leaving? I’ll stick\n",
+        "around here for you.\r"
       ]
     },
     {
       "id": "StarkMountainRoom2_Text_HereWeAre",
       "en_US": [
-        "Buck: Here we are!\n",
-        "Team Galactic’s inside, right?\f",
-        "This is it. No fooling around!\r"
+        "Buck: Team Galactic’s inside, right?\n",
+        "No fooling around!\r"
       ]
     },
     {

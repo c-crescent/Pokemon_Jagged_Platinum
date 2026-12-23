@@ -66,19 +66,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I wish Professor Rowan would\n",
-                "give me a Pokédex.\r",
-                "But that old guy looks kind of\n",
-                "scary.\n"
+                "I want a Pokédex, but Professor Rowan\n",
+                "looks kind of scary.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I love my inflatable tube.\n",
-                "So I admire jellyfish Pokémon.\r",
-                "Won’t you hang out with us and just\n",
-                "bob around on the waves?\r"
+                "Bob around on the waves with me, like\n",
+                "jellyfish Pokémon!\r"
             ]
         }
     ]

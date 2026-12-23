@@ -72,8 +72,7 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The desire to do battle lingers on...\r",
-                "Do such spirits of Pokémon still roam\n",
+                "Do the spirits of Pokémon still roam\n",
                 "within these walls?\n"
             ]
         }

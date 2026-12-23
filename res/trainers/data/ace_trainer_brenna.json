@@ -56,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve only been involved with Pokémon\n",
-                "for a short time.\r",
-                "I managed to get this far because\n",
-                "skilled friends toughened me up!\r"
+                "I’m new to Pokémon, but skilled friends\n",
+                "toughened me up!\r"
             ]
         },
         {

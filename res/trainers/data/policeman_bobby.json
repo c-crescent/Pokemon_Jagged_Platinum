@@ -62,9 +62,8 @@
         {
             "type": "TRMSG_NOT_NIGHT_UNUSED",
             "en_US": [
-                "Well, hello there!\r",
-                "That’s very civil minded of you to\n",
-                "say hello to your local Policeman!\n"
+                "Well, hello there! How civil minded of\n",
+                "you!\n"
             ]
         },
         {

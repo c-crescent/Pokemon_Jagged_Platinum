@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Team Galactic is all powerful!\r",
-                "Only a fool would show defiance to\n",
-                "the mighty might of Team Galactic!\r"
+                "Only a fool would defy the mighty Team\n",
+                "Galactic!\r"
             ]
         },
         {
@@ -71,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It doesn’t matter if you’re an adult\n",
-                "or a kid if you have Pokémon...\r",
-                "Pokémon are the equalizers.\n",
-                "I should have realized sooner..."
+                "Adult or kid, Pokémon make us equal. I\n",
+                "should have realized..."
             ]
         }
     ]

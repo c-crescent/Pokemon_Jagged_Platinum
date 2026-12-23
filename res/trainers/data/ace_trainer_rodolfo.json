@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There is something missing in the\n",
-                "way I battle...\r",
-                "I’ve come here to find it.\r"
+                "Something is missing in how I battle... I\n",
+                "came here to find it.\r"
             ]
         },
         {
@@ -85,9 +84,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Battling you was an eye-opener.\r",
-                "I learned something very important\n",
-                "in that short time.\n"
+                "Battling you was an eye-opener. I\n",
+                "learned a lot.\n"
             ]
         },
         {

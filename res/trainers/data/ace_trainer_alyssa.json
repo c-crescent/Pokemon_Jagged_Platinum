@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "As an Ace Trainer, I have to take\n",
-                "battles in stride.\r",
-                "I need to stay cool and calm whether\n",
-                "I win or lose.\r"
+                "Win or lose, an Ace Trainer stays cool\n",
+                "and calm.\r"
             ]
         },
         {
@@ -93,9 +91,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Last time, I got a little emotional\n",
-                "over losing...\r",
-                "I’ll stay cool and calm today!\r"
+                "I got emotional over losing... I’ll stay\n",
+                "calm today!\r"
             ]
         }
     ]

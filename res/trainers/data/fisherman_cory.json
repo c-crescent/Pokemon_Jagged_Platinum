@@ -66,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If you don’t know how to fish, you’re\n",
-                "missing half of life’s enjoyment.\r",
-                "If you don’t know Pokémon...\n",
-                "You’re missing out on all of it!\n"
+                "Without fishing, you miss half of life’s\n",
+                "fun. Without Pokémon, all of it!\n"
             ]
         },
         {

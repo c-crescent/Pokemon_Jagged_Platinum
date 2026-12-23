@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon toughened up while working\n",
-                "on the ranch.\r",
-                "I’m right proud of them!\r"
+                "Ranch work toughened up my Pokémon.\n",
+                "I’m right proud!\r"
             ]
         },
         {
@@ -56,18 +55,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "When I cuddle with my Pokémon, I can\n",
-                "feel not just their bodies’ warmth, but\f",
-                "their compassion.\n"
+                "When I cuddle my Pokémon, I feel their\n",
+                "compassion.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Whoa! You’re that real-tough\n",
-                "Trainer from before!\r",
-                "Here are my ranch-toughened Pokémon!\n",
-                "I’m right proud of them!\r"
+                "Whoa! It’s you again! Here are my\n",
+                "ranch-toughened Pokémon!\r"
             ]
         }
     ]

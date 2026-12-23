@@ -119,7 +119,6 @@ JubilifeCity_MeetLookerWithDawn:
     Message JubilifeCity_Text_DawnJustMakingConversation
     Call JubilifeCity_IsSayingFamiliarToYou
     Call JubilifeCity_LookerGiveVSRecorderAndLeave
-    Message JubilifeCity_Text_DawnInternationPoliceMustBeHard
     CloseMessage
     WaitTime 30, VAR_RESULT
     BufferPlayerName 0
@@ -161,7 +160,6 @@ JubilifeCity_MeetLookerWithLucas:
     Message JubilifeCity_Text_LucasJustMakingSmallTalk
     Call JubilifeCity_IsSayingFamiliarToYou
     Call JubilifeCity_LookerGiveVSRecorderAndLeave
-    Message JubilifeCity_Text_LucasInternationPoliceSoundsHard
     CloseMessage
     WaitTime 15, VAR_RESULT
     BufferPlayerName 0
@@ -838,7 +836,6 @@ JubilifeCity_TeamGalacticBanter:
     Message JubilifeCity_Text_WhyMustYouBeSuchANuisance
     ApplyMovement LOCALID_PROF_ROWAN, JubilifeCity_Movement_ProfRowanWalkOnSpotSouth
     WaitMovement
-    Message JubilifeCity_Text_YouCallYourselvesAdults
     ApplyMovement LOCALID_GRUNT_M_1, JubilifeCity_Movement_GruntWalkOnSpotFastEast
     ApplyMovement LOCALID_GRUNT_M_2, JubilifeCity_Movement_GruntWalkOnSpotFastEast
     WaitMovement
@@ -1507,7 +1504,6 @@ JubilifeCity_Clown1:
 JubilifeCity_Clown1CorrectAnswer:
     PlaySE SEQ_SE_DP_PINPON_sseq
     Message JubilifeCity_Text_AbsolutelyCorrect1
-    Message JubilifeCity_Text_GrowStrongerByDefeatingOthers
     Message JubilifeCity_Text_HeresPoketchCoupon1
     SetVar VAR_0x8004, ITEM_COUPON_1
     SetVar VAR_0x8005, 1
@@ -1546,7 +1542,6 @@ JubilifeCity_Clown2:
 JubilifeCity_Clown2CorrectAnswer:
     PlaySE SEQ_SE_DP_PINPON_sseq
     Message JubilifeCity_Text_AbsolutelyCorrect2
-    Message JubilifeCity_Text_IfPokemonMatchTypeMoveMorePowerful
     Message JubilifeCity_Text_HeresPoketchCoupon2
     SetVar VAR_0x8004, ITEM_COUPON_2
     SetVar VAR_0x8005, 1
@@ -1586,7 +1581,6 @@ JubilifeCity_Clown3:
 JubilifeCity_Clown3CorrectAnswer:
     PlaySE SEQ_SE_DP_PINPON_sseq
     Message JubilifeCity_Text_AbsolutelyCorrect3
-    Message JubilifeCity_Text_PokemonMayHoldSingleItem
     Message JubilifeCity_Text_HeresPoketchCoupon3
     SetPosition LOCALID_POKETCH_CO_PRESIDENT, 174, 1, 771, DIR_SOUTH
     SetVar VAR_0x8004, ITEM_COUPON_3

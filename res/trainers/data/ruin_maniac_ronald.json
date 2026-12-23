@@ -56,19 +56,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "There are mysteries waiting for me\n",
-                "to investigate around the world.\r",
-                "This is no time to be feeling sorry\n",
-                "for myself.\n"
+                "With mysteries around the world, I’ve\n",
+                "no time for self-pity.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "There’s an endless supply of\n",
-                "mysteries around the world.\r",
-                "Running into you here just happens\n",
-                "to be one such mystery!\r"
+                "The world is full of mysteries. Meeting\n",
+                "you is one!\r"
             ]
         }
     ]

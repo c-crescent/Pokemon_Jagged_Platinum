@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Cycling feels great!\r",
-                "It will feel even better when I beat\n",
-                "you in a battle!\r"
+                "Cycling feels great! Beating you will\n",
+                "feel even better!\r"
             ]
         },
         {
@@ -63,9 +62,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "It feels great on my Bike!\r",
-                "I’m already sweaty, so let’s have a\n",
-                "rematch!\r"
+                "I’m already sweaty from my Bike, so\n",
+                "let’s have a rematch!\r"
             ]
         }
     ]

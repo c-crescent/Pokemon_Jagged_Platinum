@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Some people compete over speed, and\n",
-                "some compete over technique.\r",
-                "Which kind are you?\r"
+                "Some compete on speed, and some on\n",
+                "technique. And you?\r"
             ]
         },
         {
@@ -53,9 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I enjoy the scenery.\r",
-                "Don’t you think the area below\n",
-                "Cycling Road looks nice?\n"
+                "I like the scenery below Cycling Road.\n",
+                "Don’t you?\n"
             ]
         },
         {

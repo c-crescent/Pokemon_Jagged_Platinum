@@ -108,12 +108,9 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well! Dear child, I must say, that\n",
-                "was most impressive.\r",
-                "Your Pokémon believed in you and did\n",
-                "their best to earn you the win.\r",
-                "Even though I’ve lost, I find myself\n",
-                "with this silly grin!\n"
+                "Well! Dear child, that was most\n",
+                "impressive.\r",
+                "I lost, yet I have this silly grin!\n"
             ]
         }
     ]

@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our objectives are incredible!\n",
-                "Too incredible for me to understand!\r",
-                "I’ll fight blindly to defend them,\n",
-                "and your intrusion won’t be forgiven!\r"
+                "Our goals are too incredible for me to\n",
+                "understand! Get out!\r"
             ]
         },
         {
@@ -68,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "What do you have against taking\n",
-                "Pokémon from others?\r",
-                "Look in any field or forest!\n",
-                "Those things aren’t exactly rare!\n"
+                "So what if we take Pokémon? They’re\n",
+                "not exactly rare!\n"
             ]
         }
     ]

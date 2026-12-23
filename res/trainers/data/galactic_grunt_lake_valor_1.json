@@ -69,14 +69,10 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "But so what?\n",
-                "You aim to take us all on?\r",
-                "Dream on!\n",
-                "Team Galactic is huge in number.\r",
-                "Even as we speak, other members should\n",
-                "be near Twinleaf Town.\r",
-                "That’s right, they’re on the way to\n",
-                "Lake Verity!\n"
+                "Dream on! Team Galactic is huge in\n",
+                "number.\r",
+                "Our other members are already on the\n",
+                "way to Lake Verity!\n"
             ]
         }
     ]

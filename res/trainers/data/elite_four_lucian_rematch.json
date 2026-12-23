@@ -109,9 +109,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I see...\r",
-                "Your getting past the three before\n",
-                "me was no fluke. Your power is real.\n"
+                "I see... It was no fluke. Your power is\n",
+                "real.\n"
             ]
         }
     ]

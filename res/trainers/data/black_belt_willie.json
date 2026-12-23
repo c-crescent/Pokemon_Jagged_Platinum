@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’ll forget that we lost!\r",
-                "...Wait, if I did that, we’d never\n",
-                "learn from our mistakes...\n"
+                "I’ll forget that we lost! ...But then\n",
+                "we’d never learn...\n"
             ]
         }
     ]

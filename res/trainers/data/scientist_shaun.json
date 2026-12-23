@@ -72,18 +72,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "A huge variety of Pokémon live in the\n",
-                "Great Marsh.\r",
-                "You see, countless years ago,\n",
-                "this whole area was under the sea.\n"
+                "The Great Marsh was under the sea\n",
+                "countless years ago.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, how do you do? May I investigate\n",
-                "how much tougher you’ve become since\f",
-                "our last encounter?\r"
+                "May I investigate how much tougher\n",
+                "you’ve become?\r"
             ]
         }
     ]

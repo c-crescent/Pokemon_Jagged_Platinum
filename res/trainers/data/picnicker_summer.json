@@ -54,11 +54,7 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": [
-                "May we have a battle, please?\r",
-                "It will be something to lighten up this\n",
-                "boring picnic with.\r"
-            ]
+            "en_US": "May we battle? This picnic is boring.\r"
         },
         {
             "type": "TRMSG_DEFEAT",

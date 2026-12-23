@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m always with my Pokémon.\r",
-                "Actually, you’re always with your\n",
-                "Pokémon too, aren’t you?\r"
+                "I’m always with my Pokémon. You are\n",
+                "too, aren’t you?\r"
             ]
         },
         {

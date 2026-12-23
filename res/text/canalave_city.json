@@ -4,109 +4,69 @@
     {
       "id": "CanalaveCity_Text_CheckIfYoureReady",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Whoops!\n",
-        "Hey, {STRVAR_1 3, 1, 0}!\r",
-        "You’re going to challenge the Gym\n",
-        "Leader up past here, eh?\r",
-        "Someone should check to see if you’re\n",
-        "ready for this challenge!\r",
-        "That someone is me!\n",
-        "With my brand-new Gym Badge!\r"
+        "{STRVAR_1 3, 0, 0}: Whoops! Hey, {STRVAR_1 3, 1, 0}!\n",
+        "Ready for the Gym Leader here?\r",
+        "I’ll test you! With my brand-new Gym\n",
+        "Badge!\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_TrainAtIronIsland",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Yeah, yeah, you’re just\n",
-        "a bit better than me, as usual.\r",
-        "But listen up!\r",
-        "Let me tell you who’s going to take on\n",
-        "the Pokémon League and become the\f",
-        "Champion.\r",
-        "You guessed right!\n",
-        "It’s going to be me!\r",
-        "Anyway, you should go to Iron Island\n",
-        "and toughen up some more.\r",
-        "Yeah, train at Iron Island! That’s what\n",
-        "I did before going to the Gym!\r"
+        "{STRVAR_1 3, 0, 0}: Yeah, you’re a bit better\n",
+        "than me, as usual.\r",
+        "But I’ll be Champion! Go train at Iron\n",
+        "Island before the Gym!\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_ComeToLibrary",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey! That’s the Mine\n",
-        "Badge! Good going!\r",
-        "You’re tough enough to consider\n",
-        "becoming the Pokémon Champ.\r",
-        "Of course, I’m tougher, so it’s\n",
-        "not going to actually happen.\r",
-        "Anyway, {STRVAR_1 3, 1, 0}, come with\n",
-        "me to the library.\r"
+        "{STRVAR_1 3, 0, 0}: Hey! That’s the Mine Badge!\n",
+        "Good going!\r",
+        "Anyway, come with me to the library.\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_DidntGetHMStrength",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, you’re here!\n",
-        "Finally!\r",
-        "Oh, but what the...\r",
-        "Aww, you haven’t gone to Iron Island,\n",
-        "have you?\r",
-        "You didn’t get the HM Strength, did\n",
-        "you?\r",
-        "Aww, sheesh! I’ll wait here for you!\n",
-        "Hurry up and go already!"
+        "{STRVAR_1 3, 0, 0}: You didn’t get the HM\n",
+        "Strength from Iron Island?\r",
+        "I’ll wait here. Hurry up and go!"
       ]
     },
     {
       "id": "CanalaveCity_Text_RivalTooSlowMoveIt",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: Too slow!\r",
-        "Come on!\n",
-        "Let’s move it!\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: Too slow! Come on!\r"
     },
     {
       "id": "CanalaveCity_Text_ThatTremorUnnatural",
       "en_US": [
-        "Rowan: ...That tremor...\n",
-        "That wasn’t a natural occurrence.\r"
+        "Rowan: That tremor wasn’t a natural\n",
+        "occurrence.\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_HugeExplosionAtLakeValor",
       "en_US": [
-        "Hey, hey! Old dude and kids!\n",
-        "Did you hear?!\r",
-        "They’re saying there was a huge\n",
-        "explosion at Lake Valor!\r",
-        "But, I hear everything’s fine now.\n",
-        "I guess it was just a lot of noise.\r"
+        "Did you hear?! There was a huge\n",
+        "explosion at Lake Valor!\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_BadFeelingAboutThis",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Gramps!\r",
-        "I’m going!\n",
-        "I have a bad feeling about this!\r"
+        "{STRVAR_1 3, 0, 0}: Gramps! I’m going! I have a\n",
+        "bad feeling about this!\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_INeedYouAtLakeValor",
       "en_US": [
-        "Rowan: ...That {STRVAR_1 3, 0, 0}...\n",
-        "Can’t sit still...\r",
-        "{STRVAR_1 3, 1, 0}, I don’t like to demand,\n",
-        "but I need you at Lake Valor.\r",
-        "It’s impossible for things to be OK.\n",
-        "Not after an explosion like that.\r",
-        "But I have no idea what is taking\n",
-        "place...\r",
-        "But before you go, let me stress:\n",
-        "don’t get in over your head.\r",
-        "We will try to join you as soon as\n",
-        "we inspect Lake Verity.\r"
+        "Rowan: {STRVAR_1 3, 1, 0}, I need you at Lake\n",
+        "Valor. Be careful.\r",
+        "We’ll inspect Lake Verity and then join\n",
+        "you.\r"
       ]
     },
     {
@@ -126,40 +86,30 @@
     {
       "id": "CanalaveCity_Text_DawnGoingToLakeVerity",
       "en_US": [
-        "Dawn: We’re going off to Lake Verity\n",
-        "first...\r",
-        "Don’t do anything rash if something\n",
-        "does happen."
+        "Dawn: We’re going to Lake Verity first.\n",
+        "Don’t do anything rash."
       ]
     },
     {
       "id": "CanalaveCity_Text_LucasGoingToLakeVerity",
       "en_US": [
-        "Lucas: We’re going to investigate\n",
-        "Lake Verity before we join you.\r",
-        "Don’t try to be a hero if anything\n",
-        "crazy happens."
+        "Lucas: We’re going to Lake Verity\n",
+        "first. Don’t try to be a hero."
       ]
     },
     {
       "id": "CanalaveCity_Text_WhatIsTakingPlace",
       "en_US": [
-        "Rowan: Hmm...\r",
-        "What is taking place at Lake\n",
-        "Valor... You must find out!\r",
-        "But before you go, let me stress:\n",
-        "don’t get in over your head.\r",
-        "We will try to join you as soon as\n",
-        "we inspect Lake Verity."
+        "Rowan: Go to Lake Valor and find out\n",
+        "what happened. Be careful.\r",
+        "We’ll join you after Lake Verity."
       ]
     },
     {
       "id": "CanalaveCity_Text_YourClothesLookDamp",
       "en_US": [
-        "What’s up?\n",
-        "Your clothes look damp.\r",
-        "Maybe you took the boat to Iron Island\n",
-        "to get a Hidden Machine, right?"
+        "Your clothes are damp. Did you get a\n",
+        "Hidden Machine on Iron Island?"
       ]
     },
     {
@@ -173,9 +123,7 @@
       "id": "CanalaveCity_Text_WelcomeToCanalCity",
       "en_US": [
         "Welcome to Canalave City, the Canal\n",
-        "City!\r",
-        "In the old days, this port used to\n",
-        "be a hub of cargo transportation."
+        "City!"
       ]
     },
     {
@@ -188,19 +136,13 @@
     {
       "id": "CanalaveCity_Text_ImpatientBoyAtLibrary",
       "en_US": [
-        "There’s a really impatient-looking girl\n",
-        "hanging out in front of the library.\r",
-        "She’s so jittery, just seeing her makes\n",
-        "me feel twitchy."
+        "A twitchy girl is waiting in front of the\n",
+        "library."
       ]
     },
     {
       "id": "CanalaveCity_Text_GoingToStudy",
-      "en_US": [
-        "I’m going to study at the library.\r",
-        "I’ve taken an interest in the subject\n",
-        "of time and space."
-      ]
+      "en_US": "I study time and space at the library."
     },
     {
       "id": "CanalaveCity_Text_ExplosionAtLakeValor",
@@ -237,10 +179,8 @@
     {
       "id": "CanalaveCity_Text_WorkOutAtIronIsland",
       "en_US": [
-        "The Gym Leader and Trainers of this Gym\n",
-        "often go out to Iron Island.\r",
-        "They not only train their Pokémon,\n",
-        "but they work out as well."
+        "The Gym Leader often trains on Iron\n",
+        "Island."
       ]
     },
     {
@@ -282,20 +222,17 @@
     {
       "id": "CanalaveCity_Text_CountingOnYou",
       "en_US": [
-        "We’re both counting on you!\r",
-        "Only you can awaken my son from his\n",
-        "awful nightmare...\r",
-        "Please, I need the Lunar Wing from\n",
-        "Fullmoon Island to awaken him!\r",
-        "I went, but I failed to find it...\r"
+        "Only you can wake my son from his awful\n",
+        "nightmare!\r",
+        "Please, find the Lunar Wing on Fullmoon\n",
+        "Island!\r"
       ]
     },
     {
       "id": "CanalaveCity_Text_IllBeWaiting",
       "en_US": [
-        "Do you need to get ready?\r",
-        "I’ll be waiting here.\n",
-        "We’re desperate for your help."
+        "I’ll wait here while you get ready.\n",
+        "We’re desperate!"
       ]
     },
     {
@@ -308,10 +245,9 @@
     {
       "id": "CanalaveCity_Text_AsleepForLongTime",
       "en_US": [
-        "You’ve been asleep for a long,\n",
-        "long time... What happened to you?\r",
-        "And what were you doing here?\n",
-        "No one’s lived here for fifty years.\r"
+        "You’ve been asleep for a long time...\r",
+        "What were you doing here? It’s been\n",
+        "empty for fifty years.\r"
       ]
     },
     {
@@ -350,12 +286,7 @@
     },
     {
       "id": "CanalaveCity_Text_SignHarborInn",
-      "en_US": [
-        "Harbor Inn\n",
-        "A Roost for Restless Sailors\r",
-        "“Enjoy sweet dreams in our\n",
-        "sumptuous beds!”"
-      ]
+      "en_US": "Harbor Inn A Roost for Restless Sailors"
     },
     {
       "id": "CanalaveCity_Text_DoorIsTightlyShut",

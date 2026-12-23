@@ -4,25 +4,22 @@
     {
       "id": "VsSeeker_Text_BatteryIsntChargedEnough",
       "en_US": [
-        "The battery isn’t charged enough.\r",
-        "Number of steps required to fully\n",
-        "charge the battery: {STRVAR_1 51, 0, 0}"
+        "The battery isn’t charged. Steps\n",
+        "needed to charge it: {STRVAR_1 51, 0, 0}"
       ]
     },
     {
       "id": "VsSeeker_Text_NoTrainersWithinRange",
       "en_US": [
-        "There are no Trainers within range\n",
-        "who can battle...\r",
-        "Let’s try using it somewhere else."
+        "No Trainers in range can battle.\n",
+        "Try it somewhere else."
       ]
     },
     {
       "id": "VsSeeker_Text_NoTrainersReadyToBattle",
       "en_US": [
-        "The other Trainers don’t appear\n",
-        "to be ready for battle.\r",
-        "Let’s wait till later."
+        "No other Trainers are ready to\n",
+        "battle. Try again later."
       ]
     }
   ]

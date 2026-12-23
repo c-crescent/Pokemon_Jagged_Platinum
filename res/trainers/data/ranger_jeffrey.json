@@ -77,9 +77,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Heya, long time!\r",
-                "Are you enjoying your nature-filled\n",
-                "adventure with Pokémon?\r"
+                "Heya, long time! Enjoying your\n",
+                "adventure in nature?\r"
             ]
         }
     ]

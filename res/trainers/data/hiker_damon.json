@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Every good Hiker gets a boost of\n",
-                "energy when surrounded by boulders!\r",
-                "Wrooooar! Coming at you!\n",
-                "Let me blow off some steam!\r"
+                "Boulders give Hikers energy! Wrooooar!\n",
+                "Coming at you!\r"
             ]
         },
         {
@@ -71,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If it’s called a mountain, you can\n",
-                "be sure I’ll be climbing it.\r",
-                "Even if it’s a mountain of food, I’ll\n",
-                "still be stickin’ my flag on top!\n"
+                "I’ll climb any mountain. Even a mountain\n",
+                "of food!\n"
             ]
         }
     ]

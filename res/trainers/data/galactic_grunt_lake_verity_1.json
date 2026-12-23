@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "From three lakes, we must secure three\n",
-                "Pokémon.\r",
-                "You simply mustn’t interfere!\n"
+                "We need the three Pokémon of the three\n",
+                "lakes. Don’t interfere!\n"
             ]
         }
     ]

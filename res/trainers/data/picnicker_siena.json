@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I know all sorts of things about\n",
-                "Pokémon!\r",
-                "Let’s see... There are males and\n",
-                "females, and some aren’t either!\n"
+                "There are male and female Pokémon, and\n",
+                "some are neither!\n"
             ]
         },
         {

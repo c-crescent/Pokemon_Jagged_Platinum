@@ -70,8 +70,7 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I take Pokémon that are tough to begin\n",
-                "with and toughen them up even more.\r",
+                "I make tough Pokémon even tougher.\n",
                 "You can help me!\r"
             ]
         },

@@ -18,61 +18,44 @@
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_GiratinaUnderstoodUs",
-      "en_US": [
-        "Cynthia: GIRATINA seems to have\n",
-        "understood us!\r"
-      ]
+      "en_US": "Cynthia: GIRATINA has understood us!\r"
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_ThatPokemonWasDefeated",
       "en_US": [
-        "Cyrus: That Pokémon...\r",
-        "That shadowy Pokémon was defeated?!\r"
+        "Cyrus: That shadowy Pokémon was\n",
+        "defeated?!\r"
       ]
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_ThatPokemonWasCaptured",
       "en_US": [
-        "Cyrus: That Pokémon...\r",
-        "That shadowy Pokémon was captured?!\r"
+        "Cyrus: That shadowy Pokémon was\n",
+        "captured?!\r"
       ]
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_YouRefusedToBattle",
       "en_US": [
-        "Cyrus: That shadowy Pokémon...\r",
-        "You quelled its rage by refusing to\n",
-        "battle it?!\r"
+        "Cyrus: You quelled its rage without a\n",
+        "battle?!\r"
       ]
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_NewWorldCantBeMade",
       "en_US": [
-        "Your doing so means this irrational\n",
-        "world will remain in existence!\r",
-        "Does that make it impossible for me to\n",
-        "create a new world?\r",
-        "Even if I made new Red Chains, the new\n",
-        "world can’t be made!\r",
-        "Why?! What compels you to protect\n",
-        "the two worlds?\r",
-        "Is spirit, a vague and incomplete\n",
-        "thing, so important to you?!\r"
+        "Then this irrational world remains, and\n",
+        "my new world can’t be made!\r",
+        "Why?! Is spirit so important to you?!\r"
       ]
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_PokemonUniteUs",
       "en_US": [
-        "Cynthia: ...The places we are born.\r",
-        "The time we spend living...\r",
-        "The languages we speak...\r",
-        "We are all different.\n",
-        "But the presence of Pokémon unites us.\r",
-        "We share our lives with our Pokémon,\n",
-        "and our happiness grows as we all\f",
-        "become greater than we were alone.\r",
-        "That is why we can battle and trade\n",
-        "with anyone we choose...\r"
+        "Cynthia: We are all different, but\n",
+        "Pokémon unite us.\r",
+        "Together, we all become greater than\n",
+        "we were alone.\r"
       ]
     },
     {
@@ -82,48 +65,24 @@
     {
       "id": "DistortionWorldGiratinaRoom_Text_EnoughBlathering",
       "en_US": [
-        "Cyrus: Enough of your blathering!\r",
-        "That’s how you justify spirit as\n",
-        "something worthwhile?!\r",
-        "That is merely humans hoping,\n",
-        "deluding themselves that they are\f",
-        "happy and safe!\r",
-        "The emotions roiling inside me...\n",
-        "Rage, hatred, frustration...\r",
-        "These ugly emotions arise because of\n",
-        "my own incomplete spirit!\r",
-        "...Enough.\n",
-        "We will never see eye to eye.\r",
-        "This, I promise you.\n",
-        "I will break the secrets of the world.\r",
-        "With that knowledge, I will create my\n",
-        "complete and perfect world.\r",
-        "One day, you will awaken to a world of\n",
-        "my creation.\r",
-        "A world without spirit.\r"
+        "Cyrus: Enough! My rage and hatred\n",
+        "come from my incomplete spirit!\r",
+        "One day, I will create a world without\n",
+        "spirit.\r"
       ]
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_WeCanFeelJoy",
       "en_US": [
-        "Cynthia: ...\n",
-        "...\r",
-        "Since there is sadness, we can\n",
-        "feel joy.\r",
-        "When there is anger, compassion\n",
-        "is born...\r"
+        "Cynthia: ... ... Since there is sadness,\n",
+        "we can feel joy.\r"
       ]
     },
     {
       "id": "DistortionWorldGiratinaRoom_Text_LetsGoBackHome",
       "en_US": [
-        "Let’s go back home.\r",
-        "The portal where GIRATINA was should\n",
-        "lead back to our world.\r",
-        "GIRATINA was written in legend as\n",
-        "being on the other side of our world.\r",
-        "It stands to reason that it has a link\n",
-        "to the other side."
+        "Let’s go home. That portal should lead\n",
+        "back to our world."
       ]
     },
     {

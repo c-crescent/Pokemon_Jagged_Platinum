@@ -253,10 +253,8 @@
     {
       "id": "Bag_Text_TMHMContainedMove",
       "en_US": [
-        "It contained\n",
-        "{STRVAR_1 6, 0, 0}.\r",
-        "Teach {STRVAR_1 6, 0, 0}\n",
-        "to a Pokémon?"
+        "It contained {STRVAR_1 6, 0, 0}. Teach\n",
+        "it to a Pokémon?"
       ]
     },
     {
@@ -276,16 +274,14 @@
     {
       "id": "Bag_Text_UsedWhiteFlute",
       "en_US": [
-        "{STRVAR_1 3, 0, 0} used the\n",
-        "{STRVAR_1 8, 1, 0}.\r",
+        "{STRVAR_1 3, 0, 0} used the {STRVAR_1 8, 1, 0}.\n",
         "Wild Pokémon will be lured."
       ]
     },
     {
       "id": "Bag_Text_UsedBlackFlute",
       "en_US": [
-        "{STRVAR_1 3, 0, 0} used the\n",
-        "{STRVAR_1 8, 1, 0}.\r",
+        "{STRVAR_1 3, 0, 0} used the {STRVAR_1 8, 1, 0}.\n",
         "Wild Pokémon will be repelled."
       ]
     },
@@ -477,9 +473,8 @@
     {
       "id": "Bag_Text_BatteryHasRunDry",
       "en_US": [
-        "The battery has run dry!\n",
-        "For it to recharge, you need to walk\f",
-        "another {STRVAR_1 51, 0, 0} steps."
+        "The battery has run dry! Walk {STRVAR_1 51, 0, 0}\n",
+        "more steps to recharge it."
       ]
     },
     {

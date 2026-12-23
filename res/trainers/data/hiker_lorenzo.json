@@ -41,9 +41,7 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Wandering around, I got hungry, so\n",
-                "I ate some wild mushrooms...\r",
-                "They gave me gas, and now I can’t\n",
+                "I ate some wild mushrooms, and I can’t\n",
                 "stop burping! Bluurrf!\r"
             ]
         },
@@ -57,10 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I hear there’s a Pokémon that has\n",
-                "mushrooms growing on its back.\r",
-                "Not around here, somewhere far away.\n",
-                "I wonder if they taste any good?"
+                "I hear a Pokémon somewhere has\n",
+                "mushrooms on its back. Tasty?"
             ]
         }
     ]

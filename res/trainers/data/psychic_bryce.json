@@ -84,9 +84,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I see it now!\r",
-                "You will battle the Elite Four of the\n",
-                "Pokémon League!\n"
+                "I see it now! You will battle the Elite\n",
+                "Four!\n"
             ]
         }
     ]

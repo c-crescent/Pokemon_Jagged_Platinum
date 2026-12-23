@@ -59,18 +59,15 @@
         {
             "type": "TRMSG_NOT_MORNING_UNUSED",
             "en_US": [
-                "When I was jogging the other day,\n",
-                "a wild Pokémon came after me.\r",
-                "I ran so fast, I was on top of the\n",
-                "waves, I swear!"
+                "I ran from a wild Pokémon so fast, I was\n",
+                "on top of the waves!"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Jogging is about rhythm.\n",
-                "Battling is about rhythm, too.\f",
-                "Our rematch is also about rhythm!\r"
+                "Jogging, battling, rematches... They’re\n",
+                "all about rhythm!\r"
             ]
         }
     ]

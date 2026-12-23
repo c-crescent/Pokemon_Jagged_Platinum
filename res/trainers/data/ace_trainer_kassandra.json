@@ -67,10 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The Pokémon here must battle each\n",
-                "other all the time.\r",
-                "That must be why they are so strong\n",
-                "in this area.\n"
+                "The Pokémon here must be strong from\n",
+                "battling each other.\n"
             ]
         }
     ]

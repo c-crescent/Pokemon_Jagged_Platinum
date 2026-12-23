@@ -43,10 +43,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "When I toss this coin, you call it.\n",
-                "Heads, we battle.\r",
-                "Tails, we battle!\r",
-                "Now, how will this play out, my friend?\r"
+                "Heads, we battle. Tails, we battle! Call\n",
+                "it, my friend!\r"
             ]
         },
         {
@@ -65,11 +63,7 @@
         },
         {
             "type": "TRMSG_REMATCH",
-            "en_US": [
-                "Luck wasn’t with me last time, but I’m\n",
-                "feeling good about this.\f",
-                "My lucky coin tells me so!\r"
-            ]
+            "en_US": "My lucky coin tells me I’ll win this time!\r"
         }
     ]
 }

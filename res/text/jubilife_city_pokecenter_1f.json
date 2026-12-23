@@ -4,42 +4,27 @@
     {
       "id": "JubilifeCityPokecenter1F_Text_StrengthsAndWeaknesses",
       "en_US": [
-        "You know how Pokémon have types like\n",
-        "Water, Fire, and Grass?\r",
-        "Well, all types have strengths and\n",
-        "weaknesses against other types."
+        "Every type has strengths and\n",
+        "weaknesses against others."
       ]
     },
     {
       "id": "JubilifeCityPokecenter1F_Text_ChatAndTradeInUnionRoom",
       "en_US": [
-        "In the Union Room upstairs, you can\n",
-        "chat and trade with other people.\r",
-        "And that’s not all you can do.\n",
-        "Check it out!"
+        "You can chat and trade in the Union\n",
+        "Room upstairs!"
       ]
     },
     {
       "id": "JubilifeCityPokecenter1F_Text_CanStillCatchWithSixPokemon",
       "en_US": [
-        "You can still catch a Pokémon if you\n",
-        "already have six traveling with you.\r",
-        "It automatically gets sent to the PC\n",
-        "network in Pokémon Centers.\r",
-        "Knowing that, I can keep on catching\n",
-        "more and more Pokémon!\r",
-        "It’ll make it more fun to check\n",
-        "the PC in any Pokémon Center!"
+        "With six Pokémon already, new catches\n",
+        "go to the PC."
       ]
     },
     {
       "id": "JubilifeCityPokecenter1F_Text_KinseyIntro_Unused",
-      "en_US": [
-        "Hi, can we feature you in a news piece\n",
-        "we’re doing?\r",
-        "All you have to do is battle with me.\n",
-        "Will you do that?"
-      ]
+      "en_US": "Will you battle me for our news piece?"
     },
     {
       "id": "JubilifeCityPokecenter1F_Text_KinseyBattleAccepted_Unused",
@@ -55,10 +40,8 @@
     {
       "id": "JubilifeCityPokecenter1F_Text_KinseyPostBattle_Unused",
       "en_US": [
-        "To get people to open up, we approach\n",
-        "them honestly with no hidden tricks.\r",
-        "It’s like the relationship between\n",
-        "Pokémon and Trainers, isn’t it?"
+        "We approach people honestly, just\n",
+        "like Pokémon and Trainers!"
       ]
     },
     {
@@ -78,25 +61,22 @@
     {
       "id": "JubilifeCityPokecenter1F_Text_TevinBattleDeclined_Unused",
       "en_US": [
-        "That’s a downer...\r",
-        "I thought I’d found a Trainer and\n",
-        "Pokémon who’d shine on camera."
+        "That’s a downer... You’d have shone\n",
+        "on camera."
       ]
     },
     {
       "id": "JubilifeCityPokecenter1F_Text_TevinPostBattle_Unused",
       "en_US": [
-        "The lively expressions on you and your\n",
-        "Pokémon’s faces...\r",
-        "It sure makes for some great TV!"
+        "You and your Pokémon make for some\n",
+        "great TV!"
       ]
     },
     {
       "id": "JubilifeCityPokecenter1F_Text_LeeIntro_Unused",
       "en_US": [
-        "Are we all ready to have some fun?\n",
-        "I sure am! Aren’t you having fun?!\f",
-        "Let’s make it fun! OK?!"
+        "Are you having fun?! Let’s make it\n",
+        "fun! OK?!"
       ]
     },
     {
@@ -116,9 +96,8 @@
     {
       "id": "JubilifeCityPokecenter1F_Text_LeePostBattle_Unused",
       "en_US": [
-        "A clown’s makeup is a face that’s\n",
-        "crying while laughing. Mwahahah!\r",
-        "It defines what we do!"
+        "A clown cries while laughing.\n",
+        "Mwahahah!"
       ]
     }
   ]

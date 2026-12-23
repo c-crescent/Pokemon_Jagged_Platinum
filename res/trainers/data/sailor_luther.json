@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My dream’s a big one!\r",
                 "I want to battle every kind of Pokémon\n",
-                "from around the world!\r"
+                "in the world!\r"
             ]
         },
         {
@@ -91,9 +90,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "All right, you!\r",
-                "Help me realize my dream of battling\n",
-                "every kind of Pokémon there is!\r"
+                "Help me with my dream of battling every\n",
+                "kind of Pokémon!\r"
             ]
         }
     ]

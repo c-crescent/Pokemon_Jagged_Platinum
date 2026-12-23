@@ -34,12 +34,10 @@ PokemonLeagueHallwayToHallOfFame_OnFrame_EnterHallOfFame_2:
     CloseMessage
     ApplyMovement LOCALID_CYNTHIA, PokemonLeagueHallwayToHallOfFame_Movement_ExclamationMark
     WaitMovement
-    Message PokemonLeagueHallwayToHallOfFame_Text_HelloProfessorRowan
     BufferPlayerName 0
     Message PokemonLeagueHallwayToHallOfFame_Text_GrownIntoRealChampion
     ApplyMovement LOCALID_CYNTHIA, PokemonLeagueHallwayToHallOfFame_Movement_WalkInPlaceWest
     WaitMovement
-    Message PokemonLeagueHallwayToHallOfFame_Text_YouStillEnjoyEnthusiasm
     GetPlayerGender VAR_RESULT
     GoToIfEq VAR_RESULT, GENDER_MALE, PokemonLeagueHallwayToHallOfFame_StepThisWayPleaseMale
     GoToIfEq VAR_RESULT, GENDER_FEMALE, PokemonLeagueHallwayToHallOfFame_StepThisWayPleaseFemale

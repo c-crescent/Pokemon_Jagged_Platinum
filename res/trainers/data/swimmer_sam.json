@@ -90,10 +90,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hi! You’re that kid who’s great with\n",
-                "Pokémon!\r",
-                "I’ll battle with an even more dynamic\n",
-                "form than before! Watch me now!\r"
+                "It’s you! I’ll battle with even more\n",
+                "dynamic form! Watch me!\r"
             ]
         }
     ]

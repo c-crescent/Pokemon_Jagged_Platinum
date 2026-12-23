@@ -41,10 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You come along with your heart\n",
-                "pounding!\r",
-                "You think you can win like that?!\n",
-                "Hiyah!\r"
+                "Your heart’s pounding! You can’t win\n",
+                "like that! Hiyah!\r"
             ]
         },
         {
@@ -54,10 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If I lose here, I wouldn’t stand a\n",
-                "chance at the Battle Frontier.\r",
-                "Not against those hard-core pros,\n",
-                "I wouldn’t!\n"
+                "If I lose here, the Battle Frontier’s\n",
+                "pros would crush me!\n"
             ]
         },
         {

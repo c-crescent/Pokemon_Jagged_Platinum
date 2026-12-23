@@ -70,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m not just looking for tough\n",
-                "Trainers to battle.\r",
-                "I’ve been battling here because\n",
-                "I want to feel the rush!\r"
+                "I don’t just want tough Trainers. I\n",
+                "want to feel the rush!\r"
             ]
         },
         {
@@ -86,9 +84,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m so glad that there are Pokémon!\r",
-                "There isn’t much else that gives me\n",
-                "the thrill that Pokémon do!\n"
+                "Nothing else gives me the thrill that\n",
+                "Pokémon do!\n"
             ]
         }
     ]

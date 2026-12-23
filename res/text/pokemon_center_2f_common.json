@@ -4,10 +4,8 @@
     {
       "id": "PokemonCenter2FCommon_Text_WelcomeToColosseum",
       "en_US": [
-        "Welcome to the Pokémon Communication\n",
-        "Club Colosseum.\r",
-        "You may battle with your friends\n",
-        "here.\r"
+        "Welcome to the Colosseum! You may\n",
+        "battle your friends here.\r"
       ]
     },
     {
@@ -20,25 +18,13 @@
     {
       "id": "PokemonCenter2FCommon_Text_BattleModesInfo",
       "en_US": [
-        "There are four Battle Modes.\r",
-        "Single Battle is for two Trainers\n",
-        "with one or more Pokémon each.\r",
-        "Each Trainer can have one Pokémon\n",
-        "in battle at a time.\r",
-        "Double Battle is for two Trainers\n",
-        "with two or more Pokémon each.\r",
-        "Each Trainer will send out two\n",
-        "Pokémon to battle at a time.\r",
-        "Mix Battle is for two Trainers\n",
-        "with three Pokémon each.\r",
-        "Each Trainer chooses one of the\n",
-        "opponent’s Pokémon, mixes them\r",
-        "with their own party, and then\n",
-        "battles the other Trainer.\r",
-        "Multi Battle is for four Trainers\n",
-        "with one or more Pokémon each.\r",
-        "Each Trainer can have one Pokémon\n",
-        "in battle at a time.\r"
+        "Single: two Trainers, one Pokémon\n",
+        "out each.\r",
+        "Double: two Pokémon out each.\r",
+        "Mix: bring three Pokémon each, and\n",
+        "swap one before battling.\r",
+        "Multi: four Trainers, one Pokémon\n",
+        "out each.\r"
       ]
     },
     {
@@ -99,9 +85,8 @@
     {
       "id": "PokemonCenter2FCommon_Text_RepeatProcessFromBeginning",
       "en_US": [
-        "Communication error.\r",
-        "Please repeat the registration\n",
-        "process from the beginning."
+        "Communication error. Please register\n",
+        "again from the beginning."
       ]
     },
     {
@@ -127,10 +112,8 @@
     {
       "id": "PokemonCenter2FCommon_Text_DecideWhichOfTwoBecomesLeader",
       "en_US": [
-        "Please decide which of you two\n",
-        "will become the leader.\r",
-        "The other player must then choose\n",
-        "“JOIN GROUP.”"
+        "One of you picks the leader role, the\n",
+        "other “JOIN GROUP.”"
       ]
     },
     {
@@ -216,10 +199,8 @@
     {
       "id": "PokemonCenter2FCommon_Text_DecideWhichOfFourBecomesLeader",
       "en_US": [
-        "Please decide which of you four\n",
-        "will become the group leader.\r",
-        "The other players must then choose\n",
-        "“JOIN GROUP.”"
+        "One of you four must be the leader.\n",
+        "The others pick “JOIN GROUP.”"
       ]
     },
     {
@@ -298,29 +279,18 @@
     {
       "id": "PokemonCenter2FCommon_Text_WelcomeEnterUnionRoom",
       "en_US": [
-        "Welcome to the Pokémon Wireless\n",
-        "Club Union Room.\r",
-        "You may interact directly with\n",
-        "many Trainers here.\r",
-        "Would you like to enter the room?"
+        "Welcome to the Union Room! You can\n",
+        "meet other Trainers here. Go in?"
       ]
     },
     {
       "id": "PokemonCenter2FCommon_Text_UnionRoomInfo",
       "en_US": [
-        "The Trainers in the Union Room\n",
-        "will be those players around you\f",
-        "who have also entered the room.\r",
-        "You may enter two Pokémon up to\n",
-        "Lv. 30 for a one-on-one battle.\r",
-        "Or, you may trade your Pokémon here\n",
-        "with another Trainer.\r",
-        "You may also mix records or draw\n",
-        "with other players.\r",
-        "You may also chat with other\n",
-        "players in the room.\r",
-        "...Or find friends by touching\n",
-        "the spoken words.\r",
+        "You’ll meet players around you who\n",
+        "are also in the room.\r",
+        "You can battle one-on-one with two\n",
+        "Pokémon up to Lv. 30,\r",
+        "trade, mix records, draw, or chat.\r",
         "Would you like to enter the room?"
       ]
     },
@@ -526,13 +496,10 @@
     {
       "id": "PokemonCenter2FCommon_Text_SignTrainerCardInfo",
       "en_US": [
-        "You may sign the back of your\n",
-        "Trainer Card here.\r",
-        "You may show your signature to\n",
-        "other players in the Union Room.\r",
-        "If you write a new signature, the\n",
-        "old one will be deleted, however.\f",
-        "Please be aware of that.\r"
+        "Sign the back of your Trainer Card\n",
+        "here, and show it in the Union Room.\r",
+        "A new signature replaces the old\n",
+        "one.\r"
       ]
     },
     {
@@ -545,9 +512,8 @@
     {
       "id": "PokemonCenter2FCommon_Text_NeedXPokemonForCup",
       "en_US": [
-        "You need at least {STRVAR_1 50, 1, 0} Pokémon that\n",
-        "qualify under {STRVAR_1 26, 0, 0} Cup\f",
-        "rules."
+        "You need {STRVAR_1 50, 1, 0} Pokémon that qualify for\n",
+        "the {STRVAR_1 26, 0, 0} Cup."
       ]
     },
     {
@@ -605,10 +571,8 @@
     {
       "id": "PokemonCenter2FCommon_Text_CantFormTeamWithLevelLimit",
       "en_US": [
-        "It’s impossible to form a team of\n",
-        "Pokémon that qualify under the\r",
-        "{STRVAR_1 26, 0, 0} Cup rules with a\n",
-        "total level limit of {STRVAR_1 52, 1, 0}."
+        "You can’t form a {STRVAR_1 26, 0, 0} Cup\n",
+        "team within the {STRVAR_1 52, 1, 0} total level limit."
       ]
     },
     {

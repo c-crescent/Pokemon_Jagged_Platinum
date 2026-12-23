@@ -11,59 +11,39 @@
     {
       "id": "Route210South_Text_AskUseSecretPotion",
       "en_US": [
-        "The PSYDUCK are standing firm.\n",
-        "They aren’t inclined to move.\r",
-        "Would you like to use the SecretPotion?"
+        "The PSYDUCK won’t move. Use the\n",
+        "SecretPotion?"
       ]
     },
     {
       "id": "Route210South_Text_PlayerUsedTheSecretPotion",
       "en_US": [
-        "{STRVAR_1 3, 0, 0} used the\n",
-        "SecretPotion!\r",
-        "The PSYDUCK appear to be cured\n",
-        "of their chronic headache!\r"
+        "{STRVAR_1 3, 0, 0} used the SecretPotion! The\n",
+        "PSYDUCK’s headache is cured!\r"
       ]
     },
     {
       "id": "Route210South_Text_DeliverThisOldCharm",
       "en_US": [
-        "Cynthia: Oh, good. You used the\n",
-        "SecretPotion I gave you.\r",
-        "PSYDUCK are known to suffer from\n",
-        "chronic headaches.\r",
-        "But no one’s been able to figure out\n",
-        "what triggers the headaches.\r",
-        "Oh, yes! Can I ask you a big favor?\r",
-        "I want you to deliver this Old Charm\n",
-        "to my grandma in Celestic Town.\r",
-        "I know there are some rare Pokémon\n",
-        "between here and Celestic Town, so\f",
-        "it will be worth your while to go."
+        "Cynthia: Good, you used the\n",
+        "SecretPotion.\r",
+        "Will you deliver this Old Charm to my\n",
+        "grandma in Celestic Town?"
       ]
     },
     {
       "id": "Route210South_Text_ImCountingOnYou",
       "en_US": [
-        "Cynthia: My grandma has this sort of\n",
-        "bossy atmosphere about her.\r",
-        "I think you’ll recognize her right\n",
-        "away.\r",
-        "Yes, I’m sure you will. She’s the\n",
-        "elder of Celestic Town.\r",
-        "And the location... Look on your Town\n",
-        "Map. You can’t miss it.\r",
-        "OK, I’m counting on you!\n",
-        "See you again down the road!\r"
+        "Cynthia: She’s the elder of Celestic\n",
+        "Town. See your Town Map.\r",
+        "I’m counting on you!\r"
       ]
     },
     {
       "id": "Route210South_Text_WillYouGoToCelestic",
       "en_US": [
-        "I know I’m asking a big favor\n",
-        "of you.\r",
-        "But I really want you to do it.\n",
-        "Will you go to Celestic Town for me?"
+        "Please? Will you go to Celestic Town for\n",
+        "me?"
       ]
     },
     {
@@ -73,9 +53,8 @@
     {
       "id": "Route210South_Text_YouShouldRestToo",
       "en_US": [
-        "I’m taking a rest. If I were a bird\n",
-        "Pokémon, it would be a roost. Haha!\r",
-        "Uh... You should rest up, too.\r"
+        "A bird Pokémon at rest would roost.\n",
+        "Haha! You should rest up, too.\r"
       ]
     },
     {

@@ -11,29 +11,25 @@
     {
       "id": "BattleTowerBattleSalon_Text_WouldYouLikeToQuit",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}, you have not found\n",
-        "a partner for your tag team.\r",
-        "Would you like to quit looking and\n",
-        "return to the reception counter?"
+        "{STRVAR_1 3, 0, 0}, you have no partner yet.\n",
+        "Return to the reception counter?"
       ]
     },
     {
       "id": "BattleTowerBattleSalon_Text_ShowYouToMultiBattleRoom",
       "en_US": [
-        "Thank you for choosing a partner.\r",
-        "I will now show you to your\n",
-        "Multi Battle Room.\r"
+        "I’ll show you to your Multi Battle\n",
+        "Room.\r"
       ]
     },
     {
       "id": "BattleTowerBattleSalon_Text_RileyAskTeamUp",
       "en_US": [
-        "Riley: The partners I have now?\r",
-        "Well, my {STRVAR_1 0, 0, 0}’s nasty with its\n",
+        "Riley: My {STRVAR_1 0, 0, 0} is nasty with\n",
         "{STRVAR_1 6, 1, 0}.\r",
-        "And there’s my {STRVAR_1 0, 2, 0}, which\n",
-        "is a sure hand with {STRVAR_1 6, 3, 0}.\r",
-        "Would you like to team up with me?"
+        "My {STRVAR_1 0, 2, 0} is a sure hand with\n",
+        "{STRVAR_1 6, 3, 0}.\r",
+        "Would you like to team up?"
       ]
     },
     {
@@ -53,10 +49,9 @@
     {
       "id": "BattleTowerBattleSalon_Text_CherylAskTeamUp",
       "en_US": [
-        "Cheryl: I have {STRVAR_1 0, 0, 0} that\n",
-        "is very good with {STRVAR_1 6, 1, 0},\r",
-        "and {STRVAR_1 0, 2, 0} that likes to\n",
-        "show off its {STRVAR_1 6, 3, 0}.\r",
+        "Cheryl: My {STRVAR_1 0, 0, 0} is good with\n",
+        "{STRVAR_1 6, 1, 0}.\r",
+        "My {STRVAR_1 0, 2, 0} likes {STRVAR_1 6, 3, 0}.\r",
         "Will you team up with me again?"
       ]
     },
@@ -74,12 +69,10 @@
     {
       "id": "BattleTowerBattleSalon_Text_BuckAskTeamUp",
       "en_US": [
-        "Buck: Yo, are you looking to team\n",
-        "up? Let me tell you what I’ve got.\r",
-        "My {STRVAR_1 0, 0, 0}’s first-rate\n",
-        "with {STRVAR_1 6, 1, 0}.\r",
-        "And my {STRVAR_1 0, 2, 0} is the best when\n",
-        "it comes to using {STRVAR_1 6, 3, 0}.\r",
+        "Buck: My {STRVAR_1 0, 0, 0}’s first-rate with\n",
+        "{STRVAR_1 6, 1, 0}.\r",
+        "My {STRVAR_1 0, 2, 0}’s the best with\n",
+        "{STRVAR_1 6, 3, 0}.\r",
         "You want to go with me, don’t you?"
       ]
     },
@@ -92,20 +85,15 @@
     },
     {
       "id": "BattleTowerBattleSalon_Text_BuckTeamUp",
-      "en_US": [
-        "Buck: Hehehe! Good choice!\n",
-        "There’s no problem when I’m around!\r"
-      ]
+      "en_US": "Buck: Hehehe! Good choice!\r"
     },
     {
       "id": "BattleTowerBattleSalon_Text_MarleyAskTeamUp",
       "en_US": [
         "Marley: ...My {STRVAR_1 0, 0, 0} uses\n",
         "{STRVAR_1 6, 1, 0} well...\r",
-        "And my {STRVAR_1 0, 2, 0} likes to use\n",
-        "{STRVAR_1 6, 3, 0}.\r",
-        "...What do you want?\n",
-        "Am I supposed to go with you?"
+        "My {STRVAR_1 0, 2, 0} likes {STRVAR_1 6, 3, 0}.\r",
+        "...Am I supposed to go with you?"
       ]
     },
     {
@@ -119,13 +107,11 @@
     {
       "id": "BattleTowerBattleSalon_Text_MiraAskTeamUp",
       "en_US": [
-        "Mira: Hi, hi!\n",
-        "I’m with my {STRVAR_1 0, 0, 0}!\f",
-        "It’s really good with {STRVAR_1 6, 1, 0}!\r",
-        "The other one is my {STRVAR_1 0, 2, 0}.\n",
-        "Its {STRVAR_1 6, 3, 0} is awesome!\r",
-        "{STRVAR_1 3, 4, 0}, do you want to\n",
-        "go with me?"
+        "Mira: My {STRVAR_1 0, 0, 0} is really good with\n",
+        "{STRVAR_1 6, 1, 0}!\r",
+        "My {STRVAR_1 0, 2, 0}’s {STRVAR_1 6, 3, 0} is\n",
+        "awesome!\r",
+        "{STRVAR_1 3, 4, 0}, do you want to go with me?"
       ]
     },
     {

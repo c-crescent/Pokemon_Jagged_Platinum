@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Very well. I’ve decided.\r",
-                "I’ll battle one last time, with you,\n",
-                "then I’m retiring as a Trainer.\r"
+                "I’ve decided. After this last battle,\n",
+                "I’ll retire.\r"
             ]
         },
         {
@@ -71,20 +70,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Yes! This is fun!\n",
-                "Pokémon are fun!\f",
-                "Retire? Perish that thought!\r",
-                "I’ll become a lot tougher.\n",
-                "Next time, victory is mine!\n"
+                "This is fun! Retire? Perish that\n",
+                "thought! Next time, I’ll win!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
                 "Your young power against my veteran\n",
-                "technique...\r",
-                "Let us battle again to see who wins\n",
-                "this time!\r"
+                "technique! Again!\r"
             ]
         }
     ]

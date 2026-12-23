@@ -65,26 +65,22 @@
       "en_US": [
         "{STRVAR_1 1, 0, 0} performed\n",
         "{STRVAR_1 6, 1, 0}!\r",
-        "It excited the audience!\n",
-        "{COLOR 1}+2{COLOR 0}!"
+        "The audience loved it! {COLOR 1}+2{COLOR 0}!"
       ]
     },
     {
       "id": "pl_msg_00000211_00009",
       "en_US": [
-        "{STRVAR_1 1, 0, 0} didn’t pick the\n",
-        "same Judge as anyone else!\r",
-        "The performance stood out!\n",
+        "{STRVAR_1 1, 0, 0} was alone with\n",
+        "its Judge and stood out!\r",
         "{COLOR 1}+3{COLOR 0}!"
       ]
     },
     {
       "id": "pl_msg_00000211_00010",
       "en_US": [
-        "{STRVAR_1 1, 0, 0} chose the same\n",
-        "Judge as another Pokémon!\r",
-        "The performance didn’t\n",
-        "stand out! {COLOR 1}+0{COLOR 0}!\r"
+        "{STRVAR_1 1, 0, 0} shared a Judge\n",
+        "and didn’t stand out! {COLOR 1}+0{COLOR 0}!\r"
       ]
     },
     {

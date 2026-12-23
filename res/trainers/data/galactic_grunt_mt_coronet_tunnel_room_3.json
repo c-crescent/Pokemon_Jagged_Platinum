@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Say, listen, do you realize you’re\n",
-                "breaking hearts by being successful?\r",
-                "It’s your fault that Team Galactic\n",
-                "members are in so much pain...\r"
+                "Your success is breaking Team\n",
+                "Galactic’s hearts...\r"
             ]
         },
         {
@@ -71,12 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Someone’s joy is another person’s\n",
-                "sorrow...\r",
-                "Everyone be happy and laughing?\n",
-                "How ridiculous!\r",
-                "Team Galactic should be doing all the\n",
-                "laughing!\n"
+                "Everyone happy? Ridiculous! Only Team\n",
+                "Galactic should laugh!\n"
             ]
         }
     ]

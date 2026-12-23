@@ -69,11 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m more knowledgeable than anyone\n",
-                "else!\r",
-                "I have a rare Pokémon!\r",
-                "But, I’m weak at battling...\n",
-                "That’s a Pokémon Collector for you..."
+                "I know a lot, and have a rare Pokémon!\n",
+                "But I’m weak at battling..."
             ]
         }
     ]

@@ -9,19 +9,14 @@
       "id": "Route215_Text_YupItsPayback",
       "en_US": [
         "Do unto others as they do unto\n",
-        "you... Yup, it’s Payback!\r",
-        "It’s good for Pokémon battles,\n",
-        "but if you do that in real life...\r",
-        "There’ll be no end to the fighting,\n",
-        "that’s for sure.\r"
+        "you... Yup, it’s Payback!\r"
       ]
     },
     {
       "id": "Route215_Text_PaybackIsHarsh",
       "en_US": [
-        "As I said, Payback is harsh.\r",
-        "Use it after the foe, and its power\n",
-        "gets doubled!"
+        "Payback’s power is doubled if used\n",
+        "after the foe!"
       ]
     },
     {
@@ -56,12 +51,9 @@
       "id": "Route215_Text_TrainerTipsPhysicalSpecial",
       "en_US": [
         "Trainer Tips\r",
-        "Pokémon attacks are classified as\n",
-        "being either physical or special.\r",
-        "A physical attack is based on the\n",
-        "Attack stat of the Pokémon.\r",
-        "Likewise, a special attack is based\n",
-        "on the Special Attack stat."
+        "Attacks are physical or special.\r",
+        "They use the Attack or Special\n",
+        "Attack stat."
       ]
     }
   ]

@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve seen countless Trainers and\n",
-                "even more Pokémon!\r",
-                "So, what kind of a Trainer are you?\r"
+                "I’ve seen countless Trainers! What\n",
+                "kind are you?\r"
             ]
         },
         {
@@ -85,19 +84,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’ve seen countless Trainers and\n",
-                "even more Pokémon.\r",
-                "You’re a strong Trainer.\n",
-                "Moreover, your heart is strong.\n"
+                "You’re a strong Trainer, and your\n",
+                "heart is strong.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I am indeed a Veteran, but I don’t\n",
-                "use that as an excuse to slack off.\r",
-                "I take pride in challenging those\n",
-                "who have bested me before!\r"
+                "A Veteran doesn’t slack off. I\n",
+                "challenge those who beat me!\r"
             ]
         }
     ]

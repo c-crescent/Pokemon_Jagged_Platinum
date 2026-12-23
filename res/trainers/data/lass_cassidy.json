@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hush now, lost little Pokémon, don’t\n",
-                "you cry.\r",
-                "I’m here to take care of you!\r"
+                "Don’t cry, lost little Pokémon. I’m\n",
+                "here to take care of you!\r"
             ]
         },
         {

@@ -76,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hi, hi!\n",
-                "I’m a Pokémon!\r",
-                "...You knew that, didn’t you?\r"
+                "Hi, hi! I’m a Pokémon! ...You knew that,\n",
+                "didn’t you?\r"
             ]
         }
     ]

@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our time is coming!\n",
-                "A time for us alone!\r",
-                "We’ll send you back in time.\n",
-                "A time before you started training!\r"
+                "Our time is coming! We’ll send you back\n",
+                "in time!\r"
             ]
         },
         {
@@ -67,12 +65,7 @@
         },
         {
             "type": "TRMSG_POST_BATTLE",
-            "en_US": [
-                "You can struggle all you want, but\n",
-                "you can’t stop Team Galactic alone!\r",
-                "It doesn’t matter how many Pokémon\n",
-                "you try to use as your tools!\n"
-            ]
+            "en_US": "You can’t stop Team Galactic alone!\n"
         }
     ]
 }

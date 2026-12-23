@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You may find it odd, but the stink\n",
-                "of sulfur from the volcanic gas\f",
-                "is what draws me here.\n"
+                "Oddly, the stink of volcanic sulfur is\n",
+                "what draws me here.\n"
             ]
         }
     ]

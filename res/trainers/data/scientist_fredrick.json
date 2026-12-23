@@ -59,10 +59,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey, now! Our HQ is a state-of-the-\n",
-                "art facility!\r",
-                "A snot-nosed kid like you ought to\n",
-                "keep your dirty hands to yourself!\r"
+                "Hey, now! Keep your dirty hands off our\n",
+                "state-of-the-art HQ!\r"
             ]
         },
         {
@@ -75,10 +73,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Our boss is trying to create an\n",
-                "entirely new world.\r",
-                "A world only for us!\n",
-                "For Team Galactic!\n"
+                "Our boss will create a new world just\n",
+                "for Team Galactic!\n"
             ]
         }
     ]

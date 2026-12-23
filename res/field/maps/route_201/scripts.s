@@ -120,12 +120,10 @@ Route201_LetsGetMovingX113:
 
 Route201_GoIntoTallGrass:
     BufferRivalName 0
-    Message Route201_Text_IveGotAnIdea
     CloseMessage
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalWalkToPlayer
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerWatchRivalWalkUp
     WaitMovement
-    Message Route201_Text_JustKeepDashing
     CloseMessage
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalWalkBackToRun
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerWatchRivalWalkBackToRun
@@ -149,13 +147,10 @@ Route201_GoIntoTallGrass:
     WaitMovement
     Message Route201_Text_YouHaveNoPokemon
     BufferRivalName 0
-    Message Route201_Text_RivalEllipsis
-    Message Route201_Text_ProfessorEllipsis
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFacePlayerThisIsProfRowan
     WaitMovement
     BufferRivalName 0
     BufferPlayerName 1
-    Message Route201_Text_ThisIsProfRowan
     CloseMessage
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFaceProfRowanThisIsProfRowan
     ApplyMovement LOCALID_PROF_ROWAN, Route201_Movement_ProfRowanWalkAway
@@ -190,7 +185,6 @@ Route201_WeLovePokemon:
     WaitMovement
     BufferRivalName 0
     Message Route201_Text_ILovePokemonToo
-    Message Route201_Text_IWillAskOnceAgain
     GoTo Route201_TheAnswerWillNeverChangeRight
     End
 
@@ -198,7 +192,6 @@ Route201_TheAnswerWillNeverChangeRight:
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalWalkOnSpotFastLeft
     WaitMovement
     BufferRivalName 0
-    Message Route201_Text_TheAnswerWillNeverChange
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFacePlayerRightPlayer
     WaitMovement
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerFaceRivalRightPlayer
@@ -223,7 +216,6 @@ Route201_WeStillLovePokemon:
     WaitMovement
     BufferRivalName 0
     Message Route201_Text_GiveAPokemonToMyFriend
-    Message Route201_Text_EntrustYouWithPokemon
     CloseMessage
     ApplyMovement LOCALID_PROF_ROWAN, Route201_Movement_ProfRowanLookAround
     WaitMovement
@@ -247,7 +239,6 @@ Route201_DawnBringBriefcase:
     ClearFlag FLAG_HIDE_ROUTE_201_BRIEFCASE
     AddObject LOCALID_BRIEFCASE
     WaitTime 15, VAR_RESULT
-    Message Route201_Text_OhIsSomethingWrong
     Message Route201_Text_NiceWorkDawn
     ApplyMovement LOCALID_COUNTERPART, Route201_Movement_CounterpartWalkOnSpotEast
     WaitMovement
@@ -263,7 +254,6 @@ Route201_LucasBringBriefcase:
     ClearFlag FLAG_HIDE_ROUTE_201_BRIEFCASE
     AddObject LOCALID_BRIEFCASE
     WaitTime 15, VAR_RESULT
-    Message Route201_Text_IsSomethingWrong
     Message Route201_Text_NiceWorkLucas
     ApplyMovement LOCALID_COUNTERPART, Route201_Movement_CounterpartWalkOnSpotEast
     WaitMovement

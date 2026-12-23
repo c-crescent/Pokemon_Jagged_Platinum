@@ -91,10 +91,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m still here...and still searching\n",
-                "for treasures.\r",
-                "However, a battle with you\n",
-                "is a treasure I can’t pass up!\r"
+                "I’m still searching for treasures. A\n",
+                "battle with you is one!\r"
             ]
         }
     ]

@@ -4,18 +4,14 @@
     {
       "id": "HearthomeCityMart_Text_CantBuyRevivesWithTwoBadges",
       "en_US": [
-        "The item Revive is something I could\n",
-        "use now.\r",
-        "But I’ve only got two Gym Badges, so\n",
-        "I can’t buy any yet..."
+        "I need Revive, but I can’t buy it\n",
+        "with only two Gym Badges."
       ]
     },
     {
       "id": "HearthomeCityMart_Text_FindAccessoriesInAmitySquare",
       "en_US": [
-        "Do you know Amity Square?\n",
-        "It’s a happy and cheerful place.\r",
-        "You can find Accessories there you\n",
+        "Amity Square has Accessories you\n",
         "can’t buy in Poké Marts."
       ]
     }

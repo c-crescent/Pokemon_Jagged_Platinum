@@ -76,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "We’re going to win this time!\r",
-                "Don’t believe me?\n",
-                "Then you test it out!\r"
+                "We’ll win this time! Don’t believe me?\n",
+                "Test it out!\r"
             ]
         }
     ]

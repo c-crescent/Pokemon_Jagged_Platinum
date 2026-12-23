@@ -4,25 +4,16 @@
     {
       "id": "CanalaveLibrary1F_Text_PleaseKeepQuiet",
       "en_US": [
-        "Hello.\n",
-        "This is the Canalave Library.\r",
-        "Please keep quiet while you’re on\n",
-        "the premises."
+        "This is the Canalave Library. Please\n",
+        "keep quiet."
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_ThatWasntMeScreaming",
       "en_US": [
-        "H-hello!\n",
-        "This is the Canalave Library.\r",
-        "Please keep quiet while you’re on\n",
-        "the premises.\r",
-        "It certainly wasn’t me who screamed,\r",
-        "{SIZE 200}“Gyaaah!!”{SIZE 100}\r",
-        "{SIZE 200}{SIZE 100}or shouted,\r",
-        "{SIZE 200}“Help meee!!”{SIZE 100}\r",
-        "{SIZE 200}{SIZE 100}No, really, that wasn’t me\n",
-        "screaming!"
+        "H-hello! This is the Canalave Library.\n",
+        "Please keep quiet.\r",
+        "It certainly wasn’t me who screamed!"
       ]
     },
     {
@@ -32,18 +23,13 @@
     {
       "id": "CanalaveLibrary1F_Text_DontDisturbMe",
       "en_US": [
-        "What is it? Please don’t disturb\n",
-        "me when I’m reading.\r"
+        "Please don’t disturb me when I’m\n",
+        "reading.\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_ImAllAgitated",
-      "en_US": [
-        "I’ve been asking people not to\n",
-        "disturb me while I’m reading...\r",
-        "I shouldn’t even have bothered...\n",
-        "I’m all agitated now!"
-      ]
+      "en_US": "Now I’m all agitated!"
     },
     {
       "id": "CanalaveLibrary1F_Text_BookshelvesAreCrammed",
@@ -62,89 +48,51 @@
     {
       "id": "CanalaveLibrary1F_Text_BooksAreWonderful",
       "en_US": [
-        "Lucian: ...Ah, hello.\n",
-        "You’re here to read, too?\r",
-        "Books are wonderful things.\r",
-        "The thoughts of people written in books\n",
-        "stretch beyond time and space.\r"
+        "Lucian: ...Ah, hello. Books are\n",
+        "wonderful things.\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_SeeAtPokemonLeague",
       "en_US": [
-        "I imagine we’ll see each other again\n",
-        "at the Pokémon League. Take care.\r"
+        "I imagine we’ll meet again at the\n",
+        "Pokémon League. Take care.\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_LettersWrittenLongAgo",
       "en_US": [
-        "I was just reading a collection of\n",
-        "letters written by an artist long ago.\r",
-        "More precisely, they were written to\n",
-        "the artist’s younger brother.\r",
-        "“The stars above tantalize from\n",
-        "across infinite space.\r",
-        "“Feeling their gaze from so far away,\n",
-        "I am charmed again by life.”\r",
-        "The artist must have come to a\n",
-        "conclusion seeing the night sky...\r",
-        "It’s an affirmation of life.\n",
-        "It’s very moving.\r"
+        "An artist’s letters: “The stars gaze\n",
+        "from so far away, and charm me.”\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_AnalyticalTomeOnHumankind",
       "en_US": [
-        "I was just reading an analytical tome on\n",
-        "humankind.\r",
-        "It examines the human species from\n",
-        "cultural and social perspectives.\r",
-        "This is a thought-provoking quote: \n",
-        "“It all began without humans.\f",
-        "The end will also be without humans.”\r",
-        "The world we share with Pokémon...\n",
-        "Does it exist for us?\r"
+        "“It all began without humans. The end\n",
+        "will also be without humans.”\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_ObservationsWildPokemon",
       "en_US": [
-        "I was just reading a collection of\n",
-        "observations on Pokémon in the wild.\r",
-        "One article addresses the question why\n",
-        "Pokémon would go into a Poké Ball.\r",
-        "According to the article, this behavior\n",
-        "is based on instinct.\r",
-        "A weakened Pokémon will curl up tight\n",
-        "in an effort to heal itself.\r",
-        "The Poké Ball was invented to take\n",
-        "advantage of that protective instinct.\r"
+        "A weakened Pokémon curls up tight to\n",
+        "heal itself.\r",
+        "That instinct is how Poké Balls work.\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_ScieneFictionEssays",
       "en_US": [
-        "I was just reading a collection of\n",
-        "essays on the science-fiction genre.\r",
-        "There was one quote attributed to a\n",
-        "novelist I found remarkable.\r",
-        "“Though love may lose, kindness wins.”\r",
-        "I find that philosophical and, at the\n",
-        "same time, compassionate.\r"
+        "“Though love may lose, kindness wins.”\n",
+        "A remarkable quote.\r"
       ]
     },
     {
       "id": "CanalaveLibrary1F_Text_BookOfPhilosophy",
       "en_US": [
-        "I was just reading a book of philosophy\n",
-        "from an ancient, far-off land.\r",
-        "Their “universe” was a word that\n",
-        "described both space and time.\r",
-        "That people even back then understood\n",
-        "the basic tenets of the universe...\r",
-        "It fills me with a serene sense of\n",
-        "inspiration.\r"
+        "In an ancient land, “universe” meant\n",
+        "both space and time.\r"
       ]
     }
   ]

@@ -21,9 +21,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Pokémon can’t be faulted with\n",
-                "anything.\r",
-                "Your brilliance carried the day.\n"
+                "My Pokémon did no wrong. Your brilliance\n",
+                "won the day.\n"
             ]
         }
     ]

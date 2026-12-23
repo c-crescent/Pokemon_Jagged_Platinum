@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A bike will carry you a long way.\r",
-                "The only thing that limits you is your\n",
-                "own endurance!\r"
+                "On a bike, only your own endurance\n",
+                "limits you!\r"
             ]
         },
         {

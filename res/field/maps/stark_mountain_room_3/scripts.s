@@ -181,7 +181,6 @@ StarkMountainRoom3_OnFrame_Charon:
     CloseMessage
     ApplyMovement LOCALID_GRUNT_M_1, StarkMountainRoom3_Movement_GruntM1FaceGruntM2
     WaitMovement
-    Message StarkMountainRoom3_Text_ItsThePolice
     ApplyMovement LOCALID_GRUNT_M_2, StarkMountainRoom3_Movement_GruntM2FaceGruntM1
     WaitMovement
     Message StarkMountainRoom3_Text_OneThingToBeDone

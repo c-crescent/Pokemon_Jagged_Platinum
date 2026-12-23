@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Your Pokémon doesn’t seem to be tiring\n",
-                "at all from carrying you on its back.\r",
-                "Let me see how strong it is!\r"
+                "Your Pokémon carries you without\n",
+                "tiring! Show me its strength!\r"
             ]
         },
         {
@@ -70,18 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "While floating here, I think about\n",
-                "everything and nothing.\r",
-                "Like how I should battle next, and\n",
-                "what’s for dinner tomorrow, and...\n"
+                "I float here and think about battles,\n",
+                "and dinner, and...\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "How much stronger have your Pokémon\n",
-                "become?\r",
-                "Let me check ’em out, OK?\r"
+                "How much stronger are your Pokémon?\n",
+                "Let me check, OK?\r"
             ]
         }
     ]

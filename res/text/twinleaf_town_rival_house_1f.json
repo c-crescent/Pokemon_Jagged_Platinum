@@ -4,45 +4,29 @@
     {
       "id": "TwinleafTownRivalHouse1F_Text_LookingForRival",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}’s mom: Oh, hi,\n",
-        "{STRVAR_1 3, 0, 0}.\r",
-        "Are you looking for {STRVAR_1 3, 1, 0}?\r",
-        "She was gone for a second, but then\n",
-        "she came running right back home.\r",
-        "She just can’t sit still, that girl.\n",
-        "I wonder who she takes after?"
+        "{STRVAR_1 3, 1, 0}’s mom: Hi, {STRVAR_1 3, 0, 0}. She\n",
+        "just came running back home."
       ]
     },
     {
       "id": "TwinleafTownRivalHouse1F_Text_ComeCallingOnRival",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}’s mom: Oh, hi,\n",
-        "{STRVAR_1 3, 0, 0}.\r",
-        "Did you come calling on {STRVAR_1 3, 1, 0}?\r",
-        "She was gone for a second, but then\n",
-        "she came running right back home.\r",
-        "She just can’t sit still, that girl.\n",
-        "I wonder who she takes after?"
+        "{STRVAR_1 3, 1, 0}’s mom: Hi, {STRVAR_1 3, 0, 0}. She\n",
+        "just came running back home."
       ]
     },
     {
       "id": "TwinleafTownRivalHouse1F_Text_RocketedOffLikeUsual",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}’s mom: That kid rocketed\n",
-        "off again like usual.\r",
-        "I’d guess she would be out on\n",
-        "Route 201 by now?\r",
-        "She just can’t sit still, that girl.\n",
-        "I wonder who she takes after?"
+        "{STRVAR_1 3, 1, 0}’s mom: She rocketed off\n",
+        "again. Try Route 201."
       ]
     },
     {
       "id": "TwinleafTownRivalHouse1F_Text_HeShouldBeOnRoute201",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}’s mom: My {STRVAR_1 3, 1, 0}\n",
-        "should be out on Route 201 by now.\r",
-        "She just can’t sit still, that girl.\n",
-        "I wonder who she takes after?"
+        "{STRVAR_1 3, 1, 0}’s mom: My {STRVAR_1 3, 1, 0} should\n",
+        "be out on Route 201 by now."
       ]
     },
     {
@@ -55,12 +39,8 @@
     {
       "id": "TwinleafTownRivalHouse1F_Text_TookOffLikeUsual",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}’s mom: My {STRVAR_1 3, 1, 0}\n",
-        "took off like a rocket as usual.\r",
-        "She was shouting something about\n",
-        "becoming the greatest Trainer ever...\r",
-        "She just can’t sit still, that girl.\n",
-        "I wonder who she takes after?"
+        "{STRVAR_1 3, 1, 0}’s mom: She took off to\n",
+        "become the greatest Trainer ever!"
       ]
     }
   ]

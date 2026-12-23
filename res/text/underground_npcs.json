@@ -413,26 +413,13 @@
     {
       "id": "UndergroundNPCs_Text_RoarkIntro",
       "en_US": [
-        "Roark: Hey! {STRVAR_1 3, 0, 0}!\n",
-        "Is this maybe your first time here?\r",
-        "Welcome to Sinnoh’s Underground!\r",
-        "Huh? Where is this, you ask?\n",
-        "Doesn’t the Radar make it obvious?\r",
-        "This is a giant underground network\n",
-        "of passages underneath Sinnoh.\r",
-        "Huh? What am I doing down in this\n",
-        "expanse of a place?\r",
-        "That’s kind of hard to answer.\r",
-        "I mean, you can do pretty much\n",
-        "anything you want down here.\r",
-        "For instance, you can dig up Treasure,\n",
-        "Spheres, and make a Secret Base.\r",
-        "You can play with your friends down\n",
-        "here, too.\r",
-        "You should talk to the Underground\n",
-        "Man in Eterna City.\r",
-        "I have to get going now.\n",
-        "I’ll see you around!"
+        "Roark: Hey, {STRVAR_1 3, 0, 0}! Welcome to\n",
+        "Sinnoh’s Underground!\r",
+        "Down here, you can dig up Treasure\n",
+        "and Spheres, make a Secret Base,\r",
+        "and play with your friends.\r",
+        "Talk to the Underground Man in Eterna\n",
+        "City. See you around!"
       ]
     }
   ]

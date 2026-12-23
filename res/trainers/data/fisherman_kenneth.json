@@ -69,16 +69,14 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Go on. Don’t be shy about going up to\n",
-                "people to hear what they have to say...\r",
-                "Just don’t you talk to me.\n"
+                "Don’t be shy about talking to people.\n",
+                "...Just not to me.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Waah! Now! Just now!\n",
-                "I was just about to reel it in!\r",
+                "Waah! I was just about to reel it in!\n",
                 "...Right. You again!\r"
             ]
         }

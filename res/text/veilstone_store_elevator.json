@@ -3,11 +3,7 @@
   "messages": [
     {
       "id": "VeilstoneStoreElevator_Text_Hello",
-      "en_US": [
-        "Hello, thank you for shopping\n",
-        "with us today.\r",
-        "To which floor may I take you?"
-      ]
+      "en_US": "Hello! To which floor may I take you?"
     },
     {
       "id": "VeilstoneStoreElevator_Text_LookForward",
@@ -15,17 +11,11 @@
     },
     {
       "id": "VeilstoneStoreElevator_Text_GoingUp",
-      "en_US": [
-        "Certainly.\n",
-        "Elevator going up.\r"
-      ]
+      "en_US": "Elevator going up.\r"
     },
     {
       "id": "VeilstoneStoreElevator_Text_GoingDown",
-      "en_US": [
-        "Certainly.\n",
-        "Elevator going down.\r"
-      ]
+      "en_US": "Elevator going down.\r"
     },
     {
       "id": "VeilstoneStoreElevator_Text_SameFloor",

@@ -66,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I don’t reminisce over yesterday.\n",
-                "I don’t think about tomorrow.\f",
-                "I only live today to the fullest.\f",
-                "That’s my policy!\n"
+                "No yesterday, no tomorrow. I live for\n",
+                "today!\n"
             ]
         },
         {

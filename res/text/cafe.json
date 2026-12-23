@@ -4,23 +4,15 @@
     {
       "id": "Cafe_Text_CustomersWantToBattle",
       "en_US": [
-        "Howdy, traveler!\r",
-        "Some of our customers are rowdy\n",
-        "types that want to battle.\r",
-        "Do what you will with them.\n",
-        "I don’t mind."
+        "Howdy! Some customers may want to\n",
+        "battle. I don’t mind."
       ]
     },
     {
       "id": "Cafe_Text_MoomooMilk500ABottle",
       "en_US": [
-        "How are ya doing?\n",
-        "Whatcha having?\r",
-        "Course, all we ever have is\n",
-        "Moomoo Milk.\r",
-        "Moomoo Milk, $500 a bottle.\r",
-        "Would you like to add some to your\n",
-        "traveling supplies?"
+        "All we ever have is Moomoo Milk, $500 a\n",
+        "bottle. Would you like some?"
       ]
     },
     {
@@ -47,11 +39,8 @@
     {
       "id": "Cafe_Text_AllRightThen",
       "en_US": [
-        "All right, then.\r",
-        "I should tell you, it’s not that we\n",
-        "can only get Moomoo Milk. No.\r",
-        "We choose to serve only Moomoo Milk.\n",
-        "We’re very particular about it."
+        "All right. We’re very particular about\n",
+        "serving only Moomoo Milk."
       ]
     },
     {
@@ -76,21 +65,15 @@
     {
       "id": "Cafe_Text_SeenPsyduckHuddledOutside",
       "en_US": [
-        "Youngster, you’ve seen the\n",
-        "PSYDUCK huddled outside?\r",
-        "PSYDUCK are Pokémon that suffer from\n",
-        "chronic headaches...\r",
-        "I’m afraid we’ll have to wait for them\n",
-        "to get better."
+        "The PSYDUCK outside have headaches.\n",
+        "We’ll have to wait."
       ]
     },
     {
       "id": "Cafe_Text_RelievedPsyduckOfHeadaches",
       "en_US": [
-        "Well, well! So I hear you’ve relieved\n",
-        "the PSYDUCK of their headaches.\r",
-        "The person who gave you the\n",
-        "SecretPotion must be quite the Trainer!"
+        "You cured the PSYDUCK! Whoever gave\n",
+        "you that potion must be good!"
       ]
     }
   ]

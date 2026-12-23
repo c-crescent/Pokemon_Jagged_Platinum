@@ -81,19 +81,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Pokémon and numbers...\n",
-                "Who cares about that stuff?\r",
-                "Winning is what’s important.\n",
-                "Numbers aren’t everything.\n"
+                "Pokémon and numbers... Who cares?\n",
+                "Winning is what matters.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Pokémon battles aren’t decided by\n",
-                "numbers.\r",
-                "It’s the bond you share with your\n",
-                "Pokémon that decides outcomes!\r"
+                "Your bond with your Pokémon decides\n",
+                "battles, not numbers!\r"
             ]
         }
     ]

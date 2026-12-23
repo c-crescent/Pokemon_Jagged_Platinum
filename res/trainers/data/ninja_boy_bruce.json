@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I am one of the Ninja Trio!\n",
-                "Being discovered means I must battle!\r",
-                "But how did you discover me?\n",
-                "Don’t tell me you’re a ninja, too!\r"
+                "I am one of the Ninja Trio! You\n",
+                "discovered me, so I must battle!\r"
             ]
         },
         {
@@ -75,9 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You should join us so we can form\n",
-                "the Ninja Quartet!\r",
-                "Anyway, let’s battle!\r"
+                "Join us as the Ninja Quartet! Anyway,\n",
+                "let’s battle!\r"
             ]
         }
     ]

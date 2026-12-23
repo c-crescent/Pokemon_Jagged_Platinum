@@ -66,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Mt. Coronet...\r",
-                "I might be just a grunt, but even I\n",
-                "can tell it has a weird energy!\n"
+                "Even a grunt like me can feel Mt.\n",
+                "Coronet’s weird energy!\n"
             ]
         }
     ]

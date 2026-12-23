@@ -41,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Gahahaha! You’re just a little kid!\r",
-                "How’re you supposed to beat a big\n",
-                "man like me?\r"
+                "Gahahaha! How’s a little kid supposed\n",
+                "to beat me?\r"
             ]
         },
         {
@@ -56,9 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Wow, you’re sure impressive!\r",
-                "I guess it makes no difference if\n",
-                "you’re young or old in battles.\n"
+                "Wow, impressive! Age makes no\n",
+                "difference in battles.\n"
             ]
         },
         {

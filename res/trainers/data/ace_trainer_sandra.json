@@ -81,17 +81,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I suddenly remembered what it was \n",
-                "like when I had my first battle.\r",
-                "I wonder why that would be?\n"
+                "That reminded me of my first battle. I\n",
+                "wonder why?\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "When eyes meet...\n",
-                "That’s when a battle starts!\f",
-                "That’s what makes us Trainers!\r"
+                "When Trainers’ eyes meet, a battle\n",
+                "starts!\r"
             ]
         }
     ]

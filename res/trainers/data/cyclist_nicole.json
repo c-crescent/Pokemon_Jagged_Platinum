@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The both of us are on Bikes, and we\n",
-                "both have Pokémon!\r",
-                "I can’t let you get the better of me!\r"
+                "We both have Bikes and Pokémon! You\n",
+                "won’t get the better of me!\r"
             ]
         },
         {

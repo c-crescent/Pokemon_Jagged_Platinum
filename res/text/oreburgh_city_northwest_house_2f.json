@@ -4,35 +4,26 @@
     {
       "id": "OreburghCityNorthwestHouse2F_Text_GivingNicknamesIsTheWayToGo",
       "en_US": [
-        "Giving nicknames to Pokémon is\n",
-        "the way to go.\r",
-        "It makes you feel as if they’re your\n",
-        "very own."
+        "Nicknames make Pokémon feel like\n",
+        "your very own."
       ]
     },
     {
       "id": "OreburghCityNorthwestHouse2F_Text_HeNamedPsyduckYellow",
       "en_US": [
-        "But he named our PSYDUCK “Yellow”\n",
-        "just because of its color...\r",
-        "I don’t understand the logic behind\n",
-        "that at all."
+        "He named our PSYDUCK “Yellow.” I\n",
+        "don’t get it."
       ]
     },
     {
       "id": "OreburghCityNorthwestHouse2F_Text_HereTakeThis",
-      "en_US": [
-        "Are you catching Pokémon?\n",
-        "Here, take this if you’d like.\r"
-      ]
+      "en_US": "Catching Pokémon? Here, take this.\r"
     },
     {
       "id": "OreburghCityNorthwestHouse2F_Text_DuskBallIsDesignedForDarkness",
       "en_US": [
-        "The Dusk Ball is a Poké Ball designed\n",
-        "for use in darkness.\r",
-        "It works better if you use it at\n",
-        "night or in a cave."
+        "The Dusk Ball works better at night\n",
+        "or in a cave."
       ]
     },
     {

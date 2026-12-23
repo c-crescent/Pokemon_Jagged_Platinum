@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You don’t have an inkling of what\n",
-                "Team Galactic is trying to achieve!\r",
-                "Of course, they don’t tell a grunt\n",
-                "like me anything, either... But still!\n"
+                "You don’t know what we’re after! They\n",
+                "don’t tell me, either... But still!\n"
             ]
         }
     ]

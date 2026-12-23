@@ -54,10 +54,7 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": [
-                "Poof!\r",
-                "You’ve got a good eye spotting me!\r"
-            ]
+            "en_US": "Poof! You’ve got a good eye!\r"
         },
         {
             "type": "TRMSG_DEFEAT",
@@ -75,10 +72,7 @@
         },
         {
             "type": "TRMSG_REMATCH",
-            "en_US": [
-                "Poof!\r",
-                "You saw through my camouflage again!\r"
-            ]
+            "en_US": "Poof! You saw through me again!\r"
         }
     ]
 }

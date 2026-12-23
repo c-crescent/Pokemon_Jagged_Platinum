@@ -512,7 +512,6 @@ PastoriaCity_OnFrame_ExitGym:
     Message PastoriaCity_Text_ListenKid
     ApplyMovement LOCALID_CRASHER_WAKE, PastoriaCity_Movement_CrasherWakeWalkOnSpotSouth
     WaitMovement
-    Message PastoriaCity_Text_YouDontNeedMe
     BufferRivalName 0
     Message PastoriaCity_Text_TheresTroubleBrewing
     ApplyMovement LOCALID_CRASHER_WAKE, PastoriaCity_Movement_CrasherWakeWalkOnSpotEast

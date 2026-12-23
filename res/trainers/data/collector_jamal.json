@@ -52,19 +52,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If you’re trying to find the Pokémon\n",
-                "you want, you need to go everywhere!\r",
-                "Not just east and west, either.\n",
-                "South and north are important, too!"
+                "To find the Pokémon you want, go\n",
+                "everywhere!"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "For my favorite Pokémon, I’ll go\n",
-                "east, west, or any which way!\r",
-                "...Saying that, I’ve been wandering\n",
-                "around here all this time.\r"
+                "I’ll go anywhere for my favorite\n",
+                "Pokémon! ...But I’m still here.\r"
             ]
         }
     ]

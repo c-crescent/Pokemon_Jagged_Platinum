@@ -55,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "For the sake of my collection, I\n",
-                "take on people I know I can’t beat.\f",
-                "That’s what a Collector does.\r"
+                "For my collection, I even battle people\n",
+                "I can’t beat.\r"
             ]
         },
         {
@@ -70,18 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I take pride in having Pokémon that\n",
-                "others don’t.\r",
-                "Oh, I’m also proud about winning second\n",
-                "prize in one of Jubilife TV’s drawings.\n"
+                "I’m proud of having rare Pokémon, and\n",
+                "of my TV drawing prize!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "For the sake of my collection, I\n",
-                "keep battling people I can’t beat.\r",
-                "That’s what a Collector does.\r"
+                "For my collection, I keep battling\n",
+                "people I can’t beat.\r"
             ]
         }
     ]

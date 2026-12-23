@@ -83,18 +83,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Seeing a Pokémon use Surf to carry you\n",
-                "out on the sea...\r",
-                "It strikes an emotional chord with me\n",
-                "somewhere deep down.\n"
+                "Seeing Pokémon surf strikes a chord\n",
+                "with me.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "The rough seas almost drowned...\n",
-                "...I mean, sculpted this awesome body!\r",
-                "Let my chiseled physique inspire you!\r"
+                "The rough seas almost drowned... I\n",
+                "mean, sculpted me!\r"
             ]
         }
     ]

@@ -1476,6 +1476,10 @@ static BOOL ScrCmd_CloseMessage(ScriptContext *ctx)
     Window *window = FieldSystem_GetScriptMemberPtr(fieldSystem, SCRIPT_MANAGER_WINDOW);
     u8 *isMsgBoxOpen = FieldSystem_GetScriptMemberPtr(fieldSystem, SCRIPT_MANAGER_IS_MSG_BOX_OPEN);
 
+    if (*isMsgBoxOpen == FALSE) {
+        return FALSE;
+    }
+
     Window_EraseMessageBox(window, FALSE);
     Window_Remove(window);
 
@@ -1488,6 +1492,10 @@ static BOOL ScrCmd_CloseMessageWithoutErasing(ScriptContext *ctx)
     FieldSystem *fieldSystem = ctx->fieldSystem;
     Window *window = FieldSystem_GetScriptMemberPtr(fieldSystem, SCRIPT_MANAGER_WINDOW);
     u8 *isMsgBoxOpen = FieldSystem_GetScriptMemberPtr(fieldSystem, SCRIPT_MANAGER_IS_MSG_BOX_OPEN);
+
+    if (*isMsgBoxOpen == FALSE) {
+        return FALSE;
+    }
 
     Window_Remove(window);
 

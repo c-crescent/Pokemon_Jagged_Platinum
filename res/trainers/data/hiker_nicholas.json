@@ -76,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’ve lost my way again...\r",
-                "Yes, it’s me again with no sense of\n",
-                "direction...\r"
+                "I’ve lost my way again... Yes, it’s\n",
+                "me...\r"
             ]
         }
     ]

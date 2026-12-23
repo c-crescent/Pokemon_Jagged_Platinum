@@ -73,9 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Yo! I remember how our battle was a\n",
-                "good change of pace before.\r",
-                "Let’s have another quick battle!\r"
+                "Yo! Our battle was a good break. Let’s\n",
+                "have another!\r"
             ]
         }
     ]

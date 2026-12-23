@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey there, little Trainer!\n",
-                "You’re famous among Team Galactic.\r",
-                "The order has been issued--we get\n",
-                "a promotion if we put you down!\r"
+                "Hey there, famous kid! We get a\n",
+                "promotion for beating you!\r"
             ]
         },
         {
@@ -68,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "What’s so special about you anyway?\r",
-                "You’re just like any other little kid\n",
-                "Trainer you can find anywhere!"
+                "What’s so special about you? You’re\n",
+                "just another kid!"
             ]
         }
     ]

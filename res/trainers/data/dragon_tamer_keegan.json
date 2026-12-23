@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Dragon Pokémon are sacred beings...\n",
-                "That’s what my master taught me.\r",
-                "And now I’ll prove it to you!\r"
+                "Dragon Pokémon are sacred beings. I’ll\n",
+                "prove it!\r"
             ]
         },
         {
@@ -85,19 +84,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It’s not good enough for a Pokémon\n",
-                "to just be tough.\r",
-                "It’s not good enough for a Trainer\n",
-                "to just work hard.\r",
-                "Both have to grow together!"
+                "A Pokémon and its Trainer have to grow\n",
+                "together!"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "This time we’ll get it right!\r",
-                "Marvel at the exquisite combination of\n",
-                "my Pokémon and myself!\r"
+                "This time, marvel at the bond between\n",
+                "me and my Pokémon!\r"
             ]
         }
     ]

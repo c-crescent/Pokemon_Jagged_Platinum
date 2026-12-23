@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’ve worked so hard to get here.\n",
-                "You should be proud of yourself!\r",
-                "And now, I’ll send you packing home\n",
-                "with only that happy thought!\r"
+                "You’ve worked hard to get here. Now\n",
+                "I’ll send you packing!\r"
             ]
         },
         {
@@ -71,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "We couldn’t stop you...\n",
-                "We’ll be discarded as useless...\r",
-                "Our boss is ruthless that way...\n"
+                "Our ruthless boss will discard us as\n",
+                "useless...\n"
             ]
         }
     ]

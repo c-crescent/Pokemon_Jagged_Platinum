@@ -69,19 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You can find the same kinds of\n",
-                "Pokémon in all sorts of places.\r",
-                "There’s no law saying a Hiker can’t\n",
-                "go searching off in the mountains!\n"
+                "The same Pokémon live in all sorts of\n",
+                "places.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "If you meet someone in the mountains,\n",
-                "they’re no longer strangers.\r",
-                "Meet them twice, and they’re your\n",
-                "friend!\r"
+                "Meet twice in the mountains, and you’re\n",
+                "friends!\r"
             ]
         }
     ]

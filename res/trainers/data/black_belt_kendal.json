@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "So, I’m gonna try and shatter steel!\r",
-                "I wonder how many more years it\n",
-                "would take for me to do that?\n"
+                "I’m gonna shatter steel! I wonder how\n",
+                "many years it’ll take?\n"
             ]
         }
     ]

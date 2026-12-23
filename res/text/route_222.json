@@ -4,33 +4,22 @@
     {
       "id": "Route222_Text_IGiveTMFling",
       "en_US": [
-        "The only items you ever throw are\n",
-        "Poké Balls!\r",
-        "But is that true?!\n",
-        "I want people to think about that.\r",
-        "That’s why I give away the Technical\n",
-        "Machine Fling.\r"
+        "Think only Poké Balls are for\n",
+        "throwing? Try the TM Fling!\r"
       ]
     },
     {
       "id": "Route222_Text_ExplainFling",
       "en_US": [
-        "Using that move, the Pokémon hurls\n",
-        "whatever item it’s holding at the foe.\r",
-        "The move’s effect depends on what\n",
-        "item is hurled.\r",
-        "Remember, the move Fling fails if the\n",
-        "Pokémon isn’t holding anything."
+        "Fling hurls the held item, and its\n",
+        "effect depends on the item."
       ]
     },
     {
       "id": "Route222_Text_CatchingMadeMeHappy",
       "en_US": [
-        "When I first started fishing, catching\n",
-        "anything made me happy.\r",
-        "But those days are long gone now...\r",
-        "Now I get annoyed if I can’t beat my\n",
-        "record by even an inch..."
+        "I used to love any catch. Now I only\n",
+        "want to beat my record..."
       ]
     },
     {

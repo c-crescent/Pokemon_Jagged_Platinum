@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Huh? Are you lost too?\n",
-                "No? It doesn’t matter.\f",
-                "Let’s have a quick Pokémon battle!\r"
+                "Are you lost too? No? Let’s have a\n",
+                "quick battle anyway!\r"
             ]
         },
         {
@@ -71,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I got separated from my friends...\r",
-                "I’ve got my Pokémon with me, so I’m\n",
-                "OK, but...\n"
+                "I lost my friends... My Pokémon are with\n",
+                "me, but...\n"
             ]
         }
     ]

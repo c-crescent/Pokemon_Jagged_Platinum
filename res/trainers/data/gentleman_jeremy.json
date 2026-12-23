@@ -57,10 +57,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Hahaha! I was invited by the master of\n",
-                "the Pokémon Mansion.\r",
-                "He’s promised to show me through\n",
-                "his prized garden of Pokémon.\n"
+                "The Pokémon Mansion’s master will show\n",
+                "me his garden.\n"
             ]
         },
         {

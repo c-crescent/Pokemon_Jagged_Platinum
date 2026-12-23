@@ -81,11 +81,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Once you emerge from Victory Road,\n",
-                "the Pokémon League lies directly\f",
-                "ahead...\r",
-                "But many Trainers fail to ever find\n",
-                "their way on Victory Road...\n"
+                "The Pokémon League is just past\n",
+                "Victory Road, but many get lost here...\n"
             ]
         }
     ]

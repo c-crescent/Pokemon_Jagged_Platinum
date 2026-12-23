@@ -20,32 +20,20 @@
     {
       "id": "SpearPillarDistorted_Text_SorryITookSoLong",
       "en_US": [
-        "Cynthia: I’m sorry I took so long.\r",
-        "I think I finally found the answer\n",
-        "from studying the myths.\r",
-        "When this world was made, DIALGA and\n",
-        "PALKIA appeared.\r",
-        "Apparently, there was one more Pokémon\n",
-        "that appeared at the same time.\r",
-        "A Pokémon with as much power as DIALGA\n",
-        "and PALKIA...\r",
-        "But also one whose name was never to\n",
-        "be spoken--GIRATINA!\r",
-        "It’s said to lurk in another world...\n",
-        "A world on the opposite side of ours...\r",
-        "That’s what the shadow was.\n",
-        "It must have been GIRATINA.\r"
+        "Cynthia: I’m sorry I took so long. I\n",
+        "found the answer in the myths.\r",
+        "A third Pokémon, as powerful as DIALGA\n",
+        "and PALKIA: GIRATINA!\r",
+        "It lurks in a world on the opposite side\n",
+        "of ours.\r"
       ]
     },
     {
       "id": "SpearPillarDistorted_Text_WorldWillBeDestroyed",
       "en_US": [
-        "The pillars are distorting...\r",
-        "It’s because of that portal.\n",
-        "It’s joined us to the other world.\r",
-        "If it’s not closed, the distortion\n",
-        "will spread to Sinnoh and beyond...\r",
-        "Our world will be destroyed...\r"
+        "That portal joined the two worlds.\r",
+        "If it’s not closed, our world will be\n",
+        "destroyed...\r"
       ]
     },
     {
@@ -114,17 +102,15 @@
     {
       "id": "SpearPillarDistorted_Text_TimeEmanatesFromRift",
       "en_US": [
-        "An overwhelming feeling of time\n",
-        "emanates powerfully from this rift...\r",
-        "Where does it lead to?"
+        "A feeling of time emanates from this\n",
+        "rift..."
       ]
     },
     {
       "id": "SpearPillarDistorted_Text_SpaceEmanatesFromRift",
       "en_US": [
-        "An overwhelming feeling of space\n",
-        "emanates powerfully from this rift...\r",
-        "Where does it lead to?"
+        "A feeling of space emanates from this\n",
+        "rift..."
       ]
     }
   ]

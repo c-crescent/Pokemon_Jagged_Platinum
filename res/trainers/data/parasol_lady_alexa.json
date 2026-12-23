@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I want to show off my pretty parasol,\n",
-                "but it will get dirty in the rain.\r",
-                "Oh, such a big dilemma!\n"
+                "My pretty parasol will get dirty in the\n",
+                "rain. What a dilemma!\n"
             ]
         },
         {

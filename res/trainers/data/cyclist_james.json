@@ -48,9 +48,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Despite all the effort, I’m just spinning\n",
-                "my wheels...\r",
-                "It’s always that way with me!\n"
+                "I’m just spinning my wheels... It’s\n",
+                "always that way!\n"
             ]
         },
         {
@@ -63,9 +62,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "There you are!\r",
-                "I’ve been riding in this spot so I’d\n",
-                "get a rematch with you!\r"
+                "There you are! I’ve been riding here to\n",
+                "get a rematch!\r"
             ]
         }
     ]

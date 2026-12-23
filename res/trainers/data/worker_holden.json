@@ -55,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Well! It’s not often we get a visitor\n",
-                "like you to the ironworks!\r",
-                "Let’s mark the occasion with\n",
-                "a battle!\r"
+                "We rarely get visitors at the\n",
+                "ironworks! Let’s battle!\r"
             ]
         },
         {

@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Grass-type Pokémon can dole out\n",
-                "special attacks...\r",
-                "I won’t let you win easily!\r"
+                "My Grass types have special attacks.\n",
+                "You won’t win easily!\r"
             ]
         },
         {
@@ -71,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Oh, that’s right...\n",
-                "A hint about the next Trainer...\r",
-                "In the middle of three trees.\n",
-                "That’s my hint. Good luck.\n"
+                "A hint about the next Trainer: the\n",
+                "middle of three trees.\n"
             ]
         }
     ]

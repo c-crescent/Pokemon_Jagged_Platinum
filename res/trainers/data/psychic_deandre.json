@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A battle is a clash of willpower!\r",
-                "The one who wants the win the most\n",
-                "will emerge the victor!\r"
+                "The one who wants the win the most will\n",
+                "be the victor!\r"
             ]
         },
         {
@@ -68,11 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Psychic power...\r",
-                "I know it isn’t easy to believe in\n",
-                "something that you can’t see.\r",
-                "But love, friendship...\n",
-                "You can’t see those, either.\n"
+                "You can’t see psychic power, or love,\n",
+                "or friendship.\n"
             ]
         }
     ]

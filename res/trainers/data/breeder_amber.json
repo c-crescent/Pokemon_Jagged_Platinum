@@ -83,9 +83,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The best way to raise Pokémon?\r",
-                "...Hmm, when it comes right down to it,\n",
-                "isn’t it all about love?\n"
+                "The best way to raise Pokémon? Isn’t it\n",
+                "all about love?\n"
             ]
         },
         {

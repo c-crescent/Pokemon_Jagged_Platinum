@@ -4,16 +4,15 @@
     {
       "id": "TwinleafTownRivalHouse2F_Text_TakeBagAndJournal",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...I’d better take\n",
-        "my Bag and Journal, too...\r"
+        "{STRVAR_1 3, 0, 0}: I’d better take my Bag\n",
+        "and Journal, too...\r"
       ]
     },
     {
       "id": "TwinleafTownRivalHouse2F_Text_WaitingOnTheRoad",
       "en_US": [
-        "Oh, hey, {STRVAR_1 3, 0, 0}!\r",
-        "I’ll be waiting on the road!\n",
-        "It’s a $10 million fine if you’re late!\r"
+        "Oh, hey, {STRVAR_1 3, 0, 0}! I’ll be waiting on\n",
+        "the road!\r"
       ]
     },
     {
@@ -27,11 +26,8 @@
       "id": "TwinleafTownRivalHouse2F_Text_PCAdventureRules",
       "en_US": [
         "{STRVAR_1 3, 0, 0} checked the PC screen.\r",
-        "Adventure Rule No. 1\n",
-        "The X Button opens the menu!\r",
-        "Adventure Rule No. 2\n",
-        "Record your progress with SAVE.\r",
-        "There is nothing else on here..."
+        "The X Button opens the menu! Record\n",
+        "your progress with SAVE."
       ]
     }
   ]

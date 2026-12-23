@@ -66,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "!\r",
-                "Yank your fishing rod when that\n",
-                "appears. That’s how you fish.\n"
+                "Yank your fishing rod when “!” appears.\n",
+                "That’s how you fish.\n"
             ]
         },
         {

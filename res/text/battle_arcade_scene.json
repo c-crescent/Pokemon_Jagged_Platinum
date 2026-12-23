@@ -362,109 +362,78 @@
     {
       "id": "BattleArcadeScene_Text_SoloImmuneToPoison",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s Pokémon will enter the\n",
-        "match poisoned...\r",
-        "Oh! A lucky break!\r",
-        "{STRVAR_1 3, 0, 0} has no Pokémon that can\n",
-        "be poisoned!"
+        "{STRVAR_1 3, 0, 0}’s Pokémon would start\n",
+        "poisoned... But none of them can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_MultiImmuneToPoison",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s and {STRVAR_1 3, 1, 0}’s\n",
-        "Pokémon will begin poisoned...\r",
-        "Oh! A lucky break!\r",
-        "Neither of them has a Pokémon that\n",
-        "can be poisoned!"
+        "Both teams would start poisoned... But\n",
+        "neither has a Pokémon that can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_SoloImmuneToParalysis",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s Pokémon will enter the\n",
-        "match paralyzed...\r",
-        "Oh! A lucky break!\r",
-        "{STRVAR_1 3, 0, 0} has no Pokémon that can\n",
-        "be paralyzed!"
+        "{STRVAR_1 3, 0, 0}’s Pokémon would start\n",
+        "paralyzed... But none of them can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_MultiImmuneToParalysis",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s and {STRVAR_1 3, 1, 0}’s\n",
-        "Pokémon will begin paralyzed...\r",
-        "Oh! A lucky break!\r",
-        "Neither of them has a Pokémon that\n",
-        "can be paralyzed!"
+        "Both teams would start paralyzed...\n",
+        "But neither has a Pokémon that can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_SoloImmuneToBurn",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s Pokémon will enter the\n",
-        "match burned...\r",
-        "Oh! A lucky break!\r",
-        "{STRVAR_1 3, 0, 0} has no Pokémon that can\n",
-        "be burned!"
+        "{STRVAR_1 3, 0, 0}’s Pokémon would start\n",
+        "burned... But none of them can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_MultiImmuneToBurn",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s and {STRVAR_1 3, 1, 0}’s\n",
-        "Pokémon will begin burned...\r",
-        "Oh! A lucky break!\r",
-        "Neither of them has a Pokémon that\n",
-        "can be burned!"
+        "Both teams would start burned... But\n",
+        "neither has a Pokémon that can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_SoloImmuneToSleep",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s Pokémon will enter the\n",
-        "match asleep...\r",
-        "Oh! A lucky break!\r",
-        "{STRVAR_1 3, 0, 0} has no Pokémon that can\n",
-        "be made to sleep!"
+        "{STRVAR_1 3, 0, 0}’s Pokémon would start\n",
+        "asleep... But none of them can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_MultiImmuneToSleep",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s and {STRVAR_1 3, 1, 0}’s\n",
-        "Pokémon will begin asleep...\r",
-        "Oh! A lucky break!\r",
-        "Neither of them has a Pokémon that\n",
-        "can be made to sleep!"
+        "Both teams would start asleep... But\n",
+        "neither has a Pokémon that can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_SoloImmuneToFreeze",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s Pokémon will enter the\n",
-        "match frozen...\r",
-        "Oh! A lucky break!\r",
-        "{STRVAR_1 3, 0, 0} has no Pokémon that can\n",
-        "be frozen!"
+        "{STRVAR_1 3, 0, 0}’s Pokémon would start\n",
+        "frozen... But none of them can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_MultiImmuneToFreeze",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s and {STRVAR_1 3, 1, 0}’s\n",
-        "Pokémon will begin frozen...\r",
-        "Oh! A lucky break!\r",
-        "Neither of them has a Pokémon that\n",
-        "can be frozen!"
+        "Both teams would start frozen... But\n",
+        "neither has a Pokémon that can be!"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_BPEarned",
       "en_US": [
-        "You have cleared your seventh battle!\n",
-        "Congratulations!\r",
-        "You have earned BP as your prize!\r"
+        "Seven wins in a row! Congratulations!\n",
+        "Here is your BP!\r"
       ]
     },
     {
@@ -477,10 +446,7 @@
     },
     {
       "id": "BattleArcadeScene_Text_ReturnItems",
-      "en_US": [
-        "We will return any items we were holding\n",
-        "for you.\r"
-      ]
+      "en_US": "Here are the items we held for you.\r"
     },
     {
       "id": "BattleArcadeScene_Text_Saving2",
@@ -512,76 +478,43 @@
     {
       "id": "BattleArcadeScene_Text_ArcadeStarApproaching",
       "en_US": [
-        "Congratulations, Trainer!\r",
-        "In recognition of your outstanding\n",
-        "skill, our Frontier Brain is demanding\f",
-        "a match with you.\r",
-        "So, your next match is against the\n",
-        "Arcade Star; no ifs or buts!\r",
+        "Our Frontier Brain, the Arcade Star,\n",
+        "demands a match with you!\r",
         "Are you ready?\r"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_DahliaIntro",
       "en_US": [
-        "Dahlia: No need to worry. ♫\n",
-        "Let chance do what it does.\r",
-        "Like surprises from the game board,\n",
-        "life goes through twists and turns.\r",
-        "No need to worry. ♫\n",
-        "Things will go as they will.\r",
-        "But, enough of that.\n",
-        "I know one thing for certain.\r",
-        "You have arrived here not merely\n",
-        "because you were lucky.\r",
-        "Let us not waste any time.\n",
-        "I wish to test your skills myself!\r"
+        "Dahlia: No need to worry. ♫ Let chance\n",
+        "do what it does.\r",
+        "But luck alone didn’t bring you here. I\n",
+        "wish to test your skills!\r"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_DahliaIntroGold",
       "en_US": [
-        "Dahlia: No need to worry. ♫\n",
-        "Let chance do what it does.\r",
-        "Like surprises from the game board,\n",
-        "life goes through twists and turns.\r",
-        "No need to worry. ♫\n",
-        "Things will go as they will.\r",
-        "But, enough of that.\n",
-        "You are proving yourself incredible.\r",
-        "Are you incredible because you are so\n",
-        "lucky you shrug off bad luck entirely?\r",
-        "Or, are you so incredibly talented to\n",
-        "not be swayed by luck, good or bad?\r",
-        "I wish to see for myself what brought\n",
-        "you to me today!\r"
+        "Dahlia: No need to worry. ♫ Let chance\n",
+        "do what it does.\r",
+        "Is it luck or talent that brought you\n",
+        "back? I wish to see for myself!\r"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_BeatDahlia",
       "en_US": [
-        "Dahlia: How fabulous of you!\r",
-        "Your love of Pokémon shone through,\n",
-        "and, in turn, your Pokémon believed\f",
-        "in you.\r",
-        "That is why you handled everything\n",
-        "thrown your way splendidly.\r",
-        "A most wonderful victory it was!\r"
+        "Dahlia: How fabulous! Your bond with\n",
+        "your Pokémon handled everything!\r"
       ]
     },
     {
       "id": "BattleArcadeScene_Text_BeatDahliaGold",
       "en_US": [
-        "Dahlia: Truly, it was so very fabulous\n",
-        "of all of you!\r",
-        "Bad luck, you cast aside, and good\n",
-        "luck, you netted.\r",
-        "That you did so is evidence of your\n",
-        "abilities.\r",
-        "By defeating me, Dahlia, you have\n",
-        "proven your mastery brilliantly!\r",
-        "I am sincerely happy for having this\n",
-        "battle against you!\r"
+        "Dahlia: Truly fabulous! You cast aside\n",
+        "bad luck and netted the good!\r",
+        "You have proven your mastery\n",
+        "brilliantly!\r"
       ]
     }
   ]

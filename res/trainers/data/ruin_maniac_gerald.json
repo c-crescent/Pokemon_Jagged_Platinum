@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "In deep tunnels and caves, there’re\n",
-                "a couple things you’re sure to see.\r",
-                "ZUBAT and Ruin Maniacs!\r"
+                "Caves always have ZUBAT and Ruin\n",
+                "Maniacs!\r"
             ]
         },
         {
@@ -71,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’ve scoured every inch of this\n",
-                "place... Most of it while I was lost.\r",
-                "Anyway, if there’s one thing I can\n",
-                "say, this place can’t be called ruins!\n"
+                "I’ve scoured this place, mostly while\n",
+                "lost. It’s no ruin!\n"
             ]
         }
     ]

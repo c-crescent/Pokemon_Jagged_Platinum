@@ -67,9 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The mythical Pokémon that sleeps\n",
-                "deep in a volcano...\r",
-                "Could it be a dragon Pokémon?\n"
+                "The mythical Pokémon asleep in a\n",
+                "volcano... Is it a dragon?\n"
             ]
         }
     ]

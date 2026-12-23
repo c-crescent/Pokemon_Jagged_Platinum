@@ -66,18 +66,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Aww!\n",
-                "Why did you beat me?!\r",
-                "I hope you get so lost in Wayward Cave\n",
-                "you cry! Boo-hoo-hoo!\n"
+                "Aww! I hope you get lost in Wayward\n",
+                "Cave! Boo-hoo-hoo!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I had to get my revenge on you.\r",
-                "I trained my Pokémon while wandering\f",
-                "lost in Wayward Cave!\r"
+                "I trained while lost in Wayward Cave to\n",
+                "get my revenge!\r"
             ]
         }
     ]

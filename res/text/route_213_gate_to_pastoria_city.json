@@ -4,10 +4,8 @@
     {
       "id": "Route213GateToPastoriaCity_Text_FootprintsInSand",
       "en_US": [
-        "Footprints are left in the sand\n",
-        "when you walk on a beach.\r",
-        "Pokémon seem to enjoy leaving\n",
-        "footprints as much as people."
+        "Pokémon leave footprints in the\n",
+        "sand, too."
       ]
     },
     {
@@ -20,21 +18,15 @@
     {
       "id": "Route213GateToPastoriaCity_Text_YouKnow",
       "en_US": [
-        "I guess you’re someone who’s in the\n",
-        "know.\r",
-        "I hear it’s a fun place with facilities\n",
-        "for battling through under different\f",
-        "sets of rules."
+        "I hear it’s a fun place for battling\n",
+        "under special rules."
       ]
     },
     {
       "id": "Route213GateToPastoriaCity_Text_YouDontKnow",
       "en_US": [
-        "I guess you’re someone who’s kind of\n",
-        "out of the loop.\r",
-        "I hear it’s a fun place with facilities\n",
-        "for battling consecutively under\f",
-        "different sets of rules."
+        "I hear it’s a fun place for battling\n",
+        "under special rules."
       ]
     }
   ]

@@ -63,10 +63,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You can’t avoid bug Pokémon ever in\n",
-                "the forest.\r",
-                "I didn’t have any Antidotes with me,\n",
-                "either. It was the worst!\n"
+                "The forest is full of bug Pokémon, and I\n",
+                "had no Antidotes!\n"
             ]
         }
     ]

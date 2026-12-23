@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Outdoor fishing for the win!\r",
-                "Shouting doesn’t help my fishing any,\n",
-                "but shout I must!\r"
+                "Outdoor fishing for the win! Shout I\n",
+                "must!\r"
             ]
         },
         {

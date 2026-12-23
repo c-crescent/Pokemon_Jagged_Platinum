@@ -57,34 +57,27 @@
     {
       "id": "VeilstoneStore2F_Text_GivingHPUpToKricketot",
       "en_US": [
-        "I’m going to give an HP Up to\n",
-        "my KRICKETOT.\r",
-        "This is going to raise its HP, huh?"
+        "This HP Up will raise my KRICKETOT’s\n",
+        "HP!"
       ]
     },
     {
       "id": "VeilstoneStore2F_Text_GettingTheCarbos",
       "en_US": [
-        "I’m getting the Carbos!\n",
-        "I should get a Protein instead, maybe.\f",
-        "But Iron’s not bad, either."
+        "Carbos, Protein, or Iron... I can’t\n",
+        "decide!"
       ]
     },
     {
       "id": "VeilstoneStore2F_Text_GivingCounterAppAsPromotion",
       "en_US": [
-        "We’re giving away a Pokétch app for\n",
-        "free as a promotion.\r",
-        "I can give you the Counter app\n",
-        "over the counter. Would you like it?"
+        "We’re giving away the Counter app for\n",
+        "Pokétch. Would you like it?"
       ]
     },
     {
       "id": "VeilstoneStore2F_Text_HereYouGo",
-      "en_US": [
-        "OK, here you go.\n",
-        "Go forth and count!\r"
-      ]
+      "en_US": "OK, here you go. Go forth and count!\r"
     },
     {
       "id": "VeilstoneStore2F_Text_IHopeCounterAppIsUseful",

@@ -69,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Sowing confusion among the foe is\n",
-                "one way a ninja battles.\r",
-                "A Pokémon can’t overcome its\n",
-                "confusion unless it switches out.\n"
+                "Ninjas sow confusion. Switch out a\n",
+                "confused Pokémon to cure it.\n"
             ]
         },
         {

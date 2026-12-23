@@ -70,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The higher up you slide from, the\n",
-                "more speed you’ll have to smash\f",
-                "those big snowballs.\n"
+                "Slide from higher up for the speed to\n",
+                "smash the big snowballs.\n"
             ]
         }
     ]

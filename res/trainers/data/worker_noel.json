@@ -63,12 +63,10 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I used to work here a long time\n",
-                "ago, before it shut down.\r",
-                "I worked at the ironworks near\n",
-                "Floaroma Town, too.\r",
-                "You might say I’m drawn by iron\n",
-                "as if by magnet!\n"
+                "I worked here before it shut down, and\n",
+                "at the ironworks, too.\r",
+                "You might say iron draws me like a\n",
+                "magnet!\n"
             ]
         }
     ]

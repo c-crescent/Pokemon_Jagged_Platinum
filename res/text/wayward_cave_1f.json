@@ -4,12 +4,8 @@
     {
       "id": "WaywardCave1F_Text_PleaseTakeMeToTheExit",
       "en_US": [
-        "I’m Mira...\r",
-        "I was catching Pokémon, and then\n",
-        "I got lost...\r",
-        "I’m so scared...\r",
-        "Please!\n",
-        "Please take me to the exit!\r"
+        "I’m Mira... I got lost... Please\n",
+        "take me to the exit!\r"
       ]
     },
     {
@@ -28,11 +24,7 @@
     },
     {
       "id": "WaywardCave1F_Text_ILikeYourName",
-      "en_US": [
-        "Trainer, your name is {STRVAR_1 3, 0, 0}?\r",
-        "My name is Mira.\n",
-        "I like your name!\r"
-      ]
+      "en_US": "You’re {STRVAR_1 3, 0, 0}? I’m Mira!\r"
     },
     {
       "id": "WaywardCave1F_Text_OhPlayerIWaitedALongTime",
@@ -44,10 +36,7 @@
     {
       "id": "WaywardCave1F_Text_TheresTheExit",
       "en_US": [
-        "Mira: Oh! There’s the exit!\r",
-        "I want to get tougher so I\n",
-        "won’t be such a scaredy-cat.\r",
-        "{STRVAR_1 3, 0, 0}, bye-bye!\n",
+        "Mira: The exit! {STRVAR_1 3, 0, 0}, bye-bye!\n",
         "Thank you!\r"
       ]
     },
@@ -66,28 +55,22 @@
     {
       "id": "WaywardCave1F_Text_ILikeHelpfulMoves",
       "en_US": [
-        "Mira: I like helpful Pokémon moves\n",
-        "like Growl and Minimize.\r",
-        "Those kinds of moves are my\n",
-        "favorites."
+        "Mira: I like helpful moves like Growl\n",
+        "and Minimize."
       ]
     },
     {
       "id": "WaywardCave1F_Text_EasyToGetConfused",
       "en_US": [
-        "Mira: This cave...\n",
-        "It’s so easy to get confused.\r",
-        "Do you know where we are?"
+        "Mira: I’m so confused. Do you know\n",
+        "where we are?"
       ]
     },
     {
       "id": "WaywardCave1F_Text_MiraWillTryLikeYou",
       "en_US": [
-        "Mira: {STRVAR_1 3, 0, 0}, did you get to be\n",
-        "so good because you’re always with\f",
-        "your Pokémon?\r",
-        "Yes! That has to be it!\n",
-        "Mira will try like you!"
+        "Mira: {STRVAR_1 3, 0, 0}, you’re good\n",
+        "because you love your Pokémon!"
       ]
     }
   ]

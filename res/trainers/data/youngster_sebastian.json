@@ -62,10 +62,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m about ready to challenge the\n",
-                "Pokémon Gym Leader.\r",
-                "But before I do, let me test my\n",
-                "strength on you again!\r"
+                "Before I challenge the Gym Leader, let\n",
+                "me battle you again!\r"
             ]
         }
     ]

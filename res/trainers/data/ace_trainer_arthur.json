@@ -56,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I want my Pokémon to get a taste of\n",
-                "the sweetness that is victory.\r",
-                "I can’t afford to lose this one!\r"
+                "I can’t lose! I want my Pokémon to\n",
+                "taste victory.\r"
             ]
         },
         {
@@ -71,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m sorry, my Pokémon team...\r",
-                "I promise, I’ll get better at this so\n",
-                "you can get a taste of victory!\n"
+                "I’m sorry, my Pokémon... I promise\n",
+                "you’ll taste victory one day!\n"
             ]
         }
     ]

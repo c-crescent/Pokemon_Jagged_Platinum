@@ -18,22 +18,15 @@
     {
       "id": "Route216House_Text_YouCanNapInBed",
       "en_US": [
-        "As you can see, the lodge is beat up.\r",
-        "You can do as you like--leave right \n",
-        "away, or nap in the bed.\n"
+        "The lodge is beat up, but feel free to\n",
+        "nap in the bed.\n"
       ]
     },
     {
       "id": "Route216House_Text_IDontHaveThickFat",
       "en_US": [
-        "I don’t have Thick Fat like some\n",
-        "Pokémon.\r",
-        "That’s why I’m bundled up in layers of\n",
-        "thick clothes.\r",
-        "Incidentally, do you know what the\n",
-        "ability Thick Fat does?\r",
-        "It halves the damage taken from Ice-\n",
-        "and Fire-type moves."
+        "The ability Thick Fat halves damage\n",
+        "from Ice and Fire moves."
       ]
     },
     {

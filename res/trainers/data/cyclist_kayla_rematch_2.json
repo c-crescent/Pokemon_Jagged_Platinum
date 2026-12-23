@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I had to get my revenge on you.\r",
-                "I trained my Pokémon while lost and\f",
-                "wandering in the Wayward Cave!\r"
+                "I trained while lost in Wayward Cave to\n",
+                "get my revenge!\r"
             ]
         },
         {

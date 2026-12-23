@@ -67,9 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I heard that really tough Pokémon\n",
-                "appear in Eterna Forest.\r",
-                "I need to be more prepared than this!\n"
+                "I need to be more prepared for Eterna\n",
+                "Forest’s tough Pokémon!\n"
             ]
         },
         {

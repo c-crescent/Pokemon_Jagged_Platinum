@@ -4,10 +4,8 @@
     {
       "id": "SpearPillarPalkia_Text_WillYouChallengePalkia",
       "en_US": [
-        "On the other side of the rift...\n",
-        "In a fantastically bizarre place...\f",
-        "It’s PALKIA!\r",
-        "Will you challenge PALKIA?"
+        "It’s PALKIA, beyond the rift! Will\n",
+        "you challenge it?"
       ]
     },
     {
@@ -17,9 +15,8 @@
     {
       "id": "SpearPillarPalkia_Text_SpaceEmanatesFromRift",
       "en_US": [
-        "An overwhelming feeling of space\n",
-        "powerfully emanates from this rift...\r",
-        "Where does it lead to?"
+        "A feeling of space emanates from\n",
+        "this rift..."
       ]
     },
     {

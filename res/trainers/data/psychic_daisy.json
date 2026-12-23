@@ -98,9 +98,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "What will you do after this?\r",
-                "Why don’t you decide for yourself?\n",
-                "It would be much more fun that way!\n"
+                "What next? It’s more fun if you decide\n",
+                "for yourself!\n"
             ]
         },
         {

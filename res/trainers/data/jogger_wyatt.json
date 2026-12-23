@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’ve been training so I can have\n",
-                "a rematch with you.\r",
-                "I’m OK to battle!\r"
+                "I’ve been training for our rematch.\n",
+                "Let’s battle!\r"
             ]
         }
     ]

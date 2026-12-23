@@ -66,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I toughened up my muscles from\n",
-                "honest work.\r",
-                "Pokémon have nothing on me!\n"
+                "Honest work gave me muscles. Pokémon\n",
+                "have nothing on me!\n"
             ]
         }
     ]

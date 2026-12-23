@@ -73,10 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "My bird Pokémon has such gorgeous\n",
-                "wings.\r",
-                "It must have been some sort of a\n",
-                "mistake that we lost last time!\r"
+                "With such gorgeous wings, losing must\n",
+                "have been a mistake!\r"
             ]
         }
     ]

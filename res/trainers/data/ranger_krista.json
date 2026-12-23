@@ -88,10 +88,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "What do you think of the Battle\n",
-                "Zone?\r",
-                "You’ve met so many Pokémon...\n",
-                "I’ve got to battle you again!\r"
+                "How do you like the Battle Zone? Let’s\n",
+                "battle again!\r"
             ]
         }
     ]

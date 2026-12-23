@@ -4,23 +4,17 @@
     {
       "id": "SolaceonTownEastHouse_Text_GiveUnownForSeals",
       "en_US": [
-        "The Pokémon in this town’s ruins look\n",
-        "like some kind of strange alphabet.\r",
-        "I think they’re really neat.\n",
-        "I’m too small to catch them, though.\r",
-        "Instead, I play with Seals to try\n",
-        "reading those weird letters.\r",
-        "If you can give me Pokémon that look\n",
-        "like letters, I’ll give you some Seals."
+        "The ruins have Pokémon that look like\n",
+        "letters!\r",
+        "Show me one, and I’ll give you some\n",
+        "Seals."
       ]
     },
     {
       "id": "SolaceonTownEastHouse_Text_PokemonLooksLikeMySeals",
       "en_US": [
-        "Oh, that {STRVAR_1 0, 0, 0} looks just like\n",
-        "my Seals!\r",
-        "I’ll give you a bunch of Seals that\n",
-        "look like it.\r"
+        "That {STRVAR_1 0, 0, 0} looks just like my\n",
+        "Seals! Here’s a bunch of them!\r"
       ]
     },
     {
@@ -30,9 +24,8 @@
     {
       "id": "SolaceonTownEastHouse_Text_TalkToMyMom",
       "en_US": [
-        "I wanted to give you some Seals,\n",
-        "but you don’t have a Seal Case!\r",
-        "You should talk to my mom!"
+        "You don’t have a Seal Case! You\n",
+        "should talk to my mom!"
       ]
     },
     {
@@ -45,33 +38,21 @@
     {
       "id": "SolaceonTownEastHouse_Text_YouDontHaveASealCase",
       "en_US": [
-        "You can customize Poké Balls by\n",
-        "affixing Seals on them.\r",
-        "Oh, you don’t have a Seal Case?\n",
-        "Well, here you go!\r"
+        "Seals let you customize Poké Balls.\n",
+        "Here’s a Seal Case!\r"
       ]
     },
     {
       "id": "SolaceonTownEastHouse_Text_NextSomeSeals",
-      "en_US": [
-        "Next, some Seals.\n",
-        "Here you go!\r"
-      ]
+      "en_US": "And some Seals. Here you go!\r"
     },
     {
       "id": "SolaceonTownEastHouse_Text_IllExplainHowSealsWork",
       "en_US": [
-        "I’ll explain how the Seals work.\n",
-        "You’ll need a Pokémon Center PC.\r",
-        "First, select your PC, then check the\n",
-        "heading “Ball Capsules” in the\f",
-        "PC menu.\r",
-        "Next, choose a Capsule and apply\n",
-        "Seals to it as you wish.\r",
-        "When you’re done, put the Capsule\n",
-        "on a Poké Ball.\r",
-        "You can see the results when you use\n",
-        "that Pokémon in battle."
+        "Pick “Ball Capsules” on a Pokémon\n",
+        "Center PC.\r",
+        "Apply Seals to a Capsule, then put it\n",
+        "on a Poké Ball."
       ]
     }
   ]

@@ -69,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "How much stronger did your Pokémon\n",
-                "become?\r",
-                "Let me check for you, OK?\r"
+                "How much stronger are your Pokémon?\n",
+                "Let me check, OK?\r"
             ]
         },
         {
