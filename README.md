@@ -23,6 +23,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
   boot, because the title screen that used to read it is no longer shown.
   - Soft reset (**L + R + Start + Select**) follows the same boot path and also
   skips the intro.
+- Choosing New Game when you already have a save asks, with a simple Yes/No, whether to replace it. The old save is only erased the first time you save in the new game.
 - All text now prints 3x faster at every text speed setting (Slow, Mid and Fast), including battle text and while A/B is held to speed text up.
 - Saving from the Start menu no longer asks for confirmation. The "saved the game" message no longer waits for the save jingle to finish.
 - Writing the save to the cartridge is faster: only the parts of the save that changed since the last save are rewritten, instead of the whole file. 

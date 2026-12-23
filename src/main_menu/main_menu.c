@@ -25,6 +25,7 @@
 #include "gx_layers.h"
 #include "heap.h"
 #include "main.h"
+#include "menu.h"
 #include "message.h"
 #include "message_util.h"
 #include "mystery_gift.h"
@@ -69,6 +70,10 @@ FS_EXTERN_OVERLAY(overlay98);
 #define OPTION_WINDOWS_BASE_TILE_START   (FOCUSED_OPTION_FRAME_BASE_TILE + STANDARD_WINDOW_TILE_COUNT)
 #define ALERT_WINDOW_FRAME_BASE_TILE     1
 #define ALERT_WINDOW_CONTENT_BASE_TILE   (ALERT_WINDOW_FRAME_BASE_TILE + 2 * STANDARD_WINDOW_TILE_COUNT)
+
+#define NEW_GAME_PROMPT_WIDTH     28
+#define NEW_GAME_PROMPT_HEIGHT    TEXT_LINES_TILES(5)
+#define NEW_GAME_YES_NO_BASE_TILE (ALERT_WINDOW_CONTENT_BASE_TILE + NEW_GAME_PROMPT_WIDTH * NEW_GAME_PROMPT_HEIGHT)
 
 #define WIRELESS_ICONS_TILES_OFFS     0x380
 #define WIRELESS_ICONS_TILES_ID_START ((4 << 12) + WIRELESS_ICONS_TILES_OFFS)
@@ -209,8 +214,9 @@ typedef struct MainMenuAppData {
     enum MainMenuAlertsState alertsState;
     BOOL alertsPending;
     int alertsDelay;
-    int alertDismissKeys;
     Window alertWindow;
+    Menu *newGameYesNoMenu;
+    BOOL newGameConfirmed;
     BOOL isNewGame;
     BOOL newAlerts;
     BOOL wfcUserInfoErasedMsgPending[1];
@@ -317,7 +323,17 @@ static MainMenuAlertTemplate sMainMenuAlerts[] = {
     [MAIN_MENU_ALERT_MYSTERY_GIFT_NO_DEX] = { .x = 4, .y = 4, .width = 24, .height = TEXT_LINES_TILES(8),     MainMenuAlerts_Text_MysteryGiftNoDex },
     [MAIN_MENU_ALERT_RANGER_MSG_OK]       = { .x = 4, .y = 1, .width = 24, .height = TEXT_LINES_TILES(9) + 4, MainMenuAlerts_Text_RangerLinkOk },
     [MAIN_MENU_ALERT_RANGER_MSG_NO_DEX]   = { .x = 4, .y = 3, .width = 24, .height = TEXT_LINES_TILES(8) + 2, MainMenuAlerts_Text_RangerLinkNoDex },
-    [MAIN_MENU_ALERT_NEW_GAME]            = { .x = 2, .y = 1, .width = 28, .height = TEXT_LINES_TILES(11),    MainMenuAlerts_Text_NewGameWarning }
+    [MAIN_MENU_ALERT_NEW_GAME]            = { .x = 2, .y = 3, .width = NEW_GAME_PROMPT_WIDTH, .height = NEW_GAME_PROMPT_HEIGHT, MainMenuAlerts_Text_NewGameWarning }
+};
+
+static const WindowTemplate sNewGameYesNoWindowTemplate = {
+    .bgLayer = BG_LAYER_MAIN_1,
+    .tilemapLeft = 24,
+    .tilemapTop = 16,
+    .width = 6,
+    .height = TEXT_LINES_TILES(2),
+    .palette = 0,
+    .baseTile = NEW_GAME_YES_NO_BASE_TILE,
 };
 // clang-format on
 
@@ -520,17 +536,30 @@ static BOOL ShowAlerts(MainMenuAppData *appData)
         GXLayers_EngineAToggleLayers(GX_PLANEMASK_BG2, FALSE);
         GXLayers_EngineAToggleLayers(GX_PLANEMASK_BG1, TRUE);
 
+        if (alertTemplate == &sMainMenuAlerts[MAIN_MENU_ALERT_NEW_GAME]) {
+            // The cursor starts on No.
+            appData->newGameYesNoMenu = Menu_MakeYesNoChoiceWithCursorAt(appData->bgConfig, &sNewGameYesNoWindowTemplate, ALERT_WINDOW_FRAME_BASE_TILE, 2, 1, HEAP_ID_MAIN_MENU);
+        }
+
         appData->alertsDelay = 30;
         appData->alertsState = MAIN_MENU_ALERTS_STATE_WAIT_DISMISS;
     } break;
     case MAIN_MENU_ALERTS_STATE_WAIT_DISMISS:
-        if (appData->alertsDelay) {
+        if (appData->newGameYesNoMenu != NULL) {
+            u32 choice = Menu_ProcessInputAndHandleExit(appData->newGameYesNoMenu, HEAP_ID_MAIN_MENU);
+
+            if (choice != MENU_NOTHING_CHOSEN) {
+                appData->newGameYesNoMenu = NULL;
+                appData->newGameConfirmed = choice == MENU_YES;
+                Window_Remove(&appData->alertWindow);
+                appData->alertsState = MAIN_MENU_ALERTS_STATE_HIDE_ALERT;
+            }
+        } else if (appData->alertsDelay) {
             appData->alertsDelay--;
         } else {
             if (JOY_NEW(PAD_BUTTON_A | PAD_BUTTON_B)) {
                 Window_Remove(&appData->alertWindow);
                 appData->alertsState = MAIN_MENU_ALERTS_STATE_HIDE_ALERT;
-                appData->alertDismissKeys = gSystem.pressedKeys;
                 Sound_PlayEffect(SE_CONFIRM_sseq_3);
             }
         }
@@ -1222,6 +1251,7 @@ static BOOL MainMenu_Main(ApplicationManager *appMan, int *state)
             }
 
             if (appData->nextApplication == NEXT_APP_GAME_INTRO) {
+                appData->newGameConfirmed = FALSE;
                 appData->pendingAlerts |= NEW_GAME_WARN;
                 appData->alertsPending = TRUE;
                 *state = MAIN_MENU_STATE_CONFIRM_NEW_GAME;
@@ -1264,9 +1294,10 @@ static BOOL MainMenu_Main(ApplicationManager *appMan, int *state)
         break;
     case MAIN_MENU_STATE_CONFIRM_NEW_GAME:
         if (appData->alertsState == MAIN_MENU_ALERTS_STATE_WAIT) {
-            if (appData->alertDismissKeys & PAD_BUTTON_B) {
+            if (!appData->newGameConfirmed) {
                 *state = MAIN_MENU_STATE_SELECT_OPTION;
             } else {
+                SaveData_AllowReplacingSave(appData->saveData);
                 MainMenuUtil_StartScreenFadeToState(FADE_TYPE_BRIGHTNESS_OUT, MAIN_MENU_STATE_EXIT, state, MAIN_MENU_STATE_WAIT_SCREEN_TRANSITION);
             }
         }

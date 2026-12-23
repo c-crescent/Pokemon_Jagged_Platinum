@@ -61,17 +61,11 @@
     {
       "id": "MainMenuAlerts_Text_NewGameWarning",
       "en_US": [
+        "There is already a saved game.\n",
+        "Start a new game and replace it?\n",
         "\n",
-        "{COLOR 1}WARNING!\n",
-        "{COLOR 0}There is already another saved game\n",
-        "file. If you start an adventure now,\n",
-        "you will not be able to save it.\n",
-        "Press Up + SELECT + B Button on\n",
-        "the title screen if you want to erase\n",
-        "the current saved game file.\n",
-        "\n",
-        "A Button: Begin adventure\n",
-        "B Button: Return to the menu"
+        "The old save will be erased the\n",
+        "first time you save."
       ]
     }
   ]
