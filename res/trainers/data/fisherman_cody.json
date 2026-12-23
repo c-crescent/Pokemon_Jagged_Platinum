@@ -9,15 +9,15 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_OCTILLERY",
+            "species": "SPECIES_BARBOACH",
             "form": 0,
             "level": 44,
-            "item": "ITEM_EXPERT_BELT",
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_SURF",
-                "MOVE_ENERGY_BALL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AQUA_TAIL",
                 "MOVE_ICE_BEAM",
-                "MOVE_FLAMETHROWER"
+                "MOVE_BOUNCE"
             ],
             "iv_scale": 108,
             "ball_seal": 0

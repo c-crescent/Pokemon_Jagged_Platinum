@@ -474,7 +474,7 @@ on Route 208, Route 210 South and in Oreburgh Gate. Levels rise from 43-45 on th
 | **Oreburgh Gate** | |
 | `veteran_grant` | Golem 44, Staraptor 44, Lucario 44 |
 | **Route 208** | |
-| `fisherman_cody` | Octillery 44, Whiscash 44, Gyarados 44 |
+| `fisherman_cody` | Barboach 44, Whiscash 44, Gyarados 44 |
 | **Route 210 South** | |
 | `ninja_boy_brennan` | Crobat 43, Ninjask 43, Drapion 43 |
 | `ninja_boy_bruce` | Sableye 43, Shiftry 43, Skuntank 43 |
