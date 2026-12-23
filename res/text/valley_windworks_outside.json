@@ -91,6 +91,14 @@
         "Valley Windworks\n",
         "Ecological, Wind-Driven Energy"
       ]
+    },
+    {
+      "id": "ValleyWindworksOutside_Text_ZapdosCry",
+      "en_US": "Gyaoo!\r"
+    },
+    {
+      "id": "ValleyWindworksOutside_Text_ZapdosFlewOff",
+      "en_US": "ZAPDOS flew off somewhere..."
     }
   ]
 }

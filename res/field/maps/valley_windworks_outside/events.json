@@ -141,6 +141,21 @@
             "x": 232,
             "z": 649,
             "y": 0
+        },
+        {
+            "id": "LOCALID_ZAPDOS",
+            "graphics_id": "OBJ_EVENT_GFX_ZAPDOS",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_VALLEY_WINDWORKS_OUTSIDE_ZAPDOS",
+            "script": "ValleyWindworksOutside_Zapdos",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 241,
+            "z": 644,
+            "y": 0
         }
     ],
     "warp_events": [

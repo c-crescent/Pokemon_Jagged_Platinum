@@ -268,7 +268,6 @@ Static main
 	Object src/unk_0206B9D8.c
 	Object src/great_marsh_lookout.c
 	Object src/trainer_case_badge_dirt.c
-	Object src/roaming_pokemon.c
 	Object src/npc_trade_task.c
 	Object src/cutscenes/boat_cutscene/boat_cutscene.c
 	Object src/tv_segment.c
@@ -568,7 +567,6 @@ Overlay overlay6
 	Object src/overlay006/radar_chain_records.c
 	Object src/overlay006/swarm.c
 	Object src/overlay006/hm_cut_in.c
-	Object src/overlay006/roamer_after_battle.c
 	Object src/overlay006/npc_trade.c
 	Object src/overlay006/tv_episode.c
 	Object src/overlay006/ov6_022465FC.c

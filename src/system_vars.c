@@ -20,11 +20,6 @@ static void SetJubilifeLotteryTrainerID(VarsFlags *varsFlags, u32 trainerID);
 static BOOL SetDailyRandomLevel(VarsFlags *varsFlags, u16 level);
 static u8 CalcVillaVisitorIndex(VarsFlags *varsFlags);
 static void InitVillaVisitor(VarsFlags *varsFlags, u16 visitor);
-static void SetRoamingCresseliaState(VarsFlags *varsFlags, u16 state);
-static void SetRoamingMespritState(VarsFlags *varsFlags, u16 state);
-static void SetRoamingMoltresState(VarsFlags *varsFlags, u16 state);
-static void SetRoamingZapdosState(VarsFlags *varsFlags, u16 state);
-static void SetRoamingArticunoState(VarsFlags *varsFlags, u16 state);
 
 static BOOL TrySetVarToValue(VarsFlags *varsFlags, u16 varID, u16 value)
 {
@@ -486,56 +481,6 @@ u16 SystemVars_GetShayminEventState(VarsFlags *varsFlags)
 void SystemVars_SetShayminEventState(VarsFlags *varsFlags, u16 state)
 {
     TrySetVarToValue(varsFlags, VAR_SHAYMIN_EVENT_STATE, state);
-}
-
-static void SetRoamingCresseliaState(VarsFlags *varsFlags, u16 state)
-{
-    TrySetVarToValue(varsFlags, VAR_ROAMING_CRESSELIA_STATE, state);
-}
-
-static void SetRoamingMespritState(VarsFlags *varsFlags, u16 state)
-{
-    TrySetVarToValue(varsFlags, VAR_ROAMING_MESPRIT_STATE, state);
-}
-
-static void SetRoamingMoltresState(VarsFlags *varsFlags, u16 state)
-{
-    TrySetVarToValue(varsFlags, VAR_ROAMING_MOLTRES_STATE, state);
-}
-
-static void SetRoamingZapdosState(VarsFlags *varsFlags, u16 state)
-{
-    TrySetVarToValue(varsFlags, VAR_ROAMING_ZAPDOS_STATE, state);
-}
-
-static void SetRoamingArticunoState(VarsFlags *varsFlags, u16 state)
-{
-    TrySetVarToValue(varsFlags, VAR_ROAMING_ARTICUNO_STATE, state);
-}
-
-void SystemVars_SetRoamingSpeciesState(VarsFlags *varsFlags, u16 species, u16 state)
-{
-    switch (species) {
-    case SPECIES_MESPRIT:
-        SetRoamingMespritState(varsFlags, state);
-        break;
-
-    case SPECIES_CRESSELIA:
-        SetRoamingCresseliaState(varsFlags, state);
-        break;
-
-    case SPECIES_MOLTRES:
-        SetRoamingMoltresState(varsFlags, state);
-        break;
-
-    case SPECIES_ZAPDOS:
-        SetRoamingZapdosState(varsFlags, state);
-        break;
-
-    case SPECIES_ARTICUNO:
-        SetRoamingArticunoState(varsFlags, state);
-        break;
-    }
 }
 
 u16 SystemVars_GetDistortionWorldCyrusApperanceState(VarsFlags *varsFlags)

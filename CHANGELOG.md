@@ -13,6 +13,7 @@ are listed here.
 
 ### Removed
 
+- Legendary Pokémon no longer roam Sinnoh. Mesprit, Cresselia, Articuno, Zapdos and Moltres now wait in one place each, and come back when you re-enter the area until you catch them.
 - Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
 - Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
 
@@ -25,6 +26,8 @@ are listed here.
 - Shaymin can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Oak's Letter event. Prof. Oak waits by the stone tablet on Route 224, and writing on it opens Seabreak Path to Flower Paradise.
 - Arceus can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Azure Flute event. The elder in Celestic Town gives the Azure Flute to players who have all 16 Plates in the Bag.
 - Stark Mountain now hides one of each Plate: 15 new hidden items join the Flame Plate that was already there.
+- Mesprit (level 50) and Cresselia (level 68, was 50) are battled where they stand, in Verity Cavern and on Fullmoon Island. Cresselia leaves the Lunar Wing behind after the first battle, caught or not.
+- Articuno (Mt. Coronet's snowy slopes), Zapdos (the island behind the Valley Windworks) and Moltres (Victory Road 1F) appear at level 60 once Prof. Oak in Eterna City mentions them, and have new overworld sprites.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

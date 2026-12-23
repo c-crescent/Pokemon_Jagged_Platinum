@@ -44,7 +44,6 @@
 #include "pokedex.h"
 #include "pokemon.h"
 #include "pokeradar.h"
-#include "roaming_pokemon.h"
 #include "rtc.h"
 #include "save_player.h"
 #include "special_encounter.h"
@@ -107,8 +106,6 @@ static void CreateWildSingleBattle(FieldSystem *fieldSystem, const BOOL param1, 
 // Retained for reference / easy reversion of the Great Marsh daily rotation.
 // static void WildEncounters_ReplaceGreatMarshDailyEncounters(FieldSystem *fieldSystem, const BOOL safariGameActive, const BOOL param2, EncounterSlot *encTable);
 static BOOL RepelPreventsEncounter(const u8 param0, const WildEncounters_FieldParams *param1);
-static void AddRoamerToEnemyParty(const u32 param0, Roamer *param1, FieldBattleDTO *param2);
-static BOOL TryEncounterRoamer(FieldSystem *fieldSystem, Roamer **param1);
 static BOOL AddWildMonToParty(const int partySlot, const WildEncounters_FieldParams *fieldParams, Pokemon *mon, FieldBattleDTO *battleParams);
 static u8 TryFindHigherLevelSlot(const EncounterSlot *encounterTable, const WildEncounters_FieldParams *fieldParams, const u8 encounterSlot);
 static void InitEncounterFieldParams(FieldSystem *fieldSystem, Pokemon *firstPartyMon, WildEncounters *encounterData, WildEncounters_FieldParams *param3);
@@ -272,25 +269,6 @@ BOOL WildEncounters_TryWildEncounter(FieldSystem *fieldSystem)
         withPartner = TRUE;
     } else {
         withPartner = FALSE;
-    }
-
-    // Roamers can't appear in Poke Radar patches or double battles.
-    if (!withPartner && !radarData.isRadarEncounter) {
-        Roamer *roamer;
-
-        if (TryEncounterRoamer(fieldSystem, &roamer)) {
-            if (!RepelPreventsEncounter(Roamer_GetData(roamer, ROAMER_DATA_LEVEL), &encounterFieldParams)) {
-                battleParams = FieldBattleDTO_New(HEAP_ID_FIELD2, BATTLE_TYPE_ROAMER);
-
-                FieldBattleDTO_Init(battleParams, fieldSystem);
-                AddRoamerToEnemyParty(encounterFieldParams.trainerID, roamer, battleParams);
-                RadarChain_Clear(fieldSystem->chain);
-                Encounter_NewVsWild(fieldSystem, battleParams);
-                return TRUE;
-            } else {
-                return FALSE;
-            }
-        }
     }
 
     if (!withPartner) {
@@ -465,20 +443,6 @@ BOOL WildEncounters_TrySweetScentEncounter(FieldSystem *fieldSystem, FieldTask *
     }
 
     if (!withPartner) {
-        Roamer *roamer;
-
-        if (TryEncounterRoamer(fieldSystem, &roamer)) {
-            battleParams = FieldBattleDTO_New(HEAP_ID_FIELD2, BATTLE_TYPE_ROAMER);
-
-            FieldBattleDTO_Init(battleParams, fieldSystem);
-            AddRoamerToEnemyParty(encounterFieldParams.trainerID, roamer, battleParams);
-            RadarChain_Clear(fieldSystem->chain);
-            Encounter_StartVsWild(fieldSystem, param1, battleParams);
-            return TRUE;
-        }
-    }
-
-    if (!withPartner) {
         safariGameActive = SystemFlag_CheckSafariGameActive(SaveData_GetVarsFlags(fieldSystem->saveData));
         CreateWildSingleBattle(fieldSystem, safariGameActive, &battleParams);
     } else {
@@ -589,23 +553,6 @@ BOOL WildEncounters_TryMudEncounter(FieldSystem *fieldSystem, FieldBattleDTO **b
         withPartner = TRUE;
     } else {
         withPartner = FALSE;
-    }
-
-    if (!withPartner) {
-        Roamer *roamer;
-
-        if (TryEncounterRoamer(fieldSystem, &roamer)) {
-            if (!RepelPreventsEncounter(Roamer_GetData(roamer, ROAMER_DATA_LEVEL), &encounterFieldParams)) {
-                *battleParams = FieldBattleDTO_New(HEAP_ID_FIELD2, BATTLE_TYPE_ROAMER);
-
-                FieldBattleDTO_Init(*battleParams, fieldSystem);
-                AddRoamerToEnemyParty(encounterFieldParams.trainerID, roamer, *battleParams);
-                RadarChain_Clear(fieldSystem->chain);
-                return TRUE;
-            } else {
-                return FALSE;
-            }
-        }
     }
 
     if (!withPartner) {
@@ -1376,58 +1323,6 @@ static void CreateWildSingleBattle(FieldSystem *fieldSystem, const BOOL safariGa
 static BOOL RepelPreventsEncounter(const u8 wildLevel, const WildEncounters_FieldParams *encounterFieldParams)
 {
     return encounterFieldParams->repelActive && encounterFieldParams->firstBattlerLevel > wildLevel;
-}
-
-static void AddRoamerToEnemyParty(const u32 trainerID, Roamer *roamer, FieldBattleDTO *battle)
-{
-    Pokemon *mon = Pokemon_New(HEAP_ID_FIELD1);
-    int roamerSpecies = Roamer_GetData(roamer, ROAMER_DATA_SPECIES);
-    u8 roamerLevel = Roamer_GetData(roamer, ROAMER_DATA_LEVEL);
-    u32 roamerCombinedIVs = Roamer_GetData(roamer, ROAMER_DATA_IVS);
-    u32 roamerPersonality = Roamer_GetData(roamer, ROAMER_DATA_PERSONALITY);
-    u32 roamerStatusCondition = Roamer_GetData(roamer, ROAMER_DATA_STATUS);
-    u16 roamerCurrentHP = Roamer_GetData(roamer, ROAMER_DATA_CURRENT_HP);
-
-    Pokemon_InitAndCalcStats(mon, roamerSpecies, roamerLevel, roamerCombinedIVs, roamerPersonality);
-    Pokemon_SetValue(mon, MON_DATA_OT_ID, &trainerID);
-    Pokemon_SetValue(mon, MON_DATA_STATUS, &roamerStatusCondition);
-    Pokemon_SetValue(mon, MON_DATA_HP, &roamerCurrentHP);
-
-    GF_ASSERT(Party_AddPokemon(battle->parties[1], mon));
-    Heap_Free(mon);
-}
-
-// 50% chance to encounter a roamer if there is one on the current map.
-// If there are multiple on the same map, picks one randomly.
-static BOOL TryEncounterRoamer(FieldSystem *fieldSystem, Roamer **encounteredRoamer)
-{
-    Roamer *roamers[ROAMING_SLOT_MAX];
-
-    u8 numRoamersOnMap = 0;
-    SpecialEncounter *speEnc = SaveData_GetSpecialEncounters(fieldSystem->saveData);
-
-    for (u8 slot = 0; slot < ROAMING_SLOT_MAX; slot++) {
-        int roamerMapId = RoamingPokemon_GetRouteFromId(SpecialEncounter_GetRoamerRouteIndex(speEnc, slot));
-
-        if (SpecialEncounter_IsRoamerActive(speEnc, slot) && roamerMapId == fieldSystem->location->mapHeaderID) {
-            roamers[numRoamersOnMap] = SpecialEncounter_GetRoamer(speEnc, slot);
-            numRoamersOnMap++;
-        }
-    }
-
-    if (numRoamersOnMap == 0) {
-        return FALSE;
-    } else if (LCRNG_RandMod(2) == 0) {
-        return FALSE;
-    }
-
-    if (numRoamersOnMap > 1) {
-        *encounteredRoamer = roamers[LCRNG_RandMod(numRoamersOnMap)];
-    } else {
-        *encounteredRoamer = roamers[0];
-    }
-
-    return TRUE;
 }
 
 static BOOL AddWildMonToParty(const int partySlot, const WildEncounters_FieldParams *encounterFieldParams, Pokemon *mon, FieldBattleDTO *battleParams)

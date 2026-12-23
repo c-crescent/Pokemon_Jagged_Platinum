@@ -7,7 +7,6 @@
 #include "struct_defs/special_encounter.h"
 
 #include "math_util.h"
-#include "roaming_pokemon.h"
 #include "savedata.h"
 
 int SpecialEncounter_SaveSize(void)
@@ -129,112 +128,6 @@ void SpecialEncounter_EnableSwarms(SaveData *saveData)
 u8 SpecialEncounter_IsSwarmEnabled(SpecialEncounter *speEnc)
 {
     return speEnc->swarmEnabled;
-}
-
-void SpecialEncounter_UpdateRecentRoutes(SpecialEncounter *speEnc, const int newMap)
-{
-    if (speEnc->recentRoutes.currentMapId != newMap) {
-        speEnc->recentRoutes.previousMapId = speEnc->recentRoutes.currentMapId;
-        speEnc->recentRoutes.currentMapId = newMap;
-    }
-}
-
-int SpecialEncounter_GetPlayerPreviousMap(SpecialEncounter *speEnc)
-{
-    return speEnc->recentRoutes.previousMapId;
-}
-
-u8 SpecialEncounter_GetRoamerRouteIndex(SpecialEncounter *speEnc, const u8 roamerId)
-{
-    GF_ASSERT(roamerId < ROAMING_SLOT_MAX);
-    return speEnc->roamerRouteIndexes[roamerId];
-}
-
-void SpecialEncounter_SetRoamerRouteIndex(SpecialEncounter *speEnc, const u8 roamerId, const u8 routeIndex)
-{
-    GF_ASSERT(roamerId < ROAMING_SLOT_MAX);
-    speEnc->roamerRouteIndexes[roamerId] = routeIndex;
-}
-
-u8 SpecialEncounter_IsRoamerActive(SpecialEncounter *speEnc, const u8 slot)
-{
-    GF_ASSERT(slot < ROAMING_SLOT_MAX);
-    return speEnc->roamers[slot].active;
-}
-
-void SpecialEncounter_ZeroRoamerData(Roamer **roamer)
-{
-    memset((*roamer), 0, sizeof(Roamer));
-}
-
-Roamer *SpecialEncounter_GetRoamer(SpecialEncounter *speEnc, const u8 slot)
-{
-    GF_ASSERT(slot < ROAMING_SLOT_MAX);
-    return &(speEnc->roamers[slot]);
-}
-
-u32 Roamer_GetData(const Roamer *roamer, const u8 dataType)
-{
-    u32 data; // awesome uninitialized variable with no default case
-
-    switch (dataType) {
-    case ROAMER_DATA_MAP_ID:
-        data = roamer->currentMapId;
-        break;
-    case ROAMER_DATA_IVS:
-        data = roamer->ivs;
-        break;
-    case ROAMER_DATA_PERSONALITY:
-        data = roamer->personality;
-        break;
-    case ROAMER_DATA_SPECIES:
-        data = roamer->species;
-        break;
-    case ROAMER_DATA_CURRENT_HP:
-        data = roamer->currentHP;
-        break;
-    case ROAMER_DATA_LEVEL:
-        data = roamer->level;
-        break;
-    case ROAMER_DATA_STATUS:
-        data = roamer->status;
-        break;
-    case ROAMER_DATA_ACTIVE:
-        data = roamer->active;
-        break;
-    }
-
-    return data;
-}
-
-void Roamer_SetData(Roamer *roamer, const u8 dataType, const u32 data)
-{
-    switch (dataType) {
-    case ROAMER_DATA_MAP_ID:
-        roamer->currentMapId = data;
-        break;
-    case ROAMER_DATA_IVS:
-        roamer->ivs = data;
-        break;
-    case ROAMER_DATA_PERSONALITY:
-        roamer->personality = data;
-        break;
-    case ROAMER_DATA_SPECIES:
-        roamer->species = data;
-        break;
-    case ROAMER_DATA_CURRENT_HP:
-        roamer->currentHP = data;
-        break;
-    case ROAMER_DATA_LEVEL:
-        roamer->level = data;
-        break;
-    case ROAMER_DATA_STATUS:
-        roamer->status = data;
-        break;
-    case ROAMER_DATA_ACTIVE:
-        roamer->active = data;
-        break;
-    }
 }
 
 u8 *SpecialEncounter_GetRadarCharge(SpecialEncounter *speEnc)

@@ -62,6 +62,14 @@
     {
       "id": "VictoryRoad1F_Text_Dummy12",
       "garbage": 11
+    },
+    {
+      "id": "VictoryRoad1F_Text_MoltresCry",
+      "en_US": "Gyaoo!\r"
+    },
+    {
+      "id": "VictoryRoad1F_Text_MoltresFlewOff",
+      "en_US": "MOLTRES flew off somewhere..."
     }
   ]
 }

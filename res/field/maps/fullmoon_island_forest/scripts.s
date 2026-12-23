@@ -3,53 +3,72 @@
 #include "res/field/maps/locals/fullmoon_island_forest.h"
 
 
-    ScriptEntry FullmoonIslandForest_Dummy1
+    ScriptEntry FullmoonIslandForest_OnTransition
     ScriptEntry FullmoonIslandForest_Cresselia
+    ScriptEntry FullmoonIslandForest_OnLoad
     ScriptEntryEnd
 
-FullmoonIslandForest_Dummy1:
+FullmoonIslandForest_OnTransition:
+    GoToIfEq VAR_CRESSELIA_STATE, LEGENDARY_STATE_CAUGHT, FullmoonIslandForest_HideCresselia
+    // The Lunar Wing lies where Cresselia stands, so it has to be picked up first.
+    GoToIfUnset FLAG_OBTAINED_FULLMOON_ISLAND_FOREST_LUNAR_WING, FullmoonIslandForest_HideCresselia
+    ClearFlag FLAG_HIDE_FULLMOON_ISLAND_FOREST_CRESSELIA
+    End
+
+FullmoonIslandForest_HideCresselia:
+    SetFlag FLAG_HIDE_FULLMOON_ISLAND_FOREST_CRESSELIA
+    End
+
+FullmoonIslandForest_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, FullmoonIslandForest_RemoveCresselia
+    End
+
+FullmoonIslandForest_RemoveCresselia:
+    SetFlag FLAG_HIDE_FULLMOON_ISLAND_FOREST_CRESSELIA
+    RemoveObject LOCALID_CRESSELIA
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     End
 
 FullmoonIslandForest_Cresselia:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     FacePlayer
-    DrawPokemonPreview SPECIES_CRESSELIA, GENDER_FEMALE
-    WaitABPress
-    RemovePokemonPreview
     PlayCry SPECIES_CRESSELIA
-    GetPlayerDir VAR_RESULT
-    CallIfEq VAR_RESULT, DIR_NORTH, FullmoonIslandForest_CresseliaMoveAwayForLunarWing
-    ReleaseObject LOCALID_CRESSELIA
-    FlickerObject LOCALID_CRESSELIA, 6, 8
-    LockObject LOCALID_CRESSELIA
-    SetFlag FLAG_HIDE_FULLMOON_ISLAND_FOREST_CRESSELIA
-    RemoveObject LOCALID_CRESSELIA
-    ActivateRoamingPokemon ROAMING_SLOT_CRESSELIA
-    GoToIfEq VAR_ROAMING_CRESSELIA_STATE, ROAMER_STATE_RESET, FullmoonIslandForest_ResetCresseliaRoamingState
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_CRESSELIA, 68
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, FullmoonIslandForest_BlackOut
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, FullmoonIslandForest_CresseliaFlewOff
+    SetVar VAR_CRESSELIA_STATE, LEGENDARY_STATE_CAUGHT
+    GoTo FullmoonIslandForest_TryLeaveLunarWing
+    End
+
+FullmoonIslandForest_CresseliaFlewOff:
+    SetVar VAR_CRESSELIA_STATE, LEGENDARY_STATE_GOT_AWAY
+    Message FullmoonIslandForest_Text_FlewOff
+    WaitButton
+    CloseMessage
+    GoTo FullmoonIslandForest_TryLeaveLunarWing
+    End
+
+FullmoonIslandForest_TryLeaveLunarWing:
+    GoToIfSet FLAG_MET_CRESSELIA, FullmoonIslandForest_CresseliaEnd
+    SetFlag FLAG_MET_CRESSELIA
     ClearFlag FLAG_OBTAINED_FULLMOON_ISLAND_FOREST_LUNAR_WING
     AddObject LOCALID_ITEM_LUNAR_WING
-    SetFlag FLAG_MET_CRESSELIA
     Message FullmoonIslandForest_Text_SomethingSparkling
     WaitButton
     CloseMessage
+FullmoonIslandForest_CresseliaEnd:
     ReleaseAll
     End
 
-FullmoonIslandForest_ResetCresseliaRoamingState:
-    SetVar VAR_ROAMING_CRESSELIA_STATE, ROAMER_STATE_ROAMING
+FullmoonIslandForest_BlackOut:
+    BlackOutFromBattle
     ReleaseAll
     End
-
-FullmoonIslandForest_CresseliaMoveAwayForLunarWing:
-    SetObjectEventPos LOCALID_ITEM_LUNAR_WING, 16, 14
-    ApplyMovement LOCALID_CRESSELIA, FullmoonIslandForest_Movement_CresseliaMoveBackNorth
-    WaitMovement
-    Return
 
     .balign 4, 0
-FullmoonIslandForest_Movement_CresseliaMoveBackNorth:
-    LockDir
-    WalkNormalNorth
-    UnlockDir
-    EndMovement
