@@ -7,9 +7,9 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 
 - [x] **Regirock** (Rock Peak Ruins on Route 228), **Regice** (Iceberg Ruins in Mt. Coronet) and **Registeel** (Iron Ruins on
   Iron Island). After the credits, step on every tile, then use the statue.
-- [x] **Regigigas** (Snowpoint Temple B5F). After the credits, with the three Regis in the party.
-- [x] **Darkrai** (Newmoon Island). After the credits, wake the sick boy in Canalave with the Lunar Wing from Fullmoon Island,
-  then sleep at the Harbor Inn.
+- [x] **Regigigas** (Snowpoint Temple B5F). After the credits and the National Dex upgrade, with the three Regis in the party.
+- [x] **Darkrai** (Newmoon Island). After the credits and the National Dex upgrade, wake the sick boy in Canalave with the
+  Lunar Wing from Fullmoon Island, then sleep at the Harbor Inn.
 - [ ] **Shaymin** (Lv30, Flower Paradise). Needs Oak's Letter and its Mystery Gift flag. RP: Lv30; Prof. Oak in Eterna gives the
   letter after the Route 224 battle with Lucas/Dawn.
 - [ ] **Arceus** (Lv80, Hall of Origin). Needs the Azure Flute and its Mystery Gift flag. RP: Lv80, after the credits; the flute is
