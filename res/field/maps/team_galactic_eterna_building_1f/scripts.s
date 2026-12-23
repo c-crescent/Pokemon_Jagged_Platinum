@@ -1,5 +1,4 @@
 #include "macros/scrcmd.inc"
-#include "generated/distribution_events.h"
 #include "res/text/bank/team_galactic_eterna_building_1f.h"
 #include "res/field/maps/locals/team_galactic_eterna_building_1f.h"
 
@@ -9,7 +8,6 @@
     ScriptEntry TeamGalacticEternaBuilding1F_BgSign
     ScriptEntry TeamGalacticEternaBuilding1F_Looker
     ScriptEntry TeamGalacticEternaBuilding1F_OnFrame_Looker
-    ScriptEntry TeamGalacticEternaBuilding1F_WallBlockingRotomsRoom
     ScriptEntry TeamGalacticEternaBuilding1F_OnTransition
     ScriptEntryEnd
 
@@ -88,32 +86,3 @@ TeamGalacticEternaBuilding1F_Movement_LookerSpin:
     FaceWest
     Delay2
     EndMovement
-
-TeamGalacticEternaBuilding1F_WallBlockingRotomsRoom:
-    CheckItem ITEM_SECRET_KEY, 1, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, TeamGalacticEternaBuilding1F_WallBlockingRotomsRoomEnd
-    CheckDistributionEvent DISTRIBUTION_EVENT_ROTOM, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, TeamGalacticEternaBuilding1F_WallBlockingRotomsRoomEnd
-    GoToIfUnset FLAG_TEAM_GALACTIC_LEFT_ETERNA_BUILDING, TeamGalacticEternaBuilding1F_WallBlockingRotomsRoomEnd
-    PlaySE SE_CONFIRM_sseq_3
-    LockAll
-    FacePlayer
-    BufferPlayerName 0
-    BufferItemName 1, ITEM_SECRET_KEY
-    Message TeamGalacticEternaBuilding1F_Text_PlayerUsedTheSecretKey
-    CloseMessage
-    PlaySE SEQ_SE_DP_W062_sseq
-    FadeScreenOut FADE_SCREEN_SPEED_FAST, COLOR_WHITE
-    WaitFadeScreen
-    RemoveObject LOCALID_WALL_BLOCKING_ROTOMS_ROOM
-    WaitSE SEQ_SE_DP_W062_sseq
-    FadeScreenIn FADE_SCREEN_SPEED_FAST, COLOR_WHITE
-    WaitFadeScreen
-    Message TeamGalacticEternaBuilding1F_Text_EntranceToASecretRoom
-    WaitButton
-    CloseMessage
-    ReleaseAll
-    End
-
-TeamGalacticEternaBuilding1F_WallBlockingRotomsRoomEnd:
-    End

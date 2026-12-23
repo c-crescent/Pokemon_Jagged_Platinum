@@ -18,6 +18,7 @@ are listed here.
 
 ### Updated
 
+- Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

@@ -30,6 +30,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - HM Moves can be deleted normally.
 - TMs are now reuseable.
 - Fog is gone from every map and Wayward Cave is no longer dark, so Defog and Flash are never needed to explore. Both moves can still be taught and used in battle, but they no longer appear in the party menu.
+- Rotom's Room, where Rotom changes form, is always open on the first floor of the Galactic Eterna Building. No Secret Key or event is needed.
 - Running is now the default once you have the Running Shoes. Hold **B** to walk instead.
 - The new-game introduction is much shorter. You can now skip the first battle with the rival and decline going to Lake Verity.
 - The Pokédex has National Dex features from the start. Postgame content still unlocks when Prof. Oak upgrades your Pokédex.
