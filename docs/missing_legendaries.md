@@ -13,7 +13,7 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 - [x] **Shaymin** (Flower Paradise). After the credits and the National Dex upgrade, write on the stone tablet at the top of
   Route 224 with Prof. Oak, then follow Seabreak Path.
 - [x] **Arceus** (Hall of Origin). After the credits and the National Dex upgrade, show all 16 Plates to the elder in Celestic
-  Town's north house for the Azure Flute, then play it at the Spear Pillar entrance.
+  Town's north house for the Azure Flute, then play it at the Spear Pillar entrance. One of each Plate is hidden in Stark Mountain.
 
 ## No encounter at all (17)
 

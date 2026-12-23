@@ -48,6 +48,90 @@
             "z": 13,
             "y": 0,
             "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_ICICLE_PLATE",
+            "x": 3,
+            "z": 22,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_FIST_PLATE",
+            "x": 64,
+            "z": 64,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_TOXIC_PLATE",
+            "x": 13,
+            "z": 60,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_EARTH_PLATE",
+            "x": 16,
+            "z": 10,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_SKY_PLATE",
+            "x": 3,
+            "z": 3,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_MIND_PLATE",
+            "x": 41,
+            "z": 65,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_INSECT_PLATE",
+            "x": 9,
+            "z": 73,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_STONE_PLATE",
+            "x": 9,
+            "z": 44,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_SPOOKY_PLATE",
+            "x": 22,
+            "z": 38,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_DRACO_PLATE",
+            "x": 86,
+            "z": 79,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_DREAD_PLATE",
+            "x": 85,
+            "z": 38,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
+        },
+        {
+            "hidden_item": "FLAG_OBTAINED_HIDDEN_STARK_MOUNTAIN_ROOM_2_IRON_PLATE",
+            "x": 35,
+            "z": 12,
+            "y": 0,
+            "player_facing_dir": "BG_EVENT_DIR_ALL"
         }
     ],
     "object_events": [

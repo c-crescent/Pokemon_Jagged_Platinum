@@ -34,7 +34,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Regirock, Regice, Registeel and Regigigas can be caught without an event. After the credits, catch the first three in their ruins, then bring them to Regigigas in Snowpoint Temple once Prof. Oak has upgraded your Pokédex.
 - Darkrai can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, wake the sick boy in Canalave City with the Lunar Wing, then visit the Harbor Inn.
 - Shaymin can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, meet Prof. Oak at the stone tablet on Route 224, then follow Seabreak Path to Flower Paradise.
-- Arceus can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, bring all 16 Plates to the elder in Celestic Town for the Azure Flute, then play it as you enter the Spear Pillar.
+- Arceus can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, bring all 16 Plates to the elder in Celestic Town for the Azure Flute, then play it as you enter the Spear Pillar. One of each Plate is also hidden in Stark Mountain, in case you missed or sold any.
 - Running is now the default once you have the Running Shoes. Hold **B** to walk instead.
 - The new-game introduction is much shorter. You can now skip the first battle with the rival and decline going to Lake Verity.
 - The Pokédex has National Dex features from the start. Postgame content still unlocks when Prof. Oak upgrades your Pokédex.

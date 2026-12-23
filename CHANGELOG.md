@@ -24,6 +24,7 @@ are listed here.
 - Darkrai can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Member Card event. Waking the sick boy in Canalave City with the Lunar Wing opens the Harbor Inn, which leads to Newmoon Island. Darkrai is now level 68 (was 50).
 - Shaymin can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Oak's Letter event. Prof. Oak waits by the stone tablet on Route 224, and writing on it opens Seabreak Path to Flower Paradise.
 - Arceus can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Azure Flute event. The elder in Celestic Town gives the Azure Flute to players who have all 16 Plates in the Bag.
+- Stark Mountain now hides one of each Plate: 15 new hidden items join the Flame Plate that was already there.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 
