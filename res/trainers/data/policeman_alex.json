@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_POLICEMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_HOOTHOOT",
+            "species": "SPECIES_MACHOKE",
             "form": 0,
-            "level": 25,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 28,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SUPERPOWER",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_PAYBACK",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 76,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOP",
+            "species": "SPECIES_MANECTRIC",
             "form": 0,
-            "level": 25,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 29,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLAMETHROWER",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 76,
             "ball_seal": 0
         }
     ],

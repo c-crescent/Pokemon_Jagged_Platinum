@@ -5,17 +5,37 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_DELCATTY",
+            "form": 0,
+            "level": 29,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_STRENGTH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 76,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_ROSELIA",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 29,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_SPIKES"
+            ],
+            "iv_scale": 76,
             "ball_seal": 0
         }
     ],

@@ -5,17 +5,37 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_AZUMARILL",
+            "form": 0,
+            "level": 29,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_ICE_PUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 76,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_PRINPLUP",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 29,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_GRASS_KNOT",
+                "MOVE_YAWN"
+            ],
+            "iv_scale": 76,
             "ball_seal": 23
         }
     ],
