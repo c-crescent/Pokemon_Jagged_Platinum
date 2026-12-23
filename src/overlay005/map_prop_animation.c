@@ -516,6 +516,23 @@ void MapPropAnimation_SetPastoriaGymButtonGroup(MapPropAnimation *animation, con
     animation->pastoriaGymButtonGroup = pastoriaGymButtonGroup;
 }
 
+static void MapPropAnimation_Update(MapPropAnimation *animation)
+{
+    if (animation->loaded != TRUE || animation->paused == TRUE || animation->looping == FALSE) {
+        return;
+    }
+
+    MapPropAnimation_AdvanceFrame(animation);
+
+    if (animation->loopCount != -1 && MapPropAnimation_IsOnLastFrame(animation)) {
+        if (animation->currentLoop + 1 >= animation->loopCount) {
+            animation->looping = FALSE;
+        } else {
+            animation->currentLoop++;
+        }
+    }
+}
+
 void MapPropAnimationManager_AdvanceAnimations(MapPropAnimationManager *manager)
 {
     if (manager == NULL) {
@@ -523,23 +540,7 @@ void MapPropAnimationManager_AdvanceAnimations(MapPropAnimationManager *manager)
     }
 
     for (int i = 0; i < MAP_PROP_ANIMATION_MANAGER_MAX_ANIMATIONS; i++) {
-        MapPropAnimation *animation = &manager->animations[i];
-
-        if (animation->loaded == TRUE) {
-            if (animation->paused == TRUE || animation->looping == FALSE) {
-                continue;
-            }
-
-            MapPropAnimation_AdvanceFrame(animation);
-
-            if (animation->loopCount != -1 && MapPropAnimation_IsOnLastFrame(animation)) {
-                if (animation->currentLoop + 1 >= animation->loopCount) {
-                    animation->looping = FALSE;
-                } else {
-                    animation->currentLoop++;
-                }
-            }
-        }
+        MapPropAnimation_Update(&manager->animations[i]);
     }
 
     BicycleSlopeAnimation_ResetFinishedAnimations(manager->bicycleSlopeAnimations);
@@ -764,6 +765,13 @@ void MapPropOneShotAnimationManager_PlayAnimationWithSoundEffect(MapPropOneShotA
     }
 
     MapPropAnimation_SetAnimationPaused(animation, FALSE);
+}
+
+// Advances one animation by a frame on top of the frame that every animation
+// advances by per tick. Call it every tick to play that animation at double speed.
+void MapPropOneShotAnimationManager_AdvanceAnimation(MapPropOneShotAnimationManager *const oneShotAnimMan, const int tag)
+{
+    MapPropAnimation_Update(MapPropOneShotAnimationManager_GetCurrentAnimation(oneShotAnimMan, tag));
 }
 
 void MapPropOneShotAnimationManager_UnloadAnimation(MapPropAnimationManager *animMan, MapPropOneShotAnimationManager *oneShotAnimMan, const int tag)

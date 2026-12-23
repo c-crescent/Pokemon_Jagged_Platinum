@@ -865,6 +865,16 @@ UnkStruct_ov5_021D6594 *ov5_021D6364(FieldSystem *fieldSystem)
 
     ov5_021D61D0(&v0->unk_08);
 
+    // This overlay can stay loaded across a warp, so clear what the previous
+    // map's weather left in the table.
+    for (int i = 0; i < NELEMS(Unk_ov5_02201D78); i++) {
+        Unk_ov5_02201D78[i].unk_08 = NULL;
+        Unk_ov5_02201D78[i].unk_0C = NULL;
+        Unk_ov5_02201D78[i].unk_10 = 0;
+        Unk_ov5_02201D78[i].unk_12 = 0;
+        Unk_ov5_02201D78[i].unk_14 = NULL;
+    }
+
     v0->unk_00 = Unk_ov5_02201D78;
     v0->unk_04 = Unk_ov5_021F8D90;
     v0->unk_144 = NARC_ctor(NARC_INDEX_DATA__WEATHER_SYS, HEAP_ID_FIELD1);

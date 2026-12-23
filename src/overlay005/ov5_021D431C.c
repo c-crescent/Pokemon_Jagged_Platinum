@@ -122,7 +122,10 @@ BOOL ov5_021D433C(FieldSystem *fieldSystem, UnkStruct_ov5_021D432C *param1)
             MapPropOneShotAnimationManager_LoadPropAnimations(fieldSystem->mapPropAnimMan, fieldSystem->mapPropOneShotAnimMan, 1, v4, MapProp_GetRenderObj(v2), MapProp_GetModel(v2), v8, v7, 1, 0);
         } else {
             GF_ASSERT(FALSE);
-            return 1;
+
+            FieldMap_FadeScreen(FADE_TYPE_BRIGHTNESS_OUT);
+            param1->unk_00 = 6;
+            return 0;
         }
         (param1->unk_00)++;
     } break;
@@ -162,6 +165,7 @@ BOOL ov5_021D433C(FieldSystem *fieldSystem, UnkStruct_ov5_021D432C *param1)
     case 2: {
         BOOL v12;
 
+        MapPropOneShotAnimationManager_AdvanceAnimation(fieldSystem->mapPropOneShotAnimMan, 1);
         v12 = MapPropOneShotAnimationManager_IsAnimationLoopFinished(fieldSystem->mapPropOneShotAnimMan, 1);
 
         if (v12) {
@@ -171,6 +175,8 @@ BOOL ov5_021D433C(FieldSystem *fieldSystem, UnkStruct_ov5_021D432C *param1)
     case 3:
         v0 = PlayerAvatar_GetMapObject(fieldSystem->playerAvatar);
         LocalMapObj_SetAnimationCode(v0, MOVEMENT_ACTION_WALK_NORMAL_NORTH);
+        // Fade out during the step instead of showing the door close first.
+        FieldMap_FadeScreen(FADE_TYPE_BRIGHTNESS_OUT);
         (param1->unk_00)++;
         break;
     case 4:
@@ -179,45 +185,20 @@ BOOL ov5_021D433C(FieldSystem *fieldSystem, UnkStruct_ov5_021D432C *param1)
         if (LocalMapObj_CheckAnimationFinished(v0) == 1) {
             sub_020656AC(v0);
             MapObject_SetHidden(v0, 1);
-            {
-                int v13;
-                int v14;
-                int v15;
-
-                v13 = MapPropOneShotAnimationManager_GetAnimationMapPropModelID(fieldSystem->mapPropOneShotAnimMan, 1);
-
-                if (DoorAnimation_GetSoundEffectType(v13) == DOOR_SOUND_EFFECT_TYPE_SLIDING) {
-                    v14 = 0;
-                } else if (DoorAnimation_GetSoundEffectType(v13) == DOOR_SOUND_EFFECT_TYPE_VEILSTONE_DPT_STORE_CHIME) {
-                    v14 = 0;
-                } else {
-                    v14 = SEQ_SE_DP_DOOR_CLOSE2_sseq;
-                }
-
-                if (param1->unk_1E == 2) {
-                    v15 = 1;
-                } else if (param1->unk_1E == 4) {
-                    v15 = 1;
-                } else {
-                    GF_ASSERT(FALSE);
-                    v15 = 1;
-                }
-
-                MapPropOneShotAnimationManager_PlayAnimationWithSoundEffect(fieldSystem->mapPropOneShotAnimMan, 1, v15, v14);
-            }
             (param1->unk_00)++;
         }
         break;
-    case 5: {
-        BOOL v16;
-
-        v16 = MapPropOneShotAnimationManager_IsAnimationLoopFinished(fieldSystem->mapPropOneShotAnimMan, 1);
-
-        if (v16) {
+    case 5:
+        if (IsScreenFadeDone()) {
             MapPropOneShotAnimationManager_UnloadAnimation(fieldSystem->mapPropAnimMan, fieldSystem->mapPropOneShotAnimMan, 1);
             return 1;
         }
-    } break;
+        break;
+    case 6:
+        if (IsScreenFadeDone()) {
+            return 1;
+        }
+        break;
     }
 
     if (param1->unk_20) {
@@ -331,6 +312,7 @@ BOOL ov5_021D453C(FieldSystem *fieldSystem, UnkStruct_ov5_021D432C *param1)
     case 2: {
         BOOL v12;
 
+        MapPropOneShotAnimationManager_AdvanceAnimation(fieldSystem->mapPropOneShotAnimMan, 1);
         v12 = MapPropOneShotAnimationManager_IsAnimationLoopFinished(fieldSystem->mapPropOneShotAnimMan, 1);
 
         if (v12) {
@@ -382,6 +364,7 @@ BOOL ov5_021D453C(FieldSystem *fieldSystem, UnkStruct_ov5_021D432C *param1)
     case 5: {
         BOOL v16;
 
+        MapPropOneShotAnimationManager_AdvanceAnimation(fieldSystem->mapPropOneShotAnimMan, 1);
         v16 = MapPropOneShotAnimationManager_IsAnimationLoopFinished(fieldSystem->mapPropOneShotAnimMan, 1);
 
         if (v16 && IsScreenFadeDone() && (param1->unk_24 == Camera_GetFOV(fieldSystem->camera))) {

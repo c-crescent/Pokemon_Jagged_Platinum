@@ -298,7 +298,10 @@ void FieldBGM_TryFadeIn(FieldSystem *fieldSystem, enum MapHeaderID mapHeaderID)
     }
 
     if (Sound_GetCurrentBGM() != FieldBGM_GetForMapHeader(fieldSystem, mapHeaderID)) {
-        Sound_FadeOutBGM(0, 40);
+        // Map changes wait for this fade before they show the next map, and it
+        // barely advances while that map loads. Keep it about as short as the
+        // screen fade so that the wait is over before loading starts.
+        Sound_FadeOutBGM(0, 12);
     }
 }
 

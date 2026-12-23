@@ -21,6 +21,7 @@
 #include "camera.h"
 #include "field_bgm.h"
 #include "field_map_change.h"
+#include "field_system.h"
 #include "field_task.h"
 #include "field_transition.h"
 #include "heap.h"
@@ -215,6 +216,7 @@ static BOOL sub_02056CFC(FieldTask *taskMan)
         (v1->unk_00)++;
         break;
     case 1:
+        FieldSystem_KeepFieldOverlays(fieldSystem);
         FieldTransition_FinishMap(taskMan);
         (v1->unk_00)++;
         break;
@@ -289,15 +291,12 @@ static BOOL sub_02056E20(FieldTask *taskMan)
         v2 = (UnkStruct_ov5_021D432C *)v1->unk_1C;
 
         if (ov5_021D433C(fieldSystem, v2)) {
+            // The door animation has already faded the screen out.
             ov5_021D432C(v1->unk_1C);
             (v1->unk_04)++;
         }
         break;
     case 2:
-        FieldTransition_FadeOut(taskMan);
-        (v1->unk_04)++;
-        break;
-    case 3:
         return 1;
     }
 

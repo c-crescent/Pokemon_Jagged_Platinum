@@ -10,6 +10,9 @@
 
 void FieldSystem_StartFieldMapInner(FieldSystem *fieldSystem);
 void FieldSystem_FlagNotRunningFieldMap(FieldSystem *fieldSystem);
+void FieldSystem_KeepFieldOverlays(FieldSystem *fieldSystem);
+void FieldSystem_StopKeepingFieldOverlays(FieldSystem *fieldSystem);
+BOOL FieldSystem_IsKeepingFieldOverlays(FieldSystem *fieldSystem);
 BOOL FieldSystem_HasParentProcess(FieldSystem *fieldSystem);
 BOOL FieldSystem_IsRunningFieldMapInner(FieldSystem *fieldSystem);
 BOOL FieldSystem_HasChildProcess(FieldSystem *fieldSystem);

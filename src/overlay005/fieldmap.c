@@ -166,7 +166,9 @@ static BOOL FieldMap_Init(ApplicationManager *appMan, int *state)
         FieldMapChange_Set3DDisplay(fieldSystem);
 
         if (fieldSystem->mapLoadMode->loadExtOverlay) {
-            Overlay_LoadByID(FS_OVERLAY_ID(overlay6), OVERLAY_LOAD_ASYNC);
+            if (!FieldSystem_IsKeepingFieldOverlays(fieldSystem)) {
+                Overlay_LoadByID(FS_OVERLAY_ID(overlay6), OVERLAY_LOAD_ASYNC);
+            }
 
             switch (FieldMap_GetExtOverlayForActiveDynMapFeatures(fieldSystem)) {
             case FIELD_EXTENSION_OVERLAY_GYM:
@@ -181,7 +183,11 @@ static BOOL FieldMap_Init(ApplicationManager *appMan, int *state)
                 Overlay_LoadByID(FS_OVERLAY_ID(overlay9), OVERLAY_LOAD_ASYNC);
                 break;
             }
+        } else if (FieldSystem_IsKeepingFieldOverlays(fieldSystem)) {
+            Overlay_UnloadByID(FS_OVERLAY_ID(overlay6));
         }
+
+        FieldSystem_StopKeepingFieldOverlays(fieldSystem);
 
         Heap_Create(HEAP_ID_APPLICATION, HEAP_ID_FIELD1, fieldSystem->mapLoadMode->unk_04);
         GF_ASSERT(fieldSystem->unk_04 == NULL);
@@ -346,7 +352,10 @@ static BOOL FieldMap_Exit(ApplicationManager *appMan, int *param1)
             Heap_Destroy(HEAP_ID_FIELD1);
 
             if (fieldSystem->mapLoadMode->loadExtOverlay) {
-                Overlay_UnloadByID(FS_OVERLAY_ID(overlay6));
+                if (!FieldSystem_IsKeepingFieldOverlays(fieldSystem)) {
+                    Overlay_UnloadByID(FS_OVERLAY_ID(overlay6));
+                }
+
                 Overlay_UnloadByID(FS_OVERLAY_ID(gym_features));
                 Overlay_UnloadByID(FS_OVERLAY_ID(overlay7));
                 Overlay_UnloadByID(FS_OVERLAY_ID(overlay9));
