@@ -448,7 +448,7 @@ Simplified all evolution lines and relaced all trade evolutions.
 - Haunter now evolves at 44.
 - Eevee
   - evolves to Leafeon with Leaf Stone
-  - evolves to Glaceon if leveled up holding a Never Melt Ice
+  - evolves to Glaceon with NeverMeltIce, used like a stone
   - evolves to Umbreon with Dusk Stone
   - evolves to Espeon with Dawn Stone
 
