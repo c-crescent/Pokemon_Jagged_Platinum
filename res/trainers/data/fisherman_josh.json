@@ -43,7 +43,7 @@
             "item": "ITEM_EXPERT_BELT",
             "moves": [
                 "MOVE_SURF",
-                "MOVE_FLAMETHROWER",
+                "MOVE_ENERGY_BALL",
                 "MOVE_ICE_BEAM",
                 "MOVE_SLUDGE_BOMB"
             ],

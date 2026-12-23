@@ -16,7 +16,7 @@
             "moves": [
                 "MOVE_AIR_SLASH",
                 "MOVE_PSYCHIC",
-                "MOVE_HEAT_WAVE",
+                "MOVE_SHADOW_BALL",
                 "MOVE_HYPNOSIS"
             ],
             "iv_scale": 99,
@@ -30,7 +30,7 @@
             "moves": [
                 "MOVE_CRUNCH",
                 "MOVE_SUCKER_PUNCH",
-                "MOVE_FIRE_FANG",
+                "MOVE_ICE_FANG",
                 "MOVE_THUNDER_FANG"
             ],
             "iv_scale": 99,

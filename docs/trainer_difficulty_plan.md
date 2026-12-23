@@ -463,7 +463,7 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   - The restaurant trainers fight in pairs, two against one. Their moves never hit their partner: no Surf, Earthquake or Explosion.
     Meredith's Discharge is the exception, because Esteban's Quagsire is immune to it and his Lanturn is healed by it.
   - Lucas or Dawn is the player's partner in Veilstone, so they have no moves that hit the player's Pokemon.
-  - It does not rain every day on Route 212, so the Parasol Ladies bring their own rain.
+  - It rains on Route 212 South on 365 days of the year, and battles there start in rain. Its teams use that: Thunder instead of Thunderbolt, Swift Swim, and no Fire attacks.
   - Swimmers Sheltin, Evan, Haley and Mary and Sailor Paul on Route 213 need Surf, which the player only gets after Wake. They are Lv45-46, under the cap of 53,
     and count as stage 5 in `areas.json`.
 

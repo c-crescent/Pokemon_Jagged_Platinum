@@ -17,7 +17,7 @@
             "level": 40,
             "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_THUNDERBOLT",
+                "MOVE_THUNDER",
                 "MOVE_FLASH_CANNON",
                 "MOVE_SIGNAL_BEAM",
                 "MOVE_THUNDER_WAVE"
@@ -45,7 +45,7 @@
             "level": 40,
             "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_THUNDERBOLT",
+                "MOVE_THUNDER",
                 "MOVE_ICE_BEAM",
                 "MOVE_RECOVER",
                 "MOVE_TRICK_ROOM"
