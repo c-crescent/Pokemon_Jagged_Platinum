@@ -2,6 +2,7 @@
 
 #include "constants/battle.h"
 #include "constants/pokemon.h"
+#include "generated/moves.h"
 #include "generated/trainer_message_types.h"
 
 #include "struct_defs/trainer.h"
@@ -21,6 +22,7 @@
 #include "string_gf.h"
 #include "unk_02054884.h"
 
+static void TrainerMon_SetFriendship(Pokemon *mon);
 static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID heapID);
 
 void Trainer_Encounter(FieldBattleDTO *dto, const SaveData *saveData, enum HeapID heapID)
@@ -172,6 +174,21 @@ u8 TrainerClass_Gender(int trclass)
     return sTrainerClassGender[trclass];
 }
 
+// Gives full power to Return, or to Frustration if the mon knows it. Must be
+// called after the mon's moves are set.
+static void TrainerMon_SetFriendship(Pokemon *mon)
+{
+    u8 friendship = MAX_FRIENDSHIP_VALUE;
+
+    for (int i = 0; i < LEARNED_MOVES_MAX; i++) {
+        if (Pokemon_GetValue(mon, MON_DATA_MOVE1 + i, NULL) == MOVE_FRUSTRATION) {
+            friendship = 0;
+        }
+    }
+
+    Pokemon_SetValue(mon, MON_DATA_FRIENDSHIP, &friendship);
+}
+
 /**
  * @brief Build the party for a trainer as loaded in the FieldBattleDTO struct.
  *
@@ -222,6 +239,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
             Pokemon_InitWith(mon, species, trmon[i].level, ivs, TRUE, rnd, OTID_NOT_SHINY, 0);
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
+            TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
         }
@@ -253,6 +271,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
 
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
+            TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
         }
@@ -280,6 +299,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
             Pokemon_SetValue(mon, MON_DATA_HELD_ITEM, &trmon[i].item);
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
+            TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
         }
@@ -312,6 +332,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
 
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
+            TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
         }
