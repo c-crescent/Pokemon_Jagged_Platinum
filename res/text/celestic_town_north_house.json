@@ -136,6 +136,34 @@
         "willpower bloomed among us,\f",
         "spurring us into action...”"
       ]
+    },
+    {
+      "id": "CelesticTownNorthHouse_Text_BookSpeaksOfPlates",
+      "en_US": [
+        "The book also speaks of sixteen\n",
+        "Plates, scattered across Sinnoh.\r",
+        "If you ever gather all sixteen,\n",
+        "bring them here and show me."
+      ]
+    },
+    {
+      "id": "CelesticTownNorthHouse_Text_AllSixteenPlates",
+      "en_US": [
+        "Oh! Those Plates...\n",
+        "You have gathered all sixteen!\r",
+        "The old book says they hold the power\n",
+        "of the one that shaped this world.\r",
+        "This flute has been kept in our shrine\n",
+        "for as long as anyone remembers.\r",
+        "I believe it was waiting for you.\r"
+      ]
+    },
+    {
+      "id": "CelesticTownNorthHouse_Text_PlayAtSpearPillar",
+      "en_US": [
+        "Climb Mt. Coronet, and play it as you\n",
+        "step out onto the Spear Pillar."
+      ]
     }
   ]
 }
