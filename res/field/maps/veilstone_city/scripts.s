@@ -35,9 +35,22 @@
     ScriptEntry VeilstoneCity_Looker
     ScriptEntry VeilstoneCity_Guitarist3
     ScriptEntry VeilstoneCity_BattleGirl3
+    ScriptEntry VeilstoneCity_OnLoad
     ScriptEntryEnd
 
+VeilstoneCity_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, VeilstoneCity_RemoveDeoxys
+    End
+
+VeilstoneCity_RemoveDeoxys:
+    SetFlag FLAG_HIDE_VEILSTONE_CITY_DEOXYS
+    RemoveObject LOCALID_DEOXYS
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    End
+
 VeilstoneCity_OnTransition:
+    // Deoxys is only added while the player touches a meteorite in the southeast pit.
+    SetFlag FLAG_HIDE_VEILSTONE_CITY_DEOXYS
     CallIfSet FLAG_VEILSTONE_CITY_GRUNT_DROPPED_STORAGE_KEY, VeilstoneCity_SetLookerPositionAtGalacticBuilding
     CallIfGe VAR_VEILSTONE_CITY_COUNTERPART_NEEDS_HELP_STATE, 2, VeilstoneCity_SetCounterpartPositionAtWarehouse
     GetPlayerGender VAR_MAP_LOCAL_0x00
@@ -1283,7 +1296,7 @@ VeilstoneCity_DeoxysMeteoriteSpeed:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     CheckPartyHasSpecies2 SPECIES_DEOXYS, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_MeteoriteFromTheStars
+    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_OuterMeteorite
     ChangeDeoxysForm DEOXYS_FORM_SPEED
     PlayCry SPECIES_DEOXYS
     Message VeilstoneCity_Text_MeteoriteSpeed
@@ -1297,7 +1310,7 @@ VeilstoneCity_DeoxysMeteoriteDefense:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     CheckPartyHasSpecies2 SPECIES_DEOXYS, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_MeteoriteFromTheStars
+    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_PitMeteorite
     ChangeDeoxysForm DEOXYS_FORM_DEFENSE
     PlayCry SPECIES_DEOXYS
     Message VeilstoneCity_Text_MeteoriteDefense
@@ -1311,7 +1324,7 @@ VeilstoneCity_DeoxysMeteoriteAttack:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     CheckPartyHasSpecies2 SPECIES_DEOXYS, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_MeteoriteFromTheStars
+    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_PitMeteorite
     ChangeDeoxysForm DEOXYS_FORM_ATTACK
     PlayCry SPECIES_DEOXYS
     Message VeilstoneCity_Text_MeteoriteAttack
@@ -1325,7 +1338,7 @@ VeilstoneCity_DeoxysMeteoriteNormal:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     CheckPartyHasSpecies2 SPECIES_DEOXYS, VAR_RESULT
-    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_MeteoriteFromTheStars
+    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_OuterMeteorite
     ChangeDeoxysForm DEOXYS_FORM_NORMAL
     PlayCry SPECIES_DEOXYS
     Message VeilstoneCity_Text_MeteoriteNormal
@@ -1334,6 +1347,57 @@ VeilstoneCity_DeoxysMeteoriteNormal:
     CloseMessage
     ReleaseAll
     End
+
+VeilstoneCity_OuterMeteorite:
+    GoToIfUnset FLAG_GAME_COMPLETED, VeilstoneCity_MeteoriteFromTheStars
+    GoToIfSet FLAG_CAUGHT_DEOXYS, VeilstoneCity_MeteoriteFromTheStars
+    Message VeilstoneCity_Text_MeteoriteHumming
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+VeilstoneCity_PitMeteorite:
+    GoToIfUnset FLAG_GAME_COMPLETED, VeilstoneCity_MeteoriteFromTheStars
+    GoToIfSet FLAG_CAUGHT_DEOXYS, VeilstoneCity_MeteoriteFromTheStars
+    Message VeilstoneCity_Text_MeteoriteTrembling
+    CloseMessage
+    ClearFlag FLAG_HIDE_VEILSTONE_CITY_DEOXYS
+    AddObject LOCALID_DEOXYS
+    ApplyMovement LOCALID_PLAYER, VeilstoneCity_Movement_PlayerNoticeDeoxys
+    WaitMovement
+    PlayCry SPECIES_DEOXYS
+    Message VeilstoneCity_Text_DeoxysCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_DEOXYS, 70
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, VeilstoneCity_BlackOutDeoxys
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, VeilstoneCity_DeoxysDisappeared
+    SetFlag FLAG_CAUGHT_DEOXYS
+    ReleaseAll
+    End
+
+VeilstoneCity_DeoxysDisappeared:
+    Message VeilstoneCity_Text_DeoxysDisappeared
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+VeilstoneCity_BlackOutDeoxys:
+    BlackOutFromBattle
+    ReleaseAll
+    End
+
+    .balign 4, 0
+VeilstoneCity_Movement_PlayerNoticeDeoxys:
+    EmoteExclamationMark
+    FaceEast
+    EndMovement
 
 VeilstoneCity_MeteoriteFromTheStars:
     Message VeilstoneCity_Text_MeteoriteFromTheStars

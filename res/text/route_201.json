@@ -514,6 +514,14 @@
         "Pokémon all by myself!\r",
         "See ya, {STRVAR_1 3, 1, 0}!\r"
       ]
+    },
+    {
+      "id": "Route201_Text_MewCry",
+      "en_US": "Myuu!\r"
+    },
+    {
+      "id": "Route201_Text_MewFlewOff",
+      "en_US": "Mew flew off somewhere..."
     }
   ]
 }

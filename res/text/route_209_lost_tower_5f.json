@@ -36,6 +36,14 @@
         "All the departed Pokémon shall find\n",
         "solace here..."
       ]
+    },
+    {
+      "id": "Route209LostTower5F_Text_HoOhCry",
+      "en_US": "Shaoooh!\r"
+    },
+    {
+      "id": "Route209LostTower5F_Text_HoOhFlewOff",
+      "en_US": "HO-OH flew off somewhere..."
     }
   ]
 }

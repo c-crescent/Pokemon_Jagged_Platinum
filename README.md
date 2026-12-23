@@ -33,12 +33,19 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Rotom's Room, where Rotom changes form, is always open on the first floor of the Galactic Eterna Building. No Secret Key or event is needed.
 - Regirock, Regice, Registeel and Regigigas can be caught without an event. After the credits, catch the first three in their ruins, then bring them to Regigigas in Snowpoint Temple once Prof. Oak has upgraded your Pokédex.
 - No legendary Pokémon roam. Mesprit and Cresselia are battled where you find them. Once Prof. Oak in Eterna City mentions the legendary birds, Articuno is on Mt. Coronet's snowy slopes, Zapdos on the island behind the Valley Windworks and Moltres in Victory Road 1F. They come back until you catch them.
+- Latias, Latios, Kyogre, Groudon and Rayquaza can be caught after the credits. Catch Cresselia, then return to Fullmoon Island for Latias and Latios. Catch both for Kyogre (Mt. Coronet B1F, on the island in the lake) and Groudon (Stark Mountain, first room), then catch those two for Rayquaza (Pokémon League, below the waterfall).
 - Raikou can be caught. After the Distortion World, talk to Prof. Rowan in Sandgem Town, then use Rock Climb at the west end of Route 208. It comes back until you catch it.
+- Mewtwo can be caught. After the credits, it is in the far western room of Oreburgh Gate B1F, across the water and past the boulder, and it comes back until you catch it.
+- Deoxys can be caught. After the credits, touch either meteorite in the southeastern pit of Veilstone City, and it comes back until you catch it.
 - Suicune can be caught. After you tell Prof. Rowan about the Distortion World, it is on the Rock Climb ledge in the middle of Route 213, and it comes back until you catch it.
+- Lugia and Ho-Oh can be caught after the credits. Tell Prof. Oak in Eterna City once you have caught Articuno, Zapdos and Moltres, and Lugia appears on the southern island of Route 220. Do the same with Raikou, Entei and Suicune, and Ho-Oh appears on the top floor of the Lost Tower. Both come back until you catch them.
 - Darkrai can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, wake the sick boy in Canalave City with the Lunar Wing, then visit the Harbor Inn.
 - Shaymin can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, meet Prof. Oak at the stone tablet on Route 224, then follow Seabreak Path to Flower Paradise.
 - Arceus can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, bring all 16 Plates to the elder in Celestic Town for the Azure Flute, then play it as you enter the Spear Pillar. One of each Plate is also hidden in Stark Mountain, in case you missed or sold any.
 - Manaphy can be obtained without an event. After Prof. Oak's Pokédex upgrade, listen to Mr. Backlot boast about his Trophy Garden at the Pokémon Mansion, and he offers you its Egg. Breed Manaphy with Ditto for Phione.
+- Mew can be caught on Route 201 after the credits. Find it in disguise first: a Shroomish in the northwest corner of Route 203, a Buneary above the muddy slope on Route 209, then a Torchic across the water in Pastoria City.
+- Celebi can be caught in Eterna Forest after the credits. Take the GS Ball from the shrine in Celestic Town, then touch the Moss Rock.
+- Jirachi can be caught in the last room of the Solaceon Ruins after the credits.
 - Entei can be caught on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It comes back until you catch it.
 - Running is now the default once you have the Running Shoes. Hold **B** to walk instead.
 - The new-game introduction is much shorter. You can now skip the first battle with the rival and decline going to Lake Verity.

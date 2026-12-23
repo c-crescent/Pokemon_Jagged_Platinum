@@ -11,6 +11,14 @@
         "SOMETHING\f",
         "ANEW AND ALIVE"
       ]
+    },
+    {
+      "id": "SolaceonRuinsRoom7_Text_JirachiCry",
+      "en_US": "Shalala!\r"
+    },
+    {
+      "id": "SolaceonRuinsRoom7_Text_JirachiFlewOff",
+      "en_US": "Jirachi flew off somewhere..."
     }
   ]
 }

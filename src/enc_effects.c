@@ -48,7 +48,7 @@ enum EncEffectsPairID {
     ENCEFF_UXIE_AZELF,
     ENCEFF_MESPRIT,
     ENCEFF_ARCEUS,
-    ENCEFF_MINOR_LEGENDARIES, // Regigigas, Heatran, Darkrai, Raikou, Entei, Suicune
+    ENCEFF_MINOR_LEGENDARIES, // Regigigas, Heatran, Darkrai and the legendaries of other regions without their own effect
     ENCEFF_CRESSELIA,
     ENCEFF_KANTO_BIRDS,
     ENCEFF_GIRATINA,
@@ -334,6 +334,18 @@ static u32 EncEffects_WildPokemonEffect(Party *wildParty, int mapHeaderID)
     case SPECIES_RAIKOU:
     case SPECIES_ENTEI:
     case SPECIES_SUICUNE:
+    case SPECIES_MEW:
+    case SPECIES_CELEBI:
+    case SPECIES_JIRACHI:
+    case SPECIES_MEWTWO:
+    case SPECIES_DEOXYS:
+    case SPECIES_LUGIA:
+    case SPECIES_HO_OH:
+    case SPECIES_LATIAS:
+    case SPECIES_LATIOS:
+    case SPECIES_KYOGRE:
+    case SPECIES_GROUDON:
+    case SPECIES_RAYQUAZA:
         if (mapHeaderID != ZONE_ID_PAL_PARK) {
             result = ENCEFF_MINOR_LEGENDARIES;
         }

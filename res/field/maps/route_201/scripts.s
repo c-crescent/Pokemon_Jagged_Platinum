@@ -18,12 +18,35 @@
     ScriptEntry Route201_CoordEvent_FollowingRivalStopPlayerEast
     ScriptEntry Route201_ProfRowan
     ScriptEntry Route201_CoordEvent_RivalStartFollowing
+    ScriptEntry Route201_OnLoad
+    ScriptEntry Route201_Mew
     ScriptEntryEnd
 
 Route201_OnTransition:
+    Call Route201_SetMewVisibility
     GetPlayerGender VAR_MAP_LOCAL_0x00
     GoToIfEq VAR_MAP_LOCAL_0x00, GENDER_MALE, Route201_SetCounterpartGraphicsDawn
     GoToIfEq VAR_MAP_LOCAL_0x00, GENDER_FEMALE, Route201_SetCounterpartGraphicsLucas
+    End
+
+Route201_SetMewVisibility:
+    GoToIfUnset FLAG_FOUND_PASTORIA_CITY_MEW, Route201_HideMew
+    GoToIfSet FLAG_CAUGHT_MEW, Route201_HideMew
+    ClearFlag FLAG_HIDE_ROUTE_201_MEW
+    Return
+
+Route201_HideMew:
+    SetFlag FLAG_HIDE_ROUTE_201_MEW
+    Return
+
+Route201_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, Route201_RemoveMew
+    End
+
+Route201_RemoveMew:
+    SetFlag FLAG_HIDE_ROUTE_201_MEW
+    RemoveObject LOCALID_MEW
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     End
 
 Route201_SetCounterpartGraphicsDawn:
@@ -1283,6 +1306,37 @@ Route201_ArrowSignpostSandgemTown:
 
 Route201_TrainerTipsSignpost:
     ShowScrollingSign Route201_Text_TrainerTipsTalkToAnyone
+    End
+
+Route201_Mew:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_MEW
+    Message Route201_Text_MewCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_MEW, 60
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, Route201_BlackOutMew
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, Route201_MewFlewOff
+    SetFlag FLAG_CAUGHT_MEW
+    ReleaseAll
+    End
+
+Route201_MewFlewOff:
+    Message Route201_Text_MewFlewOff
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+Route201_BlackOutMew:
+    BlackOutFromBattle
+    ReleaseAll
     End
 
     .balign 4, 0

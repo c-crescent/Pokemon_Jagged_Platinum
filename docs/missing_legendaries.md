@@ -15,12 +15,13 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 - [x] **Arceus** (Hall of Origin). After the credits and the National Dex upgrade, show all 16 Plates to the elder in Celestic
   Town's north house for the Azure Flute, then play it at the Spear Pillar entrance. One of each Plate is hidden in Stark Mountain.
 
-## No encounter at all (17)
+## No encounter at all (all 17 done)
 
 ### Kanto
 
-- [ ] **Mewtwo**. RP: Lv70 in the Oreburgh Gate basement after the credits, with an invitation from the Battleground nurse.
-- [ ] **Mew**. RP: Lv40 on Route 201, after finding it disguised as three other Pokémon and giving each one an item.
+- [x] **Mewtwo** (Oreburgh Gate B1F). After the credits, Lv70 in the far western room. Needs Surf, Rock Smash and Strength.
+- [x] **Mew** (Route 201). After the credits, find it disguised as Shroomish (northwest corner of Route 203), then Buneary
+  (above the muddy slope on Route 209), then Torchic (across the water in Pastoria City).
 
 ### Johto
 
@@ -29,21 +30,20 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
   Rock Climb to reach the ledge at the top of the route.
 - [x] **Suicune** (Route 213). After telling Prof. Rowan about the Distortion World, use Rock Climb to reach the grassy
   ledge in the middle of the route.
-- [ ] **Lugia**. RP: Lv70 on Route 220 after the credits. Show Prof. Oak the three legendary birds for the Silver Wing.
-- [ ] **Ho-Oh**. RP: Lv70 at the top of the Lost Tower after the credits. Get the Silver Wing, then show Prof. Oak Raikou, Entei
-  and Suicune for the Rainbow Wing.
-- [ ] **Celebi**. RP: Lv40 in Eterna Forest. Take the GS Ball from the Celestic Town shrine, then win eight small battles at portals.
+- [x] **Lugia** (Route 220, southern island). After the credits, catch Articuno, Zapdos and Moltres, then tell Prof. Oak in Eterna City.
+- [x] **Ho-Oh** (Lost Tower 5F). After the credits, catch Raikou, Entei and Suicune, then tell Prof. Oak in Eterna City.
+- [x] **Celebi** (Eterna Forest). After the credits, take the GS Ball from the shrine in Celestic Town, then touch the Moss Rock.
 
 ### Hoenn
 
-- [ ] **Latias**. RP: Lv68 on Fullmoon Island after catching Cresselia. Steven gives the Soul Dew for Heatran's Magma Stone.
-- [ ] **Latios**. RP: same place and steps as Latias; you choose which one to battle and can come back for the other.
-- [ ] **Kyogre**. RP: Lv70 in the Mt. Coronet basement after the credits. Show Steven Latias and Latios, then the three Regis,
-  for the Blue Orb.
-- [ ] **Groudon**. RP: Lv70 in Stark Mountain. Same steps as Kyogre, for the Red Orb.
-- [ ] **Rayquaza**. RP: Lv70 outside the Pokémon League. Same steps as Kyogre, for the Jade Orb.
-- [ ] **Jirachi**. RP: Lv40 in Solaceon Ruins. Three people each ask to see something, then a Jigglypuff in the party sings to it.
-- [ ] **Deoxys**. RP: Lv70 in Veilstone City after the credits, by touching the meteorites. Ours already change its form.
+- [x] **Latias** and **Latios** (Fullmoon Island). After the credits, catch Cresselia, then re-enter the forest. Both are
+  Lv68 and can be battled in either order.
+- [x] **Kyogre** (Mt. Coronet B1F). After catching Latias and Latios, Lv70 on the small island in the lake. Needs Surf.
+- [x] **Groudon** (Stark Mountain). After catching Latias and Latios, Lv70 in the first room, near the way to the next one.
+- [x] **Rayquaza** (Pokémon League). After catching Kyogre and Groudon, Lv70 below the waterfall.
+- [x] **Jirachi** (Solaceon Ruins). After the credits, it waits in the last room.
+- [x] **Deoxys** (Veilstone City). After the credits, Lv70, by touching either meteorite in the southeastern pit. Once it is
+  in the party, the four meteorites change its form.
 
 ### Sinnoh
 

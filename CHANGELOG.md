@@ -28,10 +28,18 @@ are listed here.
 - Stark Mountain now hides one of each Plate: 15 new hidden items join the Flame Plate that was already there.
 - Mesprit (level 50) and Cresselia (level 68, was 50) are battled where they stand, in Verity Cavern and on Fullmoon Island. Cresselia leaves the Lunar Wing behind after the first battle, caught or not.
 - Articuno (Mt. Coronet's snowy slopes), Zapdos (the island behind the Valley Windworks) and Moltres (Victory Road 1F) appear at level 60 once Prof. Oak in Eterna City mentions them, and have new overworld sprites.
+- Latias and Latios (level 68) wait on Fullmoon Island after the credits once you've caught Cresselia. Catching both brings Kyogre (level 70, on an island in the lake in Mt. Coronet B1F) and Groudon (level 70, in Stark Mountain's first room), and catching those two brings Rayquaza (level 70, below the waterfall at the Pokémon League). They come back when you re-enter the area until you catch them, and have new overworld sprites.
 - Manaphy hatches from an Egg that Mr. Backlot offers in his office at the Pokémon Mansion, after Prof. Oak's Pokédex upgrade and the scene with his butler. Breeding Manaphy with Ditto gives Phione, as before.
 - Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
 - Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
+- Mewtwo can be caught at level 70 after the credits, in the far western room of Oreburgh Gate B1F. It comes back until you catch it, and has a new overworld sprite.
+- Deoxys can be caught at level 70 after the credits, by touching either meteorite in the southeastern pit of Veilstone City. It comes back until you catch it, and has a new overworld sprite.
 - Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
+- Mew (level 60) can be caught on Route 201 after the credits. First find it disguised as a Shroomish on Route 203, a Buneary on Route 209 and a Torchic in Pastoria City, in that order.
+- Celebi (level 60) appears when you touch the Moss Rock in Eterna Forest with the GS Ball, a new key item from the shrine in Celestic Town. The shrine only gives it after the credits.
+- Jirachi (level 60) waits in the last room of the Solaceon Ruins after the credits.
+- Mew, Celebi and Jirachi have new overworld sprites and can be battled again until you catch them.
+- Lugia (Route 220) and Ho-Oh (top floor of the Lost Tower) can be caught at level 70 after the credits. Prof. Oak in Eterna City mentions Lugia once you have caught the three legendary birds, and Ho-Oh once you have caught Raikou, Entei and Suicune. Both have new overworld sprites and come back until you catch them.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

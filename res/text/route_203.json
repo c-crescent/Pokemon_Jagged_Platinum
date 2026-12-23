@@ -71,6 +71,24 @@
         "If the PP of moves runs low, head for\n",
         "any Pokémon Center."
       ]
+    },
+    {
+      "id": "Route203_Text_ShroomishIsStaring",
+      "en_US": "The Shroomish is staring at you...\r"
+    },
+    {
+      "id": "Route203_Text_ShroomishWasMew",
+      "en_US": [
+        "What?\n",
+        "The Shroomish was Mew in disguise!\r"
+      ]
+    },
+    {
+      "id": "Route203_Text_MewFlewAway",
+      "en_US": [
+        "Mew flew away to the east,\n",
+        "past Hearthome City..."
+      ]
     }
   ]
 }

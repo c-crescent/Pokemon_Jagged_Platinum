@@ -15,6 +15,7 @@
     ScriptEntry CelesticTown_MapSignpost
     ScriptEntry CelesticTown_EtchingDialga
     ScriptEntry CelesticTown_EtchingPalkia
+    ScriptEntry CelesticTown_Shrine
     ScriptEntryEnd
 
 CelesticTown_OnTransition:
@@ -289,6 +290,34 @@ CelesticTown_EtchingDialga:
 
 CelesticTown_EtchingPalkia:
     EventMessage CelesticTown_Text_EtchingPalkia
+    End
+
+CelesticTown_Shrine:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    GoToIfUnset FLAG_GAME_COMPLETED, CelesticTown_ShrineIsOld
+    GoToIfSet FLAG_RECEIVED_GS_BALL, CelesticTown_ShrineIsOld
+    Message CelesticTown_Text_SomethingInShrine
+    SetVar VAR_0x8004, ITEM_GS_BALL
+    SetVar VAR_0x8005, 1
+    GoToIfCannotFitItem VAR_0x8004, VAR_0x8005, VAR_RESULT, CelesticTown_ShrineBagIsFull
+    CallCommonScript CommonScript_AddItemQuantityNoLineFeed
+    SetFlag FLAG_RECEIVED_GS_BALL
+    CloseMessage
+    ReleaseAll
+    End
+
+CelesticTown_ShrineBagIsFull:
+    CallCommonScript CommonScript_BagIsFull
+    CloseMessage
+    ReleaseAll
+    End
+
+CelesticTown_ShrineIsOld:
+    Message CelesticTown_Text_ShrineIsOld
+    WaitButton
+    CloseMessage
+    ReleaseAll
     End
 
     .balign 4, 0
