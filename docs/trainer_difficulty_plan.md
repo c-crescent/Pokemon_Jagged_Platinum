@@ -93,7 +93,8 @@ for 437 important Pokémon. Our numbers come from `res/trainers/data/*.json`.
     - Held items: BrightPowder and Lax Incense.
     - It also covers Pokémon with no set moves, which use their last four level-up moves.
 11. **Every Pokémon gets used (goal, decided).** Each non-legendary, non-mythical Pokémon appears on at least one
-    trainer's team, and two if possible. Evolution stages count separately. `coverage.py` lists what is missing.
+    trainer's team, and two if possible. Evolution stages count separately. `coverage.py` lists what is missing. Every one
+    has a trainer now, so run it after replacing a Pokemon.
 12. **Fewer Heracross (decided).** It's on 26 trainer versions: 21 are the rival (7 fights, each with 3 starter versions),
     2 are Aaron, and the others are Collector Fernando, Black Belt Jeffery and Black Belt Willie. Aaron keeps it in his
     first League fight. Don't add it to new teams, and replace it as the other trainers are redone: Aaron's rematch,
@@ -204,8 +205,8 @@ proposed **one at a time** for approval, like the balance pass. Rival teams need
   | `floaroma_meadow_1` (applied) | 16 | Ekans, Snubbull |
   | `floaroma_meadow_2` (applied) | 16 | Zubat, Spearow |
   | `valley_windworks_1` (applied) | 17 | Glameow, Nidorino |
-  | `valley_windworks_2` (applied) | 17 | Koffing, Voltorb |
-  | `valley_windworks_3` (applied) | 17 | Grimer, Spinarak |
+  | `valley_windworks_2` (applied) | 17 | Koffing, Voltorb, Pineco |
+  | `valley_windworks_3` (applied) | 17 | Grimer, Spinarak, Kakuna |
   | `eterna_building_1f_1` (applied) | 23 | Stunky, Vigoroth, Croagunk |
   | `eterna_building_1f_2` (applied) | 23 | Carvanha, Nidorina, Gulpin |
   | `eterna_building_2f_1` (applied) | 23 | Grimer, Mankey, Murkrow |
@@ -291,32 +292,35 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 - **Roark to Gardenia (cap 26, applied, not tested in game).** Rosters start from RP's and keep each trainer's own Pokemon where
   it fits. Sets start from Smogon's Gen 4 sets, with weaker moves on the early routes. IVs are 4 on routes and 18-21 in the gym.
   Cheryl and Lucas/Dawn (Jubilife) are partners, so they have no moves that hit the player's Pokemon.
+- The last 14 Pokemon without a trainer were added here as a third team member: 12 in the table below, and Pineco and Kakuna
+  with the Valley Windworks grunts, as in RP. They are low evolution stages, so they fit best before Gardenia. Removing one leaves
+  it without a trainer again (rule 11).
 
   | Trainer | Level | Pokemon |
   |---|---|---|
-  | `bug_catcher_brandon` (applied) | 16 | Butterfree, Kricketune |
-  | `aroma_lady_taylor` (applied) | 16 | Cherubi, Shroomish |
+  | `bug_catcher_brandon` (applied) | 16 | Butterfree, Kricketune, Caterpie |
+  | `aroma_lady_taylor` (applied) | 16 | Cherubi, Shroomish, Oddish |
   | `twins_liv_and_liz` (applied) | 16 | Plusle, Minun |
-  | `camper_jacob` (applied) | 18 | Ponyta, Mareep |
-  | `picnicker_siena` (applied) | 17 | Pachirisu, Furret |
+  | `camper_jacob` (applied) | 18 | Ponyta, Mareep, Charmander |
+  | `picnicker_siena` (applied) | 17 | Pachirisu, Furret, Cyndaquil |
   | `hiker_daniel` (applied) | 17 | Geodude, Diglett, Numel |
-  | `hiker_nicholas` (applied) | 18 | Onix, Shellos |
-  | `battle_girl_kelsey` (applied) | 18 | Machop, Mankey |
+  | `hiker_nicholas` (applied) | 18 | Onix, Shellos, Mudkip |
+  | `battle_girl_kelsey` (applied) | 18 | Machop, Mankey, Torchic |
   | `aroma_lady_elizabeth` (applied) | 18 | Chikorita, Bulbasaur |
-  | `camper_zackary` (applied) | 18 | Aipom, Slakoth |
-  | `picnicker_karina` (applied) | 18 | Piplup, Chimchar |
+  | `camper_zackary` (applied) | 18 | Aipom, Slakoth, Nidoran♂ |
+  | `picnicker_karina` (applied) | 18 | Piplup, Chimchar, Treecko |
   | `bug_catcher_jack` (applied) | 19 | Beautifly, Paras, Surskit |
   | `bug_catcher_phillip` (applied) | 19 | Dustox, Combee, Beedrill |
-  | `bug_catcher_donald` (applied) | 19 | Nincada, Volbeat |
-  | `lass_briana` (applied) | 19 | Buneary, Marill |
+  | `bug_catcher_donald` (applied) | 19 | Nincada, Volbeat, Metapod |
+  | `lass_briana` (applied) | 19 | Buneary, Marill, Lotad |
   | `psychic_elijah` (applied) | 19 | Baltoy, Spoink |
   | `psychic_lindsey` (applied) | 19 | Natu, Kadabra |
   | `psychic_kody` (applied) | 19 | Mime Jr, Meditite |
-  | `psychic_rachael` (applied) | 19 | Chingling, Psyduck |
+  | `psychic_rachael` (applied) | 19 | Chingling, Psyduck, Vulpix |
   | `cheryl_eterna_forest` (applied) | 20 | Chansey, Drifloon |
   | `fisherman_andrew` (applied) | 20 | Magikarp, Feebas, Magikarp |
   | `fisherman_joseph` (applied) | 20 | Goldeen, Poliwag, Corphish |
-  | `fisherman_zachary` (applied) | 21 | Krabby, Finneon |
+  | `fisherman_zachary` (applied) | 21 | Krabby, Finneon, Totodile |
   | `bird_keeper_alexandra` (applied) | 21 | Pidgeotto, Swablu, Noctowl |
   | `ninja_boy_zach` (applied) | 21 | Zubat, Skorupi, Zubat |
   | `hiker_louis` (applied) | 21 | Geodude, Slugma, Beldum |

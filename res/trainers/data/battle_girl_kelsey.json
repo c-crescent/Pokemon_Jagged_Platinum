@@ -35,6 +35,20 @@
             ],
             "iv_scale": 40,
             "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TORCHIC",
+            "form": 0,
+            "level": 18,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_NIGHT_SLASH",
+                "MOVE_AERIAL_ACE"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
         }
     ],
     "messages": [
