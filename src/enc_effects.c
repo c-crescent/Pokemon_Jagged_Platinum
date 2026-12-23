@@ -48,8 +48,7 @@ enum EncEffectsPairID {
     ENCEFF_UXIE_AZELF,
     ENCEFF_MESPRIT,
     ENCEFF_ARCEUS,
-    ENCEFF_MINOR_LEGENDARIES, // Regigigas, Heatran, Darkrai, Raikou, Entei, Suicune, Mewtwo, Deoxys
-    ENCEFF_MINOR_LEGENDARIES, // Regigigas, Heatran, Darkrai, Raikou, Entei, Suicune, Lugia, Ho-Oh
+    ENCEFF_MINOR_LEGENDARIES, // Regigigas, Heatran, Darkrai and the legendaries of other regions without their own effect
     ENCEFF_CRESSELIA,
     ENCEFF_KANTO_BIRDS,
     ENCEFF_GIRATINA,

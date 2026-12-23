@@ -15,7 +15,7 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 - [x] **Arceus** (Hall of Origin). After the credits and the National Dex upgrade, show all 16 Plates to the elder in Celestic
   Town's north house for the Azure Flute, then play it at the Spear Pillar entrance. One of each Plate is hidden in Stark Mountain.
 
-## No encounter at all (17)
+## No encounter at all (all 17 done)
 
 ### Kanto
 
@@ -38,7 +38,6 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 
 - [x] **Latias** and **Latios** (Fullmoon Island). After the credits, catch Cresselia, then re-enter the forest. Both are
   Lv68 and can be battled in either order.
-- [ ] **Latios**. RP: same place and steps as Latias; you choose which one to battle and can come back for the other.
 - [x] **Kyogre** (Mt. Coronet B1F). After catching Latias and Latios, Lv70 on the small island in the lake. Needs Surf.
 - [x] **Groudon** (Stark Mountain). After catching Latias and Latios, Lv70 in the first room, near the way to the next one.
 - [x] **Rayquaza** (Pokémon League). After catching Kyogre and Groudon, Lv70 below the waterfall.
