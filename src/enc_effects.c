@@ -333,6 +333,7 @@ static u32 EncEffects_WildPokemonEffect(Party *wildParty, int mapHeaderID)
         break;
     case SPECIES_RAIKOU:
     case SPECIES_ENTEI:
+    case SPECIES_SUICUNE:
         if (mapHeaderID != ZONE_ID_PAL_PARK) {
             result = ENCEFF_MINOR_LEGENDARIES;
         }

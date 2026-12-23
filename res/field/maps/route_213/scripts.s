@@ -11,10 +11,34 @@
     ScriptEntry Route213_ArrowSignpostPastoriaCity
     ScriptEntry Route213_SignboardHotelGrandLake
     ScriptEntry Route213_SignboardDrFootstepsHouse
+    ScriptEntry Route213_OnLoad
+    ScriptEntry Route213_Suicune
     ScriptEntryEnd
 
 Route213_OnTransition:
+    Call Route213_SetSuicuneVisibility
     GoToIfUnset FLAG_ROUTE_213_GRUNT_M_LEFT, Route213_CheckBadge
+    End
+
+Route213_SetSuicuneVisibility:
+    // Prof. Rowan has heard about the Distortion World.
+    GoToIfLt VAR_EXITED_DISTORTION_WORLD_STATE, 3, Route213_HideSuicune
+    GoToIfSet FLAG_CAUGHT_SUICUNE, Route213_HideSuicune
+    ClearFlag FLAG_HIDE_ROUTE_213_SUICUNE
+    Return
+
+Route213_HideSuicune:
+    SetFlag FLAG_HIDE_ROUTE_213_SUICUNE
+    Return
+
+Route213_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, Route213_RemoveSuicune
+    End
+
+Route213_RemoveSuicune:
+    SetFlag FLAG_HIDE_ROUTE_213_SUICUNE
+    RemoveObject LOCALID_SUICUNE
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     End
 
 Route213_CheckBadge:
@@ -336,6 +360,37 @@ Route213_SignboardHotelGrandLake:
 
 Route213_SignboardDrFootstepsHouse:
     ShowLandmarkSign Route213_Text_SignDrFootstepsHouse
+    End
+
+Route213_Suicune:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_SUICUNE
+    Message Route213_Text_SuicuneCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_SUICUNE, 60
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, Route213_BlackOutSuicune
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, Route213_SuicuneRanOff
+    SetFlag FLAG_CAUGHT_SUICUNE
+    ReleaseAll
+    End
+
+Route213_SuicuneRanOff:
+    Message Route213_Text_SuicuneRanOff
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+Route213_BlackOutSuicune:
+    BlackOutFromBattle
+    ReleaseAll
     End
 
     .balign 4, 0
