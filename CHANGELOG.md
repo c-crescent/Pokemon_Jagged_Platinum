@@ -19,6 +19,7 @@ are listed here.
 ### Updated
 
 - Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
+- Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 
