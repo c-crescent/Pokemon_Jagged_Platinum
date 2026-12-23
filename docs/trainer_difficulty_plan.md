@@ -285,6 +285,8 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 | Oreburgh Mine | `worker_mason` | **Phanpy** 12: Take Down, Rock Tomb, Ice Shard, Flail<br>**Aron** 12: Rock Tomb, Headbutt, Screech, Harden |
 | Oreburgh Gym | `youngster_jonathon` | **Omanyte** 13 (Modest): Bubble Beam, Ancient Power, Icy Wind, Bite<br>**Kabuto** 13 (Hasty): Waterfall, Rock Tomb, Mud Shot, Knock Off<br>**Geodude** 13 (Adamant): Rock Tomb, Fire Punch, Mega Punch, Sucker Punch |
 | Oreburgh Gym | `youngster_darius` | **Onix** 14 (Jolly): Stealth Rock, Rock Blast, Iron Head, Screech<br>**Solrock** 14 (Jolly): Rock Tomb, Smelling Salt, Fire Spin, Secret Power<br>**Rhyhorn** 14 (Jolly): Magnitude, Rock Tomb, Stomp, Fire Fang |
+#### Between Roark and Gardenia (cap 26)
+
 - **Roark to Gardenia (cap 26, applied, not tested in game).** Rosters start from RP's and keep each trainer's own Pokemon where
   it fits. Sets start from Smogon's Gen 4 sets, with weaker moves on the early routes. IVs are 4 on routes and 18-21 in the gym.
   Cheryl and Lucas/Dawn (Jubilife) are partners, so they have no moves that hit the player's Pokemon.
@@ -393,6 +395,9 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 - `mira_wayward_cave` is the player's partner, so she has no moves that hit the player's Pokemon.
 - The Pokemon Center daily trainers are here because their first battle unlocks at Route 207.
 - `camper_drew` and `picnicker_cheyenne` only stand in the unused Diamond/Pearl version of the gym, so they were left alone.
+
+#### Between Fantina and Maylene (cap 39)
+
 - **Trainers between Fantina and Maylene (proposed teams, applied, not tested in game):** 43 trainers. Route trainers are
   Lv32-35 with IVs of 10, aces and the mansion's hosts have IVs of 14-20, and gym trainers are Lv35-36 with IVs of 19-24 and chosen natures.
   - Heracross is gone from Collector Fernando and Black Belt Jeffery (rule 12).
