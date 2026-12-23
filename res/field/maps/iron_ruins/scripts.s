@@ -28,8 +28,6 @@ IronRuins_Statue:
     GoToIfEq VAR_IRON_RUINS_STATE, RUINS_STATE_CAUGHT_REGI, IronRuins_CaughtRegisteelStatueStoppedEmanatingPower
     GoToIfEq VAR_IRON_RUINS_STATE, RUINS_STATE_DID_NOT_CATCH_REGI, IronRuins_DidNotCatchRegisteelStatueStoppedEmanatingPower
     GoToIfUnset FLAG_GAME_COMPLETED, IronRuins_BecomeStrongerYouMust
-    CheckPartyHasFatefulEncounterRegigigas VAR_RESULT
-    GoToIfEq VAR_RESULT, 0, IronRuins_ItsAStatueOfAPokemon
     GoToIfEq VAR_IRON_RUINS_STATE, RUINS_STATE_ACTIVATED_STATUE, IronRuins_EncounterRegisteel
     GoToIfLt VAR_IRON_RUINS_STATE, RUINS_STATE_ACTIVATED_ALL_DOTS, IronRuins_ItsAStatueOfAPokemon
     WaitSE SE_CONFIRM_sseq_3
@@ -44,7 +42,7 @@ IronRuins_EncounterRegisteel:
     Message IronRuins_Text_RegisteelCry
     WaitCry
     CloseMessage
-    StartLegendaryBattle SPECIES_REGISTEEL, 30
+    StartLegendaryBattle SPECIES_REGISTEEL, 60
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, IronRuins_BlackOut
     CheckDidNotCapture VAR_RESULT

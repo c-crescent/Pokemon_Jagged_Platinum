@@ -1,16 +1,13 @@
 # Missing Legendaries Checklist
 
-The 24 Legendary and Mythical Pokémon that can't be obtained in this hack without Mystery Gift, trading or another game.
-Tick each one when it can be. "RP" is how Renegade Platinum does it, from the `Special Events` file of its documentation.
+The 24 Legendary and Mythical Pokémon that couldn't be obtained in this hack without Mystery Gift, trading or another game.
+The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Special Events` file of its documentation.
 
-## Locked: the map and battle already exist (7)
+## Locked: the map and battle already exist (3 left of 7)
 
-- [ ] **Regirock** (Lv30, Rock Peak Ruins on Route 228). The statue only wakes if an event-distributed Regigigas is in the
-  party, and ours can't be caught without the three Regis. RP: Lv60, after the Distortion World, with Relicanth and Wailord in the party.
-- [ ] **Regice** (Lv30, Iceberg Ruins in Mt. Coronet). Same lock and same RP method as Regirock.
-- [ ] **Registeel** (Lv30, Iron Ruins on Iron Island). Same lock and same RP method as Regirock.
-- [ ] **Regigigas** (Lv1, Snowpoint Temple B5F). Needs the three Regis in the party, so it opens once they do.
-  RP: the same, at Lv70 after the credits.
+- [x] **Regirock** (Rock Peak Ruins on Route 228), **Regice** (Iceberg Ruins in Mt. Coronet) and **Registeel** (Iron Ruins on
+  Iron Island). After the credits, step on every tile, then use the statue.
+- [x] **Regigigas** (Snowpoint Temple B5F). After the credits, with the three Regis in the party.
 - [ ] **Darkrai** (Lv50, Newmoon Island). Needs the Member Card and its Mystery Gift flag. RP: Lv68; a woman on Route 217 gives
   the card after you catch Cresselia and heal the boy in Canalave.
 - [ ] **Shaymin** (Lv30, Flower Paradise). Needs Oak's Letter and its Mystery Gift flag. RP: Lv30; Prof. Oak in Eterna gives the
