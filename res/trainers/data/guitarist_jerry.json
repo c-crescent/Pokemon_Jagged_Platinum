@@ -3,35 +3,52 @@
     "class": "TRAINER_CLASS_GUITARIST",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 10,
+            "level": 58,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_FANG",
+                "MOVE_CRUNCH"
+            ],
+            "iv_scale": 196,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LUXIO",
+            "species": "SPECIES_ELECTABUZZ",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 10,
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_CROSS_CHOP",
+                "MOVE_ICE_PUNCH",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 200,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LUXIO",
+            "species": "SPECIES_AMPHAROS",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 10,
+            "level": 58,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_POWER_GEM",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 207,
             "ball_seal": 0
         }
     ],

@@ -3,26 +3,48 @@
     "class": "TRAINER_CLASS_POKE_KID",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_PIKACHU",
+            "species": "SPECIES_DITTO",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_QUICK_POWDER",
+            "moves": [
+                "MOVE_TRANSFORM"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RAICHU",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_PIKACHU",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LIGHT_BALL",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_VOLT_TACKLE",
+                "MOVE_GRASS_KNOT",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],

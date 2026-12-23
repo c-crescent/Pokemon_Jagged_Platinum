@@ -454,6 +454,41 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   | Pokemon Mansion | `rich_boy_liam` | 35 | Persian, Chansey |
   | Pokemon Mansion | `lady_celeste` | 35 | Milotic, Chansey |
 
+#### Between Candice and Volkner (cap 62)
+
+- **Trainers between Candice and Volkner (applied, not tested in game):** 21 trainers. Route trainers are Lv57-58 with IVs of 15,
+  and gym trainers are Lv58-59 with IVs of 20-25 and chosen natures. The Galactic fights in this part were already done.
+  - Rosters start from RP's and keep each trainer's own Pokemon where it fits. Sets start from Smogon's Gen 4 sets and usage data.
+  - Fisherman Alec and Ace Trainer Zachery are rain teams: their lead sets up Rain Dance, so they have `AI_FLAG_WEATHER`.
+    Sailor Luther's Pelipper brings rain with Drizzle.
+  - Only Electric types in the gym, like Volkner. Several hold a Shuca Berry against Ground moves.
+  - Hiker Alexander stands on Route 208, but `areas.json` counts him as met after Candice (his old team was Lv38-40).
+  - Janet's Ditto knows only Transform.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Route 208 | `hiker_alexander` | 57 | Golem, Exploud, Magcargo, Probopass |
+  | Route 222 | `fisherman_brett` | 57 | Qwilfish, Lumineon, Milotic |
+  | Route 222 | `fisherman_alec` | 57 | Gorebyss, Huntail, Gyarados |
+  | Route 222 | `fisherman_george` | 57 | Cloyster, Relicanth, Gyarados |
+  | Route 222 | `fisherman_cole` | 58 | Seaking, Sharpedo, Kingdra |
+  | Route 222 | `sailor_luther` | 57 | Pelipper, Kingler, Poliwrath, Gastrodon |
+  | Route 222 | `sailor_marc` | 58 | Mantine, Machamp, Lapras |
+  | Route 222 | `tuber_conner` | 57 | Omastar, Octillery, Starmie |
+  | Route 222 | `tuber_holly` | 57 | Dewgong, Floatzel, Azumarill |
+  | Route 222 | `beauty_nicola` | 57 | Meganium, Lopunny, Flareon |
+  | Route 222 | `rich_boy_trey` | 58 | Luxray, Linoone, Sceptile |
+  | Route 222 | `policeman_thomas` | 58 | Noctowl, Machamp, Arcanine |
+  | Route 222 | `poke_kid_janet` | 57 | Ditto, Raichu, Pikachu |
+  | Sunyshore Gym | `school_kid_tiera` | 58 | Pachirisu, Minun, Plusle |
+  | Sunyshore Gym | `poke_kid_meghan` | 58 | Pichu, Raichu, Pikachu |
+  | Sunyshore Gym | `school_kid_forrest` | 58 | Magneton, Rotom, Electabuzz |
+  | Sunyshore Gym | `guitarist_jerry` | 58 | Luxray, Electabuzz, Ampharos |
+  | Sunyshore Gym | `guitarist_preston` | 58 | Luxray, Manectric, Magnezone |
+  | Sunyshore Gym | `guitarist_lonnie` | 58 | Electrode, Raichu, Electabuzz |
+  | Sunyshore Gym | `ace_trainer_zachery` | 59 | Electrode, Manectric, Ampharos, Magnezone |
+  | Sunyshore Gym | `ace_trainer_destiny` | 59 | Raichu, Lanturn, Luxray, Jolteon |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84
