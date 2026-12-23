@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_BEAUTY",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_BURMY",
+            "form": 0,
+            "level": 37,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_BUG_BITE",
+                "MOVE_HIDDEN_POWER",
+                "MOVE_TACKLE",
+                "MOVE_PROTECT"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_WORMADAM",
             "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 38,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BUG_BUZZ",
+                "MOVE_ENERGY_BALL",
+                "MOVE_PSYCHIC",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_WORMADAM",
             "form": 1,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 38,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_X_SCISSOR",
+                "MOVE_ROCK_BLAST",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_WORMADAM",
             "form": 2,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 38,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FLASH_CANNON",
+                "MOVE_BUG_BUZZ",
+                "MOVE_PSYCHIC",
+                "MOVE_STEALTH_ROCK"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         }
     ],

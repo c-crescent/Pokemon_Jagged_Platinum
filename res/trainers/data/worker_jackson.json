@@ -3,47 +3,52 @@
     "class": "TRAINER_CLASS_WORKER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_MAGNETON",
             "form": 0,
-            "level": 34,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_MAGNET_BOMB",
-                "MOVE_SPARK",
-                "MOVE_THUNDER_WAVE"
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_SIGNAL_BEAM"
             ],
-            "iv_scale": 10,
+            "iv_scale": 181,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_LAIRON",
             "form": 0,
-            "level": 34,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_LUM_BERRY",
             "moves": [
-                "MOVE_MAGNET_BOMB",
-                "MOVE_SPARK",
-                "MOVE_THUNDER_WAVE"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_IRON_TAIL",
+                "MOVE_STONE_EDGE",
+                "MOVE_EARTHQUAKE"
             ],
-            "iv_scale": 10,
+            "iv_scale": 211,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_METANG",
             "form": 0,
-            "level": 34,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_MAGNET_BOMB",
-                "MOVE_SPARK",
-                "MOVE_THUNDER_WAVE"
+                "MOVE_METEOR_MASH",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_EARTHQUAKE",
+                "MOVE_BULLET_PUNCH"
             ],
-            "iv_scale": 10,
+            "iv_scale": 190,
             "ball_seal": 0
         }
     ],

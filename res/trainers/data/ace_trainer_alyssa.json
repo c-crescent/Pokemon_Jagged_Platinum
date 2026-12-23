@@ -10,44 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_AIPOM",
+            "species": "SPECIES_AMBIPOM",
             "form": 0,
-            "level": 32,
-            "item": null,
+            "level": 44,
+            "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_SWIFT",
-                "MOVE_WATER_PULSE",
-                "MOVE_SHOCK_WAVE",
-                "MOVE_AERIAL_ACE"
+                "MOVE_FAKE_OUT",
+                "MOVE_DOUBLE_HIT",
+                "MOVE_KNOCK_OFF",
+                "MOVE_U_TURN"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GIRAFARIG",
             "form": 0,
-            "level": 32,
-            "item": null,
+            "level": 44,
+            "item": "ITEM_LUM_BERRY",
             "moves": [
-                "MOVE_DOUBLE_HIT",
-                "MOVE_PSYBEAM",
-                "MOVE_ASSURANCE",
-                "MOVE_LIGHT_SCREEN"
+                "MOVE_NASTY_PLOT",
+                "MOVE_PSYCHIC",
+                "MOVE_HYPER_VOICE",
+                "MOVE_THUNDERBOLT"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GROTLE",
+            "species": "SPECIES_STARMIE",
             "form": 0,
-            "level": 33,
-            "item": null,
+            "level": 44,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_MEGA_DRAIN",
-                "MOVE_BITE",
-                "MOVE_CURSE"
+                "MOVE_SURF",
+                "MOVE_PSYCHIC",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT"
             ],
-            "iv_scale": 50,
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TORTERRA",
+            "form": 0,
+            "level": 44,
+            "item": "ITEM_YACHE_BERRY",
+            "moves": [
+                "MOVE_ROCK_POLISH",
+                "MOVE_WOOD_HAMMER",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 150,
             "ball_seal": 0
         }
     ],

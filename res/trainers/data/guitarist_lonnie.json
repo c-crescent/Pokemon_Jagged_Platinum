@@ -3,22 +3,52 @@
     "class": "TRAINER_CLASS_GUITARIST",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_ELECTRODE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_TAUNT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_EXPLOSION"
+            ],
+            "iv_scale": 195,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_RAICHU",
             "form": 0,
-            "level": 47,
-            "item": null,
+            "level": 58,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_ENCORE",
                 "MOVE_THUNDERBOLT",
-                "MOVE_SLAM",
-                "MOVE_THUNDER_WAVE",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_GRASS_KNOT"
             ],
-            "iv_scale": 10,
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ELECTABUZZ",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_ICE_PUNCH",
+                "MOVE_FIRE_PUNCH"
+            ],
+            "iv_scale": 207,
             "ball_seal": 0
         }
     ],

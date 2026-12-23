@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CHINGLING",
+            "species": "SPECIES_LOPUNNY",
             "form": 0,
-            "level": 25,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_RETURN",
+                "MOVE_SKY_UPPERCUT",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUNEARY",
+            "species": "SPECIES_CHIMECHO",
             "form": 0,
-            "level": 25,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_PSYCHIC",
+                "MOVE_FLASH_CANNON",
+                "MOVE_HELPING_HAND",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         }
     ],

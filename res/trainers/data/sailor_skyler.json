@@ -3,26 +3,52 @@
     "class": "TRAINER_CLASS_SAILOR",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MANTYKE",
+            "species": "SPECIES_MANTINE",
             "form": 0,
-            "level": 32,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_RAIN_DANCE",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_CONFUSE_RAY"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_OMASTAR",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_EARTH_POWER",
+                "MOVE_ANCIENT_POWER"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KABUTOPS",
+            "form": 0,
+            "level": 45,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_STONE_EDGE",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],

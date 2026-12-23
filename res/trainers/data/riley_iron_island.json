@@ -12,15 +12,43 @@
         {
             "species": "SPECIES_LUCARIO",
             "form": 0,
-            "level": 41,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_METAL_CLAW",
-                "MOVE_FORCE_PALM",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_BONE_RUSH"
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_BULLET_PUNCH",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_PUNCH"
             ],
-            "iv_scale": 30,
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ABSOL",
+            "form": 0,
+            "level": 48,
+            "item": "ITEM_SCOPE_LENS",
+            "moves": [
+                "MOVE_KNOCK_OFF",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER",
+                "MOVE_ZEN_HEADBUTT"
+            ],
+            "iv_scale": 150,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_METAGROSS",
+            "form": 0,
+            "level": 48,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_METEOR_MASH",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_HAMMER_ARM",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 150,
             "ball_seal": 0
         }
     ],

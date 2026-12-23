@@ -5,26 +5,37 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CLEFFA",
+            "species": "SPECIES_VILEPLUME",
             "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_CLEFABLE",
             "form": 0,
-            "level": 26,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FOLLOW_ME",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

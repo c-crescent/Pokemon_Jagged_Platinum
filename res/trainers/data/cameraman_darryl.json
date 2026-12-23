@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_CAMERAMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_MAGNETON",
             "form": 0,
-            "level": 26,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MR_MIME",
             "form": 0,
-            "level": 26,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         }
     ],

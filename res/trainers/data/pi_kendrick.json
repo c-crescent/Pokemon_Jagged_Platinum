@@ -4,6 +4,8 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT",
         "AI_FLAG_RISKY"
     ],
     "double_battle": false,
@@ -11,13 +13,29 @@
         {
             "species": "SPECIES_RHYHORN",
             "form": 0,
-            "level": 31,
-            "item": null,
+            "level": 39,
+            "item": "ITEM_PASSHO_BERRY",
             "moves": [
-                "MOVE_HORN_DRILL",
-                "MOVE_REVERSAL"
+                "MOVE_STONE_EDGE",
+                "MOVE_THUNDER_FANG",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DITTO",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_TRANSFORM",
+                "MOVE_NONE",
+                "MOVE_NONE",
+                "MOVE_NONE"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

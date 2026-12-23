@@ -454,6 +454,246 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   | Pokemon Mansion | `rich_boy_liam` | 35 | Persian, Chansey |
   | Pokemon Mansion | `lady_celeste` | 35 | Milotic, Chansey |
 
+#### Between Maylene and Wake (cap 44)
+
+- **Trainers between Maylene and Wake (applied, not tested in game):** 54 trainers, plus Lucas or Dawn in Veilstone. Route trainers are Lv37-40 with IVs of 12-16,
+  Rangers and Veteran Emanuel have IVs of 15-20, and gym trainers are Lv41 with IVs of 20-25 and chosen natures.
+  - Rosters start from RP's and ours, and sets from Smogon's Gen 4 sets. Pokemon no trainer used yet fill the rest, mostly Water types.
+  - Burmy is with Beauty Devon, next to one Wormadam of each cloak. Happiny and Ralts are with Breeder Kaylee. Both trainers have four Pokemon; everyone else keeps to 2-3.
+  - The restaurant trainers fight in pairs, two against one. Their moves never hit their partner: no Surf, Earthquake or Explosion.
+    Meredith's Discharge is the exception, because Esteban's Quagsire is immune to it and his Lanturn is healed by it.
+  - Lucas or Dawn is the player's partner in Veilstone, so they have no moves that hit the player's Pokemon.
+  - It rains on Route 212 South on 365 days of the year, and battles there start in rain. Its teams use that: Thunder instead of Thunderbolt, Swift Swim, and no Fire attacks.
+  - Swimmers Sheltin, Evan, Haley and Mary and Sailor Paul on Route 213 need Surf, which the player only gets after Wake. They are Lv45-46, under the cap of 53,
+    and count as stage 5 in `areas.json`.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Veilstone City | `lucas_veilstone_city_turtwig`, `dawn_veilstone_city_turtwig` | 38 | Clefable, Kadabra, Empoleon |
+  | Veilstone City | `lucas_veilstone_city_chimchar`, `dawn_veilstone_city_chimchar` | 38 | Clefable, Kadabra, Torterra |
+  | Veilstone City | `lucas_veilstone_city_piplup`, `dawn_veilstone_city_piplup` | 38 | Clefable, Kadabra, Infernape |
+  | Route 214 | `psychic_abigail` | 37-39 | Kirlia, Chimecho, Girafarig |
+  | Route 214 | `pi_carlos` | 38-39 | Seaking, Dugtrio |
+  | Route 214 | `collector_brady` | 38 | Yanma, Tropius, Kangaskhan |
+  | Route 214 | `beauty_devon` | 37-38 | Burmy, Wormadam (Plant), Wormadam (Sandy), Wormadam (Trash) |
+  | Route 214 | `ruin_maniac_bryan` | 38 | Anorith, Lileep, Aerodactyl |
+  | Route 214 | `psychic_mitchell` | 38-39 | Dusclops, Grumpig, Kadabra |
+  | Route 214 | `collector_jamal` | 39 | Porygon, Lapras |
+  | Route 214 | `ruin_maniac_ronald` | 39 | Bastiodon, Relicanth |
+  | Route 214 | `collector_douglas` | 38 | Jolteon, Vaporeon, Flareon |
+  | Seven Stars Restaurant | `artist_ismael` | 39 | Smeargle, Kricketune |
+  | Seven Stars Restaurant | `beauty_harley` | 39 | Golduck, Starmie |
+  | Seven Stars Restaurant | `rich_boy_roman` | 39 | Arcanine, Lickilicky |
+  | Seven Stars Restaurant | `lady_kylie` | 39 | Vileplume, Clefable |
+  | Seven Stars Restaurant | `gentleman_leonardo` | 39 | Chatot, Slowking |
+  | Seven Stars Restaurant | `socialite_rebecca` | 39 | Purugly, Persian |
+  | Seven Stars Restaurant | `collector_eugene` | 39 | Corsola, Milotic |
+  | Seven Stars Restaurant | `aroma_lady_alison` | 39 | Meganium, Roserade |
+  | Seven Stars Restaurant | `school_kid_esteban` | 39 | Quagsire, Lanturn |
+  | Seven Stars Restaurant | `pokefan_meredith` | 39 | Pachirisu, Raichu |
+  | Seven Stars Restaurant | `veteran_emanuel` | 39 | Blaziken, Bronzong |
+  | Seven Stars Restaurant | `lass_blythe` | 39 | Lopunny, Chimecho |
+  | Seven Stars Restaurant | `cameraman_darryl` | 39 | Magneton, Mr Mime |
+  | Seven Stars Restaurant | `reporter_valerie` | 39 | Loudred, Gardevoir |
+  | Seven Stars Restaurant | `pi_kendrick` | 39 | Rhyhorn, Ditto |
+  | Seven Stars Restaurant | `beauty_gabriella` | 39 | Lumineon, Gorebyss |
+  | Seven Stars Restaurant | `scientist_emilio` | 39 | Kadabra, Electrode |
+  | Seven Stars Restaurant | `breeder_kaylee` | 39 | Happiny, Cleffa, Ralts, Azumarill |
+  | Route 213 | `beauty_cyndy` | 39-40 | Delcatty, Persian, Purugly |
+  | Route 213 | `tuber_jared` | 39-40 | Chinchou, Squirtle, Gastrodon |
+  | Route 213 | `tuber_chelsea` | 39-40 | Horsea, Seel, Azumarill |
+  | Route 213 | `fisherman_kenneth` | 39-40 | Octillery, Sharpedo, Gyarados |
+  | Route 213 | `swimmer_sheltin` | 45-46 | Gyarados, Gyarados, Gyarados |
+  | Route 213 | `swimmer_evan` | 45-46 | Dewgong, Sharpedo, Golduck |
+  | Route 213 | `swimmer_haley` | 45-46 | Corsola, Mantine, Azumarill |
+  | Route 213 | `swimmer_mary` | 45-46 | Pelipper, Lumineon, Wailord |
+  | Route 213 | `sailor_paul` | 45-46 | Politoed, Tentacruel, Machamp |
+  | Route 212 South | `scientist_shaun` | 40 | Magneton, Omastar, Porygon2 |
+  | Route 212 South | `parasol_lady_sabrina` | 40 | Castform, Masquerain, Quagsire |
+  | Route 212 South | `parasol_lady_alexa` | 39-40 | Politoed, Huntail, Ludicolo |
+  | Route 212 South | `fisherman_juan` | 39-40 | Cloyster, Clamperl, Gyarados |
+  | Route 212 South | `fisherman_josh` | 39-40 | Luvdisc, Seaking, Octillery |
+  | Route 212 South | `fisherman_travis` | 39-40 | Qwilfish, Whiscash, Gyarados |
+  | Route 212 South | `collector_dean` | 40 | Umbreon, Espeon, Glaceon |
+  | Route 212 South | `policeman_danny` | 39-40 | Noctowl, Mightyena, Machoke |
+  | Route 212 South | `scientist_stefano` | 39-40 | Weezing, Kadabra, Muk |
+  | Route 212 South | `ranger_taylor` | 40 | Kecleon, Carnivine, Luxray |
+  | Route 212 South | `ranger_allison` | 40 | Leafeon, Jynx, Milotic |
+  | Route 212 South | `ranger_jeffrey` | 40 | Manectric, Nidoking, Infernape |
+  | Pastoria Gym | `tuber_jacky` | 41 | Bibarel, Wartortle, Sealeo |
+  | Pastoria Gym | `tuber_caitlyn` | 41 | Dewgong, Marshtomp, Azumarill |
+  | Pastoria Gym | `sailor_damian` | 41 | Pelipper, Golduck, Croconaw |
+  | Pastoria Gym | `fisherman_erick` | 41 | Lumineon, Kingler, Gyarados |
+  | Pastoria Gym | `fisherman_walter` | 41 | Seaking, Lanturn, Whiscash |
+  | Pastoria Gym | `sailor_samson` | 41 | Mantine, Gastrodon, Slowbro |
+
+#### Between Wake and Byron (cap 53, applied, not tested in game)
+
+61 trainers: Routes 210 North, 211 East, 218-221, Fuego Ironworks, Iron Island and the Canalave Gym, plus the later-stage trainers
+on Route 208, Route 210 South and in Oreburgh Gate. Levels rise from 43-45 on the first routes to 47-48 on Iron Island and 49-50 in the gym.
+
+- Sets start from Renegade Platinum's rosters and Smogon's Gen 4 sets, swapped for what each Pokemon can learn by its level here.
+- Three Pokemon each, four for most Ace Trainers and for Zac & Jen's double battle. `fisherman_luc` keeps five ("strength in numbers"),
+  and `worker_gary` has five unevolved Steel types, as in RP.
+- IVs are about 13 on routes, 18 for Ace Trainers and veterans, and 20-26 with chosen natures in the gym.
+- Rain teams with `AI_FLAG_WEATHER`: `fisherman_miguel`, `sailor_skyler`, `tuber_mariel` and `swimmer_jessica`.
+  Pelipper and Politoed bring rain with Drizzle, and Ninetales and Torkoal bring sun with Drought.
+- `riley_iron_island` is the player's partner, so he has no moves that hit the player's Pokemon.
+- Rematches are phase 5 and are unchanged.
+
+| Trainer | Pokemon |
+|---|---|
+| **Oreburgh Gate** | |
+| `veteran_grant` | Golem 44, Staraptor 44, Lucario 44 |
+| **Route 208** | |
+| `fisherman_cody` | Barboach 44, Whiscash 44, Gyarados 44 |
+| **Route 210 South** | |
+| `ninja_boy_brennan` | Crobat 43, Ninjask 43, Drapion 43 |
+| `ninja_boy_bruce` | Sableye 43, Shiftry 43, Skuntank 43 |
+| `ninja_boy_fabian` | Ariados 43, Scyther 43, Toxicroak 43 |
+| **Route 210 North** | |
+| `ace_trainer_alyssa` | Ambipom 44, Girafarig 44, Starmie 44, Torterra 44 |
+| `ace_trainer_ernest` | Probopass 44, Xatu 44, Scyther 44, Luxray 44 |
+| `bird_keeper_brianna` | Skarmory 43, Pidgeot 43, Noctowl 44 |
+| `black_belt_adam` | Ursaring 44, Blaziken 44, Machamp 44 |
+| `double_team_zac_and_jen` | Raichu 44, Gyarados 44, Typhlosion 44, Victreebel 44 |
+| `dragon_tamer_patrick` | Altaria 43, Vibrava 43, Dragonair 43, Gabite 44 |
+| `ninja_boy_davido` | Ninetales 43, Mothim 43, Kecleon 43 |
+| `ninja_boy_joel` | Spinda 43, Golbat 43, Drapion 43 |
+| `ninja_boy_nathan` | Dustox 43, Swalot 43, Skuntank 43 |
+| `veteran_brian` | Tangrowth 44, Rapidash 44, Floatzel 44 |
+| **Route 211 East** | |
+| `bird_keeper_katherine` | Fearow 44, Dodrio 44, Noctowl 45 |
+| `black_belt_sean` | Medicham 44, Primeape 44, Toxicroak 44 |
+| `ninja_boy_nick` | Yanmega 44, Ninjask 44, Toxicroak 44 |
+| `ruin_maniac_harry` | Bronzong 44, Aerodactyl 44, Cradily 44 |
+| **Route 218** | |
+| `fisherman_luc` | Remoraid 44, Remoraid 44, Octillery 45, Crawdaunt 45, Gyarados 45 |
+| `fisherman_miguel` | Clamperl 45, Huntail 45, Gorebyss 45 |
+| `guitarist_tony` | Kricketune 45, Magneton 45, Exploud 45 |
+| `sailor_skyler` | Mantine 45, Omastar 45, Kabutops 45 |
+| **Fuego Ironworks** | |
+| `worker_conrad` | Magcargo 45, Rapidash 45, Magmortar 46 |
+| `worker_dillan` | Magmar 45, Machoke 45, Machamp 46 |
+| `worker_holden` | Torkoal 45, Magneton 45, Steelix 46 |
+| **Route 219** | |
+| `tuber_mariel` | Horsea 45, Buizel 45, Azumarill 45 |
+| `tuber_trenton` | Chinchou 45, Gastrodon 45, Tentacruel 45 |
+| **Route 220** | |
+| `swimmer_adrian` | Tentacruel 46, Octillery 46, Slowking 46 |
+| `swimmer_claire` | Dewgong 46, Floatzel 46, Blastoise 46 |
+| `swimmer_erica` | Cloyster 46, Lumineon 46, Corsola 46 |
+| `swimmer_erik` | Politoed 46, Lanturn 46, Tentacruel 46 |
+| `swimmer_jessica` | Luvdisc 46, Seadra 46, Seaking 46 |
+| `swimmer_katelyn` | Seaking 46, Medicham 46, Starmie 46 |
+| `swimmer_vincent` | Pelipper 46, Gastrodon 46, Wailord 46 |
+| **Route 221** | |
+| `ace_trainer_jake` | Claydol 47, Girafarig 47, Charizard 47, Absol 47 |
+| `ace_trainer_shannon` | Lopunny 47, Vileplume 47, Azumarill 47, Nidoqueen 47 |
+| `collector_ivan` | Kangaskhan 47, Blissey 47, Togekiss 47 |
+| `fisherman_cory` | Qwilfish 47, Lumineon 47, Kingler 47 |
+| `swimmer_dillon` | Floatzel 47, Lapras 47, Swampert 47 |
+| `swimmer_vanessa` | Ludicolo 47, Golduck 47, Feraligatr 47, Milotic 47 |
+| **Iron Island** | |
+| `ace_trainer_brenda` | Lopunny 48, Leafeon 48, Medicham 48, Gardevoir 48 |
+| `ace_trainer_jonah` | Hippowdon 48, Armaldo 48, Cradily 48, Quagsire 48 |
+| `battle_girl_tyler` | Hitmontop 48, Primeape 48, Medicham 48 |
+| `black_belt_kendal` | Hariyama 48, Poliwrath 48, Toxicroak 48 |
+| `camper_lawrence` | Ambipom 47, Quilava 47, Floatzel 47 |
+| `hiker_damon` | Probopass 47, Pupitar 47, Steelix 48 |
+| `hiker_maurice` | Sandslash 47, Golem 47, Rhydon 48 |
+| `picnicker_summer` | Fearow 47, Meganium 47, Raichu 47 |
+| `riley_iron_island` | Lucario 49, Absol 48, Metagross 48 |
+| `worker_braden` | Camerupt 47, Electivire 47, Steelix 48 |
+| `worker_brendon` | Graveler 47, Magneton 47, Machamp 47 |
+| `worker_noel` | Metang 47, Donphan 47, Magnezone 48 |
+| `worker_quentin` | Golem 47, Machoke 47, Lairon 47 |
+| **Canalave Gym** | |
+| `ace_trainer_breanna` | Skarmory 50, Bronzong 50, Wormadam (Trash) 50, Mawile 50 |
+| `ace_trainer_cesar` | Empoleon 50, Scizor 50, Metagross 50 |
+| `black_belt_david` | Steelix 50, Machamp 50, Lucario 50 |
+| `black_belt_ricky` | Bastiodon 50, Aggron 50, Steelix 50 |
+| `worker_gary` | Bronzor 49, Shieldon 49, Magnemite 49, Aron 49, Beldum 49 |
+| `worker_gerardo` | Forretress 49, Probopass 49, Magnezone 49 |
+| `worker_jackson` | Magneton 49, Lairon 49, Metang 49 |
+
+#### Between Byron and Candice (cap 56, applied, not tested in game)
+
+24 trainers. Route trainers are Lv50-52 with IVs of 12-20, and gym trainers are Lv52-53 with IVs of 18-26 and chosen natures.
+The Galactic fights at Lakes Valor and Verity in the same stretch were done in phase 3.
+
+- **It hails in every outdoor battle here**, because Routes 216 and 217 have snowy weather. Blizzard never misses, Ice types get 50% more
+  Defence, and everyone else loses HP each turn. Pokemon that aren't Ice types carry no Focus Sash on these routes, since hail breaks it.
+  `check.py --warnings` doesn't know about route weather, so it suggests Ice Beam over Blizzard for three of them.
+- The gym has no weather of its own. Its Blizzard users have a teammate, or themselves, with Snow Warning (Abomasnow, Froslass, Jynx).
+- Rosters keep each trainer's own Pokemon where it fits, then take RP's. Sets start from Smogon's Gen 4 sets.
+- Dialogue is respected: Blake, whose nemesis is the cold, has a Flygon with a Yache Berry; Dalton's burning heart is Magmortar;
+  Edward asks if you're a novice, midlevel or an expert, and has Swinub, Piloswine and Weavile.
+- Seel and Quilava had no trainer before this, and Swinub and Snover would have lost theirs. They stay unevolved, so they are the weak
+  spots on their teams.
+
+| Area | Trainer | Level | Pokemon |
+|---|---|---|---|
+| Route 216 | `skier_bradley` | 50 | Castform, Piloswine, Glalie |
+| Route 216 | `skier_edward` | 50 | Swinub, Piloswine, Weavile |
+| Route 216 | `skier_kaitlyn` | 50 | Abomasnow, Delibird, Lapras |
+| Route 216 | `skier_andrea` | 50 | Abomasnow, Cloyster, Froslass |
+| Route 216 | `black_belt_philip` | 51 | Hariyama, Poliwrath, Machamp |
+| Route 216 | `ace_trainer_blake` | 51 | Ambipom, Porygon2, Flygon |
+| Route 216 | `ace_trainer_garrett` | 51 | Dusclops, Mr Mime, Shiftry, Scizor |
+| Route 216 | `ace_trainer_laura` | 51 | Tropius, Swellow, Togekiss |
+| Route 216 | `ace_trainer_maria` | 51 | Sudowoodo, Quilava, Golduck |
+| Route 217 | `skier_shawn` | 51 | Snover, Walrein, Abomasnow |
+| Route 217 | `skier_lexie` | 51 | Dewgong, Piloswine, Glaceon |
+| Route 217 | `skier_madison` | 51 | Froslass, Glaceon, Jynx |
+| Route 217 | `skier_bjorn` | 51-52 | Donphan, Weavile, Mamoswine |
+| Route 217 | `ninja_boy_matthew` | 51 | Ninjask, Kecleon, Crobat |
+| Route 217 | `ninja_boy_ethan` | 51 | Venomoth, Crobat, Drapion |
+| Route 217 | `black_belt_luke` | 51-52 | Toxicroak, Machamp, Lucario |
+| Route 217 | `ace_trainer_dalton` | 52 | Venusaur, Electivire, Kingdra, Magmortar |
+| Route 217 | `ace_trainer_olivia` | 52 | Lopunny, Seaking, Altaria, Gardevoir |
+| Snowpoint Gym | `ace_trainer_brenna` | 52-53 | Abomasnow, Cloyster, Lapras |
+| Snowpoint Gym | `ace_trainer_savannah` | 52-53 | Jynx, Seel, Dewgong, Glalie |
+| Snowpoint Gym | `ace_trainer_sergio` | 52-53 | Abomasnow, Mamoswine, Weavile |
+| Snowpoint Gym | `ace_trainer_alicia` | 52-53 | Sealeo, Weavile, Walrein |
+| Snowpoint Gym | `ace_trainer_anton` | 52-53 | Froslass, Piloswine, Glalie |
+| Snowpoint Gym | `ace_trainer_isaiah` | 52-53 | Abomasnow, Delibird, Glaceon, Mamoswine |
+
+#### Between Candice and Volkner (cap 62)
+
+- **Trainers between Candice and Volkner (applied, not tested in game):** 21 trainers. Route trainers are Lv57-58 with IVs of 15,
+  and gym trainers are Lv58-59 with IVs of 20-25 and chosen natures. The Galactic fights in this part were already done.
+  - Rosters start from RP's and keep each trainer's own Pokemon where it fits. Sets start from Smogon's Gen 4 sets and usage data.
+  - Fisherman Alec and Ace Trainer Zachery are rain teams: their lead sets up Rain Dance, so they have `AI_FLAG_WEATHER`.
+    Sailor Luther's Pelipper brings rain with Drizzle.
+  - Only Electric types in the gym, like Volkner. Several hold a Shuca Berry against Ground moves.
+  - Hiker Alexander stands on Route 208, but `areas.json` counts him as met after Candice (his old team was Lv38-40).
+  - Janet's Ditto knows only Transform.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Route 208 | `hiker_alexander` | 57 | Golem, Exploud, Magcargo, Probopass |
+  | Route 222 | `fisherman_brett` | 57 | Qwilfish, Lumineon, Milotic |
+  | Route 222 | `fisherman_alec` | 57 | Gorebyss, Huntail, Gyarados |
+  | Route 222 | `fisherman_george` | 57 | Cloyster, Relicanth, Gyarados |
+  | Route 222 | `fisherman_cole` | 58 | Seaking, Sharpedo, Kingdra |
+  | Route 222 | `sailor_luther` | 57 | Pelipper, Kingler, Poliwrath, Gastrodon |
+  | Route 222 | `sailor_marc` | 58 | Mantine, Machamp, Lapras |
+  | Route 222 | `tuber_conner` | 57 | Omastar, Octillery, Starmie |
+  | Route 222 | `tuber_holly` | 57 | Dewgong, Floatzel, Azumarill |
+  | Route 222 | `beauty_nicola` | 57 | Meganium, Lopunny, Flareon |
+  | Route 222 | `rich_boy_trey` | 58 | Luxray, Linoone, Sceptile |
+  | Route 222 | `policeman_thomas` | 58 | Noctowl, Machamp, Arcanine |
+  | Route 222 | `poke_kid_janet` | 57 | Ditto, Raichu, Pikachu |
+  | Sunyshore Gym | `school_kid_tiera` | 58 | Pachirisu, Minun, Plusle |
+  | Sunyshore Gym | `poke_kid_meghan` | 58 | Pichu, Raichu, Pikachu |
+  | Sunyshore Gym | `school_kid_forrest` | 58 | Magneton, Rotom, Electabuzz |
+  | Sunyshore Gym | `guitarist_jerry` | 58 | Luxray, Electabuzz, Ampharos |
+  | Sunyshore Gym | `guitarist_preston` | 58 | Luxray, Manectric, Magnezone |
+  | Sunyshore Gym | `guitarist_lonnie` | 58 | Electrode, Raichu, Electabuzz |
+  | Sunyshore Gym | `ace_trainer_zachery` | 59 | Electrode, Manectric, Ampharos, Magnezone |
+  | Sunyshore Gym | `ace_trainer_destiny` | 59 | Raichu, Lanturn, Luxray, Jolteon |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84

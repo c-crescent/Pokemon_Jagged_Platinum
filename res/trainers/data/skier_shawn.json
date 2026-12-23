@@ -3,35 +3,51 @@
     "class": "TRAINER_CLASS_SKIER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_SNOVER",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 51,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_LEECH_SEED",
+                "MOVE_BLIZZARD",
+                "MOVE_WOOD_HAMMER",
+                "MOVE_ICE_SHARD"
+            ],
+            "iv_scale": 133,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SNOVER",
+            "species": "SPECIES_WALREIN",
             "form": 0,
-            "level": 36,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 51,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_TOXIC",
+                "MOVE_PROTECT",
+                "MOVE_SURF",
+                "MOVE_BLIZZARD"
+            ],
+            "iv_scale": 130,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SNOVER",
+            "species": "SPECIES_ABOMASNOW",
             "form": 0,
-            "level": 37,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 51,
+            "item": "ITEM_OCCA_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_WOOD_HAMMER",
+                "MOVE_AVALANCHE",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 135,
             "ball_seal": 0
         }
     ],
