@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_GOLDUCK",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUNEARY",
+            "species": "SPECIES_SUNFLORA",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_LEAF_STORM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_LEECH_SEED",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LOPUNNY",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_STRENGTH",
+                "MOVE_JUMP_KICK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

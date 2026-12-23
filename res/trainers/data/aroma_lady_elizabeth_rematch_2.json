@@ -4,17 +4,51 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_MEGANIUM",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VENUSAUR",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEAF_STORM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ROSERADE",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

@@ -3,36 +3,66 @@
     "class": "TRAINER_CLASS_TUBER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GASTRODON",
-            "form": 1,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "species": "SPECIES_LANTURN",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GASTRODON",
-            "form": 1,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "species": "SPECIES_BLASTOISE",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_RAPID_SPIN"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_QUAGSIRE",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_CURSE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GASTRODON",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 8
+            "level": 77,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_EARTH_POWER",
+                "MOVE_ICE_BEAM",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         }
     ],
     "messages": [

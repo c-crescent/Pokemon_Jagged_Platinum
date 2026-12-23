@@ -98,7 +98,7 @@ for 437 important Pokémon. Our numbers come from `res/trainers/data/*.json`.
 12. **Fewer Heracross (decided).** It's on 26 trainer versions: 21 are the rival (7 fights, each with 3 starter versions),
     2 are Aaron, and the others are Collector Fernando, Black Belt Jeffery and Black Belt Willie. Aaron keeps it in his
     first League fight. Don't add it to new teams, and replace it as the other trainers are redone: Aaron's rematch,
-    the three ordinary trainers and most of the rival's fights.
+    the three ordinary trainers and most of the rival's fights. Aaron's rematch now has Pinsir instead.
 13. **Check Smogon for each Pokémon (decided).** Read its Gen 4 page (`smogon.com/dex/dp/pokemon/<name>/`) for set ideas
     before proposing a team. Then test the ideas with this hack's data, since stats, types, abilities and moves differ.
     A Pokémon with a boosting move such as Swords Dance usually wants a Speed nature like Jolly, not more Attack.
@@ -543,7 +543,7 @@ on Route 208, Route 210 South and in Oreburgh Gate. Levels rise from 43-45 on th
 - Rain teams with `AI_FLAG_WEATHER`: `fisherman_miguel`, `sailor_skyler`, `tuber_mariel` and `swimmer_jessica`.
   Pelipper and Politoed bring rain with Drizzle, and Ninetales and Torkoal bring sun with Drought.
 - `riley_iron_island` is the player's partner, so he has no moves that hit the player's Pokemon.
-- Rematches are phase 5 and are unchanged.
+- Rematches are in phase 5.
 
 | Trainer | Pokemon |
 |---|---|
@@ -747,7 +747,7 @@ win, so it belongs to the post-game group. The rival's fight before the Elite Fo
 | Victory Road | `double_team_al_and_kay` | 68 | Ambipom, Staraptor, Venusaur, Umbreon |
 | Victory Road | `double_team_jo_and_pat` | 68 | Ninetales, Victreebel, Medicham, Rapidash |
 
-### 5. Rematches and post-game (unlocks applied; teams still to do)
+### 5. Rematches and post-game (applied, not tested in game)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84
 up to Stark Mountain. The Battleground and the rival at the Survival Area come after it, under the caps of 90 and 95.
@@ -901,6 +901,138 @@ Buck, and the five partners at the Battleground (cap 90).
   | Battleground | `marley_battleground` | 90 | Electrode, Ninjask, Starmie, Crobat, Weavile, Arcanine |
   | Battleground | `mira_battleground` | 90 | Gengar, Exeggutor, Magnezone, Porygon Z, Togekiss, Alakazam |
   | Battleground | `riley_battleground` | 90 | Absol, Ursaring, Metagross, Slaking, Salamence, Lucario |
+
+#### Rematches (applied, not tested in game)
+
+All 190 rematches have new teams: 13 bosses and 177 others. The rival's Survival Area teams were already done.
+
+- **Bosses:** six Pokemon each at one level, with IVs of 25-31 and chosen natures. Gym Leaders are Lv90, the Elite Four Lv95 and Cynthia Lv100.
+  Rosters start from the old rematch, then the first fight and Renegade Platinum. RP's legendaries on Flint, Lucian and Cynthia are left out.
+  - Pinsir replaces Heracross on Aaron's rematch (rule 12).
+  - Gardenia leads with Sunny Day, Wake's Politoed brings rain with Drizzle, and Flint's Ninetales brings sun with Drought.
+- **Everyone else** follows the cap at each Vs. Seeker step. The last Pokemon has the level below and the rest are one lower. IVs are 3 higher
+  for Ace Trainers, Veterans, Rangers and Dragon Tamers.
+
+  | Unlocked at | Cap | Level | IVs |
+  |---|---|---|---|
+  | Route 207 | 33 | 28 | 10 |
+  | Celestic Town | 53 | 47 | 14 |
+  | Spear Pillar | 62 | 58 | 16 |
+  | Champion | 84 | 77 | 19 |
+  | Stark Mountain | 90 | 86 | 20 |
+
+- Teams grow with each rematch: the first fight's Pokemon evolve, and new ones join from RP's rematch rosters. Sets start from Smogon's Gen 4 sets.
+- **No trainer here has Return.** The teams were built while trainers' Pokemon had only their species' starting friendship, usually 70,
+  which gave Return 28 power. They now have full friendship, so Return has its full 102 power on the teams that use it.
+- Weather is respected: Thunder and no Fire attacks in the rain on Route 212 South, Blizzard in the hail on Routes 216 and 217, and Focus Sash
+  only on Pokemon that weather doesn't hurt.
+- Gentleman Jeremy keeps a Chatot in his rematches, which all come after Fantina. He now has two or more other Pokemon beside it.
+- Hoothoot, Hoppip, Skitty, Shellder, Sneasel, Snorunt, Bellossom and Exeggutor are only on rematch teams. Replacing one can leave it
+  without a trainer (rule 11).
+
+| Boss | Level | Pokemon |
+|---|---|---|
+| `leader_roark_rematch` | 90 | Aerodactyl, Probopass, Cradily, Golem, Tyranitar, Rampardos |
+| `leader_gardenia_rematch` | 90 | Jumpluff, Cherrim, Bellossom, Breloom, Torterra, Roserade |
+| `leader_fantina_rematch` | 90 | Spiritomb, Drifblim, Banette, Dusknoir, Gengar, Mismagius |
+| `leader_maylene_rematch` | 90 | Hitmontop, Medicham, Toxicroak, Machamp, Gallade, Lucario |
+| `leader_wake_rematch` | 90 | Politoed, Quagsire, Ludicolo, Gyarados, Kingdra, Floatzel |
+| `leader_byron_rematch` | 90 | Skarmory, Bronzong, Magnezone, Steelix, Bastiodon, Aggron |
+| `leader_candice_rematch` | 90 | Froslass, Walrein, Abomasnow, Mamoswine, Weavile, Glaceon |
+| `leader_volkner_rematch` | 90 | Raichu, Lanturn, Rotom (Wash), Jolteon, Luxray, Electivire |
+| `elite_four_aaron_rematch` | 95 | Armaldo, Vespiquen, Pinsir, Yanmega, Scizor, Drapion |
+| `elite_four_bertha_rematch` | 95 | Hippowdon, Dugtrio, Swampert, Gliscor, Golem, Rhyperior |
+| `elite_four_flint_rematch` | 95 | Ninetales, Rapidash, Flareon, Houndoom, Infernape, Magmortar |
+| `elite_four_lucian_rematch` | 95 | Mr Mime, Slowbro, Espeon, Metagross, Alakazam, Gallade |
+| `champion_cynthia_rematch` | 100 | Roserade, Spiritomb, Togekiss, Milotic, Lucario, Garchomp |
+
+| Trainer | Level | Pokemon |
+|---|---|---|
+| `youngster_tristan` | 28<br>47<br>58 | Hoothoot, Pidgeotto, Staravia<br>Staraptor, Pidgeot, Noctowl<br>Staraptor, Pidgeot, Noctowl, Swellow |
+| `lass_samantha` | 28<br>47<br>77 | Luxio, Roselia, Weepinbell<br>Luxray, Roserade, Victreebel<br>Luxray, Roserade, Victreebel, Beautifly |
+| `lass_madeline` | 28<br>47<br>58 | Skitty, Psyduck, Sunflora, Buneary<br>Golduck, Sunflora, Lopunny<br>Golduck, Sunflora, Lopunny, Azumarill |
+| `youngster_dallas` | 28<br>47<br>77 | Luxio, Sandslash, Bibarel<br>Luxray, Sandslash, Bibarel<br>Luxray, Sandslash, Bibarel, Golem |
+| `bug_catcher_brandon` | 28<br>47<br>77 | Butterfree, Kricketune, Dustox<br>Butterfree, Kricketune, Scyther<br>Butterfree, Kricketune, Dustox, Scizor |
+| `aroma_lady_elizabeth` | 28<br>47<br>77 | Hoppip, Bayleef, Ivysaur<br>Meganium, Venusaur, Roserade<br>Meganium, Venusaur, Roserade, Bellossom |
+| `camper_zackary` | 28<br>47<br>77 | Aipom, Vigoroth, Nidorino<br>Ambipom, Slaking, Nidoking<br>Ambipom, Slaking, Nidoking, Swellow |
+| `picnicker_karina` | 28<br>47<br>77 | Prinplup, Monferno, Grovyle<br>Empoleon, Infernape, Sceptile<br>Empoleon, Infernape, Sceptile, Torterra |
+| `fisherman_joseph` | 47<br>77 | Shellder, Seaking, Politoed, Crawdaunt<br>Politoed, Seaking, Crawdaunt, Gyarados |
+| `ninja_boy_zach` | 47<br>58<br>77 | Golbat, Drapion, Crobat<br>Crobat, Drapion, Crobat<br>Crobat, Drapion, Toxicroak, Crobat |
+| `cyclist_john` | 47<br>58<br>86 | Farfetchd, Staraptor, Swellow<br>Farfetchd, Staraptor, Swellow, Dodrio<br>Farfetchd, Staraptor, Pidgeot, Dodrio |
+| `cyclist_kayla` | 47<br>58<br>86 | Electrode, Manectric, Raichu<br>Electrode, Manectric, Raichu, Magneton<br>Electrode, Manectric, Raichu, Magnezone |
+| `hiker_theodore` | 47<br>58<br>86 | Camerupt, Steelix, Golem<br>Camerupt, Steelix, Golem, Hippowdon<br>Camerupt, Steelix, Donphan, Rhyperior |
+| `battle_girl_helen` | 47<br>58<br>86 | Medicham, Machamp, Hariyama<br>Hitmontop, Medicham, Machamp, Hariyama<br>Breloom, Medicham, Machamp, Hariyama |
+| `artist_william` | 47<br>58<br>86 | Smeargle, Mr Mime, Sudowoodo<br>Smeargle, Mr Mime, Sudowoodo, Smeargle<br>Smeargle, Mr Mime, Sudowoodo, Smeargle |
+| `gentleman_jeremy` | 47<br>58<br>86 | Stantler, Persian, Chatot<br>Stantler, Persian, Chatot, Arcanine<br>Stantler, Persian, Chatot, Arcanine, Honchkrow |
+| `lady_melissa` | 47<br>58<br>86 | Jumpluff, Cherrim, Bellossom<br>Jumpluff, Cherrim, Bellossom, Sunflora<br>Ninetales, Cherrim, Jumpluff, Bellossom |
+| `socialite_reina` | 58<br>86 | Delcatty, Roserade, Milotic<br>Delcatty, Roserade, Milotic, Gardevoir |
+| `breeder_albert` | 47<br>58<br>77 | Hitmontop, Chimecho, Mr Mime, Sudowoodo<br>Hitmontop, Chimecho, Mr Mime, Sudowoodo, Electivire<br>Hitmontop, Chimecho, Mr Mime, Sudowoodo, Electivire, Magmortar |
+| `breeder_jennifer` | 47<br>58<br>77 | Azumarill, Roserade, Wigglytuff, Jynx<br>Azumarill, Roserade, Wigglytuff, Jynx, Clefable<br>Azumarill, Roserade, Wigglytuff, Jynx, Clefable, Togekiss |
+| `poke_kid_danielle` | 47<br>58<br>77 | Pikachu, Pikachu, Raichu<br>Pikachu, Raichu, Raichu<br>Pikachu, Raichu, Raichu, Raichu |
+| `rancher_marco` | 58<br>86 | Rapidash, Tauros, Miltank<br>Donphan, Rapidash, Tauros, Miltank |
+| `twins_teri_and_tia` | 58<br>86 | Furret, Linoone, Raichu, Clefable<br>Furret, Linoone, Ambipom, Lopunny, Raichu, Clefable |
+| `ace_trainer_dennis` | 58<br>86 | Gliscor, Gyarados, Drifblim, Floatzel<br>Gliscor, Gyarados, Drifblim, Floatzel, Infernape |
+| `ace_trainer_maya` | 58<br>86 | Roserade, Lickilicky, Gardevoir, Vaporeon<br>Roserade, Lickilicky, Gardevoir, Vaporeon, Weavile |
+| `jogger_craig` | 58<br>86 | Luxray, Swellow, Luxray<br>Luxray, Swellow, Arcanine, Luxray |
+| `pi_carlos` | 58<br>86 | Seaking, Dugtrio, Kingler<br>Seaking, Dugtrio, Kingler, Lapras |
+| `psychic_abigail` | 58<br>86 | Chimecho, Girafarig, Gardevoir<br>Chimecho, Girafarig, Gardevoir, Drifblim |
+| `psychic_mitchell` | 58<br>86 | Dusknoir, Grumpig, Alakazam<br>Hypno, Dusknoir, Grumpig, Alakazam |
+| `beauty_cyndy` | 58<br>86 | Delcatty, Persian, Purugly<br>Delcatty, Persian, Purugly, Luxray |
+| `tuber_chelsea` | 58<br>77 | Kingdra, Dewgong, Azumarill<br>Kingdra, Dewgong, Azumarill, Blastoise |
+| `tuber_jared` | 47<br>77 | Lanturn, Blastoise, Gastrodon<br>Lanturn, Blastoise, Quagsire, Gastrodon |
+| `parasol_lady_alexa` | 47<br>58<br>77 | Politoed, Golduck, Ludicolo<br>Politoed, Golduck, Kingdra, Ludicolo<br>Politoed, Huntail, Kingdra, Ludicolo |
+| `policeman_danny` | 47<br>58<br>77 | Noctowl, Mightyena, Machoke<br>Noctowl, Mightyena, Machamp<br>Noctowl, Mightyena, Machamp, Manectric |
+| `ranger_allison` | 47<br>58<br>86 | Leafeon, Jynx, Milotic<br>Leafeon, Jynx, Milotic, Azumarill<br>Leafeon, Jynx, Milotic, Azumarill, Swampert |
+| `ranger_taylor` | 47<br>58<br>86 | Kecleon, Carnivine, Luxray<br>Kecleon, Carnivine, Luxray, Dewgong<br>Kecleon, Carnivine, Luxray, Dewgong, Toxicroak |
+| `scientist_shaun` | 47<br>58<br>77 | Magneton, Omastar, Porygon2<br>Electrode, Magneton, Omastar, Porygon Z<br>Electrode, Magnezone, Omastar, Porygon Z |
+| `bird_keeper_brianna` | 58<br>86 | Skarmory, Pidgeot, Noctowl<br>Skarmory, Dodrio, Pidgeot, Noctowl |
+| `dragon_tamer_patrick` | 58<br>86 | Altaria, Flygon, Dragonite, Garchomp<br>Altaria, Flygon, Salamence, Dragonite, Garchomp |
+| `veteran_brian` | 58<br>86 | Tangrowth, Rapidash, Floatzel, Golem<br>Tangrowth, Rapidash, Floatzel, Golem, Hariyama |
+| `ruin_maniac_harry` | 58<br>77 | Bastiodon, Aerodactyl, Bronzong, Cradily<br>Aerodactyl, Bronzong, Cradily, Rampardos |
+| `fisherman_miguel` | 77 | Huntail, Clamperl, Gorebyss, Gyarados |
+| `guitarist_tony` | 77 | Kricketune, Magnezone, Exploud, Electivire |
+| `ace_trainer_jake` | 77 | Claydol, Girafarig, Charizard, Exeggutor, Absol |
+| `ace_trainer_shannon` | 77 | Lopunny, Vileplume, Azumarill, Gardevoir, Nidoqueen |
+| `collector_ivan` | 77 | Kangaskhan, Blissey, Snorlax, Togekiss |
+| `black_belt_philip` | 77 | Hariyama, Poliwrath, Lucario, Machamp |
+| `skier_andrea` | 58<br>77 | Cloyster, Abomasnow, Froslass<br>Cloyster, Abomasnow, Glaceon, Froslass |
+| `skier_edward` | 58<br>77 | Glalie, Mamoswine, Sneasel<br>Glalie, Abomasnow, Mamoswine, Weavile |
+| `ace_trainer_dalton` | 77 | Venusaur, Electivire, Kingdra, Metagross, Magmortar |
+| `ace_trainer_olivia` | 77 | Lopunny, Seaking, Altaria, Blissey, Gardevoir |
+| `skier_bjorn` | 58<br>86 | Donphan, Weavile, Mamoswine<br>Donphan, Weavile, Walrein, Mamoswine |
+| `skier_madison` | 58<br>77 | Snorunt, Froslass, Glaceon, Jynx<br>Froslass, Glaceon, Lapras, Jynx |
+| `fisherman_alec` | 77 | Gorebyss, Huntail, Ludicolo, Gyarados |
+| `rich_boy_trey` | 77<br>86 | Linoone, Sceptile, Milotic, Luxray<br>Linoone, Sceptile, Milotic, Arcanine, Luxray |
+| `sailor_marc` | 77<br>86 | Mantine, Lapras, Lanturn, Machamp<br>Mantine, Lapras, Lanturn, Empoleon, Machamp |
+| `sailor_zachariah` | 86 | Pelipper, Kingler, Gastrodon, Machamp |
+| `swimmer_crystal` | 86 | Pelipper, Corsola, Wailord, Seaking |
+| `swimmer_francisco` | 86 | Relicanth, Ludicolo, Tentacruel, Golduck |
+| `swimmer_miranda` | 86 | Cloyster, Starmie, Milotic, Lumineon |
+| `swimmer_wesley` | 86 | Qwilfish, Tentacruel, Sharpedo, Floatzel |
+| `dragon_tamer_hayden` | 86 | Altaria, Kingdra, Salamence, Dragonite |
+| `psychic_brittney` | 86 | Hypno, Starmie, Medicham, Alakazam |
+| `psychic_maxwell` | 86 | Banette, Dusknoir, Mismagius, Gengar |
+| `veteran_armando` | 86 | Muk, Mightyena, Ninjask, Lickilicky, Absol |
+| `ace_trainer_deanna` | 86 | Miltank, Tropius, Lapras, Houndoom, Ampharos |
+| `ace_trainer_rodolfo` | 86 | Ninetales, Scizor, Sceptile, Starmie, Flygon |
+| `bird_keeper_audrey` | 86 | Farfetchd, Swellow, Honchkrow, Pidgeot |
+| `dragon_tamer_geoffrey` | 86 | Altaria, Charizard, Flygon, Garchomp |
+| `psychic_daisy` | 86 | Slowbro, Exeggutor, Espeon, Slowking |
+| `ranger_ashlee` | 86 | Butterfree, Linoone, Ursaring, Arbok |
+| `ace_trainer_saul` | 86 | Houndoom, Gyarados, Magnezone, Machamp, Tauros |
+| `ace_trainer_moira` | 86 | Cacturne, Sandslash, Gastrodon, Steelix, Claydol |
+| `black_belt_davon` | 86 | Hitmontop, Hariyama, Primeape, Machamp |
+| `psychic_corbin` | 86 | Xatu, Hypno, Metagross, Gallade |
+| `ranger_kyler` | 86 | Exeggutor, Zangoose, Poliwrath, Steelix, Empoleon |
+| `swimmer_glenn` | 86 | Politoed, Swampert, Mantine, Octillery |
+| `swimmer_joanna` | 86 | Luvdisc, Corsola, Vaporeon, Lapras |
+| `cameraman_tevin` | 47<br>58<br>77<br>86 | Magneton, Mr Mime, Machoke<br>Magneton, Mr Mime, Machamp<br>Magnezone, Mr Mime, Porygon2, Machamp<br>Magnezone, Mr Mime, Porygon Z, Machamp |
+| `clown_lee` | 47<br>58<br>77<br>86 | Mr Mime, Spinda, Kadabra<br>Mr Mime, Spinda, Alakazam<br>Mr Mime, Spinda, Ambipom, Alakazam<br>Mr Mime, Spinda, Ambipom, Wobbuffet, Alakazam |
+| `guitarist_arturo` | 47<br>58<br>77<br>86 | Kricketune, Ludicolo, Exploud<br>Kricketune, Ludicolo, Electabuzz, Exploud<br>Kricketune, Ludicolo, Electivire, Exploud<br>Kricketune, Politoed, Ludicolo, Electivire, Exploud |
+| `idol_grace` | 47<br>58<br>77<br>86 | Clefairy, Wigglytuff, Clefable<br>Clefable, Wigglytuff, Clefable<br>Clefable, Wigglytuff, Blissey, Clefable<br>Clefable, Wigglytuff, Blissey, Togekiss, Clefable |
+| `interviewers_roxy_and_oli` | 47<br>58<br>77<br>86 | Magneton, Gardevoir, Electrode, Chimecho<br>Magnezone, Gardevoir, Electrode, Chimecho<br>Magnezone, Gardevoir, Porygon2, Espeon<br>Magnezone, Gardevoir, Porygon Z, Gallade |
+| `poke_kid_ariel` | 47<br>58<br>77<br>86 | Plusle, Minun, Pikachu<br>Plusle, Minun, Raichu<br>Plusle, Minun, Pachirisu, Raichu<br>Plusle, Minun, Pachirisu, Pikachu, Raichu |
+| `reporter_kinsey` | 47<br>58<br>77<br>86 | Drifblim, Ambipom, Luxray<br>Drifblim, Noctowl, Luxray<br>Drifblim, Noctowl, Purugly, Luxray<br>Drifblim, Noctowl, Gardevoir, Luxray |
 
 ### 6. Wild levels
 Do this once the trainer curve is final. Set each map's average to about 3–5 below its route trainers,

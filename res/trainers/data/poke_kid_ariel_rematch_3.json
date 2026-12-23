@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_POKE_KID",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_PICHU",
+            "species": "SPECIES_PLUSLE",
             "form": 0,
-            "level": 49,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PIKACHU",
+            "species": "SPECIES_MINUN",
             "form": 0,
-            "level": 49,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_ENCORE",
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PACHIRISU",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SUPER_FANG",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_DISCHARGE",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_RAICHU",
             "form": 0,
-            "level": 49,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],

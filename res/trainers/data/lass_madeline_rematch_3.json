@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_GOLDUCK",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SUNFLORA",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_LEAF_STORM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_LEECH_SEED",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_LOPUNNY",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_STRENGTH",
+                "MOVE_JUMP_KICK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_AZUMARILL",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

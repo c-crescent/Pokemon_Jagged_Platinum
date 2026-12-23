@@ -3,18 +3,66 @@
     "class": "TRAINER_CLASS_TUBER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_KINGDRA",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_WATERFALL",
+                "MOVE_OUTRAGE",
+                "MOVE_IRON_HEAD"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DEWGONG",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_AZUMARILL",
             "form": 0,
-            "level": 53,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 9
+            "level": 76,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BLASTOISE",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_RAPID_SPIN"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         }
     ],
     "messages": [

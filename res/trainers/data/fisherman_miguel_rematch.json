@@ -3,35 +3,66 @@
     "class": "TRAINER_CLASS_FISHERMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GYARADOS",
+            "species": "SPECIES_HUNTAIL",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_RAIN_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CLAMPERL",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_DEEPSEATOOTH",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_BODY_SLAM",
+                "MOVE_CONFUSE_RAY"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GOREBYSS",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_RAIN_DANCE",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GYARADOS",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_OCTILLERY",
-            "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_WACAN_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],

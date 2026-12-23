@@ -13,74 +13,88 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_HOUNDOOM",
+            "species": "SPECIES_NINETALES",
             "form": 0,
-            "level": 68,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_NASTY_PLOT",
                 "MOVE_FLAMETHROWER",
-                "MOVE_SLUDGE_BOMB",
-                "MOVE_DARK_PULSE",
-                "MOVE_SUNNY_DAY"
+                "MOVE_SOLAR_BEAM"
             ],
-            "iv_scale": 250,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_FLAREON",
-            "form": 0,
-            "level": 71,
-            "item": "ITEM_NONE",
-            "moves": [
-                "MOVE_OVERHEAT",
-                "MOVE_GIGA_IMPACT",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_WILL_O_WISP"
-            ],
-            "iv_scale": 250,
+            "iv_scale": 244,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_RAPIDASH",
             "form": 0,
-            "level": 69,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_SHUCA_BERRY",
             "moves": [
                 "MOVE_FLARE_BLITZ",
-                "MOVE_SOLAR_BEAM",
-                "MOVE_BOUNCE",
-                "MOVE_SUNNY_DAY"
+                "MOVE_MEGAHORN",
+                "MOVE_IRON_TAIL",
+                "MOVE_WILL_O_WISP"
             ],
-            "iv_scale": 250,
+            "iv_scale": 254,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLAREON",
+            "form": 0,
+            "level": 95,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FIRE_FANG",
+                "MOVE_SUPERPOWER",
+                "MOVE_TAKE_DOWN",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 237,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HOUNDOOM",
+            "form": 0,
+            "level": 95,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_FLAMETHROWER",
+                "MOVE_DARK_PULSE",
+                "MOVE_SOLAR_BEAM"
+            ],
+            "iv_scale": 233,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_INFERNAPE",
             "form": 0,
-            "level": 71,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_LUM_BERRY",
             "moves": [
+                "MOVE_SWORDS_DANCE",
                 "MOVE_FLARE_BLITZ",
-                "MOVE_THUNDER_PUNCH",
-                "MOVE_MACH_PUNCH",
-                "MOVE_EARTHQUAKE"
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_MACH_PUNCH"
             ],
-            "iv_scale": 250,
+            "iv_scale": 215,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MAGMORTAR",
             "form": 0,
-            "level": 73,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 95,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_FLAMETHROWER",
+                "MOVE_FIRE_BLAST",
                 "MOVE_THUNDERBOLT",
-                "MOVE_SOLAR_BEAM",
-                "MOVE_HYPER_BEAM"
+                "MOVE_FOCUS_BLAST",
+                "MOVE_SOLAR_BEAM"
             ],
-            "iv_scale": 250,
-            "ball_seal": 13
+            "iv_scale": 251,
+            "ball_seal": 0
         }
     ],
     "messages": [

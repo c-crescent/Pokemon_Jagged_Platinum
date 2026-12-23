@@ -5,18 +5,52 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_STANTLER",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_TAKE_DOWN",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_EARTHQUAKE",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PERSIAN",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_NASTY_PLOT",
+                "MOVE_SWIFT",
+                "MOVE_DARK_PULSE"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_CHATOT",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 22
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CHATTER",
+                "MOVE_HEAT_WAVE",
+                "MOVE_NASTY_PLOT",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
         }
     ],
     "messages": [

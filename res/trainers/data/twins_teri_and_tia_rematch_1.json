@@ -3,27 +3,66 @@
     "class": "TRAINER_CLASS_TWINS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_PIKACHU",
+            "species": "SPECIES_FURRET",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 20
+            "level": 57,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FOLLOW_ME",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_LINOONE",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 20
+            "level": 57,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BELLY_DRUM",
+                "MOVE_EXTREME_SPEED",
+                "MOVE_SEED_BOMB",
+                "MOVE_SHADOW_CLAW"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RAICHU",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CLEFABLE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
         }
     ],
     "messages": [

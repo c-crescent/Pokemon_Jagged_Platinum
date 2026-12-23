@@ -13,71 +13,85 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_YANMEGA",
+            "species": "SPECIES_ARMALDO",
             "form": 0,
-            "level": 65,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_AIR_SLASH",
-                "MOVE_BUG_BUZZ",
-                "MOVE_U_TURN",
-                "MOVE_DOUBLE_TEAM"
-            ],
-            "iv_scale": 250,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_SCIZOR",
-            "form": 0,
-            "level": 65,
-            "item": "ITEM_NONE",
-            "moves": [
-                "MOVE_IRON_HEAD",
+                "MOVE_STEALTH_ROCK",
+                "MOVE_STONE_EDGE",
                 "MOVE_X_SCISSOR",
-                "MOVE_NIGHT_SLASH",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_EARTHQUAKE"
             ],
-            "iv_scale": 250,
+            "iv_scale": 236,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_VESPIQUEN",
             "form": 0,
-            "level": 66,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
                 "MOVE_ATTACK_ORDER",
                 "MOVE_DEFEND_ORDER",
                 "MOVE_HEAL_ORDER",
-                "MOVE_POWER_GEM"
+                "MOVE_TOXIC"
             ],
-            "iv_scale": 250,
+            "iv_scale": 253,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_HERACROSS",
+            "species": "SPECIES_PINSIR",
             "form": 0,
-            "level": 67,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_MEGAHORN",
+                "MOVE_SWORDS_DANCE",
                 "MOVE_CLOSE_COMBAT",
-                "MOVE_NIGHT_SLASH",
-                "MOVE_STONE_EDGE"
+                "MOVE_STONE_EDGE",
+                "MOVE_X_SCISSOR"
             ],
-            "iv_scale": 250,
+            "iv_scale": 232,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_YANMEGA",
+            "form": 0,
+            "level": 95,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_PROTECT",
+                "MOVE_BUG_BUZZ",
+                "MOVE_AEROBLAST",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 248,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SCIZOR",
+            "form": 0,
+            "level": 95,
+            "item": "ITEM_OCCA_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_BULLET_PUNCH",
+                "MOVE_X_SCISSOR",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 232,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_DRAPION",
             "form": 0,
-            "level": 69,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 95,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_X_SCISSOR",
-                "MOVE_CROSS_POISON",
-                "MOVE_ICE_FANG",
-                "MOVE_AERIAL_ACE"
+                "MOVE_SWORDS_DANCE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_POISON_JAB",
+                "MOVE_EARTHQUAKE"
             ],
             "iv_scale": 250,
             "ball_seal": 0
