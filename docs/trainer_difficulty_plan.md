@@ -253,6 +253,44 @@ proposed **one at a time** for approval, like the balance pass. Rival teams need
 ### 4. Regular trainers, in batches per badge
 Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.
 
+- **Roark to Gardenia (cap 26, applied, not tested in game).** Rosters start from RP's and keep each trainer's own Pokemon where
+  it fits. Sets start from Smogon's Gen 4 sets, with weaker moves on the early routes. IVs are 4 on routes and 18-21 in the gym.
+  Cheryl and Lucas/Dawn (Jubilife) are partners, so they have no moves that hit the player's Pokemon.
+
+  | Trainer | Level | Pokemon |
+  |---|---|---|
+  | `bug_catcher_brandon` (applied) | 16 | Butterfree, Kricketune |
+  | `aroma_lady_taylor` (applied) | 16 | Cherubi, Shroomish |
+  | `twins_liv_and_liz` (applied) | 16 | Plusle, Minun |
+  | `camper_jacob` (applied) | 18 | Ponyta, Mareep |
+  | `picnicker_siena` (applied) | 17 | Pachirisu, Furret |
+  | `hiker_daniel` (applied) | 17 | Geodude, Diglett, Numel |
+  | `hiker_nicholas` (applied) | 18 | Onix, Shellos |
+  | `battle_girl_kelsey` (applied) | 18 | Machop, Mankey |
+  | `aroma_lady_elizabeth` (applied) | 18 | Chikorita, Bulbasaur |
+  | `camper_zackary` (applied) | 18 | Aipom, Slakoth |
+  | `picnicker_karina` (applied) | 18 | Piplup, Chimchar |
+  | `bug_catcher_jack` (applied) | 19 | Beautifly, Paras, Surskit |
+  | `bug_catcher_phillip` (applied) | 19 | Dustox, Combee, Beedrill |
+  | `bug_catcher_donald` (applied) | 19 | Nincada, Volbeat |
+  | `lass_briana` (applied) | 19 | Buneary, Marill |
+  | `psychic_elijah` (applied) | 19 | Baltoy, Spoink |
+  | `psychic_lindsey` (applied) | 19 | Natu, Kadabra |
+  | `psychic_kody` (applied) | 19 | Mime Jr, Meditite |
+  | `psychic_rachael` (applied) | 19 | Chingling, Psyduck |
+  | `cheryl_eterna_forest` (applied) | 20 | Chansey, Drifloon |
+  | `fisherman_andrew` (applied) | 20 | Magikarp, Feebas, Magikarp |
+  | `fisherman_joseph` (applied) | 20 | Goldeen, Poliwag, Corphish |
+  | `fisherman_zachary` (applied) | 21 | Krabby, Finneon |
+  | `bird_keeper_alexandra` (applied) | 21 | Pidgeotto, Swablu, Noctowl |
+  | `ninja_boy_zach` (applied) | 21 | Zubat, Skorupi, Zubat |
+  | `hiker_louis` (applied) | 21 | Geodude, Slugma, Beldum |
+  | `aroma_lady_jenna` (applied) | 22 | Gloom, Ivysaur, Weepinbell |
+  | `lass_caroline` (applied) | 22 | Exeggcute, Lombre, Grovyle |
+  | `aroma_lady_angela` (applied) | 22 | Skiploom, Bayleef, Roselia |
+  | `beauty_lindsay` (applied) | 23 | Sunflora, Tangela, Roselia |
+  | `lucas_jubilife_city_...`, `dawn_jubilife_city_...` (applied) | 15 | Turtwig, Chimchar or Piplup |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84

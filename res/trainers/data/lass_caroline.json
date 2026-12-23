@@ -3,33 +3,52 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CHERUBI",
+            "species": "SPECIES_EXEGGCUTE",
             "form": 0,
-            "level": 17,
-            "item": null,
+            "level": 22,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_TACKLE",
-                "MOVE_LEECH_SEED"
+                "MOVE_REFLECT",
+                "MOVE_STUN_SPORE",
+                "MOVE_PSYCHIC",
+                "MOVE_ENERGY_BALL"
             ],
-            "iv_scale": 20,
+            "iv_scale": 164,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_LOMBRE",
             "form": 0,
-            "level": 17,
-            "item": null,
+            "level": 22,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_MEGA_DRAIN",
-                "MOVE_POISON_STING",
-                "MOVE_STUN_SPORE"
+                "MOVE_FAKE_OUT",
+                "MOVE_SURF",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_ICE_BEAM"
             ],
-            "iv_scale": 20,
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GROVYLE",
+            "form": 0,
+            "level": 22,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_ENERGY_BALL",
+                "MOVE_LEECH_SEED",
+                "MOVE_DRAGON_BREATH",
+                "MOVE_SUBSTITUTE"
+            ],
+            "iv_scale": 166,
             "ball_seal": 0
         }
     ],
