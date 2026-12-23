@@ -255,7 +255,7 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 
 #### Between Gardenia and Fantina (applied, not tested in game)
 
-52 trainers under the cap of 33. Routes and caves rise from 25 to 29, and the gym is 29-30.
+52 trainers under the cap of 33. Routes and caves rise from about 25 to 29, and the gym is 29-30.
 
 | Trainer | Pokemon |
 |---|---|
