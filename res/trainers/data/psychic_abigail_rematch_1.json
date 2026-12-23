@@ -4,6 +4,7 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
@@ -11,28 +12,43 @@
         {
             "species": "SPECIES_CHIMECHO",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_PSYCHIC",
+                "MOVE_FLASH_CANNON",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_DRIFBLIM",
+            "species": "SPECIES_GIRAFARIG",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_COLBUR_BERRY",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_PSYCHIC",
+                "MOVE_HYPER_VOICE",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GARDEVOIR",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_PSYCHIC",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

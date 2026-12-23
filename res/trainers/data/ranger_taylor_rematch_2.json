@@ -10,21 +10,59 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_KECLEON",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_STRENGTH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_CARNIVINE",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_POWER_WHIP",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 46,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DEWGONG",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],

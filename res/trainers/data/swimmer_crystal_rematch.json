@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WAILMER",
+            "species": "SPECIES_PELIPPER",
             "form": 0,
-            "level": 56,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_AEROBLAST",
+                "MOVE_ICE_BEAM",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CORSOLA",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_SURF",
+                "MOVE_POWER_GEM",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WAILORD",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_CHOICE_SCARF",
+            "moves": [
+                "MOVE_WATER_SPOUT",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_SEAKING",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_PELIPPER",
-            "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 86,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_MEGAHORN",
+                "MOVE_POISON_JAB",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

@@ -4,6 +4,7 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_RISKY"
     ],
     "double_battle": false,
@@ -11,13 +12,43 @@
         {
             "species": "SPECIES_SEAKING",
             "form": 0,
-            "level": 48,
-            "item": null,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_HORN_DRILL",
-                "MOVE_FLAIL"
+                "MOVE_AQUA_TAIL",
+                "MOVE_MEGAHORN",
+                "MOVE_POISON_JAB",
+                "MOVE_ICE_BEAM"
             ],
-            "iv_scale": 150,
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DUGTRIO",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_NIGHT_SLASH"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KINGLER",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CRABHAMMER",
+                "MOVE_X_SCISSOR",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

@@ -3,44 +3,79 @@
     "class": "TRAINER_CLASS_BREEDER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_AZUMARILL",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MR_MIME",
+            "species": "SPECIES_ROSERADE",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_WIGGLYTUFF",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_HYPER_VOICE",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ESPEON",
+            "species": "SPECIES_JYNX",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_LOVELY_KISS",
+                "MOVE_BLIZZARD",
+                "MOVE_PSYCHIC",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CLEFABLE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

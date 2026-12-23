@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_SWIMMER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GOLDUCK",
+            "species": "SPECIES_RELICANTH",
             "form": 0,
-            "level": 52,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_ROCK_POLISH",
+                "MOVE_HEAD_SMASH",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_RELICANTH",
+            "species": "SPECIES_LUDICOLO",
             "form": 0,
-            "level": 58,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ENERGY_BALL",
+                "MOVE_ICE_BEAM",
+                "MOVE_LEECH_SEED"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_TENTACRUEL",
             "form": 0,
-            "level": 60,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_TOXIC_SPIKES",
+                "MOVE_SURF",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GOLDUCK",
+            "form": 0,
+            "level": 86,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

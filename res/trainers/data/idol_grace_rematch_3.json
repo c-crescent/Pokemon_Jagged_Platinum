@@ -3,54 +3,66 @@
     "class": "TRAINER_CLASS_IDOL",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_CLEFABLE",
             "form": 0,
-            "level": 48,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 2
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_WIGGLYTUFF",
             "form": 0,
-            "level": 48,
-            "item": null,
-            "moves": null,
-            "iv_scale": 40,
-            "ball_seal": 2
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_HYPER_VOICE",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_BLISSEY",
             "form": 0,
-            "level": 48,
-            "item": null,
-            "moves": null,
-            "iv_scale": 80,
-            "ball_seal": 2
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_CALM_MIND",
+                "MOVE_ICE_BEAM",
+                "MOVE_SOFTBOILED"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFAIRY",
+            "species": "SPECIES_CLEFABLE",
             "form": 0,
-            "level": 48,
-            "item": null,
-            "moves": null,
-            "iv_scale": 120,
-            "ball_seal": 2
-        },
-        {
-            "species": "SPECIES_CLEFAIRY",
-            "form": 0,
-            "level": 48,
-            "item": null,
-            "moves": null,
-            "iv_scale": 160,
-            "ball_seal": 2
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_METEOR_MASH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         }
     ],
     "messages": [

@@ -12,10 +12,43 @@
         {
             "species": "SPECIES_AIPOM",
             "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_STRENGTH",
+                "MOVE_KNOCK_OFF",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VIGOROTH",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_BODY_SLAM",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_SLACK_OFF"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_NIDORINO",
+            "form": 0,
+            "level": 28,
+            "item": "ITEM_POISON_BARB",
+            "moves": [
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],

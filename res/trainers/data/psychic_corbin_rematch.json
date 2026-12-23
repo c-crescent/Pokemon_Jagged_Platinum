@@ -4,6 +4,7 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
@@ -11,19 +12,57 @@
         {
             "species": "SPECIES_XATU",
             "form": 0,
-            "level": 60,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_COLBUR_BERRY",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_PSYCHIC",
+                "MOVE_AIR_SLASH",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HYPNO",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_PSYCHIC",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_METAGROSS",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_OCCA_BERRY",
+            "moves": [
+                "MOVE_AGILITY",
+                "MOVE_METEOR_MASH",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ZEN_HEADBUTT"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GALLADE",
             "form": 0,
-            "level": 60,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 86,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

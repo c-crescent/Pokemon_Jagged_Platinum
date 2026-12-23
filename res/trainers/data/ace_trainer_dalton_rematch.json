@@ -10,31 +10,73 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_VENUSAUR",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEAF_STORM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_ELECTIVIRE",
             "form": 0,
-            "level": 54,
-            "item": null,
+            "level": 76,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_THUNDERBOLT",
-                "MOVE_SWIFT",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_THUNDER_WAVE"
+                "MOVE_VOLT_TACKLE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_ICE_PUNCH",
+                "MOVE_FLAMETHROWER"
             ],
-            "iv_scale": 50,
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KINGDRA",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_WATERFALL",
+                "MOVE_OUTRAGE",
+                "MOVE_IRON_HEAD"
+            ],
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_METAGROSS",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_OCCA_BERRY",
+            "moves": [
+                "MOVE_AGILITY",
+                "MOVE_METEOR_MASH",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ZEN_HEADBUTT"
+            ],
+            "iv_scale": 181,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MAGMORTAR",
             "form": 0,
-            "level": 54,
-            "item": null,
+            "level": 77,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_FLAMETHROWER",
-                "MOVE_FAINT_ATTACK",
-                "MOVE_SMOG",
-                "MOVE_WILL_O_WISP"
+                "MOVE_FIRE_BLAST",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_PSYCHIC"
             ],
-            "iv_scale": 50,
+            "iv_scale": 181,
             "ball_seal": 0
         }
     ],

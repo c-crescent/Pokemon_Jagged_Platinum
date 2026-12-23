@@ -5,18 +5,80 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_LINOONE",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BELLY_DRUM",
+                "MOVE_EXTREME_SPEED",
+                "MOVE_SEED_BOMB",
+                "MOVE_SHADOW_CLAW"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SCEPTILE",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_LEAF_BLADE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ROCK_SLIDE"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MILOTIC",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_HYPNOSIS",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ARCANINE",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FLARE_BLITZ",
+                "MOVE_EXTREME_SPEED",
+                "MOVE_CRUNCH",
+                "MOVE_IRON_TAIL"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 61,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 4
+            "level": 86,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
         }
     ],
     "messages": [

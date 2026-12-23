@@ -3,27 +3,66 @@
     "class": "TRAINER_CLASS_GUITARIST",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_KRICKETUNE",
             "form": 0,
-            "level": 52,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_BUG_BITE",
+                "MOVE_BRICK_BREAK",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MAGNETON",
+            "species": "SPECIES_MAGNEZONE",
             "form": 0,
-            "level": 52,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 18
+            "level": 76,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_TRI_ATTACK"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_EXPLOUD",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_HYPER_VOICE",
+                "MOVE_FIRE_BLAST",
+                "MOVE_ICE_BEAM",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ELECTIVIRE",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_ICE_PUNCH",
+                "MOVE_FLAMETHROWER"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         }
     ],
     "messages": [

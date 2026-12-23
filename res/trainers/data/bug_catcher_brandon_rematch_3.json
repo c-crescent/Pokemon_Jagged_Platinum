@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_BUG_CATCHER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_DUSTOX",
+            "species": "SPECIES_BUTTERFREE",
             "form": 0,
-            "level": 49,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_BUG_BUZZ",
+                "MOVE_AIR_SLASH",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_KRICKETUNE",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_BUG_BITE",
+                "MOVE_BRICK_BREAK",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DUSTOX",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_BUG_BUZZ",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_PSYCHIC",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_SCIZOR",
             "form": 0,
-            "level": 53,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_BULLET_PUNCH",
+                "MOVE_X_SCISSOR",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],

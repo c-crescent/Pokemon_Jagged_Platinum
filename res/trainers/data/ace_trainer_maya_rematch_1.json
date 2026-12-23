@@ -10,45 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_ROSERADE",
             "form": 0,
-            "level": 44,
-            "item": null,
+            "level": 57,
+            "item": "ITEM_BLACK_SLUDGE",
             "moves": [
-                "MOVE_TOXIC_SPIKES",
-                "MOVE_GIGA_DRAIN",
-                "MOVE_LEECH_SEED",
-                "MOVE_TOXIC"
+                "MOVE_SPIKES",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
             ],
-            "iv_scale": 50,
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_KIRLIA",
+            "species": "SPECIES_LICKILICKY",
             "form": 0,
-            "level": 44,
-            "item": null,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_BODY_SLAM",
+                "MOVE_POWER_WHIP",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GARDEVOIR",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
                 "MOVE_PSYCHIC",
-                "MOVE_MAGICAL_LEAF",
-                "MOVE_CALM_MIND",
-                "MOVE_DOUBLE_TEAM"
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_WILL_O_WISP"
             ],
-            "iv_scale": 50,
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LICKITUNG",
+            "species": "SPECIES_VAPOREON",
             "form": 0,
-            "level": 45,
-            "item": null,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_SUPERSONIC",
-                "MOVE_STOMP",
-                "MOVE_ROLLOUT",
-                "MOVE_DEFENSE_CURL"
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_YAWN",
+                "MOVE_WISH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],

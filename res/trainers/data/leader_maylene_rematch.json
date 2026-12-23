@@ -12,71 +12,85 @@
         {
             "species": "SPECIES_HITMONTOP",
             "form": 0,
-            "level": 62,
-            "item": "ITEM_NONE",
+            "level": 90,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_TRIPLE_KICK",
-                "MOVE_AERIAL_ACE",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_FAKE_OUT"
+                "MOVE_FAKE_OUT",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 250,
+            "iv_scale": 255,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MEDICHAM",
             "form": 0,
-            "level": 63,
-            "item": "ITEM_NONE",
+            "level": 90,
+            "item": "ITEM_CHOICE_SCARF",
             "moves": [
-                "MOVE_FIRE_PUNCH",
+                "MOVE_HI_JUMP_KICK",
+                "MOVE_ZEN_HEADBUTT",
                 "MOVE_ICE_PUNCH",
-                "MOVE_THUNDER_PUNCH",
-                "MOVE_HI_JUMP_KICK"
+                "MOVE_THUNDER_PUNCH"
             ],
-            "iv_scale": 250,
+            "iv_scale": 235,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BRELOOM",
+            "species": "SPECIES_TOXICROAK",
             "form": 0,
-            "level": 62,
-            "item": "ITEM_NONE",
+            "level": 90,
+            "item": "ITEM_BLACK_SLUDGE",
             "moves": [
-                "MOVE_STONE_EDGE",
-                "MOVE_SPORE",
-                "MOVE_MACH_PUNCH",
-                "MOVE_SEED_BOMB"
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_GUNK_SHOT",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 250,
+            "iv_scale": 242,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MACHAMP",
             "form": 0,
-            "level": 64,
-            "item": "ITEM_NONE",
+            "level": 90,
+            "item": "ITEM_LUM_BERRY",
             "moves": [
-                "MOVE_CROSS_CHOP",
-                "MOVE_ROCK_CLIMB",
-                "MOVE_EARTHQUAKE",
-                "MOVE_STONE_EDGE"
+                "MOVE_DYNAMIC_PUNCH",
+                "MOVE_STONE_EDGE",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULLET_PUNCH"
             ],
-            "iv_scale": 250,
+            "iv_scale": 238,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GALLADE",
+            "form": 0,
+            "level": 90,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_SHADOW_SNEAK"
+            ],
+            "iv_scale": 221,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_LUCARIO",
             "form": 0,
-            "level": 66,
-            "item": "ITEM_NONE",
+            "level": 90,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_DRAIN_PUNCH",
+                "MOVE_SWORDS_DANCE",
                 "MOVE_CLOSE_COMBAT",
                 "MOVE_EXTREME_SPEED",
-                "MOVE_BONE_RUSH"
+                "MOVE_CRUNCH"
             ],
-            "iv_scale": 250,
+            "iv_scale": 248,
             "ball_seal": 0
         }
     ],
