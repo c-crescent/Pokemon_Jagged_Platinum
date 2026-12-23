@@ -6,6 +6,7 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
@@ -13,15 +14,43 @@
         {
             "species": "SPECIES_PACHIRISU",
             "form": 0,
-            "level": 47,
-            "item": null,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_LAST_RESORT",
                 "MOVE_SUPER_FANG",
+                "MOVE_THUNDER_WAVE",
                 "MOVE_DISCHARGE",
-                "MOVE_SWEET_KISS"
+                "MOVE_U_TURN"
             ],
-            "iv_scale": 10,
+            "iv_scale": 183,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MINUN",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_ENCORE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 199,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PLUSLE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 200,
             "ball_seal": 0
         }
     ],

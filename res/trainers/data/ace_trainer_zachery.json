@@ -5,35 +5,65 @@
     "ai_flags": [
         "AI_FLAG_BASIC",
         "AI_FLAG_EVAL_ATTACK",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EXPERT",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ELECTABUZZ",
+            "species": "SPECIES_ELECTRODE",
             "form": 0,
-            "level": 47,
-            "item": null,
+            "level": 59,
+            "item": "ITEM_DAMP_ROCK",
             "moves": [
-                "MOVE_THUNDERBOLT",
-                "MOVE_SHOCK_WAVE",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_IRON_TAIL"
+                "MOVE_RAIN_DANCE",
+                "MOVE_THUNDER",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_EXPLOSION"
             ],
-            "iv_scale": 60,
+            "iv_scale": 190,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MAGNETON",
+            "species": "SPECIES_MANECTRIC",
             "form": 0,
-            "level": 48,
-            "item": null,
+            "level": 59,
+            "item": "ITEM_MAGNET",
             "moves": [
-                "MOVE_THUNDERBOLT",
-                "MOVE_TRI_ATTACK",
-                "MOVE_MIRROR_SHOT"
+                "MOVE_THUNDER",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_ICE_FANG",
+                "MOVE_CRUNCH"
             ],
-            "iv_scale": 60,
+            "iv_scale": 187,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_AMPHAROS",
+            "form": 0,
+            "level": 59,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_THUNDER",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_POWER_GEM",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 185,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAGNEZONE",
+            "form": 0,
+            "level": 59,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_MAGNET_RISE",
+                "MOVE_THUNDER",
+                "MOVE_FLASH_CANNON",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 206,
             "ball_seal": 0
         }
     ],

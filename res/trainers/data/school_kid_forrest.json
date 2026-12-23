@@ -6,6 +6,7 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
@@ -13,14 +14,43 @@
         {
             "species": "SPECIES_MAGNETON",
             "form": 0,
-            "level": 47,
-            "item": null,
+            "level": 58,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_EXPLOSION"
+            ],
+            "iv_scale": 174,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ROTOM",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SUBSTITUTE",
+                "MOVE_CHARGE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_SHADOW_BALL"
+            ],
+            "iv_scale": 183,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ELECTABUZZ",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
                 "MOVE_THUNDERBOLT",
-                "MOVE_TRI_ATTACK",
-                "MOVE_MIRROR_SHOT"
+                "MOVE_FOCUS_BLAST",
+                "MOVE_PSYCHIC",
+                "MOVE_SIGNAL_BEAM"
             ],
-            "iv_scale": 10,
+            "iv_scale": 204,
             "ball_seal": 0
         }
     ],
