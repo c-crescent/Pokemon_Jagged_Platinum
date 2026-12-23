@@ -4,16 +4,35 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_BIDOOF",
             "form": 0,
-            "level": 5,
+            "level": 7,
             "item": null,
-            "moves": null,
+            "moves": [
+                "MOVE_TACKLE",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_GROWL",
+                "MOVE_DEFENSE_CURL"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SENTRET",
+            "form": 0,
+            "level": 7,
+            "item": null,
+            "moves": [
+                "MOVE_SCRATCH",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_DEFENSE_CURL",
+                "MOVE_CHARM"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }

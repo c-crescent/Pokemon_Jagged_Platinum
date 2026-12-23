@@ -253,6 +253,38 @@ proposed **one at a time** for approval, like the balance pass. Rival teams need
 ### 4. Regular trainers, in batches per badge
 Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.
 
+#### Before Roark (cap 17, applied, not tested in game)
+
+- Two Pokemon each, three for Kaitlin (she had four) and the gym trainers. Levels follow RP, from 7 on Route 202 to 13-14 in the gym.
+- Rosters start from ours, then RP's, then Pokemon no trainer used yet. Dialogue is respected: Michael keeps Kricketot and Zubat, Dallas keeps Shinx,
+  Tyler keeps Magikarp, and Samantha's Pokemon hold no Berry.
+- Smogon's Gen 4 Little Cup sets and usage stats (downloaded from `pkmn/smogon`) guided the moves. Their strongest moves, such as Earthquake and Close Combat, are left out
+  this early, so `check.py --warnings` suggests stronger ones.
+- Logan's Burmy became Weedle: Burmy only knows Protect before Lv10, and its Tackle was illegal.
+- Weedle and Magikarp have only two useful moves at this level. IVs run from 0 to 8, and 18-20 in the gym.
+
+| Area | Trainer | Team |
+|---|---|---|
+| Route 202 | `lass_natalie` | **Bidoof** 7: Tackle, Quick Attack, Growl, Defense Curl<br>**Sentret** 7: Scratch, Quick Attack, Defense Curl, Charm |
+| Route 202 | `youngster_logan` | **Weedle** 7: Poison Sting, String Shot<br>**Zigzagoon** 7: Tackle, Growl, Tail Whip, Pursuit |
+| Route 202 | `youngster_tristan` | **Pidgey** 7: Tackle, Air Cutter, Pursuit, Foresight<br>**Starly** 7: Tackle, Quick Attack, Growl, Astonish |
+| Trainers' School | `school_kid_harrison` | **Starly** 8: Tackle, Quick Attack, Growl, Pursuit<br>**Teddiursa** 8: Scratch, Lick, Metal Claw, Fake Tears |
+| Trainers' School | `school_kid_christine` | **Bidoof** 8: Tackle, Rollout, Defense Curl, Growl<br>**Staryu** 8: Water Gun, Icy Wind, Swift, Harden |
+| Route 204 South | `lass_samantha` | **Budew** 9: Absorb, Growth, Swift, Cotton Spore<br>**Bellsprout** 9: Vine Whip, Growth, Leech Life, Tickle |
+| Route 204 South | `lass_sarah` | **Nidoran♀** 9: Scratch, Double Kick, Tail Whip, Charm<br>**Shinx** 9: Tackle, Quick Attack, Leer, Howl |
+| Route 204 South | `youngster_tyler` | **Poliwag** 9: Bubble, Hypnosis, Mud Shot, Water Sport<br>**Magikarp** 11: Splash, Bounce |
+| Route 203 | `lass_kaitlin` | **Cubone** 9: Bone Club, Double Kick, Growl, Tail Whip<br>**Ledyba** 9: Comet Punch, Bug Bite, Supersonic, Encore<br>**Abra** 9: Smelling Salt, Charge Beam, Encore, Barrier |
+| Route 203 | `youngster_michael` | **Kricketot** 10: Uproar, Endeavor, Growl, Bide<br>**Zubat** 10: Leech Life, Gust, Astonish, Supersonic |
+| Route 203 | `lass_madeline` | **Sunkern** 10: Mega Drain, Leech Seed, Growth, Encore<br>**Psyduck** 10: Water Gun, Confuse Ray, Scratch, Tail Whip |
+| Route 203 | `youngster_dallas` | **Sandshrew** 10: Rapid Spin, Rollout, Defense Curl, Metal Claw<br>**Shinx** 10: Thunder Fang, Ice Fang, Quick Attack, Leer |
+| Route 203 | `youngster_sebastian` | **Makuhita** 10: Arm Thrust, Vital Throw, Bullet Punch, Tackle<br>**Machop** 10: Karate Chop, Low Kick, Focus Energy, Leer |
+| Oreburgh Gate | `camper_curtis` | **Seedot** 11: Bullet Seed, Quick Attack, Leech Seed, Growth<br>**Diglett** 12: Magnitude, Rock Tomb, Sucker Punch, Scratch |
+| Oreburgh Gate | `picnicker_diana` | **Whismur** 11: Uproar, Astonish, Icy Wind, Pound<br>**Wooper** 11: Water Gun, Mud Shot, Double Kick, Tail Whip |
+| Oreburgh Mine | `worker_colin` | **Geodude** 12: Rock Throw, Rollout, Defense Curl, Tackle<br>**Machop** 12: Karate Chop, Rock Tomb, Bullet Punch, Payback |
+| Oreburgh Mine | `worker_mason` | **Phanpy** 12: Take Down, Rock Tomb, Ice Shard, Flail<br>**Aron** 12: Rock Tomb, Headbutt, Screech, Harden |
+| Oreburgh Gym | `youngster_jonathon` | **Omanyte** 13 (Modest): Bubble Beam, Ancient Power, Icy Wind, Bite<br>**Kabuto** 13 (Hasty): Waterfall, Rock Tomb, Mud Shot, Knock Off<br>**Geodude** 13 (Adamant): Rock Tomb, Fire Punch, Mega Punch, Sucker Punch |
+| Oreburgh Gym | `youngster_darius` | **Onix** 14 (Jolly): Stealth Rock, Rock Blast, Iron Head, Screech<br>**Solrock** 14 (Jolly): Rock Tomb, Smelling Salt, Fire Spin, Secret Power<br>**Rhyhorn** 14 (Jolly): Magnitude, Rock Tomb, Stomp, Fire Fang |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84
