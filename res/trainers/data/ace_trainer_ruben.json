@@ -10,31 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_NUZLEAF",
+            "species": "SPECIES_POLITOED",
             "form": 0,
-            "level": 56,
-            "item": null,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_EXTRASENSORY",
-                "MOVE_FAKE_OUT",
-                "MOVE_FAINT_ATTACK",
-                "MOVE_RAZOR_LEAF"
+                "MOVE_HYPNOSIS",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_TOXIC"
             ],
-            "iv_scale": 50,
+            "iv_scale": 212,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MANECTRIC",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_THUNDER",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_CRUNCH"
+            ],
+            "iv_scale": 194,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SHIFTRY",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_SEED_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_ROCK_SLIDE"
+            ],
+            "iv_scale": 192,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GYARADOS",
             "form": 0,
-            "level": 57,
-            "item": null,
+            "level": 76,
+            "item": "ITEM_WACAN_BERRY",
             "moves": [
-                "MOVE_AQUA_TAIL",
-                "MOVE_HYDRO_PUMP",
                 "MOVE_DRAGON_DANCE",
-                "MOVE_ICE_FANG"
+                "MOVE_AQUA_TAIL",
+                "MOVE_AVALANCHE",
+                "MOVE_EARTHQUAKE"
             ],
-            "iv_scale": 50,
+            "iv_scale": 208,
             "ball_seal": 0
         }
     ],

@@ -10,31 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_PINSIR",
+            "species": "SPECIES_GOLEM",
             "form": 0,
-            "level": 55,
-            "item": null,
+            "level": 77,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_SUPERPOWER",
-                "MOVE_X_SCISSOR",
-                "MOVE_SWORDS_DANCE",
-                "MOVE_ROCK_TOMB"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE",
+                "MOVE_EXPLOSION"
             ],
-            "iv_scale": 50,
+            "iv_scale": 196,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_LANTURN",
             "form": 0,
-            "level": 56,
-            "item": null,
+            "level": 77,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_DISCHARGE",
-                "MOVE_SIGNAL_BEAM",
                 "MOVE_SURF",
-                "MOVE_CONFUSE_RAY"
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDER_WAVE"
             ],
-            "iv_scale": 50,
+            "iv_scale": 193,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_EXPLOUD",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_HYPER_VOICE",
+                "MOVE_FLAMETHROWER",
+                "MOVE_ICE_BEAM",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 208,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PINSIR",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_X_SCISSOR",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 211,
             "ball_seal": 0
         }
     ],

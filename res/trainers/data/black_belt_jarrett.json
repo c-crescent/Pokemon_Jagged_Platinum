@@ -4,22 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_HITMONCHAN",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BLAZIKEN",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FLARE_BLITZ",
+                "MOVE_SUPERPOWER",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_PROTECT"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MACHAMP",
             "form": 0,
-            "level": 60,
-            "item": null,
+            "level": 78,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_CROSS_CHOP",
+                "MOVE_DYNAMIC_PUNCH",
                 "MOVE_FIRE_PUNCH",
                 "MOVE_ICE_PUNCH",
-                "MOVE_THUNDER_PUNCH"
+                "MOVE_BULLET_PUNCH"
             ],
-            "iv_scale": 30,
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

@@ -10,45 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_LOUDRED",
+            "species": "SPECIES_PELIPPER",
             "form": 0,
-            "level": 58,
-            "item": null,
+            "level": 79,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_TAILWIND",
+                "MOVE_HYDRO_PUMP",
+                "MOVE_AEROBLAST",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 194,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_EXPLOUD",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
                 "MOVE_HYPER_VOICE",
-                "MOVE_BITE",
-                "MOVE_SUPERSONIC",
-                "MOVE_SCREECH"
+                "MOVE_ICE_BEAM",
+                "MOVE_SHADOW_BALL",
+                "MOVE_FOCUS_BLAST"
             ],
-            "iv_scale": 50,
+            "iv_scale": 211,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_RAMPARDOS",
             "form": 0,
-            "level": 59,
-            "item": null,
+            "level": 79,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_HEAD_SMASH",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_SUPERPOWER",
                 "MOVE_ZEN_HEADBUTT",
-                "MOVE_ANCIENT_POWER",
-                "MOVE_SCREECH"
+                "MOVE_CRUNCH"
             ],
-            "iv_scale": 50,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_PELIPPER",
-            "form": 0,
-            "level": 58,
-            "item": null,
-            "moves": [
-                "MOVE_AIR_SLASH",
-                "MOVE_WATER_PULSE",
-                "MOVE_ROOST",
-                "MOVE_QUICK_ATTACK"
-            ],
-            "iv_scale": 50,
+            "iv_scale": 207,
             "ball_seal": 0
         }
     ],
