@@ -18,6 +18,7 @@ are listed here.
 
 ### Updated
 
+- New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

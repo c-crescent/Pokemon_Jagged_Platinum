@@ -35,6 +35,10 @@
 
 #include "res/pokemon/species_egg_moves.h"
 
+// Egg cycles left on a new Egg, whatever its species. At 0 it hatches at the end
+// of the current cycle, so within 255 steps.
+#define NEW_EGG_HATCH_CYCLES 0
+
 typedef struct {
     int fatherMoves[LEARNED_MOVES_MAX];
     int sharedMoves[LEARNED_MOVES_MAX];
@@ -669,7 +673,7 @@ void Egg_CreateEgg(Pokemon *egg, u16 species, u8 param2, TrainerInfo *trainerInf
 {
     u8 metLvl, isEgg;
     u16 ball;
-    u8 hatchCycles = SpeciesData_GetSpeciesValue(species, SPECIES_DATA_HATCH_CYCLES);
+    u8 hatchCycles = NEW_EGG_HATCH_CYCLES;
     String *eggName;
 
     Pokemon_InitWith(egg, species, 1, INIT_IVS_RANDOM, FALSE, 0, OTID_NOT_SET, 0);
@@ -712,7 +716,7 @@ static void Egg_SetInitialData(Pokemon *mon, u16 species, Daycare *daycare, u32 
     u16 ball;
     u32 personality;
     String *string;
-    u8 hatchCycles = SpeciesData_GetSpeciesValue(species, SPECIES_DATA_HATCH_CYCLES);
+    u8 hatchCycles = NEW_EGG_HATCH_CYCLES;
 
     personality = Daycare_GetOffspringPersonality(daycare);
 
