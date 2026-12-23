@@ -407,6 +407,8 @@ Later-generation power, PP and accuracy were applied to these moves, then accura
 ## Living Dex
 
 - After entering the Hall of Fame, the player can encounter an infinite number of clones of the Pokémon in the lead slot in Sandgem Town Lab.
+- Shiny odds are 1 in 1024, up from 1 in 8192.
+- Each Poké Radar patch is also 8x likelier to be shiny: 1 in 1000 at a chain of 1, up to 1 in 25 at a chain of 40.
 - All Land / Surfing / Rod encounter slots normalised to scale down linearly to a minimum of 5%.
 
 ### Evolutions
