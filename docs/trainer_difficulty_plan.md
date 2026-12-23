@@ -454,6 +454,79 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   | Pokemon Mansion | `rich_boy_liam` | 35 | Persian, Chansey |
   | Pokemon Mansion | `lady_celeste` | 35 | Milotic, Chansey |
 
+#### Between Maylene and Wake (cap 44)
+
+- **Trainers between Maylene and Wake (applied, not tested in game):** 54 trainers, plus Lucas or Dawn in Veilstone. Route trainers are Lv37-40 with IVs of 12-16,
+  Rangers and Veteran Emanuel have IVs of 15-20, and gym trainers are Lv41 with IVs of 20-25 and chosen natures.
+  - Rosters start from RP's and ours, and sets from Smogon's Gen 4 sets. Pokemon no trainer used yet fill the rest, mostly Water types.
+  - Burmy is with Beauty Devon, next to one Wormadam of each cloak. Happiny and Ralts are with Breeder Kaylee. Both trainers have four Pokemon; everyone else keeps to 2-3.
+  - The restaurant trainers fight in pairs, two against one. Their moves never hit their partner: no Surf, Earthquake or Explosion.
+    Meredith's Discharge is the exception, because Esteban's Quagsire is immune to it and his Lanturn is healed by it.
+  - Lucas or Dawn is the player's partner in Veilstone, so they have no moves that hit the player's Pokemon.
+  - It rains on Route 212 South on 365 days of the year, and battles there start in rain. Its teams use that: Thunder instead of Thunderbolt, Swift Swim, and no Fire attacks.
+  - Swimmers Sheltin, Evan, Haley and Mary and Sailor Paul on Route 213 need Surf, which the player only gets after Wake. They are Lv45-46, under the cap of 53,
+    and count as stage 5 in `areas.json`.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Veilstone City | `lucas_veilstone_city_turtwig`, `dawn_veilstone_city_turtwig` | 38 | Clefable, Kadabra, Empoleon |
+  | Veilstone City | `lucas_veilstone_city_chimchar`, `dawn_veilstone_city_chimchar` | 38 | Clefable, Kadabra, Torterra |
+  | Veilstone City | `lucas_veilstone_city_piplup`, `dawn_veilstone_city_piplup` | 38 | Clefable, Kadabra, Infernape |
+  | Route 214 | `psychic_abigail` | 37-39 | Kirlia, Chimecho, Girafarig |
+  | Route 214 | `pi_carlos` | 38-39 | Seaking, Dugtrio |
+  | Route 214 | `collector_brady` | 38 | Yanma, Tropius, Kangaskhan |
+  | Route 214 | `beauty_devon` | 37-38 | Burmy, Wormadam (Plant), Wormadam (Sandy), Wormadam (Trash) |
+  | Route 214 | `ruin_maniac_bryan` | 38 | Anorith, Lileep, Aerodactyl |
+  | Route 214 | `psychic_mitchell` | 38-39 | Dusclops, Grumpig, Kadabra |
+  | Route 214 | `collector_jamal` | 39 | Porygon, Lapras |
+  | Route 214 | `ruin_maniac_ronald` | 39 | Bastiodon, Relicanth |
+  | Route 214 | `collector_douglas` | 38 | Jolteon, Vaporeon, Flareon |
+  | Seven Stars Restaurant | `artist_ismael` | 39 | Smeargle, Kricketune |
+  | Seven Stars Restaurant | `beauty_harley` | 39 | Golduck, Starmie |
+  | Seven Stars Restaurant | `rich_boy_roman` | 39 | Arcanine, Lickilicky |
+  | Seven Stars Restaurant | `lady_kylie` | 39 | Vileplume, Clefable |
+  | Seven Stars Restaurant | `gentleman_leonardo` | 39 | Chatot, Slowking |
+  | Seven Stars Restaurant | `socialite_rebecca` | 39 | Purugly, Persian |
+  | Seven Stars Restaurant | `collector_eugene` | 39 | Corsola, Milotic |
+  | Seven Stars Restaurant | `aroma_lady_alison` | 39 | Meganium, Roserade |
+  | Seven Stars Restaurant | `school_kid_esteban` | 39 | Quagsire, Lanturn |
+  | Seven Stars Restaurant | `pokefan_meredith` | 39 | Pachirisu, Raichu |
+  | Seven Stars Restaurant | `veteran_emanuel` | 39 | Blaziken, Bronzong |
+  | Seven Stars Restaurant | `lass_blythe` | 39 | Lopunny, Chimecho |
+  | Seven Stars Restaurant | `cameraman_darryl` | 39 | Magneton, Mr Mime |
+  | Seven Stars Restaurant | `reporter_valerie` | 39 | Loudred, Gardevoir |
+  | Seven Stars Restaurant | `pi_kendrick` | 39 | Rhyhorn, Ditto |
+  | Seven Stars Restaurant | `beauty_gabriella` | 39 | Lumineon, Gorebyss |
+  | Seven Stars Restaurant | `scientist_emilio` | 39 | Kadabra, Electrode |
+  | Seven Stars Restaurant | `breeder_kaylee` | 39 | Happiny, Cleffa, Ralts, Azumarill |
+  | Route 213 | `beauty_cyndy` | 39-40 | Delcatty, Persian, Purugly |
+  | Route 213 | `tuber_jared` | 39-40 | Chinchou, Squirtle, Gastrodon |
+  | Route 213 | `tuber_chelsea` | 39-40 | Horsea, Seel, Azumarill |
+  | Route 213 | `fisherman_kenneth` | 39-40 | Octillery, Sharpedo, Gyarados |
+  | Route 213 | `swimmer_sheltin` | 45-46 | Gyarados, Gyarados, Gyarados |
+  | Route 213 | `swimmer_evan` | 45-46 | Dewgong, Sharpedo, Golduck |
+  | Route 213 | `swimmer_haley` | 45-46 | Corsola, Mantine, Azumarill |
+  | Route 213 | `swimmer_mary` | 45-46 | Pelipper, Lumineon, Wailord |
+  | Route 213 | `sailor_paul` | 45-46 | Politoed, Tentacruel, Machamp |
+  | Route 212 South | `scientist_shaun` | 40 | Magneton, Omastar, Porygon2 |
+  | Route 212 South | `parasol_lady_sabrina` | 40 | Castform, Masquerain, Quagsire |
+  | Route 212 South | `parasol_lady_alexa` | 39-40 | Politoed, Huntail, Ludicolo |
+  | Route 212 South | `fisherman_juan` | 39-40 | Cloyster, Clamperl, Gyarados |
+  | Route 212 South | `fisherman_josh` | 39-40 | Luvdisc, Seaking, Octillery |
+  | Route 212 South | `fisherman_travis` | 39-40 | Qwilfish, Whiscash, Gyarados |
+  | Route 212 South | `collector_dean` | 40 | Umbreon, Espeon, Glaceon |
+  | Route 212 South | `policeman_danny` | 39-40 | Noctowl, Mightyena, Machoke |
+  | Route 212 South | `scientist_stefano` | 39-40 | Weezing, Kadabra, Muk |
+  | Route 212 South | `ranger_taylor` | 40 | Kecleon, Carnivine, Luxray |
+  | Route 212 South | `ranger_allison` | 40 | Leafeon, Jynx, Milotic |
+  | Route 212 South | `ranger_jeffrey` | 40 | Manectric, Nidoking, Infernape |
+  | Pastoria Gym | `tuber_jacky` | 41 | Bibarel, Wartortle, Sealeo |
+  | Pastoria Gym | `tuber_caitlyn` | 41 | Dewgong, Marshtomp, Azumarill |
+  | Pastoria Gym | `sailor_damian` | 41 | Pelipper, Golduck, Croconaw |
+  | Pastoria Gym | `fisherman_erick` | 41 | Lumineon, Kingler, Gyarados |
+  | Pastoria Gym | `fisherman_walter` | 41 | Seaking, Lanturn, Whiscash |
+  | Pastoria Gym | `sailor_samson` | 41 | Mantine, Gastrodon, Slowbro |
+
 #### Between Wake and Byron (cap 53, applied, not tested in game)
 
 61 trainers: Routes 210 North, 211 East, 218-221, Fuego Ironworks, Iron Island and the Canalave Gym, plus the later-stage trainers

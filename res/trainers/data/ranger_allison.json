@@ -10,21 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MARILL",
+            "species": "SPECIES_LEAFEON",
             "form": 0,
-            "level": 29,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 40,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_SEED_BOMB",
+                "MOVE_X_SCISSOR",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 153,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LEAFEON",
+            "species": "SPECIES_JYNX",
             "form": 0,
-            "level": 29,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 40,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_BLIZZARD",
+                "MOVE_PSYCHIC",
+                "MOVE_LOVELY_KISS"
+            ],
+            "iv_scale": 152,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MILOTIC",
+            "form": 0,
+            "level": 40,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_DRAGON_PULSE",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],

@@ -10,12 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MONFERNO",
+            "species": "SPECIES_MANECTRIC",
             "form": 0,
-            "level": 31,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 40,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_THUNDER",
+                "MOVE_CRUNCH",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 137,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_NIDOKING",
+            "form": 0,
+            "level": 40,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_EARTH_POWER",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDER"
+            ],
+            "iv_scale": 156,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_INFERNAPE",
+            "form": 0,
+            "level": 40,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_STONE_EDGE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 156,
             "ball_seal": 0
         }
     ],

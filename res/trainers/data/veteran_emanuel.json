@@ -10,29 +10,31 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_BLAZIKEN",
             "form": 0,
-            "level": 28,
-            "item": null,
+            "level": 39,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_SEISMIC_TOSS",
-                "MOVE_LOW_KICK",
-                "MOVE_FORESIGHT"
+                "MOVE_BLAZE_KICK",
+                "MOVE_SUPERPOWER",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_ROCK_SLIDE"
             ],
-            "iv_scale": 100,
+            "iv_scale": 149,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BRONZOR",
+            "species": "SPECIES_BRONZONG",
             "form": 0,
-            "level": 28,
-            "item": null,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_EXTRASENSORY",
-                "MOVE_TACKLE",
-                "MOVE_CONFUSE_RAY"
+                "MOVE_GYRO_BALL",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_HYPNOSIS"
             ],
-            "iv_scale": 100,
+            "iv_scale": 149,
             "ball_seal": 0
         }
     ],
