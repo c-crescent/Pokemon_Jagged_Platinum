@@ -21,8 +21,8 @@
 #include "overlay005/honey_tree.h"
 #include "overlay006/dual_slot_encounters.h"
 // Retained for reference / easy reversion of the Great Marsh & Trophy Garden daily rotations.
-#include "overlay006/feebas_fishing.h"
 #include "overlay006/great_marsh_daily_encounters.h"
+#include "overlay006/feebas_fishing.h"
 #include "overlay006/special_dates.h"
 #include "overlay006/swarm.h"
 #include "overlay006/wild_encounters.h"

@@ -16,48 +16,18 @@
 
 #include "res/graphics/field_sprites/field_sprites.naix"
 
-#define BILLBOARD_ANIM_LOOP(start, end)                                            \
-    {                                                                              \
-        .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_LOOP \
-    }
-#define BILLBOARD_ANIM_ONESHOT(start, end)                                            \
-    {                                                                                 \
-        .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_ONESHOT \
-    }
-#define BILLBOARD_ANIMS_END                                                       \
-    {                                                                             \
-        .startFrame = 0, .endFrame = 0, .animType = BILLBOARD_ANIM_TYPE_TABLE_END \
-    }
+#define BILLBOARD_ANIM_LOOP(start, end)    { .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_LOOP }
+#define BILLBOARD_ANIM_ONESHOT(start, end) { .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_ONESHOT }
+#define BILLBOARD_ANIMS_END                { .startFrame = 0, .endFrame = 0, .animType = BILLBOARD_ANIM_TYPE_TABLE_END }
 
-#define BILLBOARD_FRAME_SEQ_FILE(seq, member) \
-    {                                         \
-        BILLBOARD_FRAME_SEQ_##seq, member     \
-    }
-#define BILLBOARD_MODEL_FILE(type, file) \
-    {                                    \
-        BILLBOARD_MODEL_##type, file     \
-    }
+#define BILLBOARD_FRAME_SEQ_FILE(seq, member) { BILLBOARD_FRAME_SEQ_##seq, member }
+#define BILLBOARD_MODEL_FILE(type, file)      { BILLBOARD_MODEL_##type, file }
 
-#define OBJ_EVENT_DETAILS(gfx, model, ...)                   \
-    {                                                        \
-        OBJ_EVENT_GFX_##gfx, MODEL_TYPE_##model, __VA_ARGS__ \
-    }
-#define OBJ_EVENT_EFFECT_POS(gfx, x, y, z)     \
-    {                                          \
-        OBJ_EVENT_GFX_##gfx, VEC_FX32(x, y, z) \
-    }
-#define OBJ_EVENT_MODEL_ANIM(gfx, model, seq, anims)                                   \
-    {                                                                                  \
-        OBJ_EVENT_GFX_##gfx, BILLBOARD_MODEL_##model, BILLBOARD_FRAME_SEQ_##seq, anims \
-    }
-#define OBJ_EVENT_RENDERER(gfx, func) \
-    {                                 \
-        OBJ_EVENT_GFX_##gfx, func     \
-    }
-#define OBJ_EVENT_TEXTURE(gfx, member) \
-    {                                  \
-        OBJ_EVENT_GFX_##gfx, member    \
-    }
+#define OBJ_EVENT_DETAILS(gfx, model, ...)           { OBJ_EVENT_GFX_##gfx, MODEL_TYPE_##model, __VA_ARGS__ }
+#define OBJ_EVENT_EFFECT_POS(gfx, x, y, z)           { OBJ_EVENT_GFX_##gfx, VEC_FX32(x, y, z) }
+#define OBJ_EVENT_MODEL_ANIM(gfx, model, seq, anims) { OBJ_EVENT_GFX_##gfx, BILLBOARD_MODEL_##model, BILLBOARD_FRAME_SEQ_##seq, anims }
+#define OBJ_EVENT_RENDERER(gfx, func)                { OBJ_EVENT_GFX_##gfx, func }
+#define OBJ_EVENT_TEXTURE(gfx, member)               { OBJ_EVENT_GFX_##gfx, member }
 
 #define BERRY_TREE_GFX(berry) [BERRY_ID(berry)] = { OBJ_EVENT_GFX_##berry##_GROWING, OBJ_EVENT_GFX_##berry##_BLOOMING, OBJ_EVENT_GFX_##berry##_FRUIT }
 

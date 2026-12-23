@@ -34,6 +34,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Regirock, Regice, Registeel and Regigigas can be caught without an event. After the credits, catch the first three in their ruins, then bring them to Regigigas in Snowpoint Temple once Prof. Oak has upgraded your Pokédex.
 - No legendary Pokémon roam. Mesprit and Cresselia are battled where you find them. Once Prof. Oak in Eterna City mentions the legendary birds, Articuno is on Mt. Coronet's snowy slopes, Zapdos on the island behind the Valley Windworks and Moltres in Victory Road 1F. They come back until you catch them.
 - Darkrai can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, wake the sick boy in Canalave City with the Lunar Wing, then visit the Harbor Inn.
+- Shaymin can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, meet Prof. Oak at the stone tablet on Route 224, then follow Seabreak Path to Flower Paradise.
 - Running is now the default once you have the Running Shoes. Hold **B** to walk instead.
 - The new-game introduction is much shorter. You can now skip the first battle with the rival and decline going to Lake Verity.
 - The Pokédex has National Dex features from the start. Postgame content still unlocks when Prof. Oak upgrades your Pokédex.
