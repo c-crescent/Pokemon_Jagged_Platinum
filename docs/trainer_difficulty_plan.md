@@ -539,7 +539,6 @@ on Route 208, Route 210 South and in Oreburgh Gate. Levels rise from 43-45 on th
 - Rain teams with `AI_FLAG_WEATHER`: `fisherman_miguel`, `sailor_skyler`, `tuber_mariel` and `swimmer_jessica`.
   Pelipper and Politoed bring rain with Drizzle, and Ninetales and Torkoal bring sun with Drought.
 - `riley_iron_island` is the player's partner, so he has no moves that hit the player's Pokemon.
-- New to trainers: Horsea, Chinchou, Cloyster, Omastar, Quilava, Magcargo, Cradily, Clamperl, Huntail and Gorebyss.
 - Rematches are phase 5 and are unchanged.
 
 | Trainer | Pokemon |
