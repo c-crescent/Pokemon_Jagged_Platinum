@@ -9,15 +9,14 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BIDOOF",
+            "species": "SPECIES_WURMPLE",
             "form": 0,
             "level": 7,
             "item": null,
             "moves": [
                 "MOVE_TACKLE",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_GROWL",
-                "MOVE_DEFENSE_CURL"
+                "MOVE_POISON_STING",
+                "MOVE_STRING_SHOT"
             ],
             "iv_scale": 0,
             "ball_seal": 0

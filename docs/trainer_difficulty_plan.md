@@ -261,17 +261,18 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 - Smogon's Gen 4 Little Cup sets and usage stats (downloaded from `pkmn/smogon`) guided the moves. Their strongest moves, such as Earthquake and Close Combat, are left out
   this early, so `check.py --warnings` suggests stronger ones.
 - Logan's Burmy became Weedle: Burmy only knows Protect before Lv10, and its Tackle was illegal.
-- Weedle and Magikarp have only two useful moves at this level. IVs run from 0 to 8, and 18-20 in the gym.
+- Wurmple, Silcoon and Cascoon are here because the next batch dropped them from their only trainers. They took one Bidoof, Shinx and Starly slot.
+- Weedle and Magikarp have only two useful moves at this level, and Wurmple three. IVs run from 0 to 8, and 18-20 in the gym.
 
 | Area | Trainer | Team |
 |---|---|---|
-| Route 202 | `lass_natalie` | **Bidoof** 7: Tackle, Quick Attack, Growl, Defense Curl<br>**Sentret** 7: Scratch, Quick Attack, Defense Curl, Charm |
+| Route 202 | `lass_natalie` | **Wurmple** 7: Tackle, Poison Sting, String Shot<br>**Sentret** 7: Scratch, Quick Attack, Defense Curl, Charm |
 | Route 202 | `youngster_logan` | **Weedle** 7: Poison Sting, String Shot<br>**Zigzagoon** 7: Tackle, Growl, Tail Whip, Pursuit |
 | Route 202 | `youngster_tristan` | **Pidgey** 7: Tackle, Air Cutter, Pursuit, Foresight<br>**Starly** 7: Tackle, Quick Attack, Growl, Astonish |
-| Trainers' School | `school_kid_harrison` | **Starly** 8: Tackle, Quick Attack, Growl, Pursuit<br>**Teddiursa** 8: Scratch, Lick, Metal Claw, Fake Tears |
+| Trainers' School | `school_kid_harrison` | **Cascoon** 8: Tackle, Poison Sting, String Shot, Harden<br>**Teddiursa** 8: Scratch, Lick, Metal Claw, Fake Tears |
 | Trainers' School | `school_kid_christine` | **Bidoof** 8: Tackle, Rollout, Defense Curl, Growl<br>**Staryu** 8: Water Gun, Icy Wind, Swift, Harden |
 | Route 204 South | `lass_samantha` | **Budew** 9: Absorb, Growth, Swift, Cotton Spore<br>**Bellsprout** 9: Vine Whip, Growth, Leech Life, Tickle |
-| Route 204 South | `lass_sarah` | **Nidoran♀** 9: Scratch, Double Kick, Tail Whip, Charm<br>**Shinx** 9: Tackle, Quick Attack, Leer, Howl |
+| Route 204 South | `lass_sarah` | **Nidoran♀** 9: Scratch, Double Kick, Tail Whip, Charm<br>**Silcoon** 9: Tackle, Poison Sting, String Shot, Harden |
 | Route 204 South | `youngster_tyler` | **Poliwag** 9: Bubble, Hypnosis, Mud Shot, Water Sport<br>**Magikarp** 11: Splash, Bounce |
 | Route 203 | `lass_kaitlin` | **Cubone** 9: Bone Club, Double Kick, Growl, Tail Whip<br>**Ledyba** 9: Comet Punch, Bug Bite, Supersonic, Encore<br>**Abra** 9: Smelling Salt, Charge Beam, Encore, Barrier |
 | Route 203 | `youngster_michael` | **Kricketot** 10: Uproar, Endeavor, Growl, Bide<br>**Zubat** 10: Leech Life, Gust, Astonish, Supersonic |

@@ -23,15 +23,15 @@
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SHINX",
+            "species": "SPECIES_SILCOON",
             "form": 0,
             "level": 9,
             "item": null,
             "moves": [
                 "MOVE_TACKLE",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_LEER",
-                "MOVE_HOWL"
+                "MOVE_POISON_STING",
+                "MOVE_STRING_SHOT",
+                "MOVE_HARDEN"
             ],
             "iv_scale": 16,
             "ball_seal": 0
