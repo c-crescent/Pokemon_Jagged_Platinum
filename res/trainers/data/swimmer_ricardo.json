@@ -3,17 +3,65 @@
     "class": "TRAINER_CLASS_SWIMMER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_TENTACRUEL",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 64,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_TOXIC_SPIKES",
+                "MOVE_SURF",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_GIGA_DRAIN"
+            ],
+            "iv_scale": 131,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SWAMPERT",
+            "form": 0,
+            "level": 64,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_AVALANCHE"
+            ],
+            "iv_scale": 141,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DEWGONG",
+            "form": 0,
+            "level": 64,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_TOXIC"
+            ],
+            "iv_scale": 137,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TENTACOOL",
+            "form": 0,
+            "level": 64,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_HYDRO_PUMP",
+                "MOVE_ICE_BEAM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 126,
             "ball_seal": 0
         }
     ],
