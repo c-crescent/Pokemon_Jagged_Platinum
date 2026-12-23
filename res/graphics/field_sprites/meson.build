@@ -415,6 +415,9 @@ field_sprites_textures_two_frame_pokemon = [
     { 'file': 'pokemon/cresselia.png' ,'basename': 'sppoke9' },
     { 'file': 'pokemon/giratina_altered.png' ,'basename': 'sppoke10' },
     { 'file': 'pokemon/heatran.png' ,'basename': 'sppoke11' },
+    { 'file': 'pokemon/articuno.png' ,'basename': 'articuno' },
+    { 'file': 'pokemon/zapdos.png' ,'basename': 'zapdos' },
+    { 'file': 'pokemon/moltres.png' ,'basename': 'moltres' },
 ]
 
 field_sprites_nsbtxs += custom_target(

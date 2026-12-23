@@ -11,6 +11,7 @@
     ScriptEntry ValleyWindworksOutside_Drifloon
     ScriptEntry ValleyWindworksOutside_OnResume
     ScriptEntry ValleyWindworksOutside_OnFrame_Looker
+    ScriptEntry ValleyWindworksOutside_Zapdos
     ScriptEntryEnd
 
 ValleyWindworksOutside_OnResume:
@@ -20,6 +21,7 @@ ValleyWindworksOutside_OnTransition:
     CallIfEq VAR_VALLEY_WINDWORKS_TEAM_GALACTIC_STATE, 2, ValleyWindworksOutside_IncreaseTeamGalacticValleyWindworksState
     CallIfSet FLAG_UNLOCKED_VALLEY_WINDWORKS_DOOR, ValleyWindworksOutside_RemoveBgEventDoor
     CallIfUnset FLAG_UNLOCKED_VALLEY_WINDWORKS_DOOR, ValleyWindworksOutside_RemoveWarpValleyWindworksBuilding
+    Call ValleyWindworksOutside_SetZapdosVisibility
     GoToIfLt VAR_VALLEY_WINDWORKS_STATE, 2, ValleyWindworksOutside_HideDrifloon
     GoToIfSet FLAG_DAILY_WON_AGAINST_VALLEY_WINDWORKS_OUTSIDE_DRIFLOON, ValleyWindworksOutside_HideDrifloon
     GetDayOfWeek VAR_MAP_LOCAL_0x00
@@ -34,6 +36,16 @@ ValleyWindworksOutside_HideDrifloon:
     SetFlag FLAG_HIDE_VALLEY_WINDWORKS_OUTSIDE_DRIFLOON
     End
 
+ValleyWindworksOutside_SetZapdosVisibility:
+    GoToIfUnset FLAG_LEGENDARY_BIRDS_APPEARED, ValleyWindworksOutside_HideZapdos
+    GoToIfEq VAR_ZAPDOS_STATE, LEGENDARY_STATE_CAUGHT, ValleyWindworksOutside_HideZapdos
+    ClearFlag FLAG_HIDE_VALLEY_WINDWORKS_OUTSIDE_ZAPDOS
+    Return
+
+ValleyWindworksOutside_HideZapdos:
+    SetFlag FLAG_HIDE_VALLEY_WINDWORKS_OUTSIDE_ZAPDOS
+    Return
+
 ValleyWindworksOutside_IncreaseTeamGalacticValleyWindworksState:
     SetVar VAR_VALLEY_WINDWORKS_TEAM_GALACTIC_STATE, 3
     Return
@@ -42,6 +54,13 @@ ValleyWindworksOutside_OnLoad:
     CallIfSet FLAG_UNLOCKED_VALLEY_WINDWORKS_DOOR, ValleyWindworksOutside_RemoveBgEventDoor
     CallIfUnset FLAG_UNLOCKED_VALLEY_WINDWORKS_DOOR, ValleyWindworksOutside_RemoveWarpValleyWindworksBuilding
     GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, ValleyWindworksOutside_RemoveDrifloon
+    GoToIfSet FLAG_MAP_LOCAL_0x01, ValleyWindworksOutside_RemoveZapdos
+    End
+
+ValleyWindworksOutside_RemoveZapdos:
+    SetFlag FLAG_HIDE_VALLEY_WINDWORKS_OUTSIDE_ZAPDOS
+    RemoveObject LOCALID_ZAPDOS
+    ClearFlag FLAG_MAP_LOCAL_0x01
     End
 
 ValleyWindworksOutside_RemoveDrifloon:
@@ -152,6 +171,38 @@ ValleyWindworksOutside_Drifloon:
     End
 
 ValleyWindworksOutside_BlackOutDrifloon:
+    BlackOutFromBattle
+    ReleaseAll
+    End
+
+ValleyWindworksOutside_Zapdos:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_ZAPDOS
+    Message ValleyWindworksOutside_Text_ZapdosCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_0x01
+    StartLegendaryBattle SPECIES_ZAPDOS, 60
+    ClearFlag FLAG_MAP_LOCAL_0x01
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, ValleyWindworksOutside_BlackOutZapdos
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, ValleyWindworksOutside_ZapdosFlewOff
+    SetVar VAR_ZAPDOS_STATE, LEGENDARY_STATE_CAUGHT
+    ReleaseAll
+    End
+
+ValleyWindworksOutside_ZapdosFlewOff:
+    SetVar VAR_ZAPDOS_STATE, LEGENDARY_STATE_GOT_AWAY
+    Message ValleyWindworksOutside_Text_ZapdosFlewOff
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+ValleyWindworksOutside_BlackOutZapdos:
     BlackOutFromBattle
     ReleaseAll
     End

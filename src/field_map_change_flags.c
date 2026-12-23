@@ -17,7 +17,6 @@
 #include "map_header.h"
 #include "overworld_map_history.h"
 #include "player_avatar.h"
-#include "roaming_pokemon.h"
 #include "save_player.h"
 #include "spawn_locations.h"
 #include "special_encounter.h"
@@ -44,12 +43,6 @@ void FieldSystem_InitFlagsOnMapChange(FieldSystem *fieldSystem)
     SpecialEncounter_SetFluteFactor(SaveData_GetSpecialEncounters(fieldSystem->saveData), FLUTE_FACTOR_NONE);
 
     fieldSystem->wildBattleMetadata.encounterAttempts = 0;
-
-    if (SystemFlag_CheckSafariGameActive(SaveData_GetVarsFlags(fieldSystem->saveData)) == FALSE) {
-        SpecialEncounter *speEnc = SaveData_GetSpecialEncounters(fieldSystem->saveData);
-        RoamingPokemon_UpdatePlayerRecentRoutes(speEnc, fieldSystem->location->mapHeaderID);
-        RoamingPokemon_MoveAllLocations(speEnc);
-    }
 }
 
 void FieldSystem_InitFlagsWarp(FieldSystem *fieldSystem)
@@ -71,11 +64,6 @@ void FieldSystem_InitFlagsWarp(FieldSystem *fieldSystem)
     SpecialEncounter_SetFluteFactor(SaveData_GetSpecialEncounters(fieldSystem->saveData), FLUTE_FACTOR_NONE);
 
     fieldSystem->wildBattleMetadata.encounterAttempts = 0;
-
-    {
-        SpecialEncounter *speEnc = SaveData_GetSpecialEncounters(fieldSystem->saveData);
-        RoamingPokemon_UpdatePlayerRecentRoutes(speEnc, fieldSystem->location->mapHeaderID);
-    }
 
     if (!MapHeader_IsCave(fieldSystem->location->mapHeaderID)) {
         VarsFlags *varsFlags = SaveData_GetVarsFlags(fieldSystem->saveData);
@@ -103,13 +91,11 @@ void FieldSystem_InitFlagsWarp(FieldSystem *fieldSystem)
 void FieldSystem_SetFlyFlags(FieldSystem *fieldSystem)
 {
     SystemFlag_ClearSafariGameActive(SaveData_GetVarsFlags(fieldSystem->saveData));
-    RoamingPokemon_RandomizeAllLocations(SaveData_GetSpecialEncounters(fieldSystem->saveData));
 }
 
 void FieldSystem_SetTeleportFlags(FieldSystem *fieldSystem)
 {
     SystemFlag_ClearSafariGameActive(SaveData_GetVarsFlags(fieldSystem->saveData));
-    RoamingPokemon_RandomizeAllLocations(SaveData_GetSpecialEncounters(fieldSystem->saveData));
 }
 
 void FieldSystem_SetEscapeFlags(FieldSystem *fieldSystem)
@@ -122,11 +108,6 @@ void FieldSystem_ClearPartnerTrainer(FieldSystem *fieldSystem)
     VarsFlags *varsFlags = SaveData_GetVarsFlags(fieldSystem->saveData);
     SystemFlag_ClearHasPartner(varsFlags);
     SystemVars_SetPartnerTrainerID(varsFlags, 0);
-}
-
-void FieldSystem_RandomizeRoamingPokemonLocations(FieldSystem *fieldSystem)
-{
-    RoamingPokemon_RandomizeAllLocations(SaveData_GetSpecialEncounters(fieldSystem->saveData));
 }
 
 static BOOL CreateFlyLocationJournalEvent(FieldSystem *fieldSystem)

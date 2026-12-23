@@ -21,7 +21,6 @@
 #include "generated/object_events_gfx.h"
 #include "generated/player_transitions.h"
 #include "generated/poketch_apps.h"
-#include "generated/roaming_slots.h"
 #include "generated/save_types.h"
 #include "res/sound/pl_sound_data.naix"
 #include "generated/signpost_commands.h"
@@ -44,13 +43,13 @@
 #include "constants/honey_tree.h"
 #include "constants/init_script_types.h"
 #include "constants/items.h"
+#include "constants/legendary_states.h"
 #include "constants/map_object.h"
 #include "constants/moves.h"
 #include "constants/overworld_weather.h"
 #include "constants/pokemon.h"
 #include "constants/records_mixed_rng.h"
 #include "constants/regi_ruins.h"
-#include "constants/roamer_states.h"
 #include "constants/savedata/vars_flags.h"
 #include "constants/scrcmd.h"
 #include "constants/sound_volume.h"
@@ -3112,11 +3111,6 @@
 
     .macro EnableSwarms
     .short SCRCMD_ENABLESWARMS
-    .endm
-
-    .macro ActivateRoamingPokemon slot
-    .short SCRCMD_ACTIVATEROAMINGPOKEMON
-    .byte \slot
     .endm
 
     .macro DoGroupConnectionAction action, arg1=0, arg2=0

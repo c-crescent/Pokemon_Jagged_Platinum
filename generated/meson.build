@@ -88,7 +88,6 @@ metang_generators = {
     'pokemon_types': { 'type': 'enum', 'tag': 'PokemonType' },
     'poketch_apps': { 'type': 'enum', 'tag': 'PoketchAppID' },
     'ribbons': { 'type': 'enum', 'tag': 'RibbonID' },
-    'roaming_slots': { 'type': 'enum', 'tag': 'RoamingSlot' },
     'save_types': { 'type': 'enum', 'tag': 'SaveType' },
     'seals': { 'type': 'enum', 'tag': 'Seal' },
     'signpost_commands': { 'type': 'enum', 'tag': 'SignpostCommand' },

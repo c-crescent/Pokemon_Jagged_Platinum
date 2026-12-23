@@ -669,6 +669,9 @@ const ObjectEventGfxRendererEntry gObjectEventGfxRenderersTable[] = {
     OBJ_EVENT_RENDERER(PLAYER_F_SAVE_HEARTHOME_GYM,           &Unk_ov5_021FAFB0),
     OBJ_EVENT_RENDERER(PLAYER_M_POKETCH_HEARTHOME_GYM,        &Unk_ov5_021FB0DC),
     OBJ_EVENT_RENDERER(PLAYER_F_POKETCH_HEARTHOME_GYM,        &Unk_ov5_021FB0DC),
+    OBJ_EVENT_RENDERER(ARTICUNO,                              &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(ZAPDOS,                                &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(MOLTRES,                               &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(SENTINEL_ID,                           NULL)
 };
 
@@ -1113,6 +1116,9 @@ const ObjectEventGfxFileEntry gObjectEventGfxTexturesTable[] = {
     OBJ_EVENT_TEXTURE(PLAYER_F_SAVE_HEARTHOME_GYM,          player_f_save_nsbtx),
     OBJ_EVENT_TEXTURE(PLAYER_M_POKETCH_HEARTHOME_GYM,       player_m_poketch_nsbtx),
     OBJ_EVENT_TEXTURE(PLAYER_F_POKETCH_HEARTHOME_GYM,       player_f_poketch_nsbtx),
+    OBJ_EVENT_TEXTURE(ARTICUNO,                             articuno_nsbtx),
+    OBJ_EVENT_TEXTURE(ZAPDOS,                               zapdos_nsbtx),
+    OBJ_EVENT_TEXTURE(MOLTRES,                              moltres_nsbtx),
     OBJ_EVENT_TEXTURE(SENTINEL_ID,                          0)
 };
 
@@ -1774,6 +1780,9 @@ const ObjectEventGfxModelAnimEntry gObjectEventGfxModelAnimsTable[] = {
     OBJ_EVENT_MODEL_ANIM(PLAYER_F_SAVE_HEARTHOME_GYM,          HEARTHOME_GYM_PLAYER,       SAVE,               sSaveBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(PLAYER_M_POKETCH_HEARTHOME_GYM,       HEARTHOME_GYM_PLAYER,       POKETCH,            sPoketchBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(PLAYER_F_POKETCH_HEARTHOME_GYM,       HEARTHOME_GYM_PLAYER,       POKETCH,            sPoketchBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(ARTICUNO,                             GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(ZAPDOS,                               GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(MOLTRES,                              GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(SENTINEL_ID,                          SENTINEL_ID,                SENTINEL_ID,        NULL)
 };
 
@@ -2042,6 +2051,9 @@ const ObjectEventGfxRenderDetailsEntry gObjectEventGfxRenderDetailsTable[] = {
     OBJ_EVENT_DETAILS(PLAYER_F_SAVE_HEARTHOME_GYM,          BILLBOARD,  .hasShadow = FALSE, .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(PLAYER_M_POKETCH_HEARTHOME_GYM,       BILLBOARD,  .hasShadow = FALSE, .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(PLAYER_F_POKETCH_HEARTHOME_GYM,       BILLBOARD,  .hasShadow = FALSE, .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(ARTICUNO,                             BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(ZAPDOS,                               BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(MOLTRES,                              BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(SENTINEL_ID,                          NONE,       .hasShadow = FALSE, .trackType = TRACK_TYPE_NONE,      .hasReflection = FALSE )
 };
 
