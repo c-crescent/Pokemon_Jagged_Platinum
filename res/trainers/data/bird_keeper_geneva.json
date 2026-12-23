@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_BIRD_KEEPER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_NOCTOWL",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_AEROBLAST",
+                "MOVE_PSYCHIC",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_FEAROW",
             "form": 0,
-            "level": 55,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 78,
+            "item": "ITEM_CHOICE_BAND",
+            "moves": [
+                "MOVE_DRILL_PECK",
+                "MOVE_RETURN",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_XATU",
             "form": 0,
-            "level": 57,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_PSYCHIC",
+                "MOVE_HEAT_WAVE",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_STARAPTOR",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

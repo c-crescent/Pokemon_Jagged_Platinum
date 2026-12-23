@@ -10,21 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_PUPITAR",
+            "species": "SPECIES_TYRANITAR",
             "form": 0,
-            "level": 58,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_CHOPLE_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_CRUNCH",
+                "MOVE_AVALANCHE"
+            ],
+            "iv_scale": 206,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_AGGRON",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_IRON_HEAD",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 181,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_TORTERRA",
             "form": 0,
-            "level": 61,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_YACHE_BERRY",
+            "moves": [
+                "MOVE_WOOD_HAMMER",
+                "MOVE_STONE_EDGE",
+                "MOVE_CRUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 204,
             "ball_seal": 0
         }
     ],

@@ -10,21 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_TYROGUE",
+            "species": "SPECIES_CROBAT",
             "form": 0,
-            "level": 55,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CROSS_POISON",
+                "MOVE_U_TURN",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 191,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_UMBREON",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_YAWN",
+                "MOVE_DARK_PULSE",
+                "MOVE_CONFUSE_RAY",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_HITMONCHAN",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ICE_PUNCH",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 162,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TOGEKISS",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_AIR_SLASH",
+                "MOVE_AURA_SPHERE",
+                "MOVE_FLAMETHROWER"
+            ],
+            "iv_scale": 189,
             "ball_seal": 0
         }
     ],

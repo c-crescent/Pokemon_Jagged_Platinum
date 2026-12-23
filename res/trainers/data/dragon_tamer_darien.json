@@ -10,12 +10,59 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_AERODACTYL",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_STONE_EDGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_IRON_HEAD"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GYARADOS",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_WACAN_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_AVALANCHE",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CHARIZARD",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_FLARE_BLITZ",
+                "MOVE_DRAGON_CLAW",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_DRAGONITE",
             "form": 0,
-            "level": 60,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_OUTRAGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_FIRE_PUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
