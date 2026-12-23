@@ -253,6 +253,7 @@ are listed here.
 - HM moves can be deleted normally.
 - TMs are now reusable.
 - Running is now the default once you have the Running Shoes. Hold **B** to walk instead.
+- The rival is now a girl modeled on Lillie from Pokémon Sun and Moon, with new battle, walking, intro, naming screen and credits art. Her suggested names are Lillie, Lylia, Lila and Aurora, and a blank name becomes Lillie.
 - The new-game introduction is much shorter. You can now skip the first battle with the rival and decline going to Lake Verity.
 - The catching tutorial on Route 202 is now optional, and Dawn/Lucas gives you 10 Poké Balls instead of 5.
 - Reading the PC in Dawn/Lucas's room in Sandgem Town gives you 999 Rare Candies, and checking the trash can gives you 999 Master Balls.

@@ -160,11 +160,11 @@ Bosses are proposed **one at a time** for approval, like the balance pass. Rival
 
 ### The rival (decided)
 
-- **His team grows through the whole game.** From Fantina on he adds two partners, the types his starter doesn't cover, first then second:
+- **Her team grows through the whole game.** From Fantina on she adds two partners, the types her starter doesn't cover, first then second:
   Chimchar has Gloom (later Vileplume), then Floatzel. Piplup has Ponyta (later Rapidash), then Vileplume. Turtwig has Ponyta
   (later Rapidash), then Floatzel.
-- **In the Survival Area he rotates three teams** per starter instead of having a final one, all at Lv90 with his starter on every team
-  (`rival_survival_area_1` to `_3`; Team 1 is the main team). He uses them in order and moves to the next each time he loses, tracked in
+- **In the Survival Area she rotates three teams** per starter instead of having a final one, all at Lv90 with her starter on every team
+  (`rival_survival_area_1` to `_3`; Team 1 is the main team). She uses them in order and moves to the next each time she loses, tracked in
   `VAR_SURVIVAL_AREA_RIVAL_TEAM`. The 20 League wins check is gone.
 
 ### Gym Leader and League rematches (decided)
