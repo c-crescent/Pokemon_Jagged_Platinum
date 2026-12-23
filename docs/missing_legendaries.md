@@ -45,5 +45,6 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 
 ### Sinnoh
 
-- [ ] **Manaphy**. RP: an Egg offered at the Pokémon Mansion after its story events.
-- [ ] **Phione**. Breeding Manaphy with Ditto already gives it, so it only needs Manaphy. RP: the same.
+- [x] **Manaphy** (Pokémon Mansion). After the National Dex upgrade, let Mr. Backlot boast about his Trophy Garden, then
+  accept the Egg he offers.
+- [x] **Phione**. Breed Manaphy with Ditto at the Day Care.
