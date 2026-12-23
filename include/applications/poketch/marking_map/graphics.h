@@ -3,7 +3,6 @@
 
 #include "constants/fieldmap.h"
 #include "generated/hidden_locations.h"
-#include "generated/roaming_slots.h"
 
 #include "applications/poketch/poketch_animation.h"
 #include "applications/poketch/poketch_task.h"
@@ -28,10 +27,6 @@ typedef struct {
     int activeMarker;
     BOOL markerMoving;
     BOOL showHiddenLocation[HIDDEN_LOCATION_MAX];
-    struct {
-        BOOL isActive;
-        enum MapFileID mapID;
-    } roamerData[ROAMING_SLOT_MAX];
 } MarkingMapData;
 
 typedef struct MarkingMapGraphics {
@@ -41,7 +36,6 @@ typedef struct MarkingMapGraphics {
     PoketchAnimation_AnimationManager *animMan;
     PoketchAnimation_AnimatedSpriteData *markerSprites[NUM_MARKING_MAP_ICONS];
     PoketchAnimation_AnimatedSpriteData *hiddenLocationSprites[HIDDEN_LOCATION_MAX];
-    PoketchAnimation_AnimatedSpriteData *roamerSprites[ROAMING_SLOT_MAX];
     PoketchAnimation_AnimatedSpriteData *playerCursorSprite;
     PoketchAnimation_SpriteData animData;
     SysTask *updateTask;

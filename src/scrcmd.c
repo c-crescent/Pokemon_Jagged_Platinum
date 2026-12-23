@@ -149,7 +149,6 @@
 #include "poketch.h"
 #include "rankings_machine.h"
 #include "render_window.h"
-#include "roaming_pokemon.h"
 #include "rtc.h"
 #include "save_player.h"
 #include "savedata.h"
@@ -599,7 +598,7 @@ static BOOL ScrCmd_GetRandomSeenSpecies(ScriptContext *ctx);
 static BOOL ScrCmd_SetNewsPressDeadline(ScriptContext *ctx);
 static BOOL ScrCmd_GetNewsPressDeadline(ScriptContext *ctx);
 static BOOL ScrCmd_EnableSwarms(ScriptContext *ctx);
-static BOOL ScrCmd_ActivateRoamingPokemon(ScriptContext *ctx);
+static BOOL ScrCmd_Unused_21C(ScriptContext *ctx);
 static BOOL ScrCmd_InitNPCTrade(ScriptContext *ctx);
 static BOOL ScrCmd_GetNPCTradeSpecies(ScriptContext *ctx);
 static BOOL ScrCmd_GetNPCTradeRequestedSpecies(ScriptContext *ctx);
@@ -5406,11 +5405,8 @@ static BOOL ScrCmd_EnableSwarms(ScriptContext *ctx)
     return FALSE;
 }
 
-static BOOL ScrCmd_ActivateRoamingPokemon(ScriptContext *ctx)
+static BOOL ScrCmd_Unused_21C(ScriptContext *ctx)
 {
-    u8 slot = ScriptContext_ReadByte(ctx);
-
-    RoamingPokemon_ActivateSlot(ctx->fieldSystem->saveData, slot);
     return FALSE;
 }
 

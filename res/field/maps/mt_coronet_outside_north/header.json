@@ -2,7 +2,7 @@
   "areaData": "area_data_014",
   "mapGroup": "MtCoronet_Mountainside1",
   "locationName": "LocationNames_Text_MtCoronet",
-  "textBank": "TEXT_BANK_JUBILIFE_CITY",
+  "textBank": "TEXT_BANK_MT_CORONET_OUTSIDE_NORTH",
   "popupStyle": "MAP_LABEL_WINDOW_CAVE",
   "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_MT_CORONET_EXT_NORTH",

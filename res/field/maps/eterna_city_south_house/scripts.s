@@ -11,10 +11,10 @@ EternaCitySouthHouse_ProfOak:
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     FacePlayer
-    GoToIfSet FLAG_CAUGHT_ROAMING_LEGENDARY_BIRDS, EternaCitySouthHouse_PokedexRatingsCheckOak2
-    Call EternaCitySouthHouse_CheckCaughtAllRoamingLegendaryBirds
-    GoToIfEq VAR_RESULT, TRUE, EternaCitySouthHouse_CaughtAllRoamingLegendaryBirds
-    GoToIfSet FLAG_ACTIVATED_ROAMING_LEGENDARY_BIRDS, EternaCitySouthHouse_TryReactivateRoamingLegendaryBirds
+    GoToIfSet FLAG_CAUGHT_LEGENDARY_BIRDS, EternaCitySouthHouse_PokedexRatingsCheckOak2
+    Call EternaCitySouthHouse_CheckCaughtAllLegendaryBirds
+    GoToIfEq VAR_RESULT, TRUE, EternaCitySouthHouse_CaughtAllLegendaryBirds
+    GoToIfSet FLAG_LEGENDARY_BIRDS_APPEARED, EternaCitySouthHouse_LegendaryBirdsReminder
     GoToIfSet FLAG_RECEIVED_ETERNA_CITY_SOUTH_HOUSE_UPGRADE, EternaCitySouthHouse_PokedexRatingsCheckOak
     BufferPlayerName 0
     Message EternaCitySouthHouse_Text_HowIsYourPokedex
@@ -28,7 +28,7 @@ EternaCitySouthHouse_ProfOak:
     CallCommonScript CommonScript_AddItemQuantity
     SetFlag FLAG_RECEIVED_ETERNA_CITY_SOUTH_HOUSE_UPGRADE
     Message EternaCitySouthHouse_Text_PokemonThatEvolvesTradingWithUpgrade
-    GoTo EternaCitySouthHouse_ActivateRoamingLegendaryBirds
+    GoTo EternaCitySouthHouse_LegendaryBirdsAppear
     End
 
 EternaCitySouthHouse_PokedexRatingsCheckOak:
@@ -41,41 +41,20 @@ EternaCitySouthHouse_BagIsFull:
     ReleaseAll
     End
 
-EternaCitySouthHouse_ActivateRoamingLegendaryBirds:
-    ActivateRoamingPokemon ROAMING_SLOT_MOLTRES
-    ActivateRoamingPokemon ROAMING_SLOT_ZAPDOS
-    ActivateRoamingPokemon ROAMING_SLOT_ARTICUNO
-    SetFlag FLAG_ACTIVATED_ROAMING_LEGENDARY_BIRDS
+EternaCitySouthHouse_LegendaryBirdsAppear:
+    SetFlag FLAG_LEGENDARY_BIRDS_APPEARED
     Message EternaCitySouthHouse_Text_SightingsOfLegendaryBirds
     GoTo EternaCitySouthHouse_ProfOakEnd
     End
 
-EternaCitySouthHouse_TryReactivateRoamingLegendaryBirds:
-    CallIfEq VAR_ROAMING_MOLTRES_STATE, ROAMER_STATE_RESET, EternaCitySouthHouse_ReactivateRoamingMoltres
-    CallIfEq VAR_ROAMING_ZAPDOS_STATE, ROAMER_STATE_RESET, EternaCitySouthHouse_ReactivateRoamingZapdos
-    CallIfEq VAR_ROAMING_ARTICUNO_STATE, ROAMER_STATE_RESET, EternaCitySouthHouse_ReactivateRoamingArticuno
+EternaCitySouthHouse_LegendaryBirdsReminder:
     Message EternaCitySouthHouse_Text_LegendaryBirdsExtremelyRare
     GoTo EternaCitySouthHouse_ProfOakEnd
     End
 
-EternaCitySouthHouse_ReactivateRoamingMoltres:
-    SetVar VAR_ROAMING_MOLTRES_STATE, ROAMER_STATE_ROAMING
-    ActivateRoamingPokemon ROAMING_SLOT_MOLTRES
-    Return
-
-EternaCitySouthHouse_ReactivateRoamingZapdos:
-    SetVar VAR_ROAMING_ZAPDOS_STATE, ROAMER_STATE_ROAMING
-    ActivateRoamingPokemon ROAMING_SLOT_ZAPDOS
-    Return
-
-EternaCitySouthHouse_ReactivateRoamingArticuno:
-    SetVar VAR_ROAMING_ARTICUNO_STATE, ROAMER_STATE_ROAMING
-    ActivateRoamingPokemon ROAMING_SLOT_ARTICUNO
-    Return
-
-EternaCitySouthHouse_CaughtAllRoamingLegendaryBirds:
+EternaCitySouthHouse_CaughtAllLegendaryBirds:
     Message EternaCitySouthHouse_Text_YouveCaughtLegendaryBirds
-    SetFlag FLAG_CAUGHT_ROAMING_LEGENDARY_BIRDS
+    SetFlag FLAG_CAUGHT_LEGENDARY_BIRDS
     CallCommonScript PokedexRatings_CheckNationalDex
     End
 
@@ -83,14 +62,14 @@ EternaCitySouthHouse_PokedexRatingsCheckOak2:
     CallCommonScript PokedexRatings_CheckOak
     End
 
-EternaCitySouthHouse_CheckCaughtAllRoamingLegendaryBirds:
-    GoToIfNe VAR_ROAMING_MOLTRES_STATE, ROAMER_STATE_CAPTURED, EternaCitySouthHouse_DidNotCatchAllRoamingLegendaryBirds
-    GoToIfNe VAR_ROAMING_ZAPDOS_STATE, ROAMER_STATE_CAPTURED, EternaCitySouthHouse_DidNotCatchAllRoamingLegendaryBirds
-    GoToIfNe VAR_ROAMING_ARTICUNO_STATE, ROAMER_STATE_CAPTURED, EternaCitySouthHouse_DidNotCatchAllRoamingLegendaryBirds
+EternaCitySouthHouse_CheckCaughtAllLegendaryBirds:
+    GoToIfNe VAR_MOLTRES_STATE, LEGENDARY_STATE_CAUGHT, EternaCitySouthHouse_DidNotCatchAllLegendaryBirds
+    GoToIfNe VAR_ZAPDOS_STATE, LEGENDARY_STATE_CAUGHT, EternaCitySouthHouse_DidNotCatchAllLegendaryBirds
+    GoToIfNe VAR_ARTICUNO_STATE, LEGENDARY_STATE_CAUGHT, EternaCitySouthHouse_DidNotCatchAllLegendaryBirds
     SetVar VAR_RESULT, TRUE
     Return
 
-EternaCitySouthHouse_DidNotCatchAllRoamingLegendaryBirds:
+EternaCitySouthHouse_DidNotCatchAllLegendaryBirds:
     SetVar VAR_RESULT, FALSE
     Return
 

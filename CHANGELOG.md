@@ -13,6 +13,7 @@ are listed here.
 
 ### Removed
 
+- Legendary Pokémon no longer roam Sinnoh. Mesprit, Cresselia, Articuno, Zapdos and Moltres now wait in one place each, and come back when you re-enter the area until you catch them.
 - Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
 - Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
 
@@ -22,6 +23,8 @@ are listed here.
 - Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
 - Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas. They are now level 60 (was 30) and Regigigas is level 70 (was 1).
 - Darkrai can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Member Card event. Waking the sick boy in Canalave City with the Lunar Wing opens the Harbor Inn, which leads to Newmoon Island. Darkrai is now level 68 (was 50).
+- Mesprit (level 50) and Cresselia (level 68, was 50) are battled where they stand, in Verity Cavern and on Fullmoon Island. Cresselia leaves the Lunar Wing behind after the first battle, caught or not.
+- Articuno (Mt. Coronet's snowy slopes), Zapdos (the island behind the Valley Windworks) and Moltres (Victory Road 1F) appear at level 60 once Prof. Oak in Eterna City mentions them, and have new overworld sprites.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

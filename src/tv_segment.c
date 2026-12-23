@@ -50,7 +50,6 @@
 #include "pokemon.h"
 #include "record_mixed_rng.h"
 #include "ribbon.h"
-#include "roaming_pokemon.h"
 #include "save_player.h"
 #include "savedata.h"
 #include "savedata_misc.h"
@@ -2529,51 +2528,6 @@ static int TVSegment_LoadMessage_RichBoyNatureCorner(FieldSystem *fieldSystem, S
     return TVProgramSinnohNow_Text_RichBoyNatureCorner_StatAffinity;
 }
 
-static int TVSegment_LoadMessage_RoamerNewsFlash(FieldSystem *fieldSystem, StringTemplate *template, TVEpisode *episode)
-{
-    Roamer *roamer;
-    SpecialEncounter *speEnc;
-    u16 roamingRouteIndex, i;
-    u32 species, personality;
-    String *string = String_Init(22, HEAP_ID_FIELD1);
-    TrainerInfo *trainerInfo = SaveData_GetTrainerInfo(FieldSystem_GetSaveData(fieldSystem));
-
-    speEnc = SaveData_GetSpecialEncounters(fieldSystem->saveData);
-    roamingRouteIndex = (LCRNG_Next() % RI_MAX);
-
-    MapHeader_LoadName(RoamingPokemon_GetRouteFromId(roamingRouteIndex), HEAP_ID_FIELD1, string);
-    StringTemplate_SetString(template, 0, string, 0, 1, GAME_LANGUAGE);
-    String_Free(string);
-
-    for (i = 0; i < ROAMING_SLOT_MAX; i++) {
-        if (SpecialEncounter_IsRoamerActive(speEnc, i)) {
-            roamer = SpecialEncounter_GetRoamer(speEnc, i);
-
-            species = Roamer_GetData(roamer, ROAMER_DATA_SPECIES);
-            personality = Roamer_GetData(roamer, ROAMER_DATA_PERSONALITY);
-
-            TVSegment_SetTemplatePokemonSpecies(template, 1, species, Pokemon_GetGenderOf(species, personality), TrainerInfo_Language(trainerInfo), TrainerInfo_GameCode(trainerInfo));
-            break;
-        }
-    }
-
-    return TVProgramSinnohNow_Text_RoamerNewsFlash;
-}
-
-static BOOL TVSegment_IsEligible_RoamerNewsFlash(FieldSystem *fieldSystem, TVEpisode *episode)
-{
-    int i;
-    SpecialEncounter *speEnc = SaveData_GetSpecialEncounters(fieldSystem->saveData);
-
-    for (i = 0; i < ROAMING_SLOT_MAX; i++) {
-        if (SpecialEncounter_IsRoamerActive(speEnc, i)) {
-            return TRUE;
-        }
-    }
-
-    return FALSE;
-}
-
 static int ImageClips_CountDressUpPhotosWithData(ImageClips *imageClips)
 {
     int i, count;
@@ -3016,7 +2970,7 @@ static const TVSegment sSinnohNowSegments[TV_PROGRAM_TYPE_SINNOH_NOW_NUM_SEGMENT
     { TVSegment_LoadMessage_RichBoyNatureCorner, NULL },
     TV_PROGRAM_SEGMENT_NULL,
     TV_PROGRAM_SEGMENT_NULL,
-    { TVSegment_LoadMessage_RoamerNewsFlash, TVSegment_IsEligible_RoamerNewsFlash },
+    TV_PROGRAM_SEGMENT_NULL,
     TV_PROGRAM_SEGMENT_NULL,
     { TVSegment_LoadMessage_PokemonPhotoRating, TVSegment_IsEligible_PokemonPhotoRating }
 };

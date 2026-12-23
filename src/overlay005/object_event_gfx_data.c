@@ -16,18 +16,48 @@
 
 #include "res/graphics/field_sprites/field_sprites.naix"
 
-#define BILLBOARD_ANIM_LOOP(start, end)    { .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_LOOP }
-#define BILLBOARD_ANIM_ONESHOT(start, end) { .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_ONESHOT }
-#define BILLBOARD_ANIMS_END                { .startFrame = 0, .endFrame = 0, .animType = BILLBOARD_ANIM_TYPE_TABLE_END }
+#define BILLBOARD_ANIM_LOOP(start, end)                                            \
+    {                                                                              \
+        .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_LOOP \
+    }
+#define BILLBOARD_ANIM_ONESHOT(start, end)                                            \
+    {                                                                                 \
+        .startFrame = start, .endFrame = end, .animType = BILLBOARD_ANIM_TYPE_ONESHOT \
+    }
+#define BILLBOARD_ANIMS_END                                                       \
+    {                                                                             \
+        .startFrame = 0, .endFrame = 0, .animType = BILLBOARD_ANIM_TYPE_TABLE_END \
+    }
 
-#define BILLBOARD_FRAME_SEQ_FILE(seq, member) { BILLBOARD_FRAME_SEQ_##seq, member }
-#define BILLBOARD_MODEL_FILE(type, file)      { BILLBOARD_MODEL_##type, file }
+#define BILLBOARD_FRAME_SEQ_FILE(seq, member) \
+    {                                         \
+        BILLBOARD_FRAME_SEQ_##seq, member     \
+    }
+#define BILLBOARD_MODEL_FILE(type, file) \
+    {                                    \
+        BILLBOARD_MODEL_##type, file     \
+    }
 
-#define OBJ_EVENT_DETAILS(gfx, model, ...)           { OBJ_EVENT_GFX_##gfx, MODEL_TYPE_##model, __VA_ARGS__ }
-#define OBJ_EVENT_EFFECT_POS(gfx, x, y, z)           { OBJ_EVENT_GFX_##gfx, VEC_FX32(x, y, z) }
-#define OBJ_EVENT_MODEL_ANIM(gfx, model, seq, anims) { OBJ_EVENT_GFX_##gfx, BILLBOARD_MODEL_##model, BILLBOARD_FRAME_SEQ_##seq, anims }
-#define OBJ_EVENT_RENDERER(gfx, func)                { OBJ_EVENT_GFX_##gfx, func }
-#define OBJ_EVENT_TEXTURE(gfx, member)               { OBJ_EVENT_GFX_##gfx, member }
+#define OBJ_EVENT_DETAILS(gfx, model, ...)                   \
+    {                                                        \
+        OBJ_EVENT_GFX_##gfx, MODEL_TYPE_##model, __VA_ARGS__ \
+    }
+#define OBJ_EVENT_EFFECT_POS(gfx, x, y, z)     \
+    {                                          \
+        OBJ_EVENT_GFX_##gfx, VEC_FX32(x, y, z) \
+    }
+#define OBJ_EVENT_MODEL_ANIM(gfx, model, seq, anims)                                   \
+    {                                                                                  \
+        OBJ_EVENT_GFX_##gfx, BILLBOARD_MODEL_##model, BILLBOARD_FRAME_SEQ_##seq, anims \
+    }
+#define OBJ_EVENT_RENDERER(gfx, func) \
+    {                                 \
+        OBJ_EVENT_GFX_##gfx, func     \
+    }
+#define OBJ_EVENT_TEXTURE(gfx, member) \
+    {                                  \
+        OBJ_EVENT_GFX_##gfx, member    \
+    }
 
 #define BERRY_TREE_GFX(berry) [BERRY_ID(berry)] = { OBJ_EVENT_GFX_##berry##_GROWING, OBJ_EVENT_GFX_##berry##_BLOOMING, OBJ_EVENT_GFX_##berry##_FRUIT }
 
@@ -669,6 +699,9 @@ const ObjectEventGfxRendererEntry gObjectEventGfxRenderersTable[] = {
     OBJ_EVENT_RENDERER(PLAYER_F_SAVE_HEARTHOME_GYM,           &Unk_ov5_021FAFB0),
     OBJ_EVENT_RENDERER(PLAYER_M_POKETCH_HEARTHOME_GYM,        &Unk_ov5_021FB0DC),
     OBJ_EVENT_RENDERER(PLAYER_F_POKETCH_HEARTHOME_GYM,        &Unk_ov5_021FB0DC),
+    OBJ_EVENT_RENDERER(ARTICUNO,                              &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(ZAPDOS,                                &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(MOLTRES,                               &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(SENTINEL_ID,                           NULL)
 };
 
@@ -1113,6 +1146,9 @@ const ObjectEventGfxFileEntry gObjectEventGfxTexturesTable[] = {
     OBJ_EVENT_TEXTURE(PLAYER_F_SAVE_HEARTHOME_GYM,          player_f_save_nsbtx),
     OBJ_EVENT_TEXTURE(PLAYER_M_POKETCH_HEARTHOME_GYM,       player_m_poketch_nsbtx),
     OBJ_EVENT_TEXTURE(PLAYER_F_POKETCH_HEARTHOME_GYM,       player_f_poketch_nsbtx),
+    OBJ_EVENT_TEXTURE(ARTICUNO,                             articuno_nsbtx),
+    OBJ_EVENT_TEXTURE(ZAPDOS,                               zapdos_nsbtx),
+    OBJ_EVENT_TEXTURE(MOLTRES,                              moltres_nsbtx),
     OBJ_EVENT_TEXTURE(SENTINEL_ID,                          0)
 };
 
@@ -1774,6 +1810,9 @@ const ObjectEventGfxModelAnimEntry gObjectEventGfxModelAnimsTable[] = {
     OBJ_EVENT_MODEL_ANIM(PLAYER_F_SAVE_HEARTHOME_GYM,          HEARTHOME_GYM_PLAYER,       SAVE,               sSaveBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(PLAYER_M_POKETCH_HEARTHOME_GYM,       HEARTHOME_GYM_PLAYER,       POKETCH,            sPoketchBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(PLAYER_F_POKETCH_HEARTHOME_GYM,       HEARTHOME_GYM_PLAYER,       POKETCH,            sPoketchBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(ARTICUNO,                             GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(ZAPDOS,                               GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(MOLTRES,                              GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(SENTINEL_ID,                          SENTINEL_ID,                SENTINEL_ID,        NULL)
 };
 
@@ -2042,6 +2081,9 @@ const ObjectEventGfxRenderDetailsEntry gObjectEventGfxRenderDetailsTable[] = {
     OBJ_EVENT_DETAILS(PLAYER_F_SAVE_HEARTHOME_GYM,          BILLBOARD,  .hasShadow = FALSE, .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(PLAYER_M_POKETCH_HEARTHOME_GYM,       BILLBOARD,  .hasShadow = FALSE, .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(PLAYER_F_POKETCH_HEARTHOME_GYM,       BILLBOARD,  .hasShadow = FALSE, .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(ARTICUNO,                             BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(ZAPDOS,                               BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(MOLTRES,                              BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(SENTINEL_ID,                          NONE,       .hasShadow = FALSE, .trackType = TRACK_TYPE_NONE,      .hasReflection = FALSE )
 };
 
