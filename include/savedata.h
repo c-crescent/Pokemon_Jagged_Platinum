@@ -93,6 +93,7 @@ BOOL SaveData_DataExists(const SaveData *saveData);
 BOOL SaveData_IsNewGameData(const SaveData *saveData);
 BOOL SaveData_MiscSaveBlock_InitFlag(SaveData *saveData);
 BOOL SaveData_OverwriteCheck(const SaveData *saveData);
+void SaveData_AllowReplacingSave(SaveData *saveData);
 BOOL SaveData_FullSaveRequired(const SaveData *saveData);
 void SaveData_SetFullSaveRequired(void);
 void SaveData_SaveStateInit(SaveData *saveData, int blockID);

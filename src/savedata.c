@@ -249,6 +249,13 @@ BOOL SaveData_OverwriteCheck(const SaveData *saveData)
     return SaveData_IsNewGameData(saveData) && SaveData_DataExists(saveData);
 }
 
+// Lets a new game save over the save file that is already on the cartridge.
+// The old file stays there until SaveData_Save erases it in the first save.
+void SaveData_AllowReplacingSave(SaveData *saveData)
+{
+    saveData->dataExists = FALSE;
+}
+
 BOOL SaveData_FullSaveRequired(const SaveData *saveData)
 {
     return saveData->fullSaveRequired;
