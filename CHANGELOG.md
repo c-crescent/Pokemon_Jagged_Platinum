@@ -31,6 +31,8 @@ are listed here.
 - Manaphy hatches from an Egg that Mr. Backlot offers in his office at the Pokémon Mansion, after Prof. Oak's Pokédex upgrade and the scene with his butler. Breeding Manaphy with Ditto gives Phione, as before.
 - Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
 - Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
+- Mewtwo can be caught at level 70 after the credits, in the far western room of Oreburgh Gate B1F. It comes back until you catch it, and has a new overworld sprite.
+- Deoxys can be caught at level 70 after the credits, by touching either meteorite in the southeastern pit of Veilstone City. It comes back until you catch it, and has a new overworld sprite.
 - Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.

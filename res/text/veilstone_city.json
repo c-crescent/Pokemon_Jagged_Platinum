@@ -647,6 +647,28 @@
         "Visit Beautiful Lake Valor!\n",
         "Right off Rt. 214!"
       ]
+    },
+    {
+      "id": "VeilstoneCity_Text_MeteoriteHumming",
+      "en_US": [
+        "The meteorite is humming, as if to\n",
+        "answer those in the southern pit..."
+      ]
+    },
+    {
+      "id": "VeilstoneCity_Text_MeteoriteTrembling",
+      "en_US": [
+        "The meteorite started trembling!\r",
+        "Something is angry!\r"
+      ]
+    },
+    {
+      "id": "VeilstoneCity_Text_DeoxysCry",
+      "en_US": "Dee-oxys!\r"
+    },
+    {
+      "id": "VeilstoneCity_Text_DeoxysDisappeared",
+      "en_US": "DEOXYS disappeared somewhere..."
     }
   ]
 }

@@ -19,7 +19,7 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 
 ### Kanto
 
-- [ ] **Mewtwo**. RP: Lv70 in the Oreburgh Gate basement after the credits, with an invitation from the Battleground nurse.
+- [x] **Mewtwo** (Oreburgh Gate B1F). After the credits, Lv70 in the far western room. Needs Surf, Rock Smash and Strength.
 - [ ] **Mew**. RP: Lv40 on Route 201, after finding it disguised as three other Pokémon and giving each one an item.
 
 ### Johto
@@ -43,7 +43,8 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 - [ ] **Groudon**. RP: Lv70 in Stark Mountain. Same steps as Kyogre, for the Red Orb.
 - [ ] **Rayquaza**. RP: Lv70 outside the Pokémon League. Same steps as Kyogre, for the Jade Orb.
 - [ ] **Jirachi**. RP: Lv40 in Solaceon Ruins. Three people each ask to see something, then a Jigglypuff in the party sings to it.
-- [ ] **Deoxys**. RP: Lv70 in Veilstone City after the credits, by touching the meteorites. Ours already change its form.
+- [x] **Deoxys** (Veilstone City). After the credits, Lv70, by touching either meteorite in the southeastern pit. Once it is
+  in the party, the four meteorites change its form.
 
 ### Sinnoh
 
