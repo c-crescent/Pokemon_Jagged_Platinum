@@ -223,13 +223,13 @@
         "OK...\n",
         "So, you’re {STRVAR_1 3, 0, 0}?\r",
         "A fine name that is!\r",
-        "Now, this boy here...\n",
-        "I believe he’s your friend.\r"
+        "Now, this girl here...\n",
+        "I believe she’s your friend.\r"
       ]
     },
     {
       "id": "RowanIntro_Text_RivalNameDialogue",
-      "en_US": "What might his name be?\r"
+      "en_US": "What might her name be?\r"
     },
     {
       "id": "RowanIntro_Text_ConfirmRivalName",
@@ -273,19 +273,19 @@
     },
     {
       "id": "RowanIntro_Text_RivalChoiceBarry",
-      "en_US": "Barry"
+      "en_US": "Piper"
     },
     {
       "id": "RowanIntro_Text_RivalChoiceNolan",
-      "en_US": "Nolan"
+      "en_US": "Tessa"
     },
     {
       "id": "RowanIntro_Text_RivalChoiceRoy",
-      "en_US": "Roy"
+      "en_US": "Nora"
     },
     {
       "id": "RowanIntro_Text_RivalChoiceGavin",
-      "en_US": "Gavin"
+      "en_US": "Wren"
     },
     {
       "id": "RowanIntro_Text_RivalChoiceClint",

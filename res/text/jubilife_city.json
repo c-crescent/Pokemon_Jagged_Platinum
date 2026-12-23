@@ -227,7 +227,7 @@
       "en_US": [
         "I saw your friend {STRVAR_1 3, 1, 0} go in\n",
         "earlier.\r",
-        "He could still be in there studying.\n",
+        "She could still be in there studying.\n",
         "OK, bye now!\r"
       ]
     },
@@ -250,7 +250,7 @@
       "id": "JubilifeCity_Text_LucasRivalWentInEarier",
       "en_US": [
         "Your pal {STRVAR_1 3, 1, 0} went in earlier.\n",
-        "He might still be studying in there.\r",
+        "She might still be studying in there.\r",
         "OK, see you around!\r"
       ]
     },

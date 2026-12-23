@@ -7,7 +7,7 @@
         "Mom: {STRVAR_1 3, 0, 0}!\r",
         "{STRVAR_1 3, 1, 0} already left.\r",
         "I don’t know what it was about, but\n",
-        "he sure was in a hurry!\r"
+        "she sure was in a hurry!\r"
       ]
     },
     {
@@ -15,7 +15,7 @@
       "en_US": [
         "Mom: You know how impatient\n",
         "{STRVAR_1 3, 0, 0} is.\r",
-        "He took off before I could even\n",
+        "She took off before I could even\n",
         "ask what it was about."
       ]
     },
@@ -30,7 +30,7 @@
       "id": "TwinleafTownPlayerHouse1F_Text_RivalAlwaysInvitesYouAlong",
       "en_US": [
         "Mom: But that {STRVAR_1 3, 0, 0}...\n",
-        "He always invites you along."
+        "She always invites you along."
       ]
     },
     {
@@ -192,14 +192,14 @@
       "id": "TwinleafTownPlayerHouse1F_Text_NoHesNot",
       "en_US": [
         "Mom: Oh?\n",
-        "No, he’s not...\r"
+        "No, she’s not...\r"
       ]
     },
     {
       "id": "TwinleafTownPlayerHouse1F_Text_HeMustHaveLeftAlready",
       "en_US": [
         "{STRVAR_1 3, 1, 0}’s mom: Oh...\n",
-        "Then, he must have left already...\f",
+        "Then, she must have left already...\f",
         "What to do...\r"
       ]
     },
@@ -207,7 +207,7 @@
       "id": "TwinleafTownPlayerHouse1F_Text_PlayerWillDeliverThat",
       "en_US": [
         "Mom: Not to worry, {STRVAR_1 3, 0, 0} will\n",
-        "deliver that to him.\r"
+        "deliver that to her.\r"
       ]
     },
     {
@@ -236,7 +236,7 @@
       "id": "TwinleafTownPlayerHouse1F_Text_ProbablyStraightToJubilife",
       "en_US": [
         "{STRVAR_1 3, 1, 0}’s mom: Let me think...\r",
-        "Knowing my boy, he would probably\n",
+        "Knowing my girl, she would probably\n",
         "head straight to Jubilife City...\r"
       ]
     },
@@ -321,10 +321,10 @@
         "{STRVAR_1 3, 1, 0} came looking for you\n",
         "a little while ago.\r",
         "I don’t know what it was about, but\n",
-        "he was shouting about you needing\f",
+        "she was shouting about you needing\f",
         "to get on a ship at Snowpoint City.\r",
-        "You know how impatient he is.\n",
-        "He was gone before I could ask."
+        "You know how impatient she is.\n",
+        "She was gone before I could ask."
       ]
     },
     {
@@ -334,10 +334,10 @@
         "{STRVAR_1 3, 1, 0} came looking for you\n",
         "a little while ago.\r",
         "I don’t know what it was about, but\n",
-        "he was shouting about you needing\f",
+        "she was shouting about you needing\f",
         "to get on a ship at Snowpoint City.\r",
-        "You know how impatient he is.\n",
-        "He was gone before I could ask.\r",
+        "You know how impatient she is.\n",
+        "She was gone before I could ask.\r",
         "Anyway, how’s it going, kid?\r",
         "Is your project with Professor Rowan\n",
         "coming along?"

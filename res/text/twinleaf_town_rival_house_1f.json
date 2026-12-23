@@ -7,10 +7,10 @@
         "{STRVAR_1 3, 1, 0}’s mom: Oh, hi,\n",
         "{STRVAR_1 3, 0, 0}.\r",
         "Are you looking for {STRVAR_1 3, 1, 0}?\r",
-        "He was gone for a second, but then\n",
-        "he came running right back home.\r",
-        "He just can’t sit still, that boy.\n",
-        "I wonder who he takes after?"
+        "She was gone for a second, but then\n",
+        "she came running right back home.\r",
+        "She just can’t sit still, that girl.\n",
+        "I wonder who she takes after?"
       ]
     },
     {
@@ -19,10 +19,10 @@
         "{STRVAR_1 3, 1, 0}’s mom: Oh, hi,\n",
         "{STRVAR_1 3, 0, 0}.\r",
         "Did you come calling on {STRVAR_1 3, 1, 0}?\r",
-        "He was gone for a second, but then\n",
-        "he came running right back home.\r",
-        "He just can’t sit still, that boy.\n",
-        "I wonder who he takes after?"
+        "She was gone for a second, but then\n",
+        "she came running right back home.\r",
+        "She just can’t sit still, that girl.\n",
+        "I wonder who she takes after?"
       ]
     },
     {
@@ -30,10 +30,10 @@
       "en_US": [
         "{STRVAR_1 3, 1, 0}’s mom: That kid rocketed\n",
         "off again like usual.\r",
-        "I’d guess he would be out on\n",
+        "I’d guess she would be out on\n",
         "Route 201 by now?\r",
-        "He just can’t sit still, that boy.\n",
-        "I wonder who he takes after?"
+        "She just can’t sit still, that girl.\n",
+        "I wonder who she takes after?"
       ]
     },
     {
@@ -41,8 +41,8 @@
       "en_US": [
         "{STRVAR_1 3, 1, 0}’s mom: My {STRVAR_1 3, 1, 0}\n",
         "should be out on Route 201 by now.\r",
-        "He just can’t sit still, that boy.\n",
-        "I wonder who he takes after?"
+        "She just can’t sit still, that girl.\n",
+        "I wonder who she takes after?"
       ]
     },
     {
@@ -57,10 +57,10 @@
       "en_US": [
         "{STRVAR_1 3, 1, 0}’s mom: My {STRVAR_1 3, 1, 0}\n",
         "took off like a rocket as usual.\r",
-        "He was shouting something about\n",
+        "She was shouting something about\n",
         "becoming the greatest Trainer ever...\r",
-        "He just can’t sit still, that boy.\n",
-        "I wonder who he takes after?"
+        "She just can’t sit still, that girl.\n",
+        "I wonder who she takes after?"
       ]
     }
   ]

@@ -26,7 +26,7 @@
       "en_US": [
         "Hiya, {STRVAR_1 3, 0, 0}.\n",
         "{STRVAR_1 3, 1, 0} was looking for you.\r",
-        "I think he’s home now.\n",
+        "I think she’s home now.\n",
         "Why don’t you go check it out?\r"
       ]
     },
@@ -35,7 +35,7 @@
       "en_US": [
         "Hiya, {STRVAR_1 3, 0, 0}.\n",
         "{STRVAR_1 3, 1, 0} was looking for you.\r",
-        "I think he’s home now.\n",
+        "I think she’s home now.\n",
         "Why don’t you go check it out?"
       ]
     },
@@ -44,18 +44,18 @@
       "en_US": [
         "Hiya, {STRVAR_1 3, 0, 0}.\n",
         "You’re looking for {STRVAR_1 3, 1, 0}?\r",
-        "He just went tearing off a little\n",
+        "She just went tearing off a little\n",
         "while ago.\r",
-        "He’s probably not gone too far.\n",
-        "Why not go chase after him?"
+        "She’s probably not gone too far.\n",
+        "Why not go chase after her?"
       ]
     },
     {
       "id": "TwinleafTown_Text_RivalWentTearingOffOuch",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}? He went tearing off\n",
+        "{STRVAR_1 3, 0, 0}? She went tearing off\n",
         "in a huge rush a while ago.\r",
-        "...Ouch. He ran right into me earlier.\n",
+        "...Ouch. She ran right into me earlier.\n",
         "It’s still hurting.\f",
         "That kid’s growing up tough."
       ]
