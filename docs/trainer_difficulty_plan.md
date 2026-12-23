@@ -285,6 +285,7 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
 | Oreburgh Mine | `worker_mason` | **Phanpy** 12: Take Down, Rock Tomb, Ice Shard, Flail<br>**Aron** 12: Rock Tomb, Headbutt, Screech, Harden |
 | Oreburgh Gym | `youngster_jonathon` | **Omanyte** 13 (Modest): Bubble Beam, Ancient Power, Icy Wind, Bite<br>**Kabuto** 13 (Hasty): Waterfall, Rock Tomb, Mud Shot, Knock Off<br>**Geodude** 13 (Adamant): Rock Tomb, Fire Punch, Mega Punch, Sucker Punch |
 | Oreburgh Gym | `youngster_darius` | **Onix** 14 (Jolly): Stealth Rock, Rock Blast, Iron Head, Screech<br>**Solrock** 14 (Jolly): Rock Tomb, Smelling Salt, Fire Spin, Secret Power<br>**Rhyhorn** 14 (Jolly): Magnitude, Rock Tomb, Stomp, Fire Fang |
+
 #### Between Roark and Gardenia (cap 26)
 
 - **Roark to Gardenia (cap 26, applied, not tested in game).** Rosters start from RP's and keep each trainer's own Pokemon where
@@ -324,6 +325,7 @@ Gym trainers, routes, caves and Galactic grunts between two badges form one batc
   | `aroma_lady_angela` (applied) | 22 | Skiploom, Bayleef, Roselia |
   | `beauty_lindsay` (applied) | 23 | Sunflora, Tangela, Roselia |
   | `lucas_jubilife_city_...`, `dawn_jubilife_city_...` (applied) | 15 | Turtwig, Chimchar or Piplup |
+
 #### Between Gardenia and Fantina (applied, not tested in game)
 
 52 trainers under the cap of 33. Routes and caves rise from about 25 to 29, and the gym is 29-30.
