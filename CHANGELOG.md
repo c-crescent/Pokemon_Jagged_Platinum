@@ -20,7 +20,7 @@ are listed here.
 
 - New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.
 - Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
-- Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas.
+- Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas. They are now level 60 (was 30) and Regigigas is level 70 (was 1).
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

@@ -42,7 +42,7 @@ RockPeakRuins_EncounterRegirock:
     Message RockPeakRuins_Text_RegirockCry
     WaitCry
     CloseMessage
-    StartLegendaryBattle SPECIES_REGIROCK, 30
+    StartLegendaryBattle SPECIES_REGIROCK, 60
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, RockPeakRuins_BlackOut
     CheckDidNotCapture VAR_RESULT

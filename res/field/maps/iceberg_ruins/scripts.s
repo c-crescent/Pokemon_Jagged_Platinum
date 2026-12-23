@@ -42,7 +42,7 @@ IcebergRuins_EncounterRegice:
     Message IcebergRuins_Text_RegiceCry
     WaitCry
     CloseMessage
-    StartLegendaryBattle SPECIES_REGICE, 30
+    StartLegendaryBattle SPECIES_REGICE, 60
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, IcebergRuins_BlackOut
     CheckDidNotCapture VAR_RESULT

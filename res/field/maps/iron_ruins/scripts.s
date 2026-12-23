@@ -42,7 +42,7 @@ IronRuins_EncounterRegisteel:
     Message IronRuins_Text_RegisteelCry
     WaitCry
     CloseMessage
-    StartLegendaryBattle SPECIES_REGISTEEL, 30
+    StartLegendaryBattle SPECIES_REGISTEEL, 60
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, IronRuins_BlackOut
     CheckDidNotCapture VAR_RESULT
