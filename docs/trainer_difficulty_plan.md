@@ -618,6 +618,48 @@ on Route 208, Route 210 South and in Oreburgh Gate. Levels rise from 43-45 on th
 | `worker_gerardo` | Forretress 49, Probopass 49, Magnezone 49 |
 | `worker_jackson` | Magneton 49, Lairon 49, Metang 49 |
 
+#### Between Byron and Candice (cap 56, applied, not tested in game)
+
+24 trainers. Route trainers are Lv50-52 with IVs of 12-20, and gym trainers are Lv52-53 with IVs of 18-26 and chosen natures.
+The Galactic fights at Lakes Valor and Verity in the same stretch were done in phase 3.
+
+- **It hails in every outdoor battle here**, because Routes 216 and 217 have snowy weather. Blizzard never misses, Ice types get 50% more
+  Defence, and everyone else loses HP each turn. Pokemon that aren't Ice types carry no Focus Sash on these routes, since hail breaks it.
+  `check.py --warnings` doesn't know about route weather, so it suggests Ice Beam over Blizzard for three of them.
+- The gym has no weather of its own. Its Blizzard users have a teammate, or themselves, with Snow Warning (Abomasnow, Froslass, Jynx).
+- Rosters keep each trainer's own Pokemon where it fits, then take RP's. Sets start from Smogon's Gen 4 sets.
+- Dialogue is respected: Blake, whose nemesis is the cold, has a Flygon with a Yache Berry; Dalton's burning heart is Magmortar;
+  Edward asks if you're a novice, midlevel or an expert, and has Swinub, Piloswine and Weavile.
+- Seel and Quilava had no trainer before this, and Swinub and Snover would have lost theirs. They stay unevolved, so they are the weak
+  spots on their teams.
+
+| Area | Trainer | Level | Pokemon |
+|---|---|---|---|
+| Route 216 | `skier_bradley` | 50 | Castform, Piloswine, Glalie |
+| Route 216 | `skier_edward` | 50 | Swinub, Piloswine, Weavile |
+| Route 216 | `skier_kaitlyn` | 50 | Abomasnow, Delibird, Lapras |
+| Route 216 | `skier_andrea` | 50 | Abomasnow, Cloyster, Froslass |
+| Route 216 | `black_belt_philip` | 51 | Hariyama, Poliwrath, Machamp |
+| Route 216 | `ace_trainer_blake` | 51 | Ambipom, Porygon2, Flygon |
+| Route 216 | `ace_trainer_garrett` | 51 | Dusclops, Mr Mime, Shiftry, Scizor |
+| Route 216 | `ace_trainer_laura` | 51 | Tropius, Swellow, Togekiss |
+| Route 216 | `ace_trainer_maria` | 51 | Sudowoodo, Quilava, Golduck |
+| Route 217 | `skier_shawn` | 51 | Snover, Walrein, Abomasnow |
+| Route 217 | `skier_lexie` | 51 | Dewgong, Piloswine, Glaceon |
+| Route 217 | `skier_madison` | 51 | Froslass, Glaceon, Jynx |
+| Route 217 | `skier_bjorn` | 51-52 | Donphan, Weavile, Mamoswine |
+| Route 217 | `ninja_boy_matthew` | 51 | Ninjask, Kecleon, Crobat |
+| Route 217 | `ninja_boy_ethan` | 51 | Venomoth, Crobat, Drapion |
+| Route 217 | `black_belt_luke` | 51-52 | Toxicroak, Machamp, Lucario |
+| Route 217 | `ace_trainer_dalton` | 52 | Venusaur, Electivire, Kingdra, Magmortar |
+| Route 217 | `ace_trainer_olivia` | 52 | Lopunny, Seaking, Altaria, Gardevoir |
+| Snowpoint Gym | `ace_trainer_brenna` | 52-53 | Abomasnow, Cloyster, Lapras |
+| Snowpoint Gym | `ace_trainer_savannah` | 52-53 | Jynx, Seel, Dewgong, Glalie |
+| Snowpoint Gym | `ace_trainer_sergio` | 52-53 | Abomasnow, Mamoswine, Weavile |
+| Snowpoint Gym | `ace_trainer_alicia` | 52-53 | Sealeo, Weavile, Walrein |
+| Snowpoint Gym | `ace_trainer_anton` | 52-53 | Froslass, Piloswine, Glalie |
+| Snowpoint Gym | `ace_trainer_isaiah` | 52-53 | Abomasnow, Delibird, Glaceon, Mamoswine |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84

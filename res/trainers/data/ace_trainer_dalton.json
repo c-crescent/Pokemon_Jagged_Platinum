@@ -10,31 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ELECTABUZZ",
+            "species": "SPECIES_VENUSAUR",
             "form": 0,
-            "level": 40,
-            "item": null,
+            "level": 52,
+            "item": "ITEM_BLACK_SLUDGE",
             "moves": [
-                "MOVE_THUNDERBOLT",
-                "MOVE_SWIFT",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_THUNDER_WAVE"
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEECH_SEED",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ENERGY_BALL"
             ],
-            "iv_scale": 50,
+            "iv_scale": 168,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MAGMAR",
+            "species": "SPECIES_ELECTIVIRE",
             "form": 0,
-            "level": 40,
-            "item": null,
+            "level": 52,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_CROSS_CHOP",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 154,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KINGDRA",
+            "form": 0,
+            "level": 52,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_WATERFALL",
+                "MOVE_OUTRAGE",
+                "MOVE_IRON_HEAD"
+            ],
+            "iv_scale": 151,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAGMORTAR",
+            "form": 0,
+            "level": 52,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_FLAMETHROWER",
-                "MOVE_FAINT_ATTACK",
-                "MOVE_SMOG",
-                "MOVE_WILL_O_WISP"
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_PSYCHIC"
             ],
-            "iv_scale": 50,
+            "iv_scale": 164,
             "ball_seal": 0
         }
     ],

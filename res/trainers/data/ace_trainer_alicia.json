@@ -10,31 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SNEASEL",
+            "species": "SPECIES_SEALEO",
             "form": 0,
-            "level": 40,
-            "item": null,
+            "level": 52,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_ICY_WIND",
-                "MOVE_SLASH",
-                "MOVE_SCREECH",
-                "MOVE_FAINT_ATTACK"
+                "MOVE_YAWN",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_SIGNAL_BEAM"
             ],
-            "iv_scale": 60,
+            "iv_scale": 156,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SNEASEL",
+            "species": "SPECIES_WEAVILE",
             "form": 0,
-            "level": 43,
-            "item": null,
+            "level": 52,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_ICY_WIND",
-                "MOVE_SLASH",
-                "MOVE_SCREECH",
-                "MOVE_FAINT_ATTACK"
+                "MOVE_FAKE_OUT",
+                "MOVE_KNOCK_OFF",
+                "MOVE_AVALANCHE",
+                "MOVE_BRICK_BREAK"
             ],
-            "iv_scale": 60,
+            "iv_scale": 201,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WALREIN",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_TOXIC",
+                "MOVE_PROTECT",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 154,
             "ball_seal": 0
         }
     ],
