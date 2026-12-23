@@ -209,6 +209,53 @@
     {
       "id": "PokemonMansionOffice_Text_PlayerPutBookBack",
       "en_US": "{STRVAR_1 3, 0, 0} put the book back."
+    },
+    {
+      "id": "PokemonMansionOffice_Text_WillYouTakeEgg",
+      "en_US": [
+        "Backlot: You still look doubtful!\n",
+        "Then let me show you a real treasure!\r",
+        "This Pokémon Egg was found drifting in\n",
+        "a warm sea far away from Sinnoh.\r",
+        "They say it holds the very Pokémon\n",
+        "in that book of mine!\r",
+        "But an Egg won’t hatch in an office.\n",
+        "It needs a Trainer who travels.\r",
+        "Well? Will you take it with you?"
+      ]
+    },
+    {
+      "id": "PokemonMansionOffice_Text_ReceivedEgg",
+      "en_US": [
+        "{STRVAR_1 3, 0, 0} received the Egg\n",
+        "from Mr. Backlot!"
+      ]
+    },
+    {
+      "id": "PokemonMansionOffice_Text_KeepEggWithYou",
+      "en_US": [
+        "Backlot: Muhohoho! Keep it with you,\n",
+        "and it will hatch before long.\r",
+        "Then you can tell everyone that\n",
+        "Mr. Backlot never lies!"
+      ]
+    },
+    {
+      "id": "PokemonMansionOffice_Text_RefusedEgg",
+      "en_US": [
+        "Backlot: Wha... You’re turning down\n",
+        "my treasure?\r",
+        "Hmph! I’ll hold on to it in case you\n",
+        "come to your senses."
+      ]
+    },
+    {
+      "id": "PokemonMansionOffice_Text_NoRoomForEgg",
+      "en_US": [
+        "Backlot: Oh? Your party is full!\r",
+        "Make some room, then come back.\n",
+        "I’ll keep the Egg safe for you."
+      ]
     }
   ]
 }

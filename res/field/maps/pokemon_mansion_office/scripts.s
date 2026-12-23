@@ -1,5 +1,6 @@
 #include "macros/scrcmd.inc"
 #include "res/text/bank/pokemon_mansion_office.h"
+#include "res/text/bank/special_met_location_names.h"
 #include "res/field/maps/locals/pokemon_mansion_office.h"
 
 
@@ -93,6 +94,39 @@ PokemonMansionOffice_ThereAreCutePokemon:
     GetTrophyGardenSlot1Species VAR_0x8000
     BufferSpeciesNameFromVar 0, VAR_0x8000, 0, 0
     Message PokemonMansionOffice_Text_ThereAreCutePokemon
+    WaitButton
+    CloseMessage
+    GoToIfUnset FLAG_RECEIVED_MANAPHY_EGG, PokemonMansionOffice_OfferManaphyEgg
+    ReleaseAll
+    End
+
+PokemonMansionOffice_OfferManaphyEgg:
+    Message PokemonMansionOffice_Text_WillYouTakeEgg
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, PokemonMansionOffice_RefusedManaphyEgg
+    GetPartyCount VAR_RESULT
+    GoToIfEq VAR_RESULT, MAX_PARTY_SIZE, PokemonMansionOffice_NoRoomForManaphyEgg
+    BufferPlayerName 0
+    Message PokemonMansionOffice_Text_ReceivedEgg
+    PlayFanfare SEQ_FANFA4_sseq
+    WaitFanfare
+    GiveEgg SPECIES_MANAPHY, SPECIAL_METLOC_NAME_MR_BACKLOT
+    SetFlag FLAG_RECEIVED_MANAPHY_EGG
+    Message PokemonMansionOffice_Text_KeepEggWithYou
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+PokemonMansionOffice_RefusedManaphyEgg:
+    Message PokemonMansionOffice_Text_RefusedEgg
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+PokemonMansionOffice_NoRoomForManaphyEgg:
+    Message PokemonMansionOffice_Text_NoRoomForEgg
     WaitButton
     CloseMessage
     ReleaseAll
