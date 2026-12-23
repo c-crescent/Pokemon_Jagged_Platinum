@@ -472,9 +472,10 @@ static BOOL CheckPatchShiny(const int chainCount)
         return FALSE;
     }
 
-    int rate = 8200 - (chainCount * 200);
-    if (rate < 200) {
-        rate = 200;
+    // 1 in 1000 at a chain of 1, up to 1 in 25 at a chain of 40.
+    int rate = 1025 - (chainCount * 25);
+    if (rate < 25) {
+        rate = 25;
     }
 
     if (!LCRNG_RandMod(rate)) {
