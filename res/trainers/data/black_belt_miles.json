@@ -4,17 +4,64 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_HITMONLEE",
+            "form": 0,
+            "level": 66,
+            "item": "ITEM_BLACK_BELT",
+            "moves": [
+                "MOVE_HI_JUMP_KICK",
+                "MOVE_BLAZE_KICK",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 177,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HITMONCHAN",
+            "form": 0,
+            "level": 66,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ICE_PUNCH",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 176,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 66,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_WATERFALL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 170,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MACHAMP",
             "form": 0,
-            "level": 48,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 66,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_DYNAMIC_PUNCH",
+                "MOVE_STONE_EDGE",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 180,
             "ball_seal": 0
         }
     ],
