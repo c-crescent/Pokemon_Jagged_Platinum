@@ -3,16 +3,36 @@
     "class": "TRAINER_CLASS_YOUNGSTER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_PIDGEY",
+            "form": 0,
+            "level": 7,
+            "item": null,
+            "moves": [
+                "MOVE_TACKLE",
+                "MOVE_AIR_CUTTER",
+                "MOVE_PURSUIT",
+                "MOVE_FORESIGHT"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_STARLY",
             "form": 0,
-            "level": 5,
+            "level": 7,
             "item": null,
-            "moves": null,
+            "moves": [
+                "MOVE_TACKLE",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_GROWL",
+                "MOVE_ASTONISH"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }

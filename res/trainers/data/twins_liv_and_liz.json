@@ -4,26 +4,37 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_PACHIRISU",
+            "species": "SPECIES_PLUSLE",
             "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 16,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SHOCK_WAVE",
+                "MOVE_SWIFT",
+                "MOVE_GRASS_KNOT",
+                "MOVE_HELPING_HAND"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PACHIRISU",
+            "species": "SPECIES_MINUN",
             "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 16,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SHOCK_WAVE",
+                "MOVE_SWIFT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],

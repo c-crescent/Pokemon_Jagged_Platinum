@@ -5,18 +5,38 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CHATOT",
+            "species": "SPECIES_STANTLER",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 22
+            "level": 28,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_TAKE_DOWN",
+                "MOVE_EARTHQUAKE",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_HYPNOSIS"
+            ],
+            "iv_scale": 76,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PERSIAN",
+            "form": 0,
+            "level": 29,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SLASH",
+                "MOVE_BITE",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 76,
+            "ball_seal": 0
         }
     ],
     "messages": [

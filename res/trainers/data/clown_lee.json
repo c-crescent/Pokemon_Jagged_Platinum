@@ -3,18 +3,38 @@
     "class": "TRAINER_CLASS_CLOWN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_MIME_JR",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_PSYCHIC",
+                "MOVE_ENCORE",
+                "MOVE_TEETER_DANCE"
+            ],
+            "iv_scale": 58,
             "ball_seal": 3
+        },
+        {
+            "species": "SPECIES_SPINDA",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_DIZZY_PUNCH",
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_TEETER_DANCE"
+            ],
+            "iv_scale": 58,
+            "ball_seal": 0
         }
     ],
     "messages": [

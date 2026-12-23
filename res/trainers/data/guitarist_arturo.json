@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_GUITARIST",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_LOUDRED",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_TAKE_DOWN",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_SCREECH"
+            ],
+            "iv_scale": 58,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_KRICKETUNE",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_SILVERPOWDER",
+            "moves": [
+                "MOVE_BUG_BITE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_BRICK_BREAK",
+                "MOVE_SING"
+            ],
+            "iv_scale": 58,
             "ball_seal": 0
         }
     ],

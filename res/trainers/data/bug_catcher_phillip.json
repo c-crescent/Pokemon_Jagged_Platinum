@@ -3,49 +3,51 @@
     "class": "TRAINER_CLASS_BUG_CATCHER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WURMPLE",
-            "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": [
-                "MOVE_TACKLE",
-                "MOVE_STRING_SHOT",
-                "MOVE_POISON_STING"
-            ],
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_CASCOON",
-            "form": 0,
-            "level": 13,
-            "item": null,
-            "moves": [
-                "MOVE_TACKLE",
-                "MOVE_STRING_SHOT",
-                "MOVE_POISON_STING",
-                "MOVE_HARDEN"
-            ],
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
             "species": "SPECIES_DUSTOX",
             "form": 0,
-            "level": 15,
-            "item": null,
+            "level": 19,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_TACKLE",
-                "MOVE_POISON_STING",
+                "MOVE_SILVER_WIND",
                 "MOVE_CONFUSION",
-                "MOVE_GUST"
+                "MOVE_TOXIC",
+                "MOVE_ROOST"
             ],
-            "iv_scale": 20,
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_COMBEE",
+            "form": 0,
+            "level": 19,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_AIR_CUTTER",
+                "MOVE_BUG_BITE",
+                "MOVE_OMINOUS_WIND",
+                "MOVE_SWIFT"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BEEDRILL",
+            "form": 0,
+            "level": 19,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_TWINEEDLE",
+                "MOVE_POISON_JAB",
+                "MOVE_BRICK_BREAK",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],

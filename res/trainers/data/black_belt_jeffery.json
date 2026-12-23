@@ -4,21 +4,51 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_HERACROSS",
+            "species": "SPECIES_HARIYAMA",
             "form": 0,
-            "level": 28,
-            "item": null,
+            "level": 36,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_BRICK_BREAK",
-                "MOVE_AERIAL_ACE",
-                "MOVE_LEER"
+                "MOVE_FAKE_OUT",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_PUNCH",
+                "MOVE_KNOCK_OFF"
             ],
-            "iv_scale": 40,
+            "iv_scale": 198,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 36,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WATERFALL",
+                "MOVE_BRICK_BREAK",
+                "MOVE_ICE_PUNCH",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 178,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GALLADE",
+            "form": 0,
+            "level": 36,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_LEAF_BLADE",
+                "MOVE_SHADOW_SNEAK"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],

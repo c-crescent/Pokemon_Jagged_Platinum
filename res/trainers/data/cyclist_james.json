@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_CYCLIST_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_FLAAFFY",
+            "form": 0,
+            "level": 25,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 50,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_PONYTA",
             "form": 0,
-            "level": 21,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_FLAME_WHEEL",
+                "MOVE_IRON_TAIL",
+                "MOVE_DOUBLE_KICK",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         }
     ],

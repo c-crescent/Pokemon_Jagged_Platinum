@@ -5,17 +5,38 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BLISSEY",
+            "species": "SPECIES_PERSIAN",
             "form": 0,
             "level": 35,
-            "item": "ITEM_RARE_CANDY",
-            "moves": null,
-            "iv_scale": 250,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_NASTY_PLOT",
+                "MOVE_DARK_PULSE",
+                "MOVE_POWER_GEM"
+            ],
+            "iv_scale": 144,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CHANSEY",
+            "form": 0,
+            "level": 35,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_SOFTBOILED",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 151,
             "ball_seal": 26
         }
     ],

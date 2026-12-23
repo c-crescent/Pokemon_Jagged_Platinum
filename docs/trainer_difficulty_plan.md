@@ -253,6 +253,207 @@ proposed **one at a time** for approval, like the balance pass. Rival teams need
 ### 4. Regular trainers, in batches per badge
 Gym trainers, routes, caves and Galactic grunts between two badges form one batch, reviewed as one table.
 
+#### Before Roark (cap 17, applied, not tested in game)
+
+- Two Pokemon each, three for Kaitlin (she had four) and the gym trainers. Levels follow RP, from 7 on Route 202 to 13-14 in the gym.
+- Rosters start from ours, then RP's, then Pokemon no trainer used yet. Dialogue is respected: Michael keeps Kricketot and Zubat, Dallas keeps Shinx,
+  Tyler keeps Magikarp, and Samantha's Pokemon hold no Berry.
+- Smogon's Gen 4 Little Cup sets and usage stats (downloaded from `pkmn/smogon`) guided the moves. Their strongest moves, such as Earthquake and Close Combat, are left out
+  this early, so `check.py --warnings` suggests stronger ones.
+- Logan's Burmy became Weedle: Burmy only knows Protect before Lv10, and its Tackle was illegal.
+- Wurmple, Silcoon and Cascoon are here because the next batch dropped them from their only trainers. They took one Bidoof, Shinx and Starly slot.
+- Weedle and Magikarp have only two useful moves at this level, and Wurmple three. IVs run from 0 to 8, and 18-20 in the gym.
+
+| Area | Trainer | Team |
+|---|---|---|
+| Route 202 | `lass_natalie` | **Wurmple** 7: Tackle, Poison Sting, String Shot<br>**Sentret** 7: Scratch, Quick Attack, Defense Curl, Charm |
+| Route 202 | `youngster_logan` | **Weedle** 7: Poison Sting, String Shot<br>**Zigzagoon** 7: Tackle, Growl, Tail Whip, Pursuit |
+| Route 202 | `youngster_tristan` | **Pidgey** 7: Tackle, Air Cutter, Pursuit, Foresight<br>**Starly** 7: Tackle, Quick Attack, Growl, Astonish |
+| Trainers' School | `school_kid_harrison` | **Cascoon** 8: Tackle, Poison Sting, String Shot, Harden<br>**Teddiursa** 8: Scratch, Lick, Metal Claw, Fake Tears |
+| Trainers' School | `school_kid_christine` | **Bidoof** 8: Tackle, Rollout, Defense Curl, Growl<br>**Staryu** 8: Water Gun, Icy Wind, Swift, Harden |
+| Route 204 South | `lass_samantha` | **Budew** 9: Absorb, Growth, Swift, Cotton Spore<br>**Bellsprout** 9: Vine Whip, Growth, Leech Life, Tickle |
+| Route 204 South | `lass_sarah` | **Nidoran♀** 9: Scratch, Double Kick, Tail Whip, Charm<br>**Silcoon** 9: Tackle, Poison Sting, String Shot, Harden |
+| Route 204 South | `youngster_tyler` | **Poliwag** 9: Bubble, Hypnosis, Mud Shot, Water Sport<br>**Magikarp** 11: Splash, Bounce |
+| Route 203 | `lass_kaitlin` | **Cubone** 9: Bone Club, Double Kick, Growl, Tail Whip<br>**Ledyba** 9: Comet Punch, Bug Bite, Supersonic, Encore<br>**Abra** 9: Smelling Salt, Charge Beam, Encore, Barrier |
+| Route 203 | `youngster_michael` | **Kricketot** 10: Uproar, Endeavor, Growl, Bide<br>**Zubat** 10: Leech Life, Gust, Astonish, Supersonic |
+| Route 203 | `lass_madeline` | **Sunkern** 10: Mega Drain, Leech Seed, Growth, Encore<br>**Psyduck** 10: Water Gun, Confuse Ray, Scratch, Tail Whip |
+| Route 203 | `youngster_dallas` | **Sandshrew** 10: Rapid Spin, Rollout, Defense Curl, Metal Claw<br>**Shinx** 10: Thunder Fang, Ice Fang, Quick Attack, Leer |
+| Route 203 | `youngster_sebastian` | **Makuhita** 10: Arm Thrust, Vital Throw, Bullet Punch, Tackle<br>**Machop** 10: Karate Chop, Low Kick, Focus Energy, Leer |
+| Oreburgh Gate | `camper_curtis` | **Seedot** 11: Bullet Seed, Quick Attack, Leech Seed, Growth<br>**Diglett** 12: Magnitude, Rock Tomb, Sucker Punch, Scratch |
+| Oreburgh Gate | `picnicker_diana` | **Whismur** 11: Uproar, Astonish, Icy Wind, Pound<br>**Wooper** 11: Water Gun, Mud Shot, Double Kick, Tail Whip |
+| Oreburgh Mine | `worker_colin` | **Geodude** 12: Rock Throw, Rollout, Defense Curl, Tackle<br>**Machop** 12: Karate Chop, Rock Tomb, Bullet Punch, Payback |
+| Oreburgh Mine | `worker_mason` | **Phanpy** 12: Take Down, Rock Tomb, Ice Shard, Flail<br>**Aron** 12: Rock Tomb, Headbutt, Screech, Harden |
+| Oreburgh Gym | `youngster_jonathon` | **Omanyte** 13 (Modest): Bubble Beam, Ancient Power, Icy Wind, Bite<br>**Kabuto** 13 (Hasty): Waterfall, Rock Tomb, Mud Shot, Knock Off<br>**Geodude** 13 (Adamant): Rock Tomb, Fire Punch, Mega Punch, Sucker Punch |
+| Oreburgh Gym | `youngster_darius` | **Onix** 14 (Jolly): Stealth Rock, Rock Blast, Iron Head, Screech<br>**Solrock** 14 (Jolly): Rock Tomb, Smelling Salt, Fire Spin, Secret Power<br>**Rhyhorn** 14 (Jolly): Magnitude, Rock Tomb, Stomp, Fire Fang |
+
+#### Between Roark and Gardenia (cap 26)
+
+- **Roark to Gardenia (cap 26, applied, not tested in game).** Rosters start from RP's and keep each trainer's own Pokemon where
+  it fits. Sets start from Smogon's Gen 4 sets, with weaker moves on the early routes. IVs are 4 on routes and 18-21 in the gym.
+  Cheryl and Lucas/Dawn (Jubilife) are partners, so they have no moves that hit the player's Pokemon.
+
+  | Trainer | Level | Pokemon |
+  |---|---|---|
+  | `bug_catcher_brandon` (applied) | 16 | Butterfree, Kricketune |
+  | `aroma_lady_taylor` (applied) | 16 | Cherubi, Shroomish |
+  | `twins_liv_and_liz` (applied) | 16 | Plusle, Minun |
+  | `camper_jacob` (applied) | 18 | Ponyta, Mareep |
+  | `picnicker_siena` (applied) | 17 | Pachirisu, Furret |
+  | `hiker_daniel` (applied) | 17 | Geodude, Diglett, Numel |
+  | `hiker_nicholas` (applied) | 18 | Onix, Shellos |
+  | `battle_girl_kelsey` (applied) | 18 | Machop, Mankey |
+  | `aroma_lady_elizabeth` (applied) | 18 | Chikorita, Bulbasaur |
+  | `camper_zackary` (applied) | 18 | Aipom, Slakoth |
+  | `picnicker_karina` (applied) | 18 | Piplup, Chimchar |
+  | `bug_catcher_jack` (applied) | 19 | Beautifly, Paras, Surskit |
+  | `bug_catcher_phillip` (applied) | 19 | Dustox, Combee, Beedrill |
+  | `bug_catcher_donald` (applied) | 19 | Nincada, Volbeat |
+  | `lass_briana` (applied) | 19 | Buneary, Marill |
+  | `psychic_elijah` (applied) | 19 | Baltoy, Spoink |
+  | `psychic_lindsey` (applied) | 19 | Natu, Kadabra |
+  | `psychic_kody` (applied) | 19 | Mime Jr, Meditite |
+  | `psychic_rachael` (applied) | 19 | Chingling, Psyduck |
+  | `cheryl_eterna_forest` (applied) | 20 | Chansey, Drifloon |
+  | `fisherman_andrew` (applied) | 20 | Magikarp, Feebas, Magikarp |
+  | `fisherman_joseph` (applied) | 20 | Goldeen, Poliwag, Corphish |
+  | `fisherman_zachary` (applied) | 21 | Krabby, Finneon |
+  | `bird_keeper_alexandra` (applied) | 21 | Pidgeotto, Swablu, Noctowl |
+  | `ninja_boy_zach` (applied) | 21 | Zubat, Skorupi, Zubat |
+  | `hiker_louis` (applied) | 21 | Geodude, Slugma, Beldum |
+  | `aroma_lady_jenna` (applied) | 22 | Gloom, Ivysaur, Weepinbell |
+  | `lass_caroline` (applied) | 22 | Exeggcute, Lombre, Grovyle |
+  | `aroma_lady_angela` (applied) | 22 | Skiploom, Bayleef, Roselia |
+  | `beauty_lindsay` (applied) | 23 | Sunflora, Tangela, Roselia |
+  | `lucas_jubilife_city_...`, `dawn_jubilife_city_...` (applied) | 15 | Turtwig, Chimchar or Piplup |
+
+#### Between Gardenia and Fantina (applied, not tested in game)
+
+52 trainers under the cap of 33. Routes and caves rise from about 25 to 29, and the gym is 29-30.
+
+| Trainer | Pokemon |
+|---|---|
+| **Route 206** | |
+| `cyclist_axel` | Elekid 25, Pikachu 26 |
+| `cyclist_james` | Flaaffy 25, Ponyta 26 |
+| `cyclist_john` | Staravia 25, Farfetchd 26 |
+| `cyclist_ryan` | Growlithe 25, Luxio 26 |
+| `cyclist_megan` | Staravia 25, Swellow 26 |
+| `cyclist_nicole` | Pidgeotto 25, Doduo 25, Staravia 26 |
+| `cyclist_kayla` | Voltorb 24, Electrike 25, Pikachu 26 |
+| `cyclist_rachel` | Ponyta 25, Jolteon 26 |
+| `hiker_theodore` | Numel 26, Onix 26 |
+| **Route 207** | |
+| `youngster_austin` | Luxio 26, Lombre 26, Gligar 27 |
+| `camper_anthony` | Trapinch 26, Charmeleon 26, Monferno 27 |
+| `picnicker_lauren` | Smoochum 26, Grovyle 26, Pachirisu 27 |
+| `hiker_kevin` | Dunsparce 26, Graveler 27 |
+| `hiker_justin` | Baltoy 26, Nosepass 26, Sandslash 27 |
+| `battle_girl_helen` | Machop 26, Meditite 26, Hariyama 27 |
+| **Wayward Cave** | |
+| `camper_diego` | Nidorino 27, Aipom 28 |
+| `camper_parker` | Volbeat 27, Linoone 27, Floatzel 28 |
+| `collector_terry` | Larvitar 27, Bagon 27, Gabite 28 |
+| `ruin_maniac_gerald` | Bronzor 27, Omanyte 27, Cubone 28 |
+| `lass_cassidy` | Eevee 27, Lopunny 28 |
+| `hiker_reginald` | Graveler 27, Dugtrio 28 |
+| `hiker_lorenzo` | Aron 27, Rhyhorn 28 |
+| `picnicker_tori` | Nidorina 27, Psyduck 28 |
+| `picnicker_ana` | Furret 27, Illumise 27, Noctowl 28 |
+| `youngster_wayne` | Staravia 27, Raticate 27, Shellos 28 |
+| `mira_wayward_cave` | Togetic 27, Porygon2 27, Kadabra 28 |
+| **Route 208** | |
+| `hiker_robert` | Nosepass 27, Marowak 28 |
+| `hiker_jonathan` | Hippopotas 28, Onix 28 |
+| `black_belt_kyle` | Hitmonchan 28, Machoke 28 |
+| `aroma_lady_hannah` | Sunflora 27, Vespiquen 27, Roselia 28 |
+| `artist_william` | Smeargle 27, Mime Jr 27, Sudowoodo 28 |
+| **Hearthome Gym** | |
+| `youngster_donny` | Drifloon 29, Haunter 29 |
+| `school_kid_mackenzie` | Shuppet 29, Drifloon 29 |
+| `school_kid_chance` | Duskull 29, Marowak 29 |
+| `lass_molly` | Duskull 29, Misdreavus 30 |
+| `ace_trainer_allen` | Sableye 29, Shedinja 29, Haunter 30 |
+| `ace_trainer_catherine` | Rotom 29, Misdreavus 29, Froslass 30 |
+| **Route 212 North** | |
+| `rich_boy_jason` | Azumarill 29, Prinplup 29 |
+| `lady_melissa` | Jumpluff 28, Cherrim 29 |
+| `gentleman_jeremy` | Stantler 28, Persian 29 |
+| `socialite_reina` | Delcatty 29, Roselia 29 |
+| `policeman_bobby` | Noctowl 28, Machoke 29 |
+| `policeman_alex` | Machoke 28, Manectric 29 |
+| `policeman_dylan` | Noctowl 28, Arcanine 29 |
+| `policeman_caleb` | Machoke 28, Granbull 29 |
+| **Pokemon Center daily trainers** | |
+| `idol_grace` | Wigglytuff 27, Clefairy 27 |
+| `reporter_kinsey` | Luxio 27, Drifloon 27 |
+| `cameraman_tevin` | Machop 27, Mr Mime 27 |
+| `clown_lee` | Mime Jr 27, Spinda 27 |
+| `interviewers_roxy_and_oli` | Magnemite 27, Kirlia 27 |
+| `guitarist_arturo` | Loudred 27, Kricketune 27 |
+| `poke_kid_ariel` | Plusle 26, Minun 26, Pikachu 27 |
+
+- Sets start from Smogon's Gen 4 sets and usage data, swapped for what each Pokemon can learn by its level here.
+- `lady_melissa` is a sun team: Jumpluff sets up Sunny Day for Cherrim, so she has `AI_FLAG_WEATHER`.
+- `mira_wayward_cave` is the player's partner, so she has no moves that hit the player's Pokemon.
+- The Pokemon Center daily trainers are here because their first battle unlocks at Route 207.
+- `camper_drew` and `picnicker_cheyenne` only stand in the unused Diamond/Pearl version of the gym, so they were left alone.
+
+#### Between Fantina and Maylene (cap 39)
+
+- **Trainers between Fantina and Maylene (proposed teams, applied, not tested in game):** 43 trainers. Route trainers are
+  Lv32-35 with IVs of 10, aces and the mansion's hosts have IVs of 14-20, and gym trainers are Lv35-36 with IVs of 19-24 and chosen natures.
+  - Heracross is gone from Collector Fernando and Black Belt Jeffery (rule 12).
+  - Each of the mansion's five maids has one Pokemon with no healing or held item. The player must beat all five in exactly 5 to 9
+    turns in total, so bigger teams would make that impossible.
+  - Breeders Albert, Jennifer and Amber have four baby Pokemon each; everyone else keeps to the 1-3 above (rule 2).
+  - Twins, couples and Belle & Pa stay at one Pokemon each, as in RP.
+
+  | Area | Trainer | Level | Pokemon |
+  |---|---|---|---|
+  | Route 209 | `breeder_albert` | 32 | Tyrogue, Chingling, Mime Jr, Bonsly |
+  | Route 209 | `breeder_jennifer` | 32 | Azurill, Budew, Igglybuff, Smoochum |
+  | Route 209 | `poke_kid_danielle` | 33 | Pichu, Pikachu, Raichu |
+  | Route 209 | `cowgirl_shelley` | 33 | Stantler, Ponyta |
+  | Route 209 | `jogger_raul` | 33 | Staravia, Floatzel |
+  | Route 209 | `jogger_richard` | 33 | Manectric, Dodrio |
+  | Route 209 | `young_couple_ty_and_sue` | 33 | Volbeat, Illumise |
+  | Route 209 | `twins_emma_and_lil` | 33 | Vaporeon, Flareon |
+  | Lost Tower | `roughneck_kirby` | 33 | Clefable, Cubone |
+  | Lost Tower | `pokefan_leonard` | 33 | Pachirisu, Minun, Plusle |
+  | Lost Tower | `pokefan_rebekah` | 33 | Clefairy, Wailmer, Sudowoodo |
+  | Lost Tower | `youngster_oliver` | 33 | Whiscash, Chatot, Mothim |
+  | Lost Tower | `belle_and_pa_beth_and_bob` | 34 | Ponyta, Flaaffy |
+  | Lost Tower | `young_couple_mike_and_nat` | 34 | Murkrow, Misdreavus |
+  | Solaceon Ruins | `ruin_maniac_karl` | 34 | Baltoy, Unown, Graveler |
+  | Route 210 South | `twins_teri_and_tia` | 34 | Furret, Linoone |
+  | Route 210 South | `breeder_kahlil` | 34 | Riolu, Elekid, Munchlax |
+  | Route 210 South | `breeder_amber` | 34 | Mantyke, Magby, Togepi, Wynaut |
+  | Route 210 South | `belle_and_pa_ava_and_matt` | 34 | Tauros, Miltank |
+  | Route 210 South | `rancher_marco` | 34 | Donphan, Ponyta |
+  | Route 210 South | `jogger_wyatt` | 34 | Ledian, Electrode |
+  | Route 210 South | `collector_fernando` | 34 | Omanyte, Kecleon, Dragonair |
+  | Route 210 South | `collector_edwin` | 34 | Vespiquen, Shelgon, Munchlax |
+  | Route 210 South | `waitress_kati` | 34 | Clefable, Miltank |
+  | Route 215 | `black_belt_gregory` | 35 | Primeape, Hitmonchan |
+  | Route 215 | `black_belt_nathaniel` | 35 | Hitmontop, Croagunk, Machoke |
+  | Route 215 | `black_belt_derek` | 35 | Combusken, Hitmonlee |
+  | Route 215 | `jogger_scott` | 35 | Growlithe, Staraptor |
+  | Route 215 | `jogger_craig` | 35 | Luxray, Swellow |
+  | Route 215 | `ruin_maniac_calvin` | 35 | Kabuto, Marowak, Rampardos |
+  | Route 215 | `ace_trainer_dennis` | 35 | Gligar, Gyarados, Drifblim |
+  | Route 215 | `ace_trainer_maya` | 35 | Roserade, Lickitung, Gardevoir |
+  | Veilstone Gym | `black_belt_colby` | 35 | Meditite, Croagunk, Machoke |
+  | Veilstone Gym | `black_belt_darren` | 35 | Machoke, Breloom, Primeape |
+  | Veilstone Gym | `black_belt_rafael` | 35 | Hitmontop, Hitmonlee, Hitmonchan |
+  | Veilstone Gym | `black_belt_jeffery` | 36 | Hariyama, Poliwrath, Gallade |
+  | Pokemon Mansion | `maid_belinda` | 33 | Clefairy |
+  | Pokemon Mansion | `maid_sophie` | 33 | Jigglypuff |
+  | Pokemon Mansion | `maid_emily` | 34 | Delcatty |
+  | Pokemon Mansion | `maid_elena` | 34 | Togetic |
+  | Pokemon Mansion | `maid_clare` | 35 | Clefable |
+  | Pokemon Mansion | `rich_boy_liam` | 35 | Persian, Chansey |
+  | Pokemon Mansion | `lady_celeste` | 35 | Milotic, Chansey |
+
 ### 5. Rematches and post-game (unlocks applied; teams still to do)
 Vs. Seeker teams unlock in five steps: Route 207, Celestic Town, Spear Pillar, Champion, Stark Mountain.
 Their levels follow the cap at that point. Post-game trainers run from about 74 to 84

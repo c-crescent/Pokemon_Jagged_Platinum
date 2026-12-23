@@ -13,11 +13,26 @@
             "species": "SPECIES_CHANSEY",
             "form": 0,
             "level": 20,
-            "item": null,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_EGG_BOMB",
+                "MOVE_SECRET_POWER",
                 "MOVE_SOFTBOILED",
-                "MOVE_REFRESH"
+                "MOVE_ICE_BEAM",
+                "MOVE_HELPING_HAND"
+            ],
+            "iv_scale": 30,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DRIFLOON",
+            "form": 0,
+            "level": 20,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_OMINOUS_WIND",
+                "MOVE_AIR_CUTTER",
+                "MOVE_SHOCK_WAVE",
+                "MOVE_WILL_O_WISP"
             ],
             "iv_scale": 30,
             "ball_seal": 0
