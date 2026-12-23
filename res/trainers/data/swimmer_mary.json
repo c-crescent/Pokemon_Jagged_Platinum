@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_FINNEON",
+            "species": "SPECIES_PELIPPER",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_AIR_CUTTER",
+                "MOVE_ICE_BEAM",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PELIPPER",
+            "species": "SPECIES_LUMINEON",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_U_TURN",
+                "MOVE_ICE_BEAM",
+                "MOVE_SWEET_KISS"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WAILORD",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WATER_SPOUT",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_BODY_SLAM"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],
@@ -44,18 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "There aren’t many sea routes that\n",
-                "you can swim in Sinnoh.\r",
-                "It makes me want to take a vacation\n",
-                "in the Hoenn region.\n"
+                "Sinnoh has few sea routes. I want a\n",
+                "vacation in Hoenn.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "When I see people surfing, I don’t\n",
-                "feel jealous or anything.\r",
-                "I just simply love to swim!\r"
+                "I’m not jealous of people surfing. I\n",
+                "just love to swim!\r"
             ]
         }
     ]

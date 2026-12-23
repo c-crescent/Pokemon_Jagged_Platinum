@@ -6,22 +6,48 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
+        {
+            "species": "SPECIES_ELECTRODE",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_LIGHT_SCREEN"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
         {
             "species": "SPECIES_PORYGON2",
             "form": 0,
-            "level": 42,
-            "item": null,
+            "level": 53,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_PSYCHIC",
-                "MOVE_SIGNAL_BEAM",
+                "MOVE_TRI_ATTACK",
                 "MOVE_ICE_BEAM",
-                "MOVE_TRI_ATTACK"
+                "MOVE_THUNDERBOLT",
+                "MOVE_RECOVER"
             ],
-            "iv_scale": 0,
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DITTO",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_QUICK_POWDER",
+            "moves": [
+                "MOVE_TRANSFORM"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -43,8 +69,7 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Our boss is a scientific genius!\r",
-                "He will make the power of mythical\n",
+                "Our boss will make the power of mythical\n",
                 "Pokémon his own!\n"
             ]
         }

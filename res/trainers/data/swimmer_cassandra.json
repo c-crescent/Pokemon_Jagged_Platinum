@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_LUMINEON",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 64,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_U_TURN",
+                "MOVE_TOXIC"
+            ],
+            "iv_scale": 135,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PELIPPER",
+            "species": "SPECIES_VAPOREON",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 64,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_YAWN",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_SHADOW_BALL"
+            ],
+            "iv_scale": 144,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MILOTIC",
+            "form": 0,
+            "level": 64,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_DRAGON_PULSE",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 148,
             "ball_seal": 0
         }
     ],
@@ -30,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Did you know, I was crowned the\n",
-                "champion of a swimsuit contest!\r",
-                "So now, I’m trying to win a title\n",
-                "at a Pokémon Contest!\r"
+                "I won a swimsuit contest! Now I want to\n",
+                "win a Pokémon Contest!\r"
             ]
         },
         {
@@ -46,19 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I shouldn’t be worried about what bikini\n",
-                "to wear.\r",
-                "The first thing to do is consider what\n",
-                "Pokémon I should be using!\n"
+                "I should worry about my Pokémon, not\n",
+                "my bikini!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m so wonderful, I won a swimsuit\n",
-                "contest.\r",
-                "I’m going to take you on so that I can\n",
-                "win a Pokémon Contest!\r"
+                "I won a swimsuit contest. A Pokémon\n",
+                "Contest is next!\r"
             ]
         }
     ]

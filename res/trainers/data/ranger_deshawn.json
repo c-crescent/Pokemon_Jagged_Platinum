@@ -12,28 +12,57 @@
         {
             "species": "SPECIES_SPINDA",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_DIZZY_PUNCH",
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CARNIVINE",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_POWER_WHIP",
+                "MOVE_KNOCK_OFF",
+                "MOVE_RETURN"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_KECLEON",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_KNOCK_OFF",
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GRANBULL",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 78,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_CRUNCH",
+                "MOVE_THUNDER_PUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
@@ -41,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I work to protect beautiful, natural\n",
-                "environments.\r",
-                "My Pokémon are my constant\n",
-                "companions while I work.\r"
+                "My Pokémon and I protect beautiful\n",
+                "nature.\r"
             ]
         },
         {
@@ -64,10 +91,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m on patrol in pristine nature\n",
-                "with my Pokémon like usual.\r",
-                "Come to think of it, you’re always\n",
-                "with Pokémon, too.\r"
+                "I’m on patrol with my Pokémon. You’re\n",
+                "always with yours, too.\r"
             ]
         }
     ]

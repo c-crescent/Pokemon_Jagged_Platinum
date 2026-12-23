@@ -727,7 +727,6 @@ BattleTower_SelectAndValidatePokemonMultiChallenge:
     GoToIfEq VAR_RESULT, 0, BattleTower_ClearCommunicationAndEnd
     CallBattleTowerFunction BT_FUNC_SET_RNG_SEEDS, 0, VAR_RESULT
     CallBattleTowerFunction BT_FUNC_PICK_OPPONENT_TRAINERS, 0, 0
-    Message BattleTower_Text_ShowYouToBattleSalon
     GoTo BattleTower_EnterBattleRoom
     End
 

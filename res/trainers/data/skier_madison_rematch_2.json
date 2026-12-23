@@ -3,17 +3,65 @@
     "class": "TRAINER_CLASS_SKIER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_FROSLASS",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_BLIZZARD",
+                "MOVE_SHADOW_BALL",
+                "MOVE_DESTINY_BOND"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GLACEON",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_CHOICE_SPECS",
+            "moves": [
+                "MOVE_BLIZZARD",
+                "MOVE_ICE_BEAM",
+                "MOVE_SHADOW_BALL",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LAPRAS",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_BLIZZARD",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_SHARD"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_JYNX",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_LOVELY_KISS",
+                "MOVE_BLIZZARD",
+                "MOVE_PSYCHIC",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],
@@ -21,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You really must like snow.\r",
-                "After all, if you didn’t, I doubt that\n",
-                "you’d come here so often!\r"
+                "You come here so often, you must really\n",
+                "like snow!\r"
             ]
         },
         {

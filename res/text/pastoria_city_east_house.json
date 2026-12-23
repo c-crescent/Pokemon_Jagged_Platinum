@@ -4,20 +4,15 @@
     {
       "id": "PastoriaCityEastHouse_Text_MoveManiacIntro",
       "en_US": [
-        "Everyone calls me the Pokémon\n",
-        "Move Maniac. I prefer Move Tutor.\r",
-        "I know every move that Pokémon learn\n",
-        "while they’re leveling up, and I can\f",
-        "teach Pokémon those moves.\r",
-        "I can teach a move to a Pokémon\n",
-        "of yours if you’d like. Free of charge!\r"
+        "I’m the Move Tutor. I teach level-up\n",
+        "moves for free!\r"
       ]
     },
     {
       "id": "PastoriaCityEastHouse_Text_WantMeToTeachAMove",
       "en_US": [
-        "Let me guess, you want me to teach\n",
-        "one of your Pokémon a move?\r"
+        "Want me to teach one of your Pokémon a\n",
+        "move?\r"
       ]
     },
     {
@@ -38,18 +33,13 @@
     {
       "id": "PastoriaCityEastHouse_Text_NoMovesToTeach",
       "en_US": [
-        "Sorry...\r",
-        "There isn’t any move I can teach\n",
-        "that Pokémon."
+        "Sorry... There isn’t any move I can\n",
+        "teach that Pokémon."
       ]
     },
     {
       "id": "PastoriaCityEastHouse_Text_EggsCantLearnMoves",
-      "en_US": [
-        "Hunh?\r",
-        "Don’t you think it’d be tough for\n",
-        "an Egg to learn a move?"
-      ]
+      "en_US": "Hunh? An Egg can’t learn a move!"
     },
     {
       "id": "PastoriaCityEastHouse_Text_Dummy7",
@@ -89,20 +79,13 @@
     },
     {
       "id": "PastoriaCityEastHouse_Text_MoveTaught",
-      "en_US": [
-        "There we go!\r",
-        "If any of your Pokémon needs to learn a\n",
-        "move, come back anytime."
-      ]
+      "en_US": "There we go! Come back anytime."
     },
     {
       "id": "PastoriaCityEastHouse_Text_NewspaperErrands",
       "en_US": [
-        "I often go to Solaceon Town for my big\n",
-        "brother.\r",
-        "The newspaper there pays me for\n",
-        "running errands. Heart Scales sell\f",
-        "for a lot of money!"
+        "I run errands for the newspaper in\n",
+        "Solaceon Town. Heart Scales sell well!"
       ]
     }
   ]

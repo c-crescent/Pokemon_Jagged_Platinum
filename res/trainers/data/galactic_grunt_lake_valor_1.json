@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_GOLBAT",
+            "species": "SPECIES_ARBOK",
             "form": 0,
-            "level": 37,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 49,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_CRUNCH",
+                "MOVE_FIRE_FANG",
+                "MOVE_GLARE"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SHARPEDO",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_CRUNCH",
+                "MOVE_AVALANCHE",
+                "MOVE_PROTECT"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GYARADOS",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_STONE_EDGE",
+                "MOVE_AVALANCHE",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -35,14 +69,10 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "But so what?\n",
-                "You aim to take us all on?\r",
-                "Dream on!\n",
-                "Team Galactic is huge in number.\r",
-                "Even as we speak, other members should\n",
-                "be near Twinleaf Town.\r",
-                "That’s right, they’re on the way to\n",
-                "Lake Verity!\n"
+                "Dream on! Team Galactic is huge in\n",
+                "number.\r",
+                "Our other members are already on the\n",
+                "way to Lake Verity!\n"
             ]
         }
     ]

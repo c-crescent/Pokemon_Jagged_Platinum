@@ -10,22 +10,68 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GABITE",
+            "species": "SPECIES_ALTARIA",
             "form": 0,
-            "level": 46,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
-            "ball_seal": 17
+            "level": 57,
+            "item": "ITEM_YACHE_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_OUTRAGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLYGON",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_YACHE_BERRY",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_OUTRAGE",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DRAGONITE",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_OUTRAGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_FIRE_PUNCH"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GARCHOMP",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_YACHE_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_OUTRAGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_FIRE_FANG"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
         }
     ],
     "messages": [
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You again?\r",
-                "You must really like that dragon\n",
-                "Pokémon I use.\r"
+                "You again? You must really like my\n",
+                "dragon Pokémon.\r"
             ]
         },
         {

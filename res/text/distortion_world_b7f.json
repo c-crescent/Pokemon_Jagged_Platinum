@@ -3,10 +3,7 @@
   "messages": [
     {
       "id": "DistortionWorldB7F_Text_GiratinaIsUpAhead",
-      "en_US": [
-        "Cynthia: This is it...\n",
-        "GIRATINA is up ahead.\r"
-      ]
+      "en_US": "Cynthia: GIRATINA is up ahead.\r"
     },
     {
       "id": "DistortionWorldB7F_Text_YouWereAlreadyHere",
@@ -15,12 +12,8 @@
     {
       "id": "DistortionWorldB7F_Text_WhyChangeTheWorld",
       "en_US": [
-        "Cynthia: Why do you seek to change the\n",
-        "world?\r",
-        "If you hate our world, you should just\n",
-        "go off somewhere alone.\r",
-        "Find somewhere where you can live\n",
-        "without seeing others.\r"
+        "Cynthia: If you hate our world, just go\n",
+        "live alone somewhere!\r"
       ]
     },
     {
@@ -33,60 +26,34 @@
     {
       "id": "DistortionWorldB7F_Text_ThatIsMyJustice",
       "en_US": [
-        "Cyrus: Why should I run and hide from\n",
-        "the world and have to wait quietly?\r",
-        "My aim is to rid our world of the vague\n",
-        "and incomplete thing we call spirit.\r",
-        "By freeing ourselves of that, our\n",
-        "world can be made complete.\r",
-        "That is my justice!\n",
-        "No one can interfere!"
+        "Cyrus: Why should I hide? I will rid the\n",
+        "world of spirit.\r",
+        "That is my justice! No one can\n",
+        "interfere!"
       ]
     },
     {
       "id": "DistortionWorldB7F_Text_IWontLose",
       "en_US": [
-        "Cyrus: I won’t lose!\r",
-        "Not to that shadowy Pokémon!\n",
-        "Not in any worthless world!\r"
+        "Cyrus: I won’t lose! Not in any\n",
+        "worthless world!\r"
       ]
     },
     {
       "id": "DistortionWorldB7F_Text_YoullDestroyThisWorld",
       "en_US": [
-        "Cyrus: ...Don’t think that you can\n",
-        "defeat or capture that Pokémon.\r",
-        "This bizarre world is none other than\n",
-        "that Pokémon itself!\r",
-        "Capturing it or defeating it will make\n",
-        "this world disappear!\r",
-        "Very well!\n",
-        "Do what you will!\r",
-        "Rather than repairing the world, you’re\n",
-        "going to destroy it for me!\r",
-        "Do it.\n",
-        "You inherit my legacy.\r"
+        "Cyrus: ...Defeat or capture that\n",
+        "Pokémon, and this world will disappear!\r",
+        "You’ll destroy it for me! Do it.\r"
       ]
     },
     {
       "id": "DistortionWorldB7F_Text_DontBelieveHisLies",
       "en_US": [
-        "Cynthia: Don’t believe his lies.\r",
-        "It’s not possible that a Pokémon can\n",
-        "make the world disappear.\r",
-        "The world awaited your birth.\n",
-        "Not only yours, either.\r",
-        "The Pokémon with you.\n",
-        "The people close to you.\r",
-        "All the Pokémon and people were born\n",
-        "because they have a part in the world.\r",
-        "I’m convinced of that.\r",
-        "GIRATINA won’t go out of existence.\n",
-        "This Distortion World won’t disappear.\f",
-        "Our world won’t disappear, either.\r",
-        "Let’s go meet GIRATINA.\r",
-        "...Oops. I should do something about\n",
-        "your hardworking Pokémon first.\r"
+        "Cynthia: Don’t believe his lies. Neither\n",
+        "world will disappear.\r",
+        "First, let me take care of your\n",
+        "Pokémon.\r"
       ]
     },
     {
@@ -103,21 +70,11 @@
     {
       "id": "DistortionWorldB7F_Text_GiratinaIsEnraged",
       "en_US": [
-        "Cynthia: GIRATINA is enraged because\n",
-        "the two worlds are endangered.\r",
-        "It has merged the Distortion World and\n",
-        "our world at the Spear Pillar.\r",
-        "That’s why both worlds are becoming\n",
-        "distorted.\r",
-        "But there’s nothing to fear.\r",
-        "You can defeat GIRATINA and show the\n",
-        "tight bond you share with your Pokémon.\r",
-        "Or you can demonstrate how much you\n",
-        "want it to join you.\r",
-        "If you succeed in doing either,\n",
-        "GIRATINA will understand.\r",
-        "The distortion of the two worlds will\n",
-        "stop!"
+        "Cynthia: GIRATINA is enraged. It\n",
+        "merged the two worlds.\r",
+        "Defeat it or catch it, and it will\n",
+        "understand.\r",
+        "The distortion will stop!"
       ]
     },
     {

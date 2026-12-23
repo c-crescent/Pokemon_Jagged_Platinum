@@ -4,35 +4,36 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MACHOP",
+            "species": "SPECIES_PRIMEAPE",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 35,
+            "item": "ITEM_BLACK_BELT",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_U_TURN",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOP",
+            "species": "SPECIES_HITMONCHAN",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_MACHOP",
-            "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 35,
+            "item": "ITEM_BLACK_BELT",
+            "moves": [
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_MACH_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_THUNDER_PUNCH"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -40,10 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You come along with your heart\n",
-                "pounding!\r",
-                "You think you can win like that?!\n",
-                "Hiyah!\r"
+                "Your heart’s pounding! You can’t win\n",
+                "like that! Hiyah!\r"
             ]
         },
         {
@@ -53,10 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If I lose here, I wouldn’t stand a\n",
-                "chance at the Battle Frontier.\r",
-                "Not against those hard-core pros,\n",
-                "I wouldn’t!\n"
+                "If I lose here, the Battle Frontier’s\n",
+                "pros would crush me!\n"
             ]
         },
         {

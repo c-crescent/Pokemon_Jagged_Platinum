@@ -3,22 +3,52 @@
     "class": "TRAINER_CLASS_TUBER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_BIBAREL",
             "form": 0,
-            "level": 32,
-            "item": null,
+            "level": 41,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_WATER_GUN",
-                "MOVE_ROLLOUT",
-                "MOVE_HYPER_FANG",
-                "MOVE_YAWN"
+                "MOVE_CURSE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_RETURN",
+                "MOVE_QUICK_ATTACK"
             ],
-            "iv_scale": 10,
+            "iv_scale": 201,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WARTORTLE",
+            "form": 0,
+            "level": 41,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 179,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SEALEO",
+            "form": 0,
+            "level": 41,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_YAWN",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 190,
             "ball_seal": 0
         }
     ],
@@ -26,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My body isn’t the only thing I\n",
-                "work on toughening up here.\r",
-                "I also work on my Pokémon and my\n",
-                "spirit!\r"
+                "I toughen up my body, my Pokémon, and\n",
+                "my spirit here!\r"
             ]
         },
         {
@@ -42,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Maybe I’ll do like Wake,\r",
-                "I mean, Crasher Wake, and wear\n",
-                "the same kind of mask.\n"
+                "Maybe I’ll wear the same kind of mask\n",
+                "as Crasher Wake.\n"
             ]
         }
     ]

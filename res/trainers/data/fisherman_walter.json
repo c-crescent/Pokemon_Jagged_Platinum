@@ -3,20 +3,52 @@
     "class": "TRAINER_CLASS_FISHERMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_SEAKING",
+            "form": 0,
+            "level": 41,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_POISON_JAB",
+                "MOVE_ICE_BEAM",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 186,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LANTURN",
+            "form": 0,
+            "level": 41,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 190,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_WHISCASH",
             "form": 0,
-            "level": 33,
-            "item": null,
+            "level": 41,
+            "item": "ITEM_RINDO_BERRY",
             "moves": [
-                "MOVE_WATER_PULSE",
-                "MOVE_MAGNITUDE"
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
             ],
-            "iv_scale": 10,
+            "iv_scale": 191,
             "ball_seal": 0
         }
     ],
@@ -38,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The water rising and falling is tricky,\n",
-                "but don’t let it annoy you.\r",
-                "If you lose sight of yourself, that’s\n",
-                "when you’re set to lose.\n"
+                "The rising and falling water is tricky.\n",
+                "Keep your cool.\n"
             ]
         }
     ]

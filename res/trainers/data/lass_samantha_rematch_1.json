@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BUDEW",
+            "species": "SPECIES_LUXIO",
             "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDER_FANG",
+                "MOVE_BITE",
+                "MOVE_ICE_FANG",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ROSELIA",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WEEPINBELL",
+            "form": 0,
+            "level": 28,
+            "item": "ITEM_MIRACLE_SEED",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -21,9 +55,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, thank you for that last battle.\r",
-                "May I please trouble you for\n",
-                "another one?\r"
+                "Thank you for that last battle. May I\n",
+                "have another?\r"
             ]
         },
         {

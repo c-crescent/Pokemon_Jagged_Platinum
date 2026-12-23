@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_COLLECTOR",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_PORYGON",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_RECOVER",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LAPRAS",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         }
     ],
@@ -32,19 +52,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "If you’re trying to find the Pokémon\n",
-                "you want, you need to go everywhere!\r",
-                "Not just east and west, either.\n",
-                "South and north are important, too!"
+                "To find the Pokémon you want, go\n",
+                "everywhere!"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "For my favorite Pokémon, I’ll go\n",
-                "east, west, or any which way!\r",
-                "...Saying that, I’ve been wandering\n",
-                "around here all this time.\r"
+                "I’ll go anywhere for my favorite\n",
+                "Pokémon! ...But I’m still here.\r"
             ]
         }
     ]

@@ -4,26 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_HERACROSS",
+            "species": "SPECIES_TOXICROAK",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 74,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_CROSS_CHOP",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 74,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_WATERFALL",
+                "MOVE_BRICK_BREAK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MACHAMP",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 74,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_DYNAMIC_PUNCH",
+                "MOVE_STONE_EDGE",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
@@ -45,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’ll forget that we lost!\r",
-                "...Wait, if I did that, we’d never\n",
-                "learn from our mistakes...\n"
+                "I’ll forget that we lost! ...But then\n",
+                "we’d never learn...\n"
             ]
         }
     ]

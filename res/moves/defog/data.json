@@ -1,11 +1,10 @@
 {
     "name": "Defog",
     "description": [
-        "Lowers evasion, and\n",
-        "clears hazards on\n",
-        "both sides, the foe’s\n",
-        "screens, Mist and\n",
-        "Safeguard, and fog."
+        "Obstacles are moved,\n",
+        "reducing the foe’s\n",
+        "evasion stat. It also\n",
+        "blows away hazards."
     ],
     "class": "CLASS_STATUS",
     "type": "TYPE_FLYING",

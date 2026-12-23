@@ -4,15 +4,10 @@
     {
       "id": "FloaromaTownMiddleHouse_Text_FloaromaTownWasBarren",
       "en_US": [
-        "Floaroma Town was a barren, desolate\n",
-        "hill long ago, avoided even by Pokémon.\r",
-        "People started planting flowers on it\n",
-        "because it was such a sad place.\r",
-        "But nothing would grow...\n",
-        "People didn’t know what to do...\r",
-        "And then one day, someone expressed\n",
-        "thanks for the blessings of nature.\r",
-        "Then, the whole hill burst into bloom."
+        "This was once a barren hill where\n",
+        "nothing would grow.\r",
+        "Then someone thanked nature, and the\n",
+        "whole hill bloomed."
       ]
     },
     {
@@ -25,8 +20,8 @@
     {
       "id": "FloaromaTownMiddleHouse_Text_HeresTMForPluck",
       "en_US": [
-        "Yes! You agreed!\n",
-        "Here’s the TM for the move Pluck!\r"
+        "Yes! Here’s the TM for the move\n",
+        "Pluck!\r"
       ]
     },
     {
@@ -39,9 +34,7 @@
     {
       "id": "FloaromaTownMiddleHouse_Text_UsingPluckEatsBerry",
       "en_US": [
-        "When a Pokémon uses Pluck, it eats\n",
-        "a Berry held by its foe in battle.\r",
-        "I like how it steals a Berry.\n",
+        "Pluck eats the Berry held by the foe.\n",
         "It’s so cute!"
       ]
     },

@@ -70,8 +70,39 @@ CanalaveGym_ByronCannotGiveTM91:
 
 CanalaveGym_ByronAfterBadge:
     GoToIfUnset FLAG_RECEIVED_BYRON_TM91, CanalaveGym_ByronTryGiveTM91
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, CanalaveGym_ByronRematch
+    GoTo CanalaveGym_ByronAfterBadgeMessage
+    End
+
+CanalaveGym_ByronAfterBadgeMessage:
     BufferRivalName 1
     Message CanalaveGym_Text_ByronAfterBadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+CanalaveGym_ByronRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_BYRON, CanalaveGym_ByronAfterBadgeMessage
+    Message CanalaveGym_Text_ByronRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, CanalaveGym_ByronRematchDeclined
+    Message CanalaveGym_Text_ByronRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_BYRON_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, CanalaveGym_Lostbattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_BYRON
+    SetTrainerFlag TRAINER_LEADER_BYRON_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message CanalaveGym_Text_ByronRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+CanalaveGym_ByronRematchDeclined:
+    Message CanalaveGym_Text_ByronRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

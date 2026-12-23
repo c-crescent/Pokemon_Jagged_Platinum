@@ -4,6 +4,7 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
@@ -11,29 +12,43 @@
         {
             "species": "SPECIES_MR_MIME",
             "form": 0,
-            "level": 54,
-            "item": null,
+            "level": 74,
+            "item": "ITEM_LIGHT_CLAY",
             "moves": [
-                "MOVE_PSYCHIC",
                 "MOVE_REFLECT",
                 "MOVE_LIGHT_SCREEN",
-                "MOVE_DRAIN_PUNCH"
+                "MOVE_PSYCHIC",
+                "MOVE_THUNDERBOLT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HYPNO",
+            "form": 0,
+            "level": 74,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_PSYCHIC",
+                "MOVE_SHADOW_BALL",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MISMAGIUS",
             "form": 0,
-            "level": 54,
-            "item": null,
+            "level": 74,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
+                "MOVE_CALM_MIND",
                 "MOVE_SHADOW_BALL",
-                "MOVE_MAGICAL_LEAF",
-                "MOVE_AERIAL_ACE",
-                "MOVE_SHOCK_WAVE"
+                "MOVE_THUNDERBOLT",
+                "MOVE_ENERGY_BALL"
             ],
-            "iv_scale": 0,
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
@@ -55,13 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "What can psychic power be used for?\r",
-                "Well, one mustn’t use it for committing\n",
-                "crimes.\r",
-                "But, I don’t use it for doing good,\n",
-                "either.\r",
-                "Using psychic power leaves me too worn\n",
-                "out!\n"
+                "I don’t use psychic power for crime or\n",
+                "for good. It’s too tiring!\n"
             ]
         }
     ]

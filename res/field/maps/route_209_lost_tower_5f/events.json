@@ -30,6 +30,21 @@
             "x": 8,
             "z": 9,
             "y": 0
+        },
+        {
+            "id": "LOCALID_HO_OH",
+            "graphics_id": "OBJ_EVENT_GFX_HO_OH",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_ROUTE_209_LOST_TOWER_5F_HO_OH",
+            "script": "Route209LostTower5F_HoOh",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 7,
+            "z": 6,
+            "y": 0
         }
     ],
     "warp_events": [

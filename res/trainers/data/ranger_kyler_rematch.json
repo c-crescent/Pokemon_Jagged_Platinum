@@ -10,30 +10,73 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ZANGOOSE",
+            "species": "SPECIES_EXEGGUTOR",
             "form": 0,
-            "level": 58,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 85,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEAF_STORM",
+                "MOVE_PSYCHIC",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 190,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_EXEGGUTOR",
+            "species": "SPECIES_ZANGOOSE",
             "form": 0,
-            "level": 60,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 85,
+            "item": "ITEM_TOXIC_ORB",
+            "moves": [
+                "MOVE_FACADE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 190,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_POLIWRATH",
             "form": 0,
-            "level": 62,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_WATERFALL",
+                "MOVE_BRICK_BREAK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 190,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_STEELIX",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTHQUAKE",
+                "MOVE_IRON_TAIL",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 190,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_EMPOLEON",
+            "form": 0,
+            "level": 86,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_AGILITY",
+                "MOVE_HYDRO_PUMP",
+                "MOVE_ICE_BEAM",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 190,
             "ball_seal": 0
         }
     ],
@@ -41,9 +84,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Do you remember my slogan?\n",
-                "People! Nature! Pokémon!\r",
-                "That’s right. Harmony is essential!\r"
+                "Remember? People! Nature! Pokémon!\n",
+                "Harmony is essential!\r"
             ]
         },
         {

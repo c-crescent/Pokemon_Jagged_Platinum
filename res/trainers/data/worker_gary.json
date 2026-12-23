@@ -3,20 +3,80 @@
     "class": "TRAINER_CLASS_WORKER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_BRONZOR",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_HYPNOSIS",
+                "MOVE_GYRO_BALL"
+            ],
+            "iv_scale": 183,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SHIELDON",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_TAUNT",
+                "MOVE_STONE_EDGE",
+                "MOVE_IRON_TAIL"
+            ],
+            "iv_scale": 204,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MAGNEMITE",
             "form": 0,
-            "level": 37,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_MAGNET",
             "moves": [
-                "MOVE_SPARK",
-                "MOVE_MAGNET_BOMB"
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_EXPLOSION"
             ],
-            "iv_scale": 10,
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ARON",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_MUSCLE_BAND",
+            "moves": [
+                "MOVE_ROCK_POLISH",
+                "MOVE_IRON_TAIL",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 211,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BELDUM",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_IRON_HEAD",
+                "MOVE_TAKE_DOWN",
+                "MOVE_IRON_DEFENSE"
+            ],
+            "iv_scale": 190,
             "ball_seal": 0
         }
     ],
@@ -24,10 +84,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A Pokémon Gym isn’t only about seeing\n",
-                "how tough your Pokémon happen to be.\r",
-                "It’s so much deeper than just that.\n",
-                "It’s a test of you as a person.\r"
+                "A Pokémon Gym tests you as a person,\n",
+                "too.\r"
             ]
         },
         {
@@ -37,9 +95,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I get to work all day with my\n",
-                "Pokémon, and even battle sometimes.\r",
-                "I get all the fun I need every day!"
+                "I work all day with my Pokémon. It’s all\n",
+                "the fun I need!"
             ]
         }
     ]

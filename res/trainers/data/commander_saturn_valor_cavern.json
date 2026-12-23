@@ -7,48 +7,90 @@
         "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_GOLBAT",
+            "species": "SPECIES_POLITOED",
             "form": 0,
-            "level": 38,
-            "item": "ITEM_NONE",
+            "level": 53,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_AIR_CUTTER",
-                "MOVE_BITE",
-                "MOVE_TOXIC",
-                "MOVE_SUPERSONIC"
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_HYPNOSIS",
+                "MOVE_HELPING_HAND"
             ],
-            "iv_scale": 200,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_BRONZOR",
-            "form": 0,
-            "level": 38,
-            "item": "ITEM_NONE",
-            "moves": [
-                "MOVE_GYRO_BALL",
-                "MOVE_SHADOW_BALL",
-                "MOVE_ROCK_TOMB",
-                "MOVE_IRON_DEFENSE"
-            ],
-            "iv_scale": 200,
+            "iv_scale": 247,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_TOXICROAK",
             "form": 0,
-            "level": 40,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 53,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 229,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TENTACRUEL",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_TOXIC_SPIKES",
+                "MOVE_HYDRO_PUMP",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 244,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CRAWDAUNT",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_CRABHAMMER",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SUPERPOWER",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 220,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_QWILFISH",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_POISON_JAB",
+                "MOVE_TAUNT",
+                "MOVE_DESTINY_BOND"
+            ],
+            "iv_scale": 242,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SEVIPER",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
                 "MOVE_POISON_JAB",
-                "MOVE_REVENGE",
-                "MOVE_MUD_BOMB",
-                "MOVE_FAINT_ATTACK"
+                "MOVE_DRAGON_CLAW",
+                "MOVE_AQUA_TAIL",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 200,
+            "iv_scale": 226,
             "ball_seal": 0
         }
     ],

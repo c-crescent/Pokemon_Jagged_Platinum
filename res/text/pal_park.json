@@ -5,18 +5,12 @@
       "id": "PalPark_Text_RetireWithoutAllPokemon",
       "en_US": [
         "You haven’t caught all your\n",
-        "Pokémon yet, but...\r",
-        "Would you like to retire from your\n",
-        "Catching Show?"
+        "Pokémon yet. Retire anyway?"
       ]
     },
     {
       "id": "PalPark_Text_ImDisappointed",
-      "en_US": [
-        "I see...\r",
-        "I’m disappointed that you dropped\n",
-        "out. Make up for it next time!\r"
-      ]
+      "en_US": "I see... Make up for it next time!\r"
     },
     {
       "id": "PalPark_Text_ThatTheSpirit_Male",
@@ -39,10 +33,8 @@
     {
       "id": "PalPark_Text_DingDongCongratulations",
       "en_US": [
-        "Ding-dong!\n",
-        "Congratulations!\r",
-        "{STRVAR_1 3, 0, 0} has successfully\n",
-        "caught the stocked Pokémon!\r"
+        "Ding-dong! {STRVAR_1 3, 0, 0} caught all\n",
+        "the Pokémon! Congratulations!\r"
       ]
     },
     {

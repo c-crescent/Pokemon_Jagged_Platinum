@@ -4,17 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_HARIYAMA",
             "form": 0,
-            "level": 40,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 51,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 136,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 51,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_WATERFALL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 131,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MACHAMP",
+            "form": 0,
+            "level": 51,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DYNAMIC_PUNCH",
+                "MOVE_STONE_EDGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 125,
             "ball_seal": 0
         }
     ],

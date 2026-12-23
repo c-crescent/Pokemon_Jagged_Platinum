@@ -4,9 +4,8 @@
     {
       "id": "JubilifeTVElevator_Text_Hello",
       "en_US": [
-        "Hello, thank you for taking the time\n",
-        "out of your busy day to visit us.\r",
-        "To which floor may I take you?"
+        "Hello! To which floor may I take\n",
+        "you?"
       ]
     },
     {
@@ -15,17 +14,11 @@
     },
     {
       "id": "JubilifeTVElevator_Text_GoingUp",
-      "en_US": [
-        "Certainly.\n",
-        "Elevator going up.\r"
-      ]
+      "en_US": "Elevator going up.\r"
     },
     {
       "id": "JubilifeTVElevator_Text_GoingDown",
-      "en_US": [
-        "Certainly.\n",
-        "Elevator going down.\r"
-      ]
+      "en_US": "Elevator going down.\r"
     },
     {
       "id": "JubilifeTVElevator_Text_SameFloor",

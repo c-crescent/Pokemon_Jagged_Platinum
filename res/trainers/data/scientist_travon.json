@@ -6,17 +6,35 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
+        {
+            "species": "SPECIES_MAGNEMITE",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SHOCK_WAVE",
+                "MOVE_FLASH_CANNON",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_LIGHT_SCREEN"
+            ],
+            "iv_scale": 20,
+            "ball_seal": 0
+        },
         {
             "species": "SPECIES_KADABRA",
             "form": 0,
-            "level": 20,
-            "item": null,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_CONFUSION"
+                "MOVE_PSYCHIC",
+                "MOVE_SHOCK_WAVE",
+                "MOVE_REFLECT",
+                "MOVE_DISABLE"
             ],
             "iv_scale": 20,
             "ball_seal": 0
@@ -26,10 +44,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our mission is to implement our\n",
-                "operations without question.\r",
-                "It is all for the new world order\n",
-                "that our boss will lead!\r"
+                "We follow orders for our boss’s new\n",
+                "world!\r"
             ]
         },
         {
@@ -39,12 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m willing to do anything to get ahead\n",
-                "in Team Galactic.\r",
-                "One day you’ll see what we are all\n",
-                "about.\r",
-                "It’s wonder, compassion, splendor,\n",
-                "humor, power, awe, and tragedy!\n"
+                "I’ll do anything to get ahead. One day,\n",
+                "you’ll see what we’re about!\n"
             ]
         }
     ]

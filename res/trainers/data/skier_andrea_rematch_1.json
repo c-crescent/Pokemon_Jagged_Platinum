@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_SKIER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_CLOYSTER",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_ICICLE_SPEAR",
+                "MOVE_SPIKE_CANNON",
+                "MOVE_ICE_SHARD"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_ABOMASNOW",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WOOD_HAMMER",
+                "MOVE_BLIZZARD",
+                "MOVE_ICE_SHARD",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FROSLASS",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_BLIZZARD",
+                "MOVE_SHADOW_BALL",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

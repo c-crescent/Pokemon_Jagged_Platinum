@@ -4,21 +4,15 @@
     {
       "id": "PastoriaCityPokecenter1F_Text_GreatMarshIsVast",
       "en_US": [
-        "The Great Marsh is vast!\n",
-        "How vast is it, you ask?\r",
-        "Take a look from the Observatory\n",
-        "and you can see for yourself!"
+        "See how vast the Great Marsh is from\n",
+        "the Observatory!"
       ]
     },
     {
       "id": "PastoriaCityPokecenter1F_Text_GreatMarshWasSea",
       "en_US": [
-        "Pastoria’s Great Marsh was once\n",
-        "a part of the sea.\r",
-        "The seawater drained slowly away over\n",
-        "time, leaving the huge marshland.\r",
-        "That’s why they say there are rare\n",
-        "Pokémon that you can only see here."
+        "The Great Marsh used to be sea, so its\n",
+        "Pokémon are rare."
       ]
     },
     {
@@ -45,10 +39,8 @@
     {
       "id": "PastoriaCityPokecenter1F_Text_GracePostBattle_Unused",
       "en_US": [
-        "Well, that’s me and my Pokémon!\n",
-        "I hope you’ll support us!\r",
-        "Just so you know, our latest single is\n",
-        "titled “Jigglin’ Pokémon Wub”!"
+        "I hope you’ll support us! Our latest\n",
+        "single is “Jigglin’ Pokémon Wub”!"
       ]
     },
     {
@@ -103,9 +95,8 @@
     {
       "id": "PastoriaCityPokecenter1F_Text_ArturoPostBattle_Unused",
       "en_US": [
-        "Rock is about your spirit!\n",
-        "Battling is about spirit, too!\f",
-        "That’s why a battle is rock!"
+        "Rock is about spirit, like battling! So\n",
+        "a battle is rock!"
       ]
     }
   ]

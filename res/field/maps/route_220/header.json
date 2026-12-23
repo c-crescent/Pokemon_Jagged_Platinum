@@ -2,7 +2,7 @@
   "areaData": "area_data_006",
   "mapGroup": "TownsAndRoutes",
   "locationName": "LocationNames_Text_Route220",
-  "textBank": "TEXT_BANK_JUBILIFE_CITY",
+  "textBank": "TEXT_BANK_ROUTE_220",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
   "weather": "OVERWORLD_WEATHER_CLEAR",
   "cameraType": "CAMERA_TYPE_DEFAULT",

@@ -8,29 +8,13 @@
     {
       "id": "Route201_Text_LetsGetMoving",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: All right!\n",
-        "Let’s get moving to Prof. Rowan’s lab.\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_IveGotAnIdea",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...\n",
-        "...\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_JustKeepDashing",
-      "en_US": [
-        "OK, stick with me!\r"
+        "{STRVAR_1 3, 0, 0}: All right! Let’s get to\n",
+        "Prof. Rowan’s lab.\r"
       ]
     },
     {
       "id": "Route201_Text_HereGoes",
-      "en_US": [
-        "OK, here goes!\r",
-        "On your marks...\r"
-      ]
+      "en_US": "OK, here goes!\r"
     },
     {
       "id": "Route201_Text_HoldIt",
@@ -39,82 +23,35 @@
     {
       "id": "Route201_Text_YouHaveNoPokemon",
       "en_US": [
-        "Professor: You two don’t seem to have\n",
-        "any Pokémon between you?\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_RivalEllipsis",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...\n",
-        "...\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_ProfessorEllipsis",
-      "en_US": [
-        "Professor: ...\n",
-        "...\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_ThisIsProfRowan",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}.\n",
-        "This old guy...\r"
+        "Professor: Neither of you has a\n",
+        "Pokémon?\r"
       ]
     },
     {
       "id": "Route201_Text_HmmWhatToDo",
-      "en_US": [
-        "Professor: ...\n",
-        "...\r"
-      ]
+      "en_US": "Professor: ...\r"
     },
     {
       "id": "Route201_Text_YouLovePokemonDoYou",
-      "en_US": [
-        "You two.\n",
-        "You truly love Pokémon, do you?"
-      ]
+      "en_US": "Do you truly love Pokémon?"
     },
     {
       "id": "Route201_Text_YoureNotMakingSense",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Whoa, hold up!\n",
-        "You’re not making any sense here!\r"
+        "{STRVAR_1 3, 0, 0}: Whoa, you’re not making any\n",
+        "sense!\r"
       ]
     },
     {
       "id": "Route201_Text_IDidntCatchThat",
       "en_US": [
-        "Professor: Er-hem!\r",
-        "I didn’t quite catch that, so I will\n",
-        "ask you again.\r",
-        "You two.\n",
-        "You truly love Pokémon, do you?"
+        "Professor: Er-hem! Do you truly love\n",
+        "Pokémon?"
       ]
     },
     {
       "id": "Route201_Text_ILovePokemonToo",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: Me, too!\n",
-        "I love Pokémon, too!\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_IWillAskOnceAgain",
-      "en_US": [
-        "Professor: I will ask you once again.\r",
-        "You two.\n",
-        "You truly love Pokémon, do you?\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_TheAnswerWillNeverChange",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: What?!\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: Me, too! I love Pokémon!\r"
     },
     {
       "id": "Route201_Text_RightPlayer",
@@ -122,177 +59,122 @@
     },
     {
       "id": "Route201_Text_ThatJokesGettingOld",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...\n",
-        "That joke’s getting old!\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: That joke’s getting old!\r"
     },
     {
       "id": "Route201_Text_ItWorriesMe",
       "en_US": [
-        "Professor: ...A pair of reckless kids\n",
-        "who foolishly try to enter tall grass\f",
-        "without Pokémon of their own...?\r"
+        "Professor: Yet you tried to enter tall\n",
+        "grass without Pokémon?\r"
       ]
     },
     {
       "id": "Route201_Text_GiveAPokemonToMyFriend",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...Uh...\n",
-        "Well, I, uh...\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_EntrustYouWithPokemon",
-      "en_US": [
-        "Professor: !\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: ...Uh... Well, I, uh...\r"
     },
     {
       "id": "Route201_Text_DawnYouLeftYourBriefcase",
       "en_US": [
-        "Dawn: Professor Rowan.\r",
-        "You left your briefcase at the lake!\r"
-      ]
-    },
-    {
-      "id": "Route201_Text_OhIsSomethingWrong",
-      "en_US": [
-        "Oh?\n",
-        "Is something wrong here?\r"
+        "Dawn: Professor Rowan. You left your\n",
+        "briefcase!\r"
       ]
     },
     {
       "id": "Route201_Text_LucasYouLeftYourBriefcase",
       "en_US": [
-        "Lucas: Professor Rowan!\r",
-        "You left your briefcase behind at\n",
-        "the lake.\r"
+        "Lucas: Professor Rowan! You left your\n",
+        "briefcase!\r"
       ]
-    },
-    {
-      "id": "Route201_Text_IsSomethingWrong",
-      "en_US": "Is something wrong here?\r"
     },
     {
       "id": "Route201_Text_NiceWorkDawn",
       "en_US": [
-        "Rowan: Ah! There it is!\n",
-        "Dawn, nice work.\r",
-        "What I was about to do was to entrust\n",
-        "these two with their own Pokémon.\r"
+        "Rowan: Nice work, Dawn. I will give\n",
+        "these two a Pokémon each.\r"
       ]
     },
     {
       "id": "Route201_Text_NiceWorkLucas",
       "en_US": [
-        "Rowan: Ah! There it is!\n",
-        "Lucas, nice work.\r",
-        "What I was about to do was to entrust\n",
-        "these two with their own Pokémon.\r"
+        "Rowan: Nice work, Lucas. I will give\n",
+        "these two a Pokémon each.\r"
       ]
     },
     {
       "id": "Route201_Text_DawnPokemonHardToReplace",
-      "en_US": [
-        "Dawn: Pardon?!\r",
-        "Those Pokémon are hard to replace.\n",
-        "Are you sure about giving them away?\r"
-      ]
+      "en_US": "Dawn: Pardon?! Are you sure?\r"
     },
     {
       "id": "Route201_Text_LucasThosePokemonAreCrucial",
       "en_US": [
-        "Lucas: Wha...?!\r",
-        "Those Pokémon are crucial.\n",
-        "You’re giving them away?\r"
+        "Lucas: Wha...?! You’re giving them\n",
+        "away?\r"
       ]
     },
     {
       "id": "Route201_Text_PeopleShouldMeetPokemon",
       "en_US": [
-        "Rowan: Hm!\r",
-        "We exist side by side with Pokémon.\r",
-        "There comes a time when people should\n",
-        "meet Pokémon.\r",
-        "There is a world that should be\n",
-        "explored together.\r",
-        "For them, today is that time.\n",
-        "The place, right here.\r"
+        "Rowan: Hm! It’s time they met\n",
+        "Pokémon.\r"
       ]
     },
     {
       "id": "Route201_Text_GoOnChooseAPokemon",
       "en_US": [
-        "Go on! Open the briefcase and choose\n",
-        "a Pokémon!\r"
+        "Go on! Choose a Pokémon from the\n",
+        "briefcase!\r"
       ]
     },
     {
       "id": "Route201_Text_RowanGoOnChooseAPokemon",
       "en_US": [
-        "Rowan: Go on! Open the briefcase and\n",
-        "choose a Pokémon!"
+        "Rowan: Go on! Choose a Pokémon from\n",
+        "the briefcase!"
       ]
     },
     {
       "id": "Route201_Text_ICantBelieveIt",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Really?!\n",
-        "Prof. Rowan!\r",
-        "I can’t believe it! I’m so happy now\n",
-        "that I can’t keep a straight face!\r"
+        "{STRVAR_1 3, 0, 0}: Really?! Thank you, Prof.\n",
+        "Rowan!\r"
       ]
     },
     {
       "id": "Route201_Text_YouCanChooseFirst",
-      "en_US": [
-        "Hey, {STRVAR_1 3, 1, 0}.\n",
-        "You can choose first.\r"
-      ]
+      "en_US": "Hey, {STRVAR_1 3, 1, 0}. You can choose first.\r"
     },
     {
       "id": "Route201_Text_PickAPokemon",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: What’s up with you?\n",
-        "Open the briefcase and pick a Pokémon!\r"
+        "{STRVAR_1 3, 0, 0}: Open the briefcase and pick\n",
+        "a Pokémon!\r"
       ]
     },
     {
       "id": "Route201_Text_ImPickingThisStarter",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Then, I choose you!\n",
-        "I’m picking this {STRVAR_1 0, 2, 0}!\r"
+        "{STRVAR_1 3, 0, 0}: Then I’m picking this\n",
+        "{STRVAR_1 0, 2, 0}!\r"
       ]
     },
     {
       "id": "Route201_Text_IHopeYoullDoWell",
-      "en_US": [
-        "Rowan: Very well! Both of you have\n",
-        "chosen a good Pokémon, it seems.\r"
-      ]
+      "en_US": "Rowan: You both chose well.\r"
     },
     {
       "id": "Route201_Text_ComeSeeMeInSandgemTown",
       "en_US": [
-        "If you have any trouble, come see me\n",
-        "at my lab in Sandgem Town.\r",
-        "And now, we’ll be on our way.\r"
+        "If you have any trouble, visit my lab in\n",
+        "Sandgem Town.\r"
       ]
     },
     {
       "id": "Route201_Text_DawnWaitForMe",
-      "en_US": [
-        "Dawn: Professor!\n",
-        "Wait for me, please!\r"
-      ]
+      "en_US": "Dawn: Professor! Wait for me!\r"
     },
     {
       "id": "Route201_Text_DawnPleaseLetMePass",
-      "en_US": [
-        "I’m sorry...\n",
-        "Please let me pass.\r"
-      ]
+      "en_US": "Please let me pass.\r"
     },
     {
       "id": "Route201_Text_LucasWaitForMe",
@@ -307,27 +189,18 @@
     },
     {
       "id": "Route201_Text_ProfRowansReallyNice",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: How do you like that?\n",
-        "Prof. Rowan’s really nice.\r",
-        "On TV, he seems so stern and scary.\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: Prof. Rowan’s really nice!\r"
     },
     {
       "id": "Route201_Text_OnlyOneThingToDo",
       "en_US": [
-        "Heheh, {STRVAR_1 3, 1, 0}!\n",
-        "We’ve both got Pokémon now.\r",
-        "There’s only one thing to do, right?\n",
-        "Are you up for this?\r"
+        "{STRVAR_1 3, 1, 0}, we’ve both got Pokémon\n",
+        "now. Up for a battle?\r"
       ]
     },
     {
       "id": "Route201_Text_DontBeThatWay",
-      "en_US": [
-        "{STRVAR_1 3, 0, 0}: What’s with that attitude?\n",
-        "Don’t be that way!\r"
-      ]
+      "en_US": "{STRVAR_1 3, 0, 0}: Don’t be that way!\r"
     },
     {
       "id": "Route201_Text_Dummy6",
@@ -336,134 +209,98 @@
     {
       "id": "Route201_Text_IChallengeYouToABattle",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: I’ve always wanted to\n",
-        "say this...\r",
-        "The time has finally come!\r",
-        "{STRVAR_1 3, 1, 0}!\n",
-        "I challenge you to a battle!\r"
+        "{STRVAR_1 3, 0, 0}: I’ve always wanted to say\n",
+        "this...\r",
+        "{STRVAR_1 3, 1, 0}! I challenge you to a\n",
+        "battle!\r"
       ]
     },
     {
       "id": "Route201_Text_WhewLetsGoHome",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Whew!\n",
-        "Let’s go home.\r",
-        "I’m beat after that battle.\n",
-        "My Pokémon needs rest, too.\r",
-        "See ya, {STRVAR_1 3, 1, 0}!\r"
+        "{STRVAR_1 3, 0, 0}: Whew! Let’s go home and\n",
+        "rest. See ya, {STRVAR_1 3, 1, 0}!\r"
       ]
     },
     {
       "id": "Route201_Text_IWonLetsGoHome",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Aha...\n",
-        "Ahaha... I won? I won!\r",
-        "But that battle, it could’ve gone\n",
-        "either way. It was that close!\r",
-        "I can tell you one thing: battling is\n",
-        "awesomely fun!\r",
-        "OK, let’s go home.\r",
-        "I’m beat after that battle.\n",
-        "My Pokémon needs rest, too.\r",
-        "See ya, {STRVAR_1 3, 1, 0}!\r"
+        "{STRVAR_1 3, 0, 0}: I won! That was so close!\r",
+        "Let’s go home and rest. See ya,\n",
+        "{STRVAR_1 3, 1, 0}!\r"
       ]
     },
     {
       "id": "Route201_Text_LetsCatchThatLegendary",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Too slow!\n",
-        "{STRVAR_1 3, 1, 0}, I’m sick of waiting!\r",
-        "I’m going to go see Prof. Rowan, so I\n",
-        "can thank him properly.\r",
-        "So, I had this great idea.\n",
-        "Listen up, OK?\r",
-        "You know that lake where we always\n",
-        "play at?\r",
-        "You know how they say a legendary\n",
-        "Pokémon lives there?\r",
-        "You guessed it!\n",
-        "Let’s catch that Pokémon.\r",
-        "That’ll make Prof. Rowan happy.\n",
-        "I’m sure of that!\r"
+        "{STRVAR_1 3, 0, 0}: Too slow! I want to thank\n",
+        "Prof. Rowan.\r",
+        "Let’s catch him the legendary Pokémon\n",
+        "in the lake!\r"
       ]
     },
     {
       "id": "Route201_Text_NothingToFear",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Me and you together,\n",
-        "we’ve got nothing to fear!"
+        "{STRVAR_1 3, 0, 0}: Together, we’ve got\n",
+        "nothing to fear!"
       ]
     },
     {
       "id": "Route201_Text_TheLakesNotThatWay",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Heheh, {STRVAR_1 3, 1, 0}.\n",
-        "The lake’s not that way!\r"
+        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}! The lake’s\n",
+        "not that way!\r"
       ]
     },
     {
       "id": "Route201_Text_ISaidTheLakesNotThatWay",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}!\n",
-        "I said, the lake’s not that way!\r"
+        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}! The lake’s\n",
+        "not that way!\r"
       ]
     },
     {
       "id": "Route201_Text_PokemonLurkInGrass",
       "en_US": [
-        "Wild Pokémon lurk in tall grass. They\n",
-        "can come bursting out at any time.\r",
-        "So, if you’re wanting to battle wild\n",
-        "Pokémon, just walk in tall grass.\r",
-        "If you want to avoid wild Pokémon,\n",
-        "then stay out of the tall grass."
+        "Wild Pokémon lurk in tall grass. Stay\n",
+        "out to avoid them."
       ]
     },
     {
       "id": "Route201_Text_PotionAsFreeSample",
       "en_US": [
-        "Hi!\n",
-        "I work at a Pokémon Mart.\r",
-        "Did you know that a Pokémon’s health\n",
-        "is measured by Hit Points (HP)?\r",
-        "If a Pokémon runs out of HP, it\n",
-        "faints and can’t battle anymore.\r",
-        "If a Pokémon’s HP gets low, you\n",
-        "should heal it with a Potion.\r",
-        "Here, let me give you a Potion as\n",
-        "a free sample. First one’s free!\r",
-        "It will automatically go in the\n",
-        "Medicine Pocket of your Bag.\r"
+        "I work at a Pokémon Mart. If a\n",
+        "Pokémon’s HP runs out, it faints.\r",
+        "Heal it with this free Potion!\r"
       ]
     },
     {
       "id": "Route201_Text_FindMartsInCitiesAndTowns",
       "en_US": [
-        "You can find a Pokémon Mart in cities\n",
-        "and most major towns."
+        "Find a Pokémon Mart in most cities and\n",
+        "towns."
       ]
     },
     {
       "id": "Route201_Text_ThatLedgeIsOneWay",
       "en_US": [
-        "That ledge is one way. Jump down\n",
-        "for a shortcut to Twinleaf Town!"
+        "Jump down that ledge for a shortcut\n",
+        "to Twinleaf Town!"
       ]
     },
     {
       "id": "Route201_Text_IfHPIsLowGoHome",
       "en_US": [
-        "If your Pokémon’s health--that’s its\n",
-        "HP--is getting low, you should go\f",
-        "home and get some rest."
+        "If your Pokémon’s HP is low, go home\n",
+        "and rest."
       ]
     },
     {
       "id": "Route201_Text_IfHPIsLowGoToAPokemonCenter",
       "en_US": [
-        "If your Pokémon’s health--that’s its\n",
-        "HP--is getting low, you should go\f",
-        "to a Pokémon Center!"
+        "If your Pokémon’s HP is low, go to a\n",
+        "Pokémon Center!"
       ]
     },
     {
@@ -484,36 +321,39 @@
       "id": "Route201_Text_TrainerTipsTalkToAnyone",
       "en_US": [
         "Trainer Tips!\r",
-        "Don’t be shy! Talk to anyone and\n",
-        "everyone you happen to see.\r",
-        "By talking to people, you will get\n",
-        "invaluable information and advice."
+        "Talk to everyone! You’ll get valuable\n",
+        "advice."
       ]
     },
     {
       "id": "Route201_Text_BattleSomeOtherTimeLetsGoHome",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Huh? You don’t want to?\n",
-        "OK, we’ll battle some other time!\r",
-        "Let’s go home, then.\r",
-        "See ya, {STRVAR_1 3, 1, 0}!\r"
+        "{STRVAR_1 3, 0, 0}: You don’t want to? Some\n",
+        "other time, then!\r",
+        "Let’s go home. See ya, {STRVAR_1 3, 1, 0}!\r"
       ]
     },
     {
       "id": "Route201_Text_AreYouComingWithMe",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: So, are you coming\n",
-        "to the lake with me?"
+        "{STRVAR_1 3, 0, 0}: So, are you coming to the\n",
+        "lake with me?"
       ]
     },
     {
       "id": "Route201_Text_FineIllGoAlone",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: What? You’re not coming?\r",
-        "Fine! I’ll catch that legendary\n",
-        "Pokémon all by myself!\r",
-        "See ya, {STRVAR_1 3, 1, 0}!\r"
+        "{STRVAR_1 3, 0, 0}: Fine! I’ll catch it by\n",
+        "myself! See ya, {STRVAR_1 3, 1, 0}!\r"
       ]
+    },
+    {
+      "id": "Route201_Text_MewCry",
+      "en_US": "Myuu!\r"
+    },
+    {
+      "id": "Route201_Text_MewFlewOff",
+      "en_US": "Mew flew off somewhere..."
     }
   ]
 }

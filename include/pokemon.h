@@ -27,6 +27,9 @@
 #define OTID_SET       1
 #define OTID_NOT_SHINY 2
 
+// A Pokemon is shiny if its shiny value (0-65535) is below this: 64 / 65536 = 1 in 1024.
+#define SHINY_THRESHOLD 64
+
 #define FACE_BACK  0
 #define FACE_FRONT 2
 

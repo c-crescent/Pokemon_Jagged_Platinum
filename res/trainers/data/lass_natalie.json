@@ -4,16 +4,34 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BIDOOF",
+            "species": "SPECIES_WURMPLE",
             "form": 0,
-            "level": 5,
+            "level": 7,
             "item": null,
-            "moves": null,
+            "moves": [
+                "MOVE_TACKLE",
+                "MOVE_POISON_STING",
+                "MOVE_STRING_SHOT"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SENTRET",
+            "form": 0,
+            "level": 7,
+            "item": null,
+            "moves": [
+                "MOVE_SCRATCH",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_DEFENSE_CURL",
+                "MOVE_CHARM"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }
@@ -22,9 +40,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I spy, with my little eye...\n",
-                "A Trainer!\r",
-                "A battle, please!\r"
+                "I spy, with my little eye... A Trainer! A\n",
+                "battle, please!\r"
             ]
         },
         {
@@ -44,9 +61,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, hi!\n",
-                "I remember you, Trainer!\r",
-                "A battle, please!\r"
+                "Oh, hi! I remember you! A battle,\n",
+                "please!\r"
             ]
         }
     ]

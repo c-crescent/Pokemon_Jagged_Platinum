@@ -65,7 +65,38 @@ OreburghGym_RoarkGiveTM76BagFull:
 
 OreburghGym_AlreadyHaveCoalBadge:
     GoToIfUnset FLAG_RECEIVED_ROARK_TM76, OreburghGym_RoarkGiveTM76
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, OreburghGym_RoarkRematch
+    GoTo OreburghGym_RoarkAfterBadgeMessage
+    End
+
+OreburghGym_RoarkAfterBadgeMessage:
     Message OreburghGym_Text_RoarkGymBeaten
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+OreburghGym_RoarkRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_ROARK, OreburghGym_RoarkAfterBadgeMessage
+    Message OreburghGym_Text_RoarkRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, OreburghGym_RoarkRematchDeclined
+    Message OreburghGym_Text_RoarkRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_ROARK_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, OreburghGym_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_ROARK
+    SetTrainerFlag TRAINER_LEADER_ROARK_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message OreburghGym_Text_RoarkRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+OreburghGym_RoarkRematchDeclined:
+    Message OreburghGym_Text_RoarkRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

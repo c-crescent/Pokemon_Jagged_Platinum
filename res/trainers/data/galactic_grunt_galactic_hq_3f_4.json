@@ -3,35 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_SABLEYE",
             "form": 0,
-            "level": 38,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STUNKY",
+            "species": "SPECIES_VENOMOTH",
             "form": 0,
-            "level": 38,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_SILVERPOWDER",
+            "moves": [
+                "MOVE_BUG_BUZZ",
+                "MOVE_PSYCHIC",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_STUN_SPORE"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GLAMEOW",
+            "species": "SPECIES_BRONZONG",
             "form": 0,
-            "level": 38,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_GYRO_BALL",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_HYPNOSIS",
+                "MOVE_LIGHT_SCREEN"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -39,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey there, little Trainer!\n",
-                "You’re famous among Team Galactic.\r",
-                "The order has been issued--we get\n",
-                "a promotion if we put you down!\r"
+                "Hey there, famous kid! We get a\n",
+                "promotion for beating you!\r"
             ]
         },
         {
@@ -52,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "What’s so special about you anyway?\r",
-                "You’re just like any other little kid\n",
-                "Trainer you can find anywhere!"
+                "What’s so special about you? You’re\n",
+                "just another kid!"
             ]
         }
     ]

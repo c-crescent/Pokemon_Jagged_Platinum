@@ -3,17 +3,65 @@
     "class": "TRAINER_CLASS_CYCLIST_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_ELECTRODE",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_TAUNT",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MANECTRIC",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLAMETHROWER",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_RAICHU",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAGNETON",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_TRI_ATTACK"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],
@@ -21,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I had to get my revenge on you.\r",
-                "I trained my Pokémon while lost and\f",
-                "wandering in the Wayward Cave!\r"
+                "I trained while lost in Wayward Cave to\n",
+                "get my revenge!\r"
             ]
         },
         {

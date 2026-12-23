@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_COMBEE",
+            "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 250,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_ROSERADE",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VICTREEBEL",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEAF_BLADE",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_BEAUTIFLY",
             "form": 0,
-            "level": 51,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_BUG_BUZZ",
+                "MOVE_AIR_SLASH",
+                "MOVE_SHADOW_BALL",
+                "MOVE_STUN_SPORE"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],
@@ -39,9 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, thank you for the last time.\r",
-                "May I please trouble you for\n",
-                "another battle?\r"
+                "Thank you for that last battle. May I\n",
+                "have another?\r"
             ]
         },
         {

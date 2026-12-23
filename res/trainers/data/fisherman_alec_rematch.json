@@ -3,26 +3,66 @@
     "class": "TRAINER_CLASS_FISHERMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GYARADOS",
+            "species": "SPECIES_GOREBYSS",
             "form": 0,
-            "level": 50,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 76,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_RAIN_DANCE",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HUNTAIL",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_BEAM",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LUDICOLO",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ENERGY_BALL",
+                "MOVE_ICE_BEAM",
+                "MOVE_LEECH_SEED"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GYARADOS",
             "form": 0,
-            "level": 54,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_WACAN_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 157,
             "ball_seal": 0
         }
     ],
@@ -30,9 +70,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hi, traveler!\r",
-                "I’ve forgotten your name, but we’ve\n",
-                "battled before, haven’t we?\r"
+                "Hi, traveler! We’ve battled before,\n",
+                "haven’t we?\r"
             ]
         },
         {

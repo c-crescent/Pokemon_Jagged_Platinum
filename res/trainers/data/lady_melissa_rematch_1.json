@@ -5,17 +5,52 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_JUMPLUFF",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_HEAT_ROCK",
+            "moves": [
+                "MOVE_SUNNY_DAY",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEECH_SEED",
+                "MOVE_SEED_BOMB"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_CHERRIM",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_MIRACLE_SEED",
+            "moves": [
+                "MOVE_SOLAR_BEAM",
+                "MOVE_WEATHER_BALL",
+                "MOVE_LEECH_SEED",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BELLOSSOM",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_MOONLIGHT"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

@@ -10,21 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BIDOOF",
+            "species": "SPECIES_PACHIRISU",
             "form": 0,
-            "level": 12,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 17,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SHOCK_WAVE",
+                "MOVE_U_TURN",
+                "MOVE_GRASS_KNOT",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PACHIRISU",
+            "species": "SPECIES_FURRET",
             "form": 0,
-            "level": 12,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 17,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_SECRET_POWER",
+                "MOVE_BRICK_BREAK",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CYNDAQUIL",
+            "form": 0,
+            "level": 17,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_DOUBLE_KICK",
+                "MOVE_CRUSH_CLAW",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],
@@ -46,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I know all sorts of things about\n",
-                "Pokémon!\r",
-                "Let’s see... There are males and\n",
-                "females, and some aren’t either!\n"
+                "There are male and female Pokémon, and\n",
+                "some are neither!\n"
             ]
         },
         {

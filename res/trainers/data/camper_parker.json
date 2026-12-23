@@ -10,28 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BUIZEL",
+            "species": "SPECIES_VOLBEAT",
             "form": 0,
-            "level": 20,
-            "item": null,
+            "level": 27,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_WATER_GUN",
-                "MOVE_SWIFT",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_BUG_BUZZ",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ENCORE",
+                "MOVE_MOONLIGHT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 66,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SHINX",
+            "species": "SPECIES_LINOONE",
             "form": 0,
-            "level": 20,
-            "item": null,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_SPARK",
-                "MOVE_BITE"
+                "MOVE_STRENGTH",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_SEED_BOMB",
+                "MOVE_THUNDER_WAVE"
             ],
-            "iv_scale": 0,
+            "iv_scale": 66,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLOATZEL",
+            "form": 0,
+            "level": 28,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_AQUA_JET",
+                "MOVE_CRUNCH"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
         }
     ],
@@ -39,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Huh? Are you lost too?\n",
-                "No? It doesn’t matter.\f",
-                "Let’s have a quick Pokémon battle!\r"
+                "Are you lost too? No? Let’s have a\n",
+                "quick battle anyway!\r"
             ]
         },
         {
@@ -54,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I got separated from my friends...\r",
-                "I’ve got my Pokémon with me, so I’m\n",
-                "OK, but...\n"
+                "I lost my friends... My Pokémon are with\n",
+                "me, but...\n"
             ]
         }
     ]

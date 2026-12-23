@@ -90,10 +90,8 @@
     {
       "id": "BattleHallScene_Text_BPEarned",
       "en_US": [
-        "You have cleared your tenth Battle Hall\n",
-        "match! Congratulations!\r",
-        "For your stupendous win streak, you\n",
-        "and {STRVAR_1 0, 0, 0} are awarded BP!\r"
+        "Ten wins in a row! Congratulations! You\n",
+        "and {STRVAR_1 0, 0, 0} earn BP!\r"
       ]
     },
     {
@@ -176,71 +174,43 @@
     {
       "id": "BattleHallScene_Text_HallMatronApproaching",
       "en_US": [
-        "Excuse me!\n",
-        "Please hold on a moment.\r",
-        "In recognition of your remarkable\n",
-        "winning streak, our Frontier Brain is\f",
-        "demanding a match with you.\r",
-        "Actually, you have no choice.\n",
-        "You must battle our Hall Matron!\r"
+        "Our Frontier Brain, the Hall Matron,\n",
+        "demands a match with you!\r",
+        "You have no choice!\r"
       ]
     },
     {
       "id": "BattleHallScene_Text_ArgentaIntro",
       "en_US": [
-        "Argenta: My Battle Hall allows Trainers\n",
-        "to mount challenges with their one\f",
-        "favorite Pokémon.\r",
-        "I imagine there were tense moments\n",
-        "getting here with your chosen one.\r",
-        "But understand that one shines the\n",
-        "brightest when a challenge is overcome.\r",
-        "I am Argenta, and I am your final and\n",
-        "most daunting challenge.\r",
-        "I dare you to overcome my challenge.\r"
+        "Argenta: You came all this way with\n",
+        "your one favorite Pokémon.\r",
+        "I am Argenta, your final challenge. I\n",
+        "dare you to overcome me!\r"
       ]
     },
     {
       "id": "BattleHallScene_Text_ArgentaIntroGold",
       "en_US": [
-        "Argenta: Well!\n",
-        "My goodness, your Pokémon...\f",
-        "It’s got star power beyond belief.\r",
-        "Even from inside its Poké Ball, I can\n",
-        "feel its charismatic brilliance.\r",
-        "But I’m the Hall Matron.\n",
-        "I’ll be the judge of that.\r",
-        "I must battle it for myself and see if\n",
-        "that brilliance is genuine.\r",
-        "That is why we must battle now.\r"
+        "Argenta: My goodness, I feel your\n",
+        "Pokémon’s star power!\r",
+        "I must battle it and see if that\n",
+        "brilliance is genuine!\r"
       ]
     },
     {
       "id": "BattleHallScene_Text_BeatArgenta",
       "en_US": [
-        "Argenta: A good Trainer doesn’t force\n",
-        "their favorite on anyone.\r",
-        "A good one keeps with their favorite\n",
-        "without drama or fanfare.\r",
-        "That is how I see it, at least.\r",
-        "And, by the way I see it, you’re an\n",
-        "excellent Trainer!\r",
-        "Be sure to visit the Battle Hall again\n",
-        "with a favorite Pokémon.\r",
-        "Until then, bye-bye!\r"
+        "Argenta: You love your favorite without\n",
+        "drama. You’re an excellent Trainer!\r",
+        "Visit again with a favorite Pokémon.\n",
+        "Bye-bye!\r"
       ]
     },
     {
       "id": "BattleHallScene_Text_BeatArgentaGold",
       "en_US": [
-        "Argenta: You must never forget there\n",
-        "is a place where everyone can shine.\r",
-        "That goes for any and every kind of\n",
-        "Pokémon, too.\r",
-        "Spread that message in your own words.\n",
-        "It’s one everyone should hear.\r",
-        "And now, having lost, this lady has\n",
-        "nothing left to say at all, but...\r",
+        "Argenta: Every Pokémon has a place\n",
+        "where it can shine. Spread the word!\r",
         "Bye-bye!\r"
       ]
     }

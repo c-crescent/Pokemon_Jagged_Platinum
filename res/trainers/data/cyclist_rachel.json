@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_CYCLIST_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_PONYTA",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 25,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_FLAME_WHEEL",
+                "MOVE_BOUNCE",
+                "MOVE_HYPNOSIS",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SHINX",
+            "species": "SPECIES_JOLTEON",
             "form": 0,
-            "level": 18,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_SHADOW_BALL",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         }
     ],
@@ -30,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Some people compete over speed, and\n",
-                "some compete over technique.\r",
-                "Which kind are you?\r"
+                "Some compete on speed, and some on\n",
+                "technique. And you?\r"
             ]
         },
         {
@@ -42,9 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I enjoy the scenery.\r",
-                "Don’t you think the area below\n",
-                "Cycling Road looks nice?\n"
+                "I like the scenery below Cycling Road.\n",
+                "Don’t you?\n"
             ]
         },
         {

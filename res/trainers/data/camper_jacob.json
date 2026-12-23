@@ -12,13 +12,43 @@
         {
             "species": "SPECIES_PONYTA",
             "form": 0,
-            "level": 14,
-            "item": null,
+            "level": 18,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_EMBER",
-                "MOVE_TACKLE"
+                "MOVE_FLAME_WHEEL",
+                "MOVE_DOUBLE_KICK",
+                "MOVE_SECRET_POWER",
+                "MOVE_WILL_O_WISP"
             ],
-            "iv_scale": 0,
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAREEP",
+            "form": 0,
+            "level": 18,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_SHOCK_WAVE",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_REFLECT"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CHARMANDER",
+            "form": 0,
+            "level": 18,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_THUNDER_PUNCH"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],
@@ -37,9 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I heard that really tough Pokémon\n",
-                "appear in Eterna Forest.\r",
-                "I need to be more prepared than this!\n"
+                "I need to be more prepared for Eterna\n",
+                "Forest’s tough Pokémon!\n"
             ]
         },
         {

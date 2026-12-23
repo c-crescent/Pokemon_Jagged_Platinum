@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_BEAUTY",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_MEGANIUM",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_LOPUNNY",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_RETURN",
+                "MOVE_JUMP_KICK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLAREON",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FIRE_BLAST",
+                "MOVE_SUPERPOWER",
+                "MOVE_RETURN",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -21,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "After enjoying a meal at the hotel\n",
-                "restaurant, one has a battle.\r",
-                "That’s the social etiquette.\r"
+                "After a meal at the restaurant, one\n",
+                "has a battle.\r"
             ]
         },
         {
@@ -40,10 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I only seem to run into you after\n",
-                "I go to the restaurant.\r",
-                "Etiquette calls for a battle after a\n",
-                "meal. Shall we?\r"
+                "I always meet you after my meals. Shall\n",
+                "we battle?\r"
             ]
         }
     ]

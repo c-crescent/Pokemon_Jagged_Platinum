@@ -1,8 +1,6 @@
 #include <nitro.h>
 #include <nitro/sinit.h>
 
-#include "struct_defs/special_encounter.h"
-
 #include "applications/poketch/marking_map/graphics.h"
 #include "applications/poketch/poketch_system.h"
 
@@ -10,7 +8,6 @@
 #include "heap.h"
 #include "inlines.h"
 #include "poketch.h"
-#include "special_encounter.h"
 #include "sys_task.h"
 #include "sys_task_manager.h"
 #include "system_vars.h"
@@ -24,9 +21,7 @@ typedef struct {
     MarkingMapGraphics *graphics;
     PoketchSystem *poketchSys;
     Poketch *poketch;
-    Roamer *roamers[ROAMING_SLOT_MAX];
     u8 markerOrder[NUM_MARKING_MAP_ICONS];
-    u8 roamerLookups;
 } PoketchMarkingMap;
 
 typedef BOOL (*StateFunc)(PoketchMarkingMap *);
@@ -104,14 +99,6 @@ static BOOL Init(PoketchMarkingMap *appData, PoketchSystem *poketchSys, BgConfig
 
     for (i = 0; i < HIDDEN_LOCATION_MAX; i++) {
         appData->mapData.showHiddenLocation[i] = SystemVars_CheckHiddenLocation(varsFlags, i);
-    }
-
-    SpecialEncounter *speEnc = SaveData_GetSpecialEncounters(PoketchSystem_GetSaveData(poketchSys));
-
-    for (i = 0; i < ROAMING_SLOT_MAX; i++) {
-        appData->roamers[i] = SpecialEncounter_GetRoamer(speEnc, i);
-        appData->mapData.roamerData[i].isActive = Roamer_GetData(appData->roamers[i], ROAMER_DATA_ACTIVE);
-        appData->roamerLookups = 0;
     }
 
     PoketchMap_GetPlayerLocation(PoketchSystem_GetFieldSystem(poketchSys), &appData->mapData.playerX, &appData->mapData.playerY);
@@ -306,23 +293,6 @@ static BOOL CheckPositionsUpdated(PoketchMarkingMap *appData)
             appData->mapData.playerX = x;
             appData->mapData.playerY = y;
             updated = TRUE;
-        }
-
-        if (++appData->roamerLookups >= 5) {
-            for (int i = 0; i < ROAMING_SLOT_MAX; i++) {
-                if (appData->mapData.roamerData[i].isActive == FALSE) {
-                    appData->mapData.roamerData[i].isActive = Roamer_GetData(appData->roamers[i], ROAMER_DATA_ACTIVE);
-
-                    if (appData->mapData.roamerData[i].isActive) {
-                        updated = TRUE;
-                    }
-                }
-
-                if (appData->mapData.roamerData[i].isActive) {
-                    appData->mapData.roamerData[i].mapID = Roamer_GetData(appData->roamers[i], ROAMER_DATA_MAP_ID);
-                    updated = TRUE;
-                }
-            }
         }
     }
 

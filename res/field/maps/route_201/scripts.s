@@ -18,12 +18,35 @@
     ScriptEntry Route201_CoordEvent_FollowingRivalStopPlayerEast
     ScriptEntry Route201_ProfRowan
     ScriptEntry Route201_CoordEvent_RivalStartFollowing
+    ScriptEntry Route201_OnLoad
+    ScriptEntry Route201_Mew
     ScriptEntryEnd
 
 Route201_OnTransition:
+    Call Route201_SetMewVisibility
     GetPlayerGender VAR_MAP_LOCAL_0x00
     GoToIfEq VAR_MAP_LOCAL_0x00, GENDER_MALE, Route201_SetCounterpartGraphicsDawn
     GoToIfEq VAR_MAP_LOCAL_0x00, GENDER_FEMALE, Route201_SetCounterpartGraphicsLucas
+    End
+
+Route201_SetMewVisibility:
+    GoToIfUnset FLAG_FOUND_PASTORIA_CITY_MEW, Route201_HideMew
+    GoToIfSet FLAG_CAUGHT_MEW, Route201_HideMew
+    ClearFlag FLAG_HIDE_ROUTE_201_MEW
+    Return
+
+Route201_HideMew:
+    SetFlag FLAG_HIDE_ROUTE_201_MEW
+    Return
+
+Route201_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, Route201_RemoveMew
+    End
+
+Route201_RemoveMew:
+    SetFlag FLAG_HIDE_ROUTE_201_MEW
+    RemoveObject LOCALID_MEW
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     End
 
 Route201_SetCounterpartGraphicsDawn:
@@ -97,12 +120,10 @@ Route201_LetsGetMovingX113:
 
 Route201_GoIntoTallGrass:
     BufferRivalName 0
-    Message Route201_Text_IveGotAnIdea
     CloseMessage
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalWalkToPlayer
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerWatchRivalWalkUp
     WaitMovement
-    Message Route201_Text_JustKeepDashing
     CloseMessage
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalWalkBackToRun
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerWatchRivalWalkBackToRun
@@ -126,13 +147,10 @@ Route201_GoIntoTallGrass:
     WaitMovement
     Message Route201_Text_YouHaveNoPokemon
     BufferRivalName 0
-    Message Route201_Text_RivalEllipsis
-    Message Route201_Text_ProfessorEllipsis
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFacePlayerThisIsProfRowan
     WaitMovement
     BufferRivalName 0
     BufferPlayerName 1
-    Message Route201_Text_ThisIsProfRowan
     CloseMessage
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFaceProfRowanThisIsProfRowan
     ApplyMovement LOCALID_PROF_ROWAN, Route201_Movement_ProfRowanWalkAway
@@ -167,7 +185,6 @@ Route201_WeLovePokemon:
     WaitMovement
     BufferRivalName 0
     Message Route201_Text_ILovePokemonToo
-    Message Route201_Text_IWillAskOnceAgain
     GoTo Route201_TheAnswerWillNeverChangeRight
     End
 
@@ -175,7 +192,6 @@ Route201_TheAnswerWillNeverChangeRight:
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalWalkOnSpotFastLeft
     WaitMovement
     BufferRivalName 0
-    Message Route201_Text_TheAnswerWillNeverChange
     ApplyMovement LOCALID_RIVAL, Route201_Movement_RivalFacePlayerRightPlayer
     WaitMovement
     ApplyMovement LOCALID_PLAYER, Route201_Movement_PlayerFaceRivalRightPlayer
@@ -200,7 +216,6 @@ Route201_WeStillLovePokemon:
     WaitMovement
     BufferRivalName 0
     Message Route201_Text_GiveAPokemonToMyFriend
-    Message Route201_Text_EntrustYouWithPokemon
     CloseMessage
     ApplyMovement LOCALID_PROF_ROWAN, Route201_Movement_ProfRowanLookAround
     WaitMovement
@@ -224,7 +239,6 @@ Route201_DawnBringBriefcase:
     ClearFlag FLAG_HIDE_ROUTE_201_BRIEFCASE
     AddObject LOCALID_BRIEFCASE
     WaitTime 15, VAR_RESULT
-    Message Route201_Text_OhIsSomethingWrong
     Message Route201_Text_NiceWorkDawn
     ApplyMovement LOCALID_COUNTERPART, Route201_Movement_CounterpartWalkOnSpotEast
     WaitMovement
@@ -240,7 +254,6 @@ Route201_LucasBringBriefcase:
     ClearFlag FLAG_HIDE_ROUTE_201_BRIEFCASE
     AddObject LOCALID_BRIEFCASE
     WaitTime 15, VAR_RESULT
-    Message Route201_Text_IsSomethingWrong
     Message Route201_Text_NiceWorkLucas
     ApplyMovement LOCALID_COUNTERPART, Route201_Movement_CounterpartWalkOnSpotEast
     WaitMovement
@@ -1283,6 +1296,37 @@ Route201_ArrowSignpostSandgemTown:
 
 Route201_TrainerTipsSignpost:
     ShowScrollingSign Route201_Text_TrainerTipsTalkToAnyone
+    End
+
+Route201_Mew:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_MEW
+    Message Route201_Text_MewCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_MEW, 60
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, Route201_BlackOutMew
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, Route201_MewFlewOff
+    SetFlag FLAG_CAUGHT_MEW
+    ReleaseAll
+    End
+
+Route201_MewFlewOff:
+    Message Route201_Text_MewFlewOff
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+Route201_BlackOutMew:
+    BlackOutFromBattle
+    ReleaseAll
     End
 
     .balign 4, 0

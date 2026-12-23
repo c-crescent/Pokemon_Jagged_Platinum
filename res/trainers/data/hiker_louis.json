@@ -4,26 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_GEODUDE",
             "form": 0,
-            "level": 14,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 21,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_DIG",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ONIX",
+            "species": "SPECIES_SLUGMA",
             "form": 0,
-            "level": 18,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 21,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_EARTH_POWER",
+                "MOVE_YAWN",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BELDUM",
+            "form": 0,
+            "level": 21,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_IRON_HEAD",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_TAKE_DOWN",
+                "MOVE_IRON_DEFENSE"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],
@@ -49,9 +73,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hmm?! \n",
-                "You loom before me again?!\r",
-                "You’re like Mt. Coronet that way!\r"
+                "You loom before me again?! You’re like\n",
+                "Mt. Coronet!\r"
             ]
         }
     ]

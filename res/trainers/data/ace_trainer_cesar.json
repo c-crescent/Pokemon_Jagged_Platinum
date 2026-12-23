@@ -10,17 +10,45 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_EMPOLEON",
+            "form": 0,
+            "level": 50,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_SURF",
+                "MOVE_FLASH_CANNON",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 188,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_SCIZOR",
             "form": 0,
-            "level": 40,
-            "item": null,
+            "level": 50,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_METAL_CLAW",
+                "MOVE_SWORDS_DANCE",
+                "MOVE_BULLET_PUNCH",
                 "MOVE_X_SCISSOR",
-                "MOVE_SLASH",
-                "MOVE_PURSUIT"
+                "MOVE_SUPERPOWER"
             ],
-            "iv_scale": 60,
+            "iv_scale": 179,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_METAGROSS",
+            "form": 0,
+            "level": 50,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_AGILITY",
+                "MOVE_METEOR_MASH",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 187,
             "ball_seal": 0
         }
     ],
@@ -28,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "An ace has the knowledge and\n",
-                "experience of battling at high levels.\r",
-                "I’ll demonstrate what that means to\n",
-                "a noob like you!\r"
+                "I’ll show a noob like you what an ace’s\n",
+                "experience means!\r"
             ]
         },
         {
@@ -44,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Your earnest enthusiasm...\n",
-                "I guess that kinda makes you an ace.\r",
-                "Maybe you’re a Trainer who has the\n",
-                "potential to surpass aces!\n"
+                "With your enthusiasm, you might surpass\n",
+                "us aces!\n"
             ]
         }
     ]

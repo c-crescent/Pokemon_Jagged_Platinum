@@ -3,44 +3,65 @@
     "class": "TRAINER_CLASS_BREEDER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_AZURILL",
+            "form": 0,
+            "level": 32,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_RETURN",
+                "MOVE_WATERFALL",
+                "MOVE_IRON_TAIL",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_BUDEW",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 32,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_STUN_SPORE",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_ENERGY_BALL"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MIME_JR",
+            "species": "SPECIES_IGGLYBUFF",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 32,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_WISH",
+                "MOVE_FLAMETHROWER",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_CLEFFA",
+            "species": "SPECIES_SMOOCHUM",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_EEVEE",
-            "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 32,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SWEET_KISS",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC",
+                "MOVE_SHADOW_BALL"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -69,10 +90,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You’re that Trainer who treats Pokémon\n",
-                "with a lot of love!\r",
-                "Please, let me battle the Pokémon\n",
-                "you’ve raised again!\r"
+                "You treat Pokémon with love! Let’s\n",
+                "battle again!\r"
             ]
         }
     ]

@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_POKE_KID",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_PIKACHU",
             "form": 0,
-            "level": 34,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LIGHT_BALL",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PIKACHU",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_LIGHT_BALL",
+            "moves": [
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_IRON_TAIL",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RAICHU",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_NASTY_PLOT",
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],
@@ -21,9 +55,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hi, hi!\n",
-                "I’m a Pokémon!\r",
-                "...You knew that, didn’t you?\r"
+                "Hi, hi! I’m a Pokémon! ...You knew that,\n",
+                "didn’t you?\r"
             ]
         },
         {

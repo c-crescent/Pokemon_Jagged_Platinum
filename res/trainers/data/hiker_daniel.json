@@ -4,35 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_GEODUDE",
             "form": 0,
-            "level": 10,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 17,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_ROCK_TOMB",
+                "MOVE_DIG",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GEODUDE",
+            "species": "SPECIES_DIGLETT",
             "form": 0,
-            "level": 11,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 17,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_DIG",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_AERIAL_ACE"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GEODUDE",
+            "species": "SPECIES_NUMEL",
             "form": 0,
-            "level": 12,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 17,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_DIG",
+                "MOVE_ROCK_TOMB",
+                "MOVE_YAWN"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],
@@ -54,19 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You can find the same kinds of\n",
-                "Pokémon in all sorts of places.\r",
-                "There’s no law saying a Hiker can’t\n",
-                "go searching off in the mountains!\n"
+                "The same Pokémon live in all sorts of\n",
+                "places.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "If you meet someone in the mountains,\n",
-                "they’re no longer strangers.\r",
-                "Meet them twice, and they’re your\n",
-                "friend!\r"
+                "Meet twice in the mountains, and you’re\n",
+                "friends!\r"
             ]
         }
     ]

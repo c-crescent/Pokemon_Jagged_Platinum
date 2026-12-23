@@ -4,58 +4,45 @@
     {
       "id": "GrandLakeRoute213Lobby_Text_YouMayRest",
       "en_US": [
-        "Ah, hello. You wish to stay a night?\n",
-        "Ah, but you’ve no reservations.\r",
-        "I’m afraid we are totally booked.\n",
-        "You may rest a while, if you wish.\r"
+        "I’m afraid we are booked, but you may\n",
+        "rest a while.\r"
       ]
     },
     {
       "id": "GrandLakeRoute213Lobby_Text_RestoredYourPokemon",
       "en_US": [
-        "We’ve restored your Pokémon\n",
-        "to full health.\r",
-        "We hope to see you again!"
+        "Your Pokémon are fully healed. We hope\n",
+        "to see you again!"
       ]
     },
     {
       "id": "GrandLakeRoute213Lobby_Text_HotelIsSoRomantic",
       "en_US": [
-        "This hotel is so romantic...\r",
-        "I hope a knight on a Pokémon will\n",
-        "sweep me away for a honeymoon here!"
+        "I hope a knight on a Pokémon will sweep\n",
+        "me away here!"
       ]
     },
     {
       "id": "GrandLakeRoute213Lobby_Text_GoSearchOutside",
       "en_US": [
-        "Looker: Ah, my friend, it is you!\n",
-        "Yes, I am at this hotel now.\r",
-        "I am interviewing the people to see \n",
-        "if they have seen anyone suspicious.\r",
-        "I would like your assistance.\n",
-        "Go search outside, if you will.\r",
-        "The suspect, he may have already\n",
-        "slipped away ahead unnoticed."
+        "Looker: Ah, my friend! I am\n",
+        "interviewing the people here.\r",
+        "Go search outside for the suspect, if\n",
+        "you will."
       ]
     },
     {
       "id": "GrandLakeRoute213Lobby_Text_BraggingIsNotNecessary",
       "en_US": [
-        "Looker: Is that so?\n",
-        "The champion of Hoenn has stayed here?\r",
-        "But that is of no importance!\r",
-        "A suspicion-arousing character, yes,\n",
-        "but your bragging is not necessary!\r"
+        "Looker: The champion of Hoenn stayed\n",
+        "here? That is of no importance!\r"
       ]
     },
     {
       "id": "GrandLakeRoute213Lobby_Text_IWillSearchInside",
       "en_US": [
-        "Inside the hotel, I will search.\n",
-        "You, I ask to search outside.\r",
-        "The suspect, he may have already\n",
-        "slipped away ahead unnoticed."
+        "I will search inside the hotel. You,\n",
+        "please search outside."
       ]
     }
   ]

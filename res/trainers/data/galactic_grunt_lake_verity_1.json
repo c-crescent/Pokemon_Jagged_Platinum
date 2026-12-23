@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_TOXICROAK",
             "form": 0,
-            "level": 37,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 49,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_CROSS_CHOP",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SCYTHER",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_AERIAL_ACE",
+                "MOVE_X_SCISSOR",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ABSOL",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_BLACKGLASSES",
+            "moves": [
+                "MOVE_NIGHT_SLASH",
+                "MOVE_PSYCHO_CUT",
+                "MOVE_SUPERPOWER",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -35,9 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "From three lakes, we must secure three\n",
-                "Pokémon.\r",
-                "You simply mustn’t interfere!\n"
+                "We need the three Pokémon of the three\n",
+                "lakes. Don’t interfere!\n"
             ]
         }
     ]

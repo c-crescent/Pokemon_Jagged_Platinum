@@ -4,29 +4,22 @@
     {
       "id": "FloaromaTown_Text_ThisDoesntSeemCool",
       "en_US": [
-        "Grunt 1: Aren’t we Team Galactic?\n",
-        "And we’re assigned here?\r",
-        "Standing around among flowers...\n",
-        "This doesn’t seem all that cool.\r"
+        "Grunt 1: Team Galactic, stuck among\n",
+        "flowers... So uncool.\r"
       ]
     },
     {
       "id": "FloaromaTown_Text_DontComplain",
       "en_US": [
-        "Grunt 2: Hey now! Don’t complain.\n",
-        "This is a pretty decent assignment.\r",
-        "But Bug- and Grass-type Pokémon so\n",
-        "creep me out...\r",
-        "I don’t like being here either."
+        "Grunt 2: Don’t complain. Though Bug and\n",
+        "Grass types creep me out..."
       ]
     },
     {
       "id": "FloaromaTown_Text_IWantedToGetFlowers",
       "en_US": [
-        "I wanted to get some flowers from\n",
-        "the Floaroma Meadow...\r",
-        "But some Team Galactic guys in snazzy\n",
-        "outfits came along...\r"
+        "Team Galactic guys are blocking the\n",
+        "Floaroma Meadow...\r"
       ]
     },
     {
@@ -45,74 +38,48 @@
     },
     {
       "id": "FloaromaTown_Text_ISimplyLoveItHere",
-      "en_US": [
-        "I simply love it here...\n",
-        "The atmosphere is so uplifting.\r",
-        "You came to get emotionally healed\n",
-        "too, didn’t you?"
-      ]
+      "en_US": "The atmosphere here is so uplifting."
     },
     {
       "id": "FloaromaTown_Text_WelcomeToFloaroma",
       "en_US": [
         "Welcome to Floaroma, the town of\n",
-        "flowers, flowers, and more flowers!\r",
-        "You should plant some flowers of\n",
-        "your own, too. Yay for flowers!"
+        "flowers!"
       ]
     },
     {
       "id": "FloaromaTown_Text_BerriesCanBeFoodForPokemon",
       "en_US": [
-        "The Berries you pick can be used as\n",
-        "food for Pokémon.\r",
-        "You can also trade them in at the\n",
-        "florist’s.\r",
-        "They’ll exchange Berries for\n",
-        "Accessories to dress up your Pokémon."
+        "The florist’s trades Berries for\n",
+        "Accessories."
       ]
     },
     {
       "id": "FloaromaTown_Text_DrawnHereByHoney",
       "en_US": [
-        "I got drawn here by the sweet scent\n",
-        "of Honey...\r",
-        "Seriously, what’s that? What am I?\n",
-        "A Pokémon or something? Mmm... Honey."
+        "The sweet scent of Honey drew me here.\n",
+        "What am I? A Pokémon?"
       ]
     },
     {
       "id": "FloaromaTown_Text_HaveGracideaFlowers",
       "en_US": [
-        "Oh, a SHAYMIN?\r",
-        "If you have that Pokémon, then you\n",
-        "also should have some Gracidea flowers.\r",
-        "I’ve got a whole bunch, so you can have\n",
-        "some.\r"
+        "Oh, a SHAYMIN? Then have some of my\n",
+        "Gracidea flowers.\r"
       ]
     },
     {
       "id": "FloaromaTown_Text_GracideaFlowersBeenAroundLongTime",
       "en_US": [
-        "Gracidea flowers have been around a\n",
-        "long time in this region.\r",
-        "They’re given as bouquets to express\n",
-        "feelings of gratitude.\r",
-        "Isn’t that charming?\r",
-        "With these Gracidea flowers you don’t\n",
-        "need to say thanks with words.\r",
-        "You can, instead, demonstrate your\n",
-        "gratitude with a bouquet. How nice!"
+        "Gracidea bouquets express gratitude.\n",
+        "It’s a tradition here."
       ]
     },
     {
       "id": "FloaromaTown_Text_DoYouKnowGracideaFlowers",
       "en_US": [
-        "Do you know about Gracidea flowers?\r",
-        "They’re given as bouquets to express\n",
-        "feelings of gratitude.\r",
-        "It’s an enduring tradition around these\n",
-        "parts."
+        "Gracidea bouquets express gratitude.\n",
+        "It’s a tradition here."
       ]
     },
     {

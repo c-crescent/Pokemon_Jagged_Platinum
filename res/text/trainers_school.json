@@ -4,16 +4,9 @@
     {
       "id": "TrainersSchool_Text_GotSomethingForMe",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}: Hey, {STRVAR_1 3, 0, 0}!\n",
-        "Did you come to study, too?\r",
-        "I went ahead and memorized everything\n",
-        "that was up on the blackboard.\r",
-        "After all, it’s the Trainer’s job to\n",
-        "avoid having their precious Pokémon\f",
-        "hurt in battle, right?\r",
-        "So, {STRVAR_1 3, 0, 0}, what brings you?\n",
-        "Huh?\f",
-        "You’ve got something for me?\r"
+        "{STRVAR_1 3, 1, 0}: Hey, {STRVAR_1 3, 0, 0}! I memorized\n",
+        "the whole blackboard.\r",
+        "Huh? You’ve got something for me?\r"
       ]
     },
     {
@@ -23,36 +16,25 @@
     {
       "id": "TrainersSchool_Text_TakeTownMap",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}: So, what is this...?\r",
-        "Score!\n",
-        "It’s a Town Map!\r",
-        "Huh?!\n",
-        "Why are there two in here?\r",
-        "I like it a lot, but I don’t need two.\n",
-        "Here, {STRVAR_1 3, 0, 0}, you take one!\r"
+        "{STRVAR_1 3, 1, 0}: Score! It’s a Town Map!\n",
+        "There are two in here.\r",
+        "You take one, {STRVAR_1 3, 0, 0}!\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_OreburghCityNext",
       "en_US": [
-        "{STRVAR_1 3, 1, 0}: Hmm...\r",
-        "Well, according to the Town Map,\n",
-        "I guess Oreburgh City is where\f",
-        "I should be going next.\r",
-        "There’s a Gym, so it’d be perfect for\n",
-        "raising the Pokémon I just caught.\r",
-        "Well, I’m on the road to becoming\n",
-        "the greatest Trainer of all time!\r",
-        "See you around!\r"
+        "{STRVAR_1 3, 1, 0}: Next is Oreburgh City.\n",
+        "There’s a Gym there.\r",
+        "I’m going to be the greatest Trainer\n",
+        "ever! See you!\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_DevelopAtOwnPace",
       "en_US": [
-        "It’s perfectly fine for Trainers and\n",
-        "Pokémon to develop at their own pace.\r",
-        "If there is anything you’re not familiar\n",
-        "with, you can look it up here."
+        "Learn at your own pace. You can look\n",
+        "things up here."
       ]
     },
     {
@@ -62,21 +44,15 @@
     {
       "id": "TrainersSchool_Text_LearnedAboutPokemonTypes",
       "en_US": [
-        "We learned about Pokémon types\n",
-        "today. Umm...\r",
-        "Grass is weak to Fire,\r",
-        "Fire is weak to Water,\r",
-        "and Water is weak to Grass!"
+        "Grass is weak to Fire, Fire to Water,\n",
+        "and Water to Grass!"
       ]
     },
     {
       "id": "TrainersSchool_Text_PokemonUseItems",
       "en_US": [
-        "Pokémon are smart enough to use\n",
-        "items they’re holding.\r",
-        "But they won’t know what to do with\n",
-        "man-made items like Potions and\f",
-        "Antidotes."
+        "Pokémon can use held items, but not\n",
+        "Potions or Antidotes."
       ]
     },
     {
@@ -88,10 +64,7 @@
     },
     {
       "id": "TrainersSchool_Text_CanWeBattleYou",
-      "en_US": [
-        "Doing it is the best way to learn!\n",
-        "Can we get a battle with you?"
-      ]
+      "en_US": "Can we get a battle with you?"
     },
     {
       "id": "TrainersSchool_Text_GoMyPokemonGo",
@@ -102,10 +75,7 @@
     },
     {
       "id": "TrainersSchool_Text_ButBattlingIsTheBest",
-      "en_US": [
-        "Aww! But battling is the best way\n",
-        "to learn about Pokémon!"
-      ]
+      "en_US": "But battling is the best way to learn!"
     },
     {
       "id": "TrainersSchool_Text_HardToWin",
@@ -117,75 +87,46 @@
     {
       "id": "TrainersSchool_Text_UseThisPotion",
       "en_US": [
-        "Whew! You’re really good!\r",
-        "We’ve been studying every day, but\n",
-        "we were no match for you at all!\r",
-        "You’d be able to use this Potion\n",
-        "properly. Here you go!\r"
+        "Whew! You’re really good! Here, have\n",
+        "this Potion!\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_PotionRestoresHP",
       "en_US": [
-        "When a Potion is used, it restores the\n",
-        "HP, the health, of a Pokémon.\r",
-        "Being a good Trainer isn’t only about\n",
-        "ordering your Pokémon around.\r",
-        "A superior Trainer knows how to use\n",
-        "items to the full advantage!"
+        "A Potion restores HP. Superior\n",
+        "Trainers know how to use items!"
       ]
     },
     {
       "id": "TrainersSchool_Text_MayWeBattle",
-      "en_US": [
-        "I just became friends with my\n",
-        "Pokémon.\r",
-        "I’m not sure if we can do this\n",
-        "properly, but may we battle?"
-      ]
+      "en_US": "I just got my Pokémon. May we battle?"
     },
     {
       "id": "TrainersSchool_Text_TryThingsILearned",
-      "en_US": [
-        "I need to try the things I learned\n",
-        "before I forget them!\r"
-      ]
+      "en_US": "I need to try what I learned!\r"
     },
     {
       "id": "TrainersSchool_Text_DontBeShy",
-      "en_US": [
-        "Boo!\n",
-        "Where’s your sense of adventure?\r",
-        "Don’t be shy about talking to people\n",
-        "and getting into battles!"
-      ]
+      "en_US": "Boo! Don’t be shy about battling!"
     },
     {
       "id": "TrainersSchool_Text_CouldHaveDoneBetter",
       "en_US": [
-        "I wonder if we could have done better\n",
-        "against you?\r",
-        "Like if I used Potions right when we\n",
-        "needed to."
+        "Maybe if I’d used Potions when we\n",
+        "needed to..."
       ]
     },
     {
       "id": "TrainersSchool_Text_TalkToMyFriend",
       "en_US": [
-        "We were actually confident that we\n",
-        "would do pretty good.\r",
-        "But I’m completely impressed by how\n",
-        "tough you are.\r",
-        "If you’d like, talk to my friend and\n",
-        "get a nice item from him."
+        "You’re so tough! My friend has a nice\n",
+        "item for you."
       ]
     },
     {
       "id": "TrainersSchool_Text_BlackboardListsStatusChanges",
-      "en_US": [
-        "The blackboard lists status changes\n",
-        "that may affect Pokémon in battle.\r"
-      ]
+      "en_US": "The blackboard lists status changes.\r"
     },
     {
       "id": "TrainersSchool_Text_ReadAboutWhichStatus",
@@ -194,72 +135,51 @@
     {
       "id": "TrainersSchool_Text_StatusPoisoned",
       "en_US": [
-        "If a Pokémon is poisoned, it will\n",
-        "steadily lose HP.\r",
-        "The effects of poison remain after\n",
-        "a battle.\r",
-        "A poisoned Pokémon’s HP will drop\n",
-        "while it is traveling.\r",
-        "Heal a poisoning using an Antidote.\r"
+        "A poisoned Pokémon steadily loses HP,\n",
+        "even outside battle.\r",
+        "Use an Antidote.\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_StatusParalyzed",
       "en_US": [
-        "If a Pokémon becomes paralyzed,\n",
-        "its Speed stat drops.\r",
-        "In addition, it may not be able to\n",
-        "move while it is in battle.\r",
-        "Paralysis remains after battle.\n",
-        "Cure it using a Parlyz Heal.\r"
+        "Paralysis lowers Speed and may prevent\n",
+        "moving.\r",
+        "Use a Parlyz Heal.\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_StatusAsleep",
       "en_US": [
-        "If a Pokémon falls asleep, it will be\n",
-        "unable to attack.\r",
-        "The Pokémon may wake up on its own,\n",
-        "but if a battle ends while it is\f",
-        "sleeping, it will stay asleep.\r",
-        "Wake it up using an Awakening.\r"
+        "A sleeping Pokémon can’t attack until\n",
+        "it wakes up.\r",
+        "Use an Awakening.\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_StatusBurned",
       "en_US": [
-        "A burn reduces the Attack stat and\n",
-        "steadily reduces the victim’s HP.\r",
-        "A burn lingers after battle.\n",
-        "Cure a burn using a Burn Heal.\r"
+        "A burn reduces Attack and steadily\n",
+        "drains HP.\r",
+        "Use a Burn Heal.\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_StatusFrozen",
       "en_US": [
-        "If a Pokémon is frozen, it becomes\n",
-        "completely helpless.\r",
-        "The Pokémon may thaw out on its own,\n",
-        "but if a battle ends while it is\f",
-        "frozen, it will stay frozen.\r",
-        "Thaw it out using an Ice Heal.\r"
+        "A frozen Pokémon can’t move until it\n",
+        "thaws.\r",
+        "Use an Ice Heal.\r"
       ]
     },
     {
       "id": "TrainersSchool_Text_NotebookFilledWithWriting",
       "en_US": [
-        "It’s a notebook filled with writing.\n",
-        "Let’s see...\r",
-        "Pokémon are to be caught using\n",
-        "Poké Balls.\r",
-        "Up to six Pokémon can accompany\n",
-        "a Trainer.\r",
-        "A Trainer is someone who catches\n",
-        "Pokémon, raises them, and battles\f",
-        "with them.\r",
-        "A Trainer’s mission is to defeat the\n",
-        "strong Trainers who await challengers\f",
-        "in Pokémon Gyms."
+        "It’s a notebook.\r",
+        "Catch Pokémon with Poké Balls. A\n",
+        "Trainer can have up to six.\r",
+        "A Trainer’s mission is to beat the\n",
+        "Trainers in Pokémon Gyms."
       ]
     }
   ]

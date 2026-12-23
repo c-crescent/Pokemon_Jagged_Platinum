@@ -10,48 +10,90 @@
         "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_SNEASEL",
+            "species": "SPECIES_DRAPION",
             "form": 0,
-            "level": 44,
-            "item": "ITEM_NONE",
+            "level": 58,
+            "item": "ITEM_LUM_BERRY",
             "moves": [
-                "MOVE_SLASH",
-                "MOVE_ICE_PUNCH",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_SCREECH"
+                "MOVE_KNOCK_OFF",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_POISON_JAB"
             ],
-            "iv_scale": 250,
+            "iv_scale": 251,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_CROBAT",
             "form": 0,
-            "level": 44,
-            "item": "ITEM_NONE",
+            "level": 58,
+            "item": "ITEM_SHARP_BEAK",
             "moves": [
-                "MOVE_POISON_FANG",
-                "MOVE_AIR_CUTTER",
-                "MOVE_BITE",
-                "MOVE_SUPERSONIC"
+                "MOVE_BRAVE_BIRD",
+                "MOVE_STEEL_WING",
+                "MOVE_TAUNT",
+                "MOVE_ROOST"
             ],
-            "iv_scale": 250,
+            "iv_scale": 251,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GYARADOS",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_WACAN_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 248,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_HONCHKROW",
             "form": 0,
-            "level": 46,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_DRILL_PECK",
-                "MOVE_NIGHT_SHADE",
-                "MOVE_ASTONISH",
-                "MOVE_FAINT_ATTACK"
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER",
+                "MOVE_HEAT_WAVE"
             ],
-            "iv_scale": 250,
+            "iv_scale": 251,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HOUNDOOM",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_HEAT_WAVE",
+                "MOVE_DARK_PULSE",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 223,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WEAVILE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_AVALANCHE",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 242,
             "ball_seal": 0
         }
     ],

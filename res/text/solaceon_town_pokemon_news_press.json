@@ -4,56 +4,35 @@
     {
       "id": "SolaceonTownPokemonNewsPress_Text_YoureTheExpert",
       "en_US": [
-        "Oh?\n",
-        "Welcome!\r",
-        "You saw the notice outside about\n",
-        "us hiring, right?\r",
-        "Is that a Pokédex there?\n",
-        "Then you must know Professor Rowan!\r",
-        "You’re just the Pokémon-searching\n",
-        "expert we’ve been looking for!\r"
+        "You have a Pokédex! You’re just the\n",
+        "expert we need!\r"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_HeresYourAssignment",
       "en_US": [
-        "Here you are!\n",
-        "Good!\r",
-        "We’ve got a deadline to meet.\n",
-        "Here’s your assignment.\r"
+        "Good, you’re here! We’ve got a deadline\n",
+        "to meet.\r"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_BringMeThisPokemon",
       "en_US": [
-        "{STRVAR_1 0, 0, 0}.\n",
-        "I want you to bring me one.\r",
-        "You must bring it today, or we’re not\n",
-        "gonna be able to run our main article.\r",
-        "I’ll pay you with a Heart Scale and some\n",
-        "Poké Balls for it."
+        "Bring me a {STRVAR_1 0, 0, 0} today for our\n",
+        "article.\r",
+        "I’ll pay you a Heart Scale and some\n",
+        "Poké Balls."
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_DidYouBringThePokemon",
-      "en_US": [
-        "What’s up? Did you bring us\n",
-        "the Pokémon we needed?\r"
-      ]
+      "en_US": "Did you bring us the Pokémon?\r"
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_ThatsItThanks",
       "en_US": [
-        "Oh! Ohh! Ohhh!\n",
-        "That’s it! {STRVAR_1 0, 0, 0}!\r",
-        "Thanks!\n",
-        "Let me get a closer look!\r",
-        "...I see, hmhm...\n",
-        "Right, right... That’s it!\r",
-        "Thank you!\n",
-        "I can write a great article now!\r",
-        "This is for your trouble.\n",
-        "It’s not much, but thanks!\r"
+        "Oh! Ohhh! That’s it! {STRVAR_1 0, 0, 0}!\n",
+        "Thank you! This is for your trouble.\r"
       ]
     },
     {
@@ -66,67 +45,52 @@
     {
       "id": "SolaceonTownPokemonNewsPress_Text_BagIsFull",
       "en_US": [
-        "Whoops! What’s all this?\n",
-        "Your Bag is stuffed full.\r",
-        "I’ll hold on to these until\n",
-        "the next time."
+        "Whoops! Your Bag is full. I’ll hold on to\n",
+        "these."
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_HeresYourReward",
       "en_US": [
-        "Oh, there you are! Here’s your\n",
-        "reward for the last assignment!\r",
-        "It’s not much, but thanks!\r"
+        "Here’s your reward for the last\n",
+        "assignment! Thanks!\r"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_StillHaventCaughtPokemon",
       "en_US": [
-        "What’s wrong? You still haven’t\n",
-        "caught the {STRVAR_1 0, 0, 0} we need?\r",
-        "We’re counting on you to come through\n",
-        "for us!\r",
-        "I’ll pay you a Heart Scale and some\n",
-        "Poké Balls for it, OK?\r",
-        "Bring us the {STRVAR_1 0, 0, 0} before\n",
-        "the date rolls over!"
+        "Still no {STRVAR_1 0, 0, 0}? Bring it before\n",
+        "the date rolls over!\r",
+        "I’ll pay a Heart Scale and some Poké\n",
+        "Balls."
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_FailedToBringPokemon",
       "en_US": [
-        "Now, now! You failed to bring me the\n",
-        "Pokémon I asked for...\r",
-        "Things like that can happen, but\n",
-        "we need you to come up big for us!"
+        "You didn’t bring me the Pokémon... Come\n",
+        "up big next time!"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_AnotherAssignmentTomorrow",
       "en_US": [
-        "OK! I’ll crank out a riveting story\n",
-        "based on this!\r",
-        "Oh, right! I’ll have another\n",
-        "assignment for you tomorrow!"
+        "OK! Great story! Come back tomorrow\n",
+        "for another assignment!"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_TheNewspaperIsTiny",
       "en_US": [
         "The Sinnoh region’s newspaper is\n",
-        "tiny, but it has many fans.\r",
-        "That newspaper is printed right\n",
-        "here!"
+        "printed right here!"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_TopStory",
       "en_US": [
-        "“Weekly Poké Ball Roundup”\n",
-        "is the featured top story.\r",
-        "It’s a feature article on new types\n",
-        "of Poké Balls.\r"
+        "“Weekly Poké Ball Roundup” is the\n",
+        "featured top story.\r"
       ]
     },
     {
@@ -136,62 +100,29 @@
     {
       "id": "SolaceonTownPokemonNewsPress_Text_ArticleDuskBall",
       "en_US": [
-        "Dark caves and streets unlit at\n",
-        "night are forbidding places to go.\r",
-        "If you’re threatened by the dark,\n",
-        "a supply of Dusk Balls is your\f",
-        "biggest ally!\r",
-        "Use them in the dark for the best\n",
-        "Pokémon-catching performance!\r",
-        "Keep the dark at bay on your travels\n",
-        "with Dusk Balls!"
+        "Dusk Balls work best in the dark: in\n",
+        "caves or at night!"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_ArticleHealBall",
       "en_US": [
-        "Catching Pokémon is best accomplished\n",
-        "by whittling the target’s HP down as\f",
-        "low as possible, then tossing a Ball.\r",
-        "But a Pokémon caught that way can’t\n",
-        "be used in battle right away.\r",
-        "That’s where the Heal Ball comes in\n",
-        "handy.\r",
-        "You can lower the target’s HP bar to\n",
-        "red, put it to sleep, or paralyze it.\r",
-        "The Heal Ball instantly heals whatever\n",
-        "ails the Pokémon it catches!\r",
-        "That’s the Pokémon-friendly Heal Ball!\n",
-        "Please, do give it a try!"
+        "The Heal Ball instantly heals the\n",
+        "Pokémon it catches!"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_ArticleQuickBall",
       "en_US": [
-        "When attempting to catch a Pokémon,\n",
-        "you want to cut the target’s HP.\r",
-        "But a fleet-footed Pokémon could\n",
-        "bolt if you take too much time.\r",
-        "The Quick Ball is the solution to\n",
-        "that dilemma.\r",
-        "It’s designed to work best when\n",
-        "thrown right at the start of battle!\r",
-        "The Quick Ball: the perfect gift for\n",
-        "the impatient Trainer!"
+        "The Quick Ball works best right at the\n",
+        "start of battle!"
       ]
     },
     {
       "id": "SolaceonTownPokemonNewsPress_Text_ArticleDiveBall",
       "en_US": [
-        "The Pokémon of the mothering sea\n",
-        "aren’t like the others.\r",
-        "If you are brave enough to face such\n",
-        "intimidating Pokémon, the Dive Ball is\f",
-        "perfect for you.\r",
-        "For Pokémon you meet in the sea, and\n",
-        "for Pokémon caught fishing...\r",
-        "The Dive Ball is the Poké Ball you can\n",
-        "count on!"
+        "The Dive Ball works best on Pokémon in\n",
+        "the sea or caught fishing!"
       ]
     }
   ]

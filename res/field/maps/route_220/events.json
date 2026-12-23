@@ -180,6 +180,21 @@
             "x": 180,
             "z": 910,
             "y": 0
+        },
+        {
+            "id": "LOCALID_LUGIA",
+            "graphics_id": "OBJ_EVENT_GFX_LUGIA",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_ROUTE_220_LUGIA",
+            "script": "Route220_Lugia",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 190,
+            "z": 921,
+            "y": 0
         }
     ],
     "warp_events": [],

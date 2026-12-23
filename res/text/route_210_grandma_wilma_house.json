@@ -4,24 +4,16 @@
     {
       "id": "Route210GrandmaWilmaHouse_Text_ImWilmaTeachDracoMeteor",
       "en_US": [
-        "Hohoho...\n",
-        "They call me Grandma Wilma.\r",
-        "I came out here by myself from\n",
-        "a town of Dragon Tamers.\r",
-        "I can teach the strongest of all\n",
-        "Dragon-type moves to the tough\f",
-        "Pokémon of Sinnoh.\r",
-        "Would you like me to teach that\n",
-        "move to one of your Pokémon?"
+        "Hohoho... I’m Grandma Wilma.\r",
+        "Shall I teach a Pokémon of yours the\n",
+        "strongest Dragon-type move?"
       ]
     },
     {
       "id": "Route210GrandmaWilmaHouse_Text_TeachDracoMeteor",
       "en_US": [
-        "Ah, it is you again...\r",
-        "Would you like me to teach the best\n",
-        "Dragon-type move I know to one of\f",
-        "your Pokémon?"
+        "You again... Shall I teach a Pokémon\n",
+        "the best Dragon-type move?"
       ]
     },
     {
@@ -34,10 +26,8 @@
     {
       "id": "Route210GrandmaWilmaHouse_Text_NoPokemonCanLearn",
       "en_US": [
-        "I see...\n",
-        "I like your sense of adventure.\r",
-        "However, none of the Pokémon with\n",
-        "you now can learn the move."
+        "I see... However, none of your\n",
+        "Pokémon can learn the move."
       ]
     },
     {
@@ -50,12 +40,8 @@
     {
       "id": "Route210GrandmaWilmaHouse_Text_DoesntFullyTrustYou",
       "en_US": [
-        "Sorry to disappoint you...\r",
-        "That Pokémon you have can learn this\n",
-        "move, but it hasn’t come to trust\f",
-        "you fully yet...\r",
-        "Until then, I can’t make it learn\n",
-        "this move."
+        "That Pokémon doesn’t trust you\n",
+        "fully yet. I can’t teach it."
       ]
     },
     {
@@ -68,9 +54,8 @@
     {
       "id": "Route210GrandmaWilmaHouse_Text_CantTeachEgg",
       "en_US": [
-        "Hmmmm...\r",
-        "Teaching a move to an Egg is\n",
-        "a challenge that’s beyond me."
+        "Teaching a move to an Egg is beyond\n",
+        "me."
       ]
     },
     {
@@ -111,10 +96,8 @@
     {
       "id": "Route210GrandmaWilmaHouse_Text_ExplainDracoMeteor",
       "en_US": [
-        "Draco Meteor’s destructive power\n",
-        "is awe inspiring.\r",
-        "However, using it will also lower\n",
-        "the Pokémon’s Special Attack."
+        "Draco Meteor is awesome, but it\n",
+        "lowers the user’s Special Attack."
       ]
     }
   ]

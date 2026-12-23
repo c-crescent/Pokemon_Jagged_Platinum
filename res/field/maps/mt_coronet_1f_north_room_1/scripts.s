@@ -16,10 +16,10 @@ MtCoronet1FNorthRoom1_GruntM:
     LockAll
     ApplyMovement LOCALID_GRUNT_M_1, MtCoronet1FNorthRoom1_Movement_GruntM1WalkOnSpotSouth
     WaitMovement
-    Message MtCoronet1FNorthRoom1_Text_FogIsSoThick
+    Message MtCoronet1FNorthRoom1_Text_CantTellWhichWayToGo
     ApplyMovement LOCALID_GRUNT_M_2, MtCoronet1FNorthRoom1_Movement_GruntM2WalkOnSpotNorth
     WaitMovement
-    Message MtCoronet1FNorthRoom1_Text_MyPokemonCantUseDefog
+    Message MtCoronet1FNorthRoom1_Text_MapDoesntShowThisPlace
     CloseMessage
     ApplyMovement LOCALID_GRUNT_M_1, MtCoronet1FNorthRoom1_Movement_GruntMWalkOnSpotWest
     ApplyMovement LOCALID_GRUNT_M_2, MtCoronet1FNorthRoom1_Movement_GruntMWalkOnSpotWest

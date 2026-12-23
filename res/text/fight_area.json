@@ -4,47 +4,32 @@
     {
       "id": "FightArea_Text_ComeWithMe",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Oh, hey, {STRVAR_1 3, 1, 0}!\n",
-        "What took you so long?\f",
-        "I’m fining you $100 million!\r",
-        "Actually, never mind the fine.\n",
-        "Come with me, will ya?\r"
+        "{STRVAR_1 3, 0, 0}: Oh, hey, {STRVAR_1 3, 1, 0}! I’m\n",
+        "fining you $100 million!\r",
+        "Never mind. Come with me!\r"
       ]
     },
     {
       "id": "FightArea_Text_LetsTeamUp",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: {STRVAR_1 3, 1, 0}, I tried to\n",
-        "get into the Battle Frontier,\f",
-        "which happens to be right here.\r",
-        "Then these guys came along and got in\n",
-        "my face about it.\r",
-        "Like, they’re saying they want to test\n",
-        "me if I’m good enough and all that.\r",
-        "Like, as if I need to prove anything.\n",
-        "So, let’s team up.\r",
-        "Like we did at the Spear Pillar.\n",
-        "Let’s show those guys how good we are!\r"
+        "{STRVAR_1 3, 0, 0}: These guys won’t let me into\n",
+        "the Battle Frontier.\r",
+        "They want to test me! Let’s team up\n",
+        "and show them!\r"
       ]
     },
     {
       "id": "FightArea_Text_WeCanWhoopEm",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Yeah, that’s what I’m\n",
-        "talking about!\r",
-        "So there’s an Elite Four and a Gym\n",
-        "Leader. We can whoop ’em!\r"
+        "{STRVAR_1 3, 0, 0}: Yeah! An Elite Four and a\n",
+        "Gym Leader? We can whoop ’em!\r"
       ]
     },
     {
       "id": "FightArea_Text_INeedYourHelp",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, seriously, can I say\n",
-        "something?\r",
-        "What’s all that about?\n",
-        "Toss me a bone here!\r",
-        "Come on, I’m stuck here.\n",
-        "I need your help!"
+        "{STRVAR_1 3, 0, 0}: Come on, I’m stuck here. I\n",
+        "need your help!"
       ]
     },
     {
@@ -57,81 +42,49 @@
     {
       "id": "FightArea_Text_UpToTheChallenge",
       "en_US": [
-        "Flint: Yo, Trainer!\n",
-        "It’s been too long, amigo!\r",
-        "Now I don’t know what your pal speedy\n",
-        "there’s been spouting...\r",
-        "But we’re not doing this out of spite\n",
-        "or anything bad natured like that.\r",
-        "The Battle Frontier behind us is where\n",
-        "the best Trainers gather.\r",
-        "We’re being kind enough to let you\n",
-        "see if you’re up to the challenge!\r",
-        "You really ought to be grateful!"
+        "Flint: Yo, Trainer! The best gather at\n",
+        "the Battle Frontier.\r",
+        "We’re letting you see if you’re up to\n",
+        "it!"
       ]
     },
     {
       "id": "FightArea_Text_SorryAboutMyFriend",
       "en_US": [
-        "Volkner: You only want to go into the\n",
-        "Frontier, don’t you?\r",
-        "I’m sorry about my friend.\n",
+        "Volkner: I’m sorry about my friend.\n",
         "He’s off on his own thing..."
       ]
     },
     {
       "id": "FightArea_Text_LetFlintSeeSpirit",
       "en_US": [
-        "Flint: This situation just cooks!\n",
-        "The drama and tension sizzles!\r",
-        "Flint, the fiery master of fire Pokémon,\n",
-        "is going to put you to the test!\f",
-        "Let Flint see how hot your spirit burns!\r"
+        "Flint: Show me how hot your spirit\n",
+        "burns!\r"
       ]
     },
     {
       "id": "FightArea_Text_ShowMeSkills",
       "en_US": [
-        "Volkner: I don’t know how I managed to\n",
-        "get myself into this, but...\r",
-        "Show me the skills that got you through\n",
+        "Volkner: Show me the skills that beat\n",
         "the Pokémon League!\r"
       ]
     },
     {
-      "id": "FightArea_Text_FlintEllipses",
-      "en_US": [
-        "Flint: ...\n",
-        "...\r",
-        "...\n",
-        "...\r",
-        "...\n",
-        "...\r"
-      ]
-    },
-    {
       "id": "FightArea_Text_DontBurnOut",
-      "en_US": [
-        "Volkner: Hey! Don’t burn out on us!\n",
-        "Now you’re just getting in the way.\r"
-      ]
+      "en_US": "Volkner: Hey! Don’t burn out on us!\r"
     },
     {
       "id": "FightArea_Text_ThatWasABlast",
       "en_US": [
-        "Volkner: Hahaha!\n",
-        "That was a blast!\r",
-        "Our combination came up short, but\n",
-        "you’re also a lot tougher as well.\r",
-        "Promise me we’ll do this again.\n",
-        "I’ll see to taking this husk home.\r"
+        "Volkner: Hahaha! What a blast! Let’s\n",
+        "do this again.\r",
+        "I’ll take this husk home.\r"
       ]
     },
     {
       "id": "FightArea_Text_ImOffToTheFronti",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: See?\n",
-        "I got a lot tougher, yeah?\r",
+        "{STRVAR_1 3, 0, 0}: See? I got a lot tougher!\n",
         "OK, I’m off to the Fronti...\r"
       ]
     },
@@ -153,142 +106,91 @@
     {
       "id": "FightArea_Text_IfItIsntRival",
       "en_US": [
-        "Palmer: Huh? Ah!\r",
-        "If it isn’t {STRVAR_1 3, 0, 0}!\n",
-        "You’ve grown all sturdy!\r",
-        "And {STRVAR_1 3, 1, 0}, too! I haven’t\n",
-        "seen you in a long time, either!\r"
+        "Palmer: Huh? {STRVAR_1 3, 0, 0}! You’ve grown!\n",
+        "And {STRVAR_1 3, 1, 0}, too!\r"
       ]
     },
     {
       "id": "FightArea_Text_LookingForwardToChallenge",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}, your mother told me\n",
-        "you’d gone off to the Battle Zone.\r",
-        "So I had to come running looking for\n",
-        "you.\r",
-        "So, are you two going to take the\n",
-        "Battle Frontier challenge?\r",
-        "The Frontier has five facilities that\n",
-        "are all dedicated to battling.\r",
-        "Each one has a unique set of rules,\n",
-        "so they’re all different.\r",
-        "Of course, you have to be good to win\n",
-        "at any of them.\r",
-        "Anyway, I’m satisfied to see that\n",
-        "you’re both doing well.\r",
-        "I’ll go back to my usual place in the\n",
-        "Battle Tower.\r",
-        "I’ll be looking forward to your\n",
-        "challenge.\r"
+        "The Battle Frontier has five facilities,\n",
+        "each with its own rules.\r",
+        "I’ll await your challenge at the Battle\n",
+        "Tower.\r"
       ]
     },
     {
       "id": "FightArea_Text_DadIsTowerTycoon",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: My dad is cool, huh?\n",
-        "I mean, when it gets right down to it.\f",
-        "You think so too, right?\r",
-        "He’s a Frontier Brain, after all.\n",
-        "He’s the Tower Tycoon!\r",
-        "I want to be cool like my dad!\r",
-        "{STRVAR_1 3, 1, 0}, that’s the one reason\n",
-        "I decided to become a Trainer!\r"
+        "{STRVAR_1 3, 0, 0}: My dad is the Tower Tycoon,\n",
+        "a Frontier Brain! Cool, huh?\r",
+        "I became a Trainer to be like him!\r"
       ]
     },
     {
       "id": "FightArea_Text_WhatToDo",
       "en_US": [
-        "Ooh, what am I going to do?\r",
-        "Should I make the challenge now?\n",
-        "Or do I train some more?\r"
+        "Ooh, do I challenge him now, or train\n",
+        "some more?\r"
       ]
     },
     {
       "id": "FightArea_Text_GoingToGetStronger",
       "en_US": [
-        "OK! I’ve decided!\n",
-        "I’m going to get tougher! By a lot!\r",
-        "I finally made it here!\n",
-        "There’s no need for haste now.\r"
+        "OK! I’m going to get tougher first! By\n",
+        "a lot!\r"
       ]
     },
     {
       "id": "FightArea_Text_WhoAreYouGuys",
       "en_US": [
-        "Who are you guys?\r",
-        "What makes an Elite Four and a Gym\n",
-        "Leader want to take you on?"
+        "Who are you guys, that an Elite Four\n",
+        "wants to take you on?"
       ]
     },
     {
       "id": "FightArea_Text_ComeToSurvivalArea",
       "en_US": [
-        "Hey, hey.\n",
-        "I just watched you two battle.\r",
-        "You’re something special, aren’t you?\n",
-        "Beating an Elite Four like that.\r",
-        "Oh, right, howdy.\n",
-        "The name’s Buck.\r",
-        "I’m usually training at the Survival\n",
-        "Area or Stark Mountain.\r",
-        "You should come up there.\n",
-        "You’ll get toughened up for sure!\r"
+        "Hey. You beat an Elite Four? I’m Buck.\r",
+        "Come train at the Survival Area or\n",
+        "Stark Mountain!\r"
       ]
     },
     {
       "id": "FightArea_Text_HowdyImBuck",
       "en_US": [
-        "Anyways, howdy, I’m Buck.\n",
-        "Sheesh, that punk can’t beat me.\r",
-        "So, do you know that zippity-doodah\n",
-        "of a Trainer?\r",
-        "You should chase after that guy\n",
-        "and tell him not to underestimate\f",
-        "the volcano.\r",
-        "Oh, but you know what?\r",
-        "You’d better shape up at the\n",
-        "Battle Tower first, too.\r",
-        "I don’t like your chances of getting\n",
-        "to the volcano, otherwise.\r",
-        "Be seeing you!\r"
+        "I’m Buck. Tell that Trainer not to\n",
+        "underestimate the volcano.\r",
+        "Toughen up at the Battle Tower first!\n",
+        "See you!\r"
       ]
     },
     {
       "id": "FightArea_Text_LearnALotByWatching",
       "en_US": [
-        "You can learn a lot by watching other\n",
-        "Trainers battle.\r",
-        "I can’t wait to cast my eyes on a battle\n",
-        "with an Elite Four and a Gym Leader!"
+        "I can’t wait to watch an Elite Four and\n",
+        "a Gym Leader battle!"
       ]
     },
     {
       "id": "FightArea_Text_IMustBeLucky",
       "en_US": [
-        "I can’t believe I’m going to see a\n",
-        "battle involving the best Trainers!\r",
-        "That’s what I get for living right in\n",
-        "front of the Frontier.\r",
-        "I must be lucky!"
+        "I live right by the Frontier, so I get\n",
+        "to see the best battles!"
       ]
     },
     {
       "id": "FightArea_Text_LotToThink",
       "en_US": [
-        "There’s a lot to think about in any\n",
-        "two-on-two battle.\r",
-        "It puts the focus on the Trainer’s\n",
+        "Two-on-two battles test a Trainer’s\n",
         "knowledge and skills."
       ]
     },
     {
       "id": "FightArea_Text_AreVolknerAndFlintFriends",
       "en_US": [
-        "Are Volkner and Flint really good\n",
-        "friends?\r",
-        "I’ve heard all they ever do is argue\n",
-        "and bicker."
+        "Are Volkner and Flint really friends? I\n",
+        "hear they always bicker."
       ]
     },
     {
@@ -301,28 +203,21 @@
     {
       "id": "FightArea_Text_YouHavePokedexDoYou",
       "en_US": [
-        "Howdy, Trainer!\n",
-        "You have a Pokédex, do you?\r",
-        "The person who gave you that must be\n",
-        "waiting for you to fill it completely."
+        "Whoever gave you that Pokédex must\n",
+        "want you to fill it!"
       ]
     },
     {
       "id": "FightArea_Text_HaveYouBeenToFrontier",
       "en_US": [
-        "Howdy, Trainer!\n",
-        "Have you been to the Battle Frontier?\r",
-        "It’s a good place to learn about the\n",
-        "intricacies of battling.\r",
-        "Like how certain Pokémon can battle\n",
-        "with certain moves and so on."
+        "The Battle Frontier is a good place to\n",
+        "learn about battling."
       ]
     },
     {
       "id": "FightArea_Text_BattleTowerLooms",
       "en_US": [
-        "The way the Battle Tower looms...\r",
-        "It really is a wall that stands\n",
+        "The Battle Tower is a wall that stands\n",
         "before every Trainer."
       ]
     },
@@ -333,21 +228,15 @@
     {
       "id": "FightArea_Text_BattledManyTrainers",
       "en_US": [
-        "I’ve battled many Trainers over\n",
-        "the years.\r",
-        "I’ve gained some confidence in my\n",
-        "skill levels, too.\r",
-        "But the world is still a huge place.\n",
-        "It’s not easy to win in life!"
+        "I’m skilled, but it’s not easy to win in\n",
+        "life!"
       ]
     },
     {
       "id": "FightArea_Text_LandIsCraggy",
       "en_US": [
-        "Because of the volcano, the land\n",
-        "around here is craggy.\r",
-        "The rough terrain and all the ups\n",
-        "and downs make it hard to hike."
+        "The volcano makes the land here craggy\n",
+        "and hard to hike."
       ]
     },
     {
@@ -360,18 +249,15 @@
     {
       "id": "FightArea_Text_NotUsedToSinnohPokemon",
       "en_US": [
-        "Your Pokémon are from Sinnoh,\n",
-        "aren’t they?\r",
-        "They’re not what we’re used to\n",
-        "seeing around here."
+        "Your Sinnoh Pokémon are a rare sight\n",
+        "here."
       ]
     },
     {
       "id": "FightArea_Text_NoEndToBecomingTough",
       "en_US": [
-        "There’s no end to becoming tough!\r",
-        "I just made that up, but it sounds\n",
-        "kind of cool, huh?"
+        "There’s no end to becoming tough! I\n",
+        "just made that up."
       ]
     },
     {
@@ -398,29 +284,20 @@
     {
       "id": "FightArea_Text_ThrillWithNewDiscoveries",
       "en_US": [
-        "Whenever I go to a new place, I get\n",
-        "excited over what I might discover.\r",
-        "But places I’ve visited before...\r",
-        "Even those places thrill me with\n",
-        "new discoveries!"
+        "Even old places thrill me with new\n",
+        "discoveries!"
       ]
     },
     {
       "id": "FightArea_Text_SuperRoodReallyGood",
       "en_US": [
-        "Hmm!\n",
-        "A Super Rod is really good!\r",
+        "Hmm! A Super Rod is really good!\n",
         "Wouldn’t you agree?"
       ]
     },
     {
       "id": "FightArea_Text_TakeThisSuperRod",
-      "en_US": [
-        "Hmm!\n",
-        "We’re of identical minds!\r",
-        "Hmm!\n",
-        "Take this {STRVAR_1 8, 0, 0}!\r"
-      ]
+      "en_US": "Hmm! Then take this {STRVAR_1 8, 0, 0}!\r"
     },
     {
       "id": "FightArea_Text_TryLuckAtFishing",
@@ -436,10 +313,8 @@
     {
       "id": "FightArea_Text_AdviceForFishing",
       "en_US": [
-        "What’s that?\n",
-        "Any advice for fishing?\r",
-        "Well, I’ll tell you.\n",
-        "It’s all about the rod and technique!"
+        "Advice for fishing? It’s all about the\n",
+        "rod and technique!"
       ]
     },
     {
@@ -466,22 +341,15 @@
     {
       "id": "FightArea_Text_GetReadyToBattle",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}!\r",
-        "You’re not the only one who’s getting\n",
-        "tougher, you know!\r",
-        "I’ll prove it to you!\n",
-        "Get ready to battle!\r"
+        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}! I got\n",
+        "tougher! Get ready to battle!\r"
       ]
     },
     {
       "id": "FightArea_Text_ThereNoEndToPokemon",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...!\n",
-        "It’s OK, though.\r",
-        "{STRVAR_1 3, 1, 0}, the tougher you get,\n",
-        "the tougher we can get, too.\r",
-        "There’s no end to Pokémon.\n",
-        "That’s what I’m saying, {STRVAR_1 3, 1, 0}."
+        "{STRVAR_1 3, 0, 0}: ...! The tougher you get,\n",
+        "{STRVAR_1 3, 1, 0}, the tougher I get, too."
       ]
     }
   ]

@@ -68,8 +68,39 @@ VeilstoneGym_MayleneCannotGiveTM60:
 
 VeilstoneGym_MayleneAfterBadge:
     GoToIfUnset FLAG_RECEIVED_MAYLENE_TM60, VeilstoneGym_MayleneTryGiveTM60
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, VeilstoneGym_MayleneRematch
+    GoTo VeilstoneGym_MayleneAfterBadgeMessage
+    End
+
+VeilstoneGym_MayleneAfterBadgeMessage:
     BufferPlayerName 0
     Message VeilstoneGym_Text_MayleneAfterBadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+VeilstoneGym_MayleneRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_MAYLENE, VeilstoneGym_MayleneAfterBadgeMessage
+    Message VeilstoneGym_Text_MayleneRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, VeilstoneGym_MayleneRematchDeclined
+    Message VeilstoneGym_Text_MayleneRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_MAYLENE_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, VeilstoneGym_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_MAYLENE
+    SetTrainerFlag TRAINER_LEADER_MAYLENE_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message VeilstoneGym_Text_MayleneRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+VeilstoneGym_MayleneRematchDeclined:
+    Message VeilstoneGym_Text_MayleneRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

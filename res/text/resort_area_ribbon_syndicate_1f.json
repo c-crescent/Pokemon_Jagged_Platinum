@@ -4,104 +4,60 @@
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_CollectLotsOfRibbons",
       "en_US": [
-        "...Sniff...\n",
-        "I do apologize.\r",
-        "This is an exclusive establishment\n",
-        "open only to a select few.\r",
-        "You might consider it a special stage\n",
-        "for the cream of the crop.\r",
-        "If you wish to enter, I suggest you\n",
-        "start by collecting lots of Ribbons.\r"
+        "...Sniff... This establishment is for a\n",
+        "select few.\r",
+        "Start by collecting lots of Ribbons.\r"
       ]
     },
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_YouMustJoinUs",
       "en_US": [
-        "...Sniff...\n",
-        "I do apologize.\r",
-        "This is an exclusive establishment\n",
-        "open only to a select few.\r",
-        "You might consider it a special stage\n",
-        "for the cream of the crop.\r",
-        "If you wish to enter, I suggest you\n",
-        "start by collecting lots of Ribbons...\r",
-        "...Wait! Oh, my gosh!\n",
-        "Look at all your Ribbons!\r",
-        "I truly apologize for my rudeness.\n",
-        "It’s so out of character for me!\r",
-        "If you would be so kind, we would\n",
-        "be honored to invite you...\r",
-        "Oh, no, no! You really must join us\n",
-        "as a full-fledged member!\r",
-        "{STRVAR_1 3, 0, 0} was made a member\n",
-        "without any say in the decision!\r"
+        "...Sniff... This establishment is for a\n",
+        "select few...\r",
+        "...Oh, my gosh! Look at all your\n",
+        "Ribbons! You really must join us!\r",
+        "{STRVAR_1 3, 0, 0} was made a member without\n",
+        "any say in the decision!\r"
       ]
     },
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_LookedForwardSeeingYou",
       "en_US": [
-        "Welcome! We’ve looked forward to\n",
-        "seeing you, {STRVAR_1 3, 0, 0}.\r",
-        "I do hope you will enjoy the luxurious\n",
-        "atmosphere and services that only\f",
-        "we can provide."
+        "Welcome, {STRVAR_1 3, 0, 0}! Enjoy our\n",
+        "luxurious services."
       ]
     },
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_OfferGorgeousRibbon",
       "en_US": [
-        "Welcome.\r",
-        "May I interest you in top-grade\n",
-        "Ribbons we had specially imported?\r",
-        "These Ribbons are available only\n",
-        "through us.\r",
-        "{STRVAR_1 3, 0, 0}, would you like one\n",
-        "for a Pokémon, perhaps?\r",
-        "Right now, I can offer you\n",
-        "the Gorgeous Ribbon.\r",
-        "For a mere $10,000, you can be the\n",
-        "proud owner of one."
+        "Welcome. {STRVAR_1 3, 0, 0}, would you like an\n",
+        "exclusive Ribbon?\r",
+        "The Gorgeous Ribbon is a mere\n",
+        "$10,000."
       ]
     },
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_OfferRoyalRibbon",
       "en_US": [
-        "Welcome.\r",
-        "May I interest you in top-grade\n",
-        "Ribbons we had specially imported?\r",
-        "These Ribbons are available only\n",
-        "through us.\r",
-        "{STRVAR_1 3, 0, 0}, would you like one\n",
-        "for a Pokémon, perhaps?\r",
-        "Right now, I can offer you\n",
-        "the Royal Ribbon.\r",
-        "For a mere $100,000, you can be\n",
-        "the proud owner of one."
+        "Welcome. {STRVAR_1 3, 0, 0}, would you like an\n",
+        "exclusive Ribbon?\r",
+        "The Royal Ribbon is a mere $100,000."
       ]
     },
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_OfferGorgeousRoyalRibbon",
       "en_US": [
-        "Welcome.\r",
-        "May I interest you in top-grade\n",
-        "Ribbons we had specially imported?\r",
-        "These Ribbons are available only\n",
-        "through us.\r",
-        "{STRVAR_1 3, 0, 0}, would you like one\n",
-        "for a Pokémon, perhaps?\r",
-        "Right now, I can offer you\n",
-        "the Gorgeous Royal Ribbon.\r",
-        "For a mere $999,999, you can be\n",
-        "the proud owner of one."
+        "Welcome. {STRVAR_1 3, 0, 0}, would you like an\n",
+        "exclusive Ribbon?\r",
+        "The Gorgeous Royal Ribbon is a mere\n",
+        "$999,999."
       ]
     },
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_ThatsGorgeousRoyalRibbon",
       "en_US": [
-        "Welcome...\n",
-        "Ooh! That’s a Gorgeous Royal Ribbon!\r",
-        "{STRVAR_1 3, 0, 0}, your {STRVAR_1 0, 2, 0}\n",
-        "certainly looks gorgeous and royal!"
+        "A Gorgeous Royal Ribbon! How\n",
+        "gorgeous your {STRVAR_1 0, 2, 0} looks!"
       ]
     },
     {
@@ -149,9 +105,8 @@
     {
       "id": "ResortAreaRibbonSyndicate1F_Text_DontJokeAboutMoney",
       "en_US": [
-        "Oh, please, {STRVAR_1 3, 0, 0}.\r",
-        "You shouldn’t joke about not\n",
-        "having money."
+        "Oh, please, {STRVAR_1 3, 0, 0}. You must be\n",
+        "joking."
       ]
     },
     {

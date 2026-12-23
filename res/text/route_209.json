@@ -18,60 +18,50 @@
     {
       "id": "Route209_Text_UseTheOddKeystone",
       "en_US": [
-        "There is a broken, crumbling tower\n",
-        "made of stone...\r",
-        "There seems to be a spot that would\n",
-        "be a perfect fit for the Odd Keystone.\r",
-        "Would you like to use the Odd\n",
-        "Keystone?"
+        "The Odd Keystone would fit this broken\n",
+        "stone tower. Use it?"
       ]
     },
     {
       "id": "Route209_Text_PlayerUsedTheOddKeystone",
       "en_US": [
-        "{STRVAR_1 3, 0, 0} pushed the Odd Keystone\n",
-        "into the stone tower.\r",
-        "The stone tower has been restored!\n",
-        "“Hallowed Tower” is written on it."
+        "The tower is restored! “Hallowed\n",
+        "Tower” is written on it."
       ]
     },
     {
       "id": "Route209_Text_BuiltManyYearsAgo",
       "en_US": [
-        "It’s the Hallowed Tower.\r",
-        "It appears to have been built\n",
+        "It’s the Hallowed Tower. It was built\n",
         "many years ago."
       ]
     },
     {
       "id": "Route209_Text_StonesAppearToHaveShifted",
       "en_US": [
-        "It’s the Hallowed Tower.\r",
-        "Its stones appear to have shifted..."
+        "It’s the Hallowed Tower. Its stones\n",
+        "have shifted..."
       ]
     },
     {
       "id": "Route209_Text_CryingComingFromInside",
       "en_US": [
-        "It’s the Hallowed Tower.\r",
-        "...Is that crying coming from inside\n",
-        "the tower?"
+        "It’s the Hallowed Tower. ...Is that\n",
+        "crying coming from inside?"
       ]
     },
     {
       "id": "Route209_Text_IsTheTowerShaking",
       "en_US": [
-        "It’s the Hallowed Tower.\r",
-        "...Is the tower shaking ever so\n",
-        "slightly?"
+        "It’s the Hallowed Tower. ...Is it\n",
+        "shaking ever so slightly?"
       ]
     },
     {
       "id": "Route209_Text_SomeSortOfPresence",
       "en_US": [
-        "It’s the Hallowed Tower.\r",
-        "There is some sort of presence...\n",
-        "It appears ready to emerge!"
+        "It’s the Hallowed Tower. Something is\n",
+        "ready to emerge!"
       ]
     },
     {
@@ -81,27 +71,19 @@
     {
       "id": "Route209_Text_GoodRodIsReallyGood",
       "en_US": [
-        "Hmm!\n",
-        "{STRVAR_1 8, 0, 0} is really good!\r",
+        "Hmm! {STRVAR_1 8, 0, 0} is really good!\n",
         "Wouldn’t you agree?"
       ]
     },
     {
       "id": "Route209_Text_TakeThisGoodRod",
-      "en_US": [
-        "Hmm!\n",
-        "We’re of identical minds!\r",
-        "Hmm!\n",
-        "Take this {STRVAR_1 8, 0, 0}!\r"
-      ]
+      "en_US": "Hmm! Then take this {STRVAR_1 8, 0, 0}!\r"
     },
     {
       "id": "Route209_Text_DoINeedToExplain",
       "en_US": [
-        "Try fishing wherever there is\n",
-        "a body of water.\r",
-        "Oh, incidentally, do you need me to\n",
-        "explain how to use that fishing rod?"
+        "Fish wherever there’s water. Want me\n",
+        "to explain how?"
       ]
     },
     {
@@ -111,21 +93,15 @@
     {
       "id": "Route209_Text_ExplainHowToFish",
       "en_US": [
-        "First, you face any body of water,\n",
-        "then you use your fishing rod.\r",
-        "Next, you must focus!\n",
-        "If a Pokémon bites, “!” appears.\f",
-        "That’s your cue to reel it in!"
+        "Face the water and use your rod. When\n",
+        "“!” appears, reel it in!"
       ]
     },
     {
       "id": "Route209_Text_WhenYouReelYouBattle",
       "en_US": [
-        "When you’re fishing for Pokémon,\n",
-        "the first hurdle is getting a bite.\r",
-        "When you start to reel that Pokémon\n",
-        "in, you’ve got to battle it.\r",
-        "So, fishing gives you twice the fun!"
+        "Hooking a Pokémon and battling it\n",
+        "makes fishing twice the fun!"
       ]
     },
     {
@@ -138,10 +114,8 @@
     {
       "id": "Route209_Text_PokemonChasedAfterMe",
       "en_US": [
-        "When I was jogging the other day,\n",
-        "a wild Pokémon chased after me.\r",
-        "I swear, I ran on top of the water!\n",
-        "I was so freaked out!"
+        "A wild Pokémon chased me. I swear, I\n",
+        "ran on top of the water!"
       ]
     },
     {
@@ -162,10 +136,26 @@
       "id": "Route209_Text_TrainerTipsRegisterKeyItems",
       "en_US": [
         "Trainer Tips\r",
-        "You may register one of the Key\n",
-        "Items in your Bag for instant use.\r",
-        "Simply press the Y Button to use the\n",
-        "registered item instantly."
+        "Register a Key Item, then press the Y\n",
+        "Button to use it."
+      ]
+    },
+    {
+      "id": "Route209_Text_BunearyIsStaring",
+      "en_US": "The Buneary is staring at you...\r"
+    },
+    {
+      "id": "Route209_Text_BunearyWasMew",
+      "en_US": [
+        "What?\n",
+        "The Buneary was Mew in disguise!\r"
+      ]
+    },
+    {
+      "id": "Route209_Text_MewFlewAway",
+      "en_US": [
+        "Mew flew away to the south,\n",
+        "toward Pastoria City..."
       ]
     }
   ]

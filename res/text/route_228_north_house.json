@@ -4,13 +4,10 @@
     {
       "id": "Route228NorthHouse_Text_RewardWithUltimateMove",
       "en_US": [
-        "Your quest for power has brought\n",
-        "you here...\r",
-        "...Very well.\r",
-        "Let me reward your passion with some\n",
-        "absolutely astounding moves.\r",
-        "They’re the ultimate moves!\n",
-        "Shall I teach them to your Pokémon?"
+        "Your quest for power brought you\n",
+        "here... Very well.\r",
+        "Shall I teach your Pokémon the\n",
+        "ultimate moves?"
       ]
     },
     {
@@ -100,12 +97,10 @@
     {
       "id": "Route228NorthHouse_Text_DeleteOlderMove",
       "en_US": [
-        "{STRVAR_1 0, 0, 0} is trying to learn\n",
-        "{STRVAR_1 6, 1, 0}.\r",
-        "But {STRVAR_1 0, 0, 0} can’t learn more\n",
-        "than four moves.\r",
-        "Delete an older move to make\n",
-        "room for {STRVAR_1 6, 1, 0}?"
+        "{STRVAR_1 0, 0, 0} already knows four\n",
+        "moves.\r",
+        "Delete one to make room for\n",
+        "{STRVAR_1 6, 1, 0}?"
       ]
     },
     {
@@ -118,11 +113,10 @@
     {
       "id": "Route228NorthHouse_Text_ForgotMoveLearnedMove",
       "en_US": [
-        "1, 2, and... ... ... Poof!\r",
-        "{STRVAR_1 0, 0, 0} forgot how to\n",
-        "use {STRVAR_1 6, 1, 0}.\r",
-        "And...\n",
-        "{STRVAR_1 0, 0, 0} learned {STRVAR_1 6, 2, 0}."
+        "1, 2, and... Poof! {STRVAR_1 0, 0, 0} forgot\n",
+        "{STRVAR_1 6, 1, 0}.\r",
+        "And... {STRVAR_1 0, 0, 0} learned\n",
+        "{STRVAR_1 6, 2, 0}."
       ]
     },
     {

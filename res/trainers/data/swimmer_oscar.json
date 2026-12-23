@@ -3,35 +3,51 @@
     "class": "TRAINER_CLASS_SWIMMER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MANTYKE",
-            "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_REMORAID",
-            "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
             "species": "SPECIES_MANTINE",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 63,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_TOXIC"
+            ],
+            "iv_scale": 131,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BLASTOISE",
+            "form": 0,
+            "level": 63,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_FLASH_CANNON",
+                "MOVE_YAWN"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WHISCASH",
+            "form": 0,
+            "level": 63,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 125,
             "ball_seal": 0
         }
     ],
@@ -39,8 +55,7 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I train at a Pokémon Gym, too.\r",
-                "Don’t think you’re going to win\n",
+                "I train at a Pokémon Gym. You won’t win\n",
                 "easily!\r"
             ]
         },

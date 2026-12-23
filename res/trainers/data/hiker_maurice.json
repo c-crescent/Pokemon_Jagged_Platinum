@@ -4,26 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GRAVELER",
+            "species": "SPECIES_SANDSLASH",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 47,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_SWORDS_DANCE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_RHYHORN",
+            "species": "SPECIES_GOLEM",
             "form": 0,
-            "level": 35,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 47,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RHYDON",
+            "form": 0,
+            "level": 48,
+            "item": "ITEM_PASSHO_BERRY",
+            "moves": [
+                "MOVE_ROCK_POLISH",
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE",
+                "MOVE_AVALANCHE"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],
@@ -42,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Actually, when you’re up in the\n",
-                "mountains, a simple hi’d do if\f",
-                "you walk past someone.\r",
-                "Oh, and this isn’t the mountains.\n"
+                "In the mountains, just say hi. But this\n",
+                "isn’t the mountains.\n"
             ]
         }
     ]

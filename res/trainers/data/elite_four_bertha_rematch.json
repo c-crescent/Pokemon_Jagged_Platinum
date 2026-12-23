@@ -13,73 +13,87 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WHISCASH",
+            "species": "SPECIES_HIPPOWDON",
             "form": 0,
-            "level": 66,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_EARTH_POWER",
-                "MOVE_AQUA_TAIL",
-                "MOVE_ZEN_HEADBUTT",
-                "MOVE_SANDSTORM"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ROAR",
+                "MOVE_SLACK_OFF"
             ],
             "iv_scale": 250,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DUGTRIO",
+            "form": 0,
+            "level": 95,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_NIGHT_SLASH"
+            ],
+            "iv_scale": 247,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SWAMPERT",
+            "form": 0,
+            "level": 95,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_MIRROR_COAT"
+            ],
+            "iv_scale": 246,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GLISCOR",
             "form": 0,
-            "level": 69,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_YACHE_BERRY",
             "moves": [
-                "MOVE_EARTHQUAKE",
-                "MOVE_ICE_FANG",
-                "MOVE_FIRE_FANG",
-                "MOVE_THUNDER_FANG"
-            ],
-            "iv_scale": 250,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_HIPPOWDON",
-            "form": 0,
-            "level": 68,
-            "item": "ITEM_NONE",
-            "moves": [
+                "MOVE_SWORDS_DANCE",
                 "MOVE_EARTHQUAKE",
                 "MOVE_STONE_EDGE",
-                "MOVE_CRUNCH",
-                "MOVE_YAWN"
+                "MOVE_ROOST"
             ],
-            "iv_scale": 250,
+            "iv_scale": 233,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GOLEM",
             "form": 0,
-            "level": 68,
-            "item": "ITEM_NONE",
+            "level": 95,
+            "item": "ITEM_CUSTAP_BERRY",
             "moves": [
+                "MOVE_STONE_EDGE",
                 "MOVE_EARTHQUAKE",
-                "MOVE_FIRE_PUNCH",
-                "MOVE_THUNDER_PUNCH",
-                "MOVE_SANDSTORM"
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_EXPLOSION"
             ],
-            "iv_scale": 250,
+            "iv_scale": 235,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_RHYPERIOR",
             "form": 0,
-            "level": 71,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 95,
+            "item": "ITEM_PASSHO_BERRY",
             "moves": [
+                "MOVE_ROCK_POLISH",
                 "MOVE_EARTHQUAKE",
-                "MOVE_ROCK_WRECKER",
-                "MOVE_MEGAHORN",
-                "MOVE_AVALANCHE"
+                "MOVE_STONE_EDGE",
+                "MOVE_MEGAHORN"
             ],
-            "iv_scale": 250,
+            "iv_scale": 241,
             "ball_seal": 0
         }
     ],
@@ -94,12 +108,9 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well! Dear child, I must say, that\n",
-                "was most impressive.\r",
-                "Your Pokémon believed in you and did\n",
-                "their best to earn you the win.\r",
-                "Even though I’ve lost, I find myself\n",
-                "with this silly grin!\n"
+                "Well! Dear child, that was most\n",
+                "impressive.\r",
+                "I lost, yet I have this silly grin!\n"
             ]
         }
     ]

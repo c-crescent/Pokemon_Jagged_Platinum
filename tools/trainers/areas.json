@@ -1,0 +1,849 @@
+{
+  "rematch_stages": [
+    2,
+    5,
+    7,
+    9,
+    10
+  ],
+  "daily_trainers": [
+    "idol_grace",
+    "reporter_kinsey",
+    "cameraman_tevin",
+    "clown_lee",
+    "interviewers_roxy_and_oli",
+    "guitarist_arturo",
+    "poke_kid_ariel"
+  ],
+  "stage_overrides": {
+    "veteran_grant": 5,
+    "fisherman_cody": 5,
+    "hiker_alexander": 7,
+    "ninja_boy_brennan": 5,
+    "ninja_boy_bruce": 5,
+    "ninja_boy_fabian": 5,
+    "swimmer_sheltin": 5,
+    "swimmer_evan": 5,
+    "swimmer_haley": 5,
+    "swimmer_mary": 5,
+    "sailor_paul": 5
+  },
+  "areas": [
+    {
+      "name": "Route 201",
+      "stage": 0,
+      "maps": [
+        "route_201"
+      ],
+      "rp": [
+        "Route 201"
+      ]
+    },
+    {
+      "name": "Route 202",
+      "stage": 0,
+      "maps": [
+        "route_202"
+      ],
+      "rp": [
+        "Route 202"
+      ]
+    },
+    {
+      "name": "Jubilife Trainers' School",
+      "stage": 0,
+      "maps": [
+        "trainers_school"
+      ],
+      "rp": [
+        "Jubilife City ~ Trainer School"
+      ]
+    },
+    {
+      "name": "Route 204 South",
+      "stage": 0,
+      "maps": [
+        "route_204_south"
+      ],
+      "rp": [
+        "Route 204 ~ South"
+      ]
+    },
+    {
+      "name": "Route 203",
+      "stage": 0,
+      "maps": [
+        "route_203"
+      ],
+      "rp": [
+        "Route 203"
+      ]
+    },
+    {
+      "name": "Oreburgh Gate",
+      "stage": 0,
+      "maps": [
+        "oreburgh_gate_1f",
+        "oreburgh_gate_b1f"
+      ],
+      "rp": [
+        "Oreburgh City ~ Oreburgh Gate"
+      ]
+    },
+    {
+      "name": "Oreburgh Mine",
+      "stage": 0,
+      "maps": [
+        "oreburgh_mine_b1f",
+        "oreburgh_mine_b2f"
+      ],
+      "rp": [
+        "Oreburgh City ~ Oreburgh Mine"
+      ]
+    },
+    {
+      "name": "Oreburgh Gym",
+      "stage": 0,
+      "maps": [
+        "oreburgh_city_gym"
+      ],
+      "rp": [
+        "Oreburgh City ~ Oreburgh Gym"
+      ]
+    },
+    {
+      "name": "Jubilife City",
+      "stage": 1,
+      "maps": [
+        "jubilife_city"
+      ],
+      "rp": [
+        "Jubilife City"
+      ]
+    },
+    {
+      "name": "Route 204 North",
+      "stage": 1,
+      "maps": [
+        "route_204_north"
+      ],
+      "rp": [
+        "Route 204 ~ North"
+      ]
+    },
+    {
+      "name": "Floaroma Town",
+      "stage": 1,
+      "maps": [
+        "floaroma_town",
+        "floaroma_meadow"
+      ],
+      "rp": [
+        "Floaroma Town",
+        "Floaroma Meadow"
+      ]
+    },
+    {
+      "name": "Valley Windworks",
+      "stage": 1,
+      "maps": [
+        "valley_windworks_outside",
+        "valley_windworks_building"
+      ],
+      "rp": [
+        "Valley Windworks"
+      ]
+    },
+    {
+      "name": "Route 205 South",
+      "stage": 1,
+      "maps": [
+        "route_205_south"
+      ],
+      "rp": [
+        "Route 205 ~ South"
+      ]
+    },
+    {
+      "name": "Eterna Forest",
+      "stage": 1,
+      "maps": [
+        "eterna_forest"
+      ],
+      "rp": [
+        "Eterna Forest"
+      ]
+    },
+    {
+      "name": "Route 205 North",
+      "stage": 1,
+      "maps": [
+        "route_205_north"
+      ],
+      "rp": [
+        "Route 205 ~ North"
+      ]
+    },
+    {
+      "name": "Route 211 West",
+      "stage": 1,
+      "maps": [
+        "route_211_west"
+      ],
+      "rp": [
+        "Route 211 ~ West"
+      ]
+    },
+    {
+      "name": "Eterna Gym",
+      "stage": 1,
+      "maps": [
+        "eterna_city_gym"
+      ],
+      "rp": [
+        "Eterna City ~ Eterna Gym"
+      ]
+    },
+    {
+      "name": "Team Galactic Eterna Building",
+      "stage": 2,
+      "maps": [
+        "team_galactic_eterna_building_1f",
+        "team_galactic_eterna_building_2f",
+        "team_galactic_eterna_building_3f",
+        "team_galactic_eterna_building_4f"
+      ],
+      "rp": [
+        "Eterna City ~ Team Galactic Building"
+      ]
+    },
+    {
+      "name": "Route 206",
+      "stage": 2,
+      "maps": [
+        "route_206"
+      ],
+      "rp": [
+        "Route 206"
+      ]
+    },
+    {
+      "name": "Route 207",
+      "stage": 2,
+      "maps": [
+        "route_207"
+      ],
+      "rp": [
+        "Route 207"
+      ]
+    },
+    {
+      "name": "Wayward Cave",
+      "stage": 2,
+      "maps": [
+        "wayward_cave_1f",
+        "wayward_cave_b1f"
+      ],
+      "rp": [
+        "Wayward Cave"
+      ]
+    },
+    {
+      "name": "Route 208",
+      "stage": 2,
+      "maps": [
+        "route_208"
+      ],
+      "rp": [
+        "Route 208"
+      ]
+    },
+    {
+      "name": "Hearthome Gym",
+      "stage": 2,
+      "maps": [
+        "hearthome_city_gym_entrance_room",
+        "hearthome_city_gym_trainer_room_1",
+        "hearthome_city_gym_trainer_room_2",
+        "hearthome_city_gym_leader_room",
+        "route_209_gate_to_hearthome_city"
+      ],
+      "rp": [
+        "Hearthome City ~ Hearthome Gym"
+      ]
+    },
+    {
+      "name": "Route 212 North",
+      "stage": 2,
+      "maps": [
+        "route_212_north"
+      ],
+      "rp": [
+        "Route 212 ~ North"
+      ]
+    },
+    {
+      "name": "Pokemon Mansion",
+      "stage": 3,
+      "maps": [
+        "pokemon_mansion"
+      ],
+      "rp": []
+    },
+    {
+      "name": "Route 209",
+      "stage": 3,
+      "maps": [
+        "route_209"
+      ],
+      "rp": [
+        "Route 209"
+      ]
+    },
+    {
+      "name": "Lost Tower",
+      "stage": 3,
+      "maps": [
+        "route_209_lost_tower_1f",
+        "route_209_lost_tower_2f",
+        "route_209_lost_tower_3f",
+        "route_209_lost_tower_4f",
+        "route_209_lost_tower_5f"
+      ],
+      "rp": [
+        "Lost Tower"
+      ]
+    },
+    {
+      "name": "Solaceon Ruins",
+      "stage": 3,
+      "maps": [
+        "solaceon_ruins_room_3"
+      ],
+      "rp": [
+        "Solaceon Ruins"
+      ]
+    },
+    {
+      "name": "Route 210 South",
+      "stage": 3,
+      "maps": [
+        "route_210_south",
+        "cafe"
+      ],
+      "rp": [
+        "Route 210 ~ South"
+      ]
+    },
+    {
+      "name": "Route 215",
+      "stage": 3,
+      "maps": [
+        "route_215"
+      ],
+      "rp": [
+        "Route 215"
+      ]
+    },
+    {
+      "name": "Veilstone Gym",
+      "stage": 3,
+      "maps": [
+        "veilstone_city_gym"
+      ],
+      "rp": [
+        "Veilstone City ~ Veilstone Gym"
+      ]
+    },
+    {
+      "name": "Veilstone City",
+      "stage": 4,
+      "maps": [
+        "veilstone_city"
+      ],
+      "rp": [
+        "Veilstone City"
+      ]
+    },
+    {
+      "name": "Route 214",
+      "stage": 4,
+      "maps": [
+        "route_214"
+      ],
+      "rp": [
+        "Route 214"
+      ]
+    },
+    {
+      "name": "Seven Stars Restaurant",
+      "stage": 4,
+      "maps": [
+        "restaurant"
+      ],
+      "rp": [
+        "Seven Stars Restaurant"
+      ]
+    },
+    {
+      "name": "Valor Lakefront",
+      "stage": 4,
+      "maps": [
+        "valor_lakefront"
+      ],
+      "rp": []
+    },
+    {
+      "name": "Route 213",
+      "stage": 4,
+      "maps": [
+        "route_213"
+      ],
+      "rp": [
+        "Route 213"
+      ]
+    },
+    {
+      "name": "Route 212 South",
+      "stage": 4,
+      "maps": [
+        "route_212_south"
+      ],
+      "rp": [
+        "Route 212 ~ South"
+      ]
+    },
+    {
+      "name": "Pastoria Gym",
+      "stage": 4,
+      "maps": [
+        "pastoria_city_gym"
+      ],
+      "rp": [
+        "Pastoria City ~ Pastoria Gym"
+      ]
+    },
+    {
+      "name": "Pastoria City",
+      "stage": 5,
+      "maps": [
+        "pastoria_city"
+      ],
+      "rp": [
+        "Pastoria City"
+      ]
+    },
+    {
+      "name": "Route 210 North",
+      "stage": 5,
+      "maps": [
+        "route_210_north"
+      ],
+      "rp": [
+        "Route 210 ~ North"
+      ]
+    },
+    {
+      "name": "Celestic Town",
+      "stage": 5,
+      "maps": [
+        "celestic_town",
+        "celestic_town_cave"
+      ],
+      "rp": [
+        "Celestic Town"
+      ]
+    },
+    {
+      "name": "Route 211 East",
+      "stage": 5,
+      "maps": [
+        "route_211_east"
+      ],
+      "rp": [
+        "Route 211 ~ East"
+      ]
+    },
+    {
+      "name": "Route 218",
+      "stage": 5,
+      "maps": [
+        "route_218"
+      ],
+      "rp": [
+        "Route 218"
+      ]
+    },
+    {
+      "name": "Fuego Ironworks",
+      "stage": 5,
+      "maps": [
+        "fuego_ironworks_building",
+        "fuego_ironworks_outside"
+      ],
+      "rp": [
+        "Fuego Ironworks"
+      ]
+    },
+    {
+      "name": "Route 219",
+      "stage": 5,
+      "maps": [
+        "route_219"
+      ],
+      "rp": [
+        "Route 219"
+      ]
+    },
+    {
+      "name": "Route 220",
+      "stage": 5,
+      "maps": [
+        "route_220"
+      ],
+      "rp": [
+        "Route 220"
+      ]
+    },
+    {
+      "name": "Route 221",
+      "stage": 5,
+      "maps": [
+        "route_221"
+      ],
+      "rp": [
+        "Route 221"
+      ]
+    },
+    {
+      "name": "Canalave City",
+      "stage": 5,
+      "maps": [
+        "canalave_city"
+      ],
+      "rp": [
+        "Canalave City"
+      ]
+    },
+    {
+      "name": "Iron Island",
+      "stage": 5,
+      "maps": [
+        "iron_island",
+        "iron_island_1f",
+        "iron_island_b1f_left_room",
+        "iron_island_b1f_right_room",
+        "iron_island_b2f_left_room",
+        "iron_island_b2f_right_room",
+        "iron_island_b3f"
+      ],
+      "rp": [
+        "Iron Island"
+      ]
+    },
+    {
+      "name": "Canalave Gym",
+      "stage": 5,
+      "maps": [
+        "canalave_city_gym"
+      ],
+      "rp": [
+        "Canalave City ~ Canalave Gym"
+      ]
+    },
+    {
+      "name": "Lake Valor",
+      "stage": 6,
+      "maps": [
+        "lake_valor_drained",
+        "valor_cavern"
+      ],
+      "rp": [
+        "Lake Valor"
+      ]
+    },
+    {
+      "name": "Lake Verity",
+      "stage": 6,
+      "maps": [
+        "lake_verity"
+      ],
+      "rp": [
+        "Lake Verity"
+      ]
+    },
+    {
+      "name": "Route 216",
+      "stage": 6,
+      "maps": [
+        "route_216"
+      ],
+      "rp": [
+        "Route 216"
+      ]
+    },
+    {
+      "name": "Route 217",
+      "stage": 6,
+      "maps": [
+        "route_217"
+      ],
+      "rp": [
+        "Route 217"
+      ]
+    },
+    {
+      "name": "Snowpoint Gym",
+      "stage": 6,
+      "maps": [
+        "snowpoint_city_gym"
+      ],
+      "rp": [
+        "Snowpoint City",
+        "Snowpoint City ~ Snowpoint Gym"
+      ]
+    },
+    {
+      "name": "Galactic HQ",
+      "stage": 7,
+      "maps": [
+        "galactic_hq_1f",
+        "galactic_hq_2f",
+        "galactic_hq_3f",
+        "galactic_hq_4f",
+        "galactic_hq_b1f",
+        "galactic_hq_b2f",
+        "galactic_hq_control_room"
+      ],
+      "rp": [
+        "Galactic HQ"
+      ]
+    },
+    {
+      "name": "Mt. Coronet",
+      "stage": 7,
+      "maps": [
+        "mt_coronet_1f_tunnel_room",
+        "mt_coronet_2f",
+        "mt_coronet_3f",
+        "mt_coronet_4f_rooms_1_and_2",
+        "mt_coronet_4f_room_3",
+        "mt_coronet_5f",
+        "mt_coronet_6f"
+      ],
+      "rp": [
+        "Mt. Coronet ~ 3F",
+        "Mt. Coronet ~ 4F",
+        "Mt. Coronet ~ Tunnel to Route 211 Entrance",
+        "Mt. Coronet ~ 6F",
+        "Mt. Coronet ~ 7F"
+      ]
+    },
+    {
+      "name": "Spear Pillar",
+      "stage": 7,
+      "maps": [
+        "spear_pillar"
+      ],
+      "rp": [
+        "Spear Pillar"
+      ]
+    },
+    {
+      "name": "Distortion World",
+      "stage": 7,
+      "maps": [
+        "distortion_world_b7f"
+      ],
+      "rp": [
+        "Distortion World"
+      ]
+    },
+    {
+      "name": "Route 222",
+      "stage": 7,
+      "maps": [
+        "route_222",
+        "route_222_west_house"
+      ],
+      "rp": [
+        "Route 222"
+      ]
+    },
+    {
+      "name": "Sunyshore Gym",
+      "stage": 7,
+      "maps": [
+        "sunyshore_city_gym_room_1",
+        "sunyshore_city_gym_room_2",
+        "sunyshore_city_gym_room_3"
+      ],
+      "rp": [
+        "Sunyshore City",
+        "Sunyshore City ~ Sunyshore Gym"
+      ]
+    },
+    {
+      "name": "Route 223",
+      "stage": 8,
+      "maps": [
+        "route_223"
+      ],
+      "rp": [
+        "Route 223"
+      ]
+    },
+    {
+      "name": "Victory Road",
+      "stage": 8,
+      "maps": [
+        "victory_road_1f",
+        "victory_road_2f",
+        "victory_road_b1f"
+      ],
+      "rp": [
+        "Victory Road"
+      ]
+    },
+    {
+      "name": "Pokemon League",
+      "stage": 8,
+      "maps": [
+        "pokemon_league_north_pokecenter_1f",
+        "pokemon_league_aaron_room",
+        "pokemon_league_bertha_room",
+        "pokemon_league_flint_room",
+        "pokemon_league_lucian_room",
+        "pokemon_league_champion_room"
+      ],
+      "rp": [
+        "Pokémon League",
+        "Pokémon League ~ Round 1",
+        "Pokémon League ~ Round 2"
+      ]
+    },
+    {
+      "name": "Victory Road East",
+      "stage": 9,
+      "maps": [
+        "victory_road_1f_room_2"
+      ],
+      "rp": [
+        "Victory Road ~ East"
+      ]
+    },
+    {
+      "name": "Route 224",
+      "stage": 9,
+      "maps": [
+        "route_224"
+      ],
+      "rp": [
+        "Route 224"
+      ]
+    },
+    {
+      "name": "Fight Area",
+      "stage": 9,
+      "maps": [
+        "fight_area"
+      ],
+      "rp": [
+        "Fight Area"
+      ]
+    },
+    {
+      "name": "Route 225",
+      "stage": 9,
+      "maps": [
+        "route_225"
+      ],
+      "rp": [
+        "Route 225"
+      ]
+    },
+    {
+      "name": "Route 226",
+      "stage": 9,
+      "maps": [
+        "route_226"
+      ],
+      "rp": [
+        "Route 226"
+      ]
+    },
+    {
+      "name": "Route 227",
+      "stage": 9,
+      "maps": [
+        "route_227"
+      ],
+      "rp": [
+        "Route 227"
+      ]
+    },
+    {
+      "name": "Route 228",
+      "stage": 9,
+      "maps": [
+        "route_228"
+      ],
+      "rp": [
+        "Route 228"
+      ]
+    },
+    {
+      "name": "Route 229",
+      "stage": 9,
+      "maps": [
+        "route_229"
+      ],
+      "rp": [
+        "Route 229"
+      ]
+    },
+    {
+      "name": "Route 230",
+      "stage": 9,
+      "maps": [
+        "route_230"
+      ],
+      "rp": [
+        "Route 230"
+      ]
+    },
+    {
+      "name": "Stark Mountain",
+      "stage": 9,
+      "maps": [
+        "stark_mountain_outside",
+        "stark_mountain_room_1",
+        "stark_mountain_room_2",
+        "stark_mountain_room_3"
+      ],
+      "rp": [
+        "Stark Mountain ~ Outside",
+        "Stark Mountain ~ Entrance",
+        "Stark Mountain ~ Interior"
+      ]
+    },
+    {
+      "name": "Survival Area",
+      "stage": 9,
+      "maps": [
+        "survival_area"
+      ],
+      "rp": []
+    },
+    {
+      "name": "Battleground",
+      "stage": 10,
+      "maps": [
+        "battleground"
+      ],
+      "rp": [
+        "Battleground"
+      ]
+    }
+  ]
+}

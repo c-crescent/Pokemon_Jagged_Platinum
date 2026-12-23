@@ -9,7 +9,24 @@
     ScriptEntry Route203_TrainerTipsSignpostEast
     ScriptEntry Route203_TrainerTipsSignpostWest
     ScriptEntry Route203_CoordEvent_Rival
+    ScriptEntry Route203_OnTransition
+    ScriptEntry Route203_DisguisedMew
     ScriptEntryEnd
+
+Route203_OnTransition:
+    Call Route203_SetMewVisibility
+    End
+
+Route203_SetMewVisibility:
+    GoToIfUnset FLAG_GAME_COMPLETED, Route203_HideMew
+    GoToIfSet FLAG_FOUND_ROUTE_203_MEW, Route203_HideMew
+    SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_SHROOMISH
+    ClearFlag FLAG_HIDE_ROUTE_203_MEW
+    Return
+
+Route203_HideMew:
+    SetFlag FLAG_HIDE_ROUTE_203_MEW
+    Return
 
 Route203_Lass:
     NPCMessage Route203_Text_FavoritePokemonAtTheTop
@@ -181,3 +198,34 @@ Route203_Movement_RivalNoticePlayer:
     EmoteExclamationMark
     Delay8
     EndMovement
+
+Route203_DisguisedMew:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_SHROOMISH
+    Message Route203_Text_ShroomishIsStaring
+    CloseMessage
+    WaitCry
+    ReleaseObject LOCALID_DISGUISED_MEW
+    FlickerObject LOCALID_DISGUISED_MEW, 6, 4
+    RemoveObject LOCALID_DISGUISED_MEW
+    SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_MEW
+    ClearFlag FLAG_HIDE_ROUTE_203_MEW
+    AddObject LOCALID_DISGUISED_MEW
+    LockObject LOCALID_DISGUISED_MEW
+    PlayCry SPECIES_MEW
+    Message Route203_Text_ShroomishWasMew
+    CloseMessage
+    WaitCry
+    ReleaseObject LOCALID_DISGUISED_MEW
+    FlickerObject LOCALID_DISGUISED_MEW, 6, 4
+    RemoveObject LOCALID_DISGUISED_MEW
+    SetFlag FLAG_FOUND_ROUTE_203_MEW
+    Message Route203_Text_MewFlewAway
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+    .balign 4, 0

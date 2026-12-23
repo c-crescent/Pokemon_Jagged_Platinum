@@ -4,9 +4,8 @@
     {
       "id": "PastoriaCityNortheastHouse_Text_LetMeExamine",
       "en_US": [
-        "Howdy, there!\r",
-        "Let me examine your Pokémon to see\n",
-        "if it’s worthy of a scarf!\r"
+        "Howdy! Let me see if your Pokémon is\n",
+        "worthy of a scarf!\r"
       ]
     },
     {
@@ -19,73 +18,51 @@
     {
       "id": "PastoriaCityNortheastHouse_Text_ItsNotGood",
       "en_US": [
-        "This isn’t what I had hoped to see...\r",
-        "I can’t lie to you, so I’ll just have\n",
-        "to tell it to you straight.\r",
-        "This Pokémon’s not bad, but it’s not\n",
-        "good, either. It’s just so-so.\r",
-        "If you want to improve this one’s\n",
-        "condition, feed it some more Poffins!"
+        "This Pokémon’s just so-so. Feed it some\n",
+        "more Poffins!"
       ]
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_YourBagsFull",
       "en_US": [
-        "Your Pokémon is growing up really well.\n",
-        "My hat’s off to you.\r",
-        "I was going to give you a scarf, but\n",
+        "Your Pokémon deserves a scarf, but\n",
         "your Bag’s full."
       ]
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_PokemonsLookingGood",
       "en_US": [
-        "Your {STRVAR_1 0, 0, 0}’s looking good!\n",
-        "I’d say it’s pretty impressive!\r",
-        "I’ll tell you what, I’ll give you this\n",
-        "{STRVAR_1 8, 1, 0}!\r"
+        "Your {STRVAR_1 0, 0, 0}’s impressive! Here,\n",
+        "take this {STRVAR_1 8, 1, 0}!\r"
       ]
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_RedScarfCool",
-      "en_US": [
-        "The Red Scarf stands for passion!\r",
-        "Let a Pokémon hold it to give it an edge\n",
-        "in Cool Contests."
-      ]
+      "en_US": "The Red Scarf helps in Cool Contests."
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_BlueScarfBeauty",
       "en_US": [
-        "The Blue Scarf represents the vastness\n",
-        "of the sea!\r",
-        "Let a Pokémon hold it to give it an edge\n",
-        "in Beauty Contests."
+        "The Blue Scarf helps in Beauty\n",
+        "Contests."
       ]
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_PinkScarfCute",
-      "en_US": [
-        "The Pink Scarf represents charm!\r",
-        "Let a Pokémon hold it to give it an edge\n",
-        "in Cute Contests."
-      ]
+      "en_US": "The Pink Scarf helps in Cute Contests."
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_GreenScarfSmart",
       "en_US": [
-        "The Green Scarf represents the spring\n",
-        "breeze!\r",
-        "Let a Pokémon hold it to give it an edge\n",
-        "in Smart Contests."
+        "The Green Scarf helps in Smart\n",
+        "Contests."
       ]
     },
     {
       "id": "PastoriaCityNortheastHouse_Text_YellowScarfTough",
       "en_US": [
-        "The Yellow Scarf stands for toughness!\r",
-        "Let a Pokémon hold it to give it an edge\n",
-        "in Tough Contests."
+        "The Yellow Scarf helps in Tough\n",
+        "Contests."
       ]
     },
     {
@@ -98,10 +75,8 @@
     {
       "id": "PastoriaCityNortheastHouse_Text_MyInLawIsMassageGirl",
       "en_US": [
-        "My brother’s girlfriend is the\n",
-        "Massage Girl in Veilstone City.\r",
-        "They stay in touch by having Pokémon\n",
-        "hold Mail for each other."
+        "My brother and the Massage Girl in\n",
+        "Veilstone City exchange Mail."
       ]
     },
     {

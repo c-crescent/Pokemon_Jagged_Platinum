@@ -4,36 +4,64 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_BULK_UP",
+                "MOVE_WATERFALL",
+                "MOVE_BRICK_BREAK"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_BRELOOM",
             "form": 0,
-            "level": 58,
-            "item": null,
+            "level": 78,
+            "item": "ITEM_TOXIC_ORB",
             "moves": [
                 "MOVE_SPORE",
-                "MOVE_MACH_PUNCH",
                 "MOVE_SEED_BOMB",
-                "MOVE_SKY_UPPERCUT"
+                "MOVE_SUPERPOWER",
+                "MOVE_MACH_PUNCH"
             ],
-            "iv_scale": 30,
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MEDICHAM",
             "form": 0,
-            "level": 58,
-            "item": null,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_DETECT",
-                "MOVE_PSYCHIC",
                 "MOVE_HI_JUMP_KICK",
-                "MOVE_ICE_PUNCH"
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULLET_PUNCH"
             ],
-            "iv_scale": 30,
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LUCARIO",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_EXTREME_SPEED",
+                "MOVE_CRUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
@@ -41,9 +69,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I have meditated under a waterfall\n",
-                "to temper my spirit.\r",
-                "Allow me to demonstrate its strength!\r"
+                "I meditated under a waterfall. See my\n",
+                "spirit’s strength!\r"
             ]
         },
         {

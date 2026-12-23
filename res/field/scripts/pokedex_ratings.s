@@ -76,11 +76,9 @@ PokedexRatings_CheckPCNationalOrLocal:
     End
 
 PokedexRatings_CheckPCLocalDex:
-    Message PokedexRatings_Text_AccessedProfessorRowansPC
     GoTo PokedexRatings_RateLocalDex
 
 PokedexRatings_CheckPCNationalDex:
-    Message PokedexRatings_Text_AccessedProfessorOaksPC
     GoTo PokedexRatings_RateNationalDex
 
 PokedexRatings_RateLocalDex:

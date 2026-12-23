@@ -8,27 +8,17 @@
     {
       "id": "SolaceonTown_Text_IGotSomethingCool",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}!\r",
-        "I got something cool.\n",
-        "I’ll show you as a special favor!\r"
+        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}! I got\n",
+        "something cool. I’ll show you!\r"
       ]
     },
     {
       "id": "SolaceonTown_Text_CheckOutTheRuins",
       "en_US": [
-        "Huh?\n",
-        "What the...\r",
-        "What’s this all about?\r",
-        "...I got some Seals, but I forgot to\n",
-        "put them on.\r",
-        "Oh, right.\n",
-        "It’s because I was at the ruins.\r",
-        "The ruins here are cool.\n",
-        "You have to check it out.\r",
-        "I even found a Hidden Machine.\n",
-        "It was Defog!\r",
-        "Anyway, I’ll battle you another time.\n",
-        "See ya!\r"
+        "Huh? I forgot to put on my Seals. I\n",
+        "was at the ruins.\r",
+        "I found the Hidden Machine Defog\n",
+        "there. See ya!\r"
       ]
     },
     {
@@ -48,21 +38,15 @@
     {
       "id": "SolaceonTown_Text_TakeATour",
       "en_US": [
-        "Howdy, traveling Trainer.\n",
-        "There’s nothing here.\r",
-        "Well, nothing but plenty of time to\n",
-        "think, anyway.\r",
-        "Oh, right. We have the ruins here.\n",
-        "Why not take a tour through that?"
+        "There’s nothing here but the ruins.\n",
+        "Why not take a tour?"
       ]
     },
     {
       "id": "SolaceonTown_Text_ImTooLittle",
       "en_US": [
-        "I’m too little, so I don’t know\n",
-        "how to battle very good.\r",
-        "The nice Day-Care Lady is raising\n",
-        "my Pokémon for me."
+        "The nice Day-Care Lady is raising my\n",
+        "Pokémon for me."
       ]
     },
     {
@@ -75,42 +59,29 @@
     {
       "id": "SolaceonTown_Text_UsedToBeNothing",
       "en_US": [
-        "There used to be nothing here but\n",
-        "a road that went straight through.\r",
-        "Over time, Pokémon and people just\n",
-        "gathered, and the town came to be."
+        "This town grew where Pokémon and\n",
+        "people gathered on the road."
       ]
     },
     {
       "id": "SolaceonTown_Text_IfCompetentMetFiftyPokemon",
       "en_US": [
-        "A traveling Trainer, huh?\r",
-        "Tell me, how many kinds of Pokémon\n",
-        "have you met so far?\r",
-        "If you’re a competent Trainer, I’d\n",
-        "think you’d’ve met at least fifty.\r",
-        "If you haven’t, go farther abroad and\n",
-        "search wider, youngster."
+        "How many Pokémon have you met? Come\n",
+        "back when you’ve met fifty."
       ]
     },
     {
       "id": "SolaceonTown_Text_PoketchAppPokemonHistory",
       "en_US": [
-        "Your encounters with Pokémon can\n",
-        "be considered your shared history.\r",
-        "This here’s a Pokétch app called\n",
-        "Pokémon History.\r",
-        "Use it to see your history of\n",
-        "Pokémon catches.\r"
+        "This Pokétch app is Pokémon History.\n",
+        "It shows your recent catches.\r"
       ]
     },
     {
       "id": "SolaceonTown_Text_EachPokemonOwnHistory",
       "en_US": [
-        "You have your history, and each\n",
-        "Pokémon has its own history.\r",
-        "When the two collide, new drama\n",
-        "is born."
+        "When your history meets a Pokémon’s,\n",
+        "new drama is born."
       ]
     },
     {

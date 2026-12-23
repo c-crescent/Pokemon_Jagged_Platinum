@@ -4,36 +4,29 @@
     {
       "id": "FightAreaPokecenter1F_Text_BattleFrontiersTough",
       "en_US": [
-        "The Battle Frontier’s as tough as they\n",
-        "say...\r",
-        "None of the facilities are cakewalks,\n",
-        "that’s for sure."
+        "The Battle Frontier is as tough as they\n",
+        "say..."
       ]
     },
     {
       "id": "FightAreaPokecenter1F_Text_BestTrainersAtBattleZone",
       "en_US": [
-        "The best Trainers from around the\n",
-        "country...\r",
-        "No, the best Trainers from around\n",
-        "the world gather at the Battle Zone."
+        "The best Trainers in the world gather\n",
+        "at the Battle Zone."
       ]
     },
     {
       "id": "FightAreaPokecenter1F_Text_ToToughenMyself",
       "en_US": [
-        "To toughen myself!\n",
-        "To toughen my Pokémon!\f",
-        "For that alone, I have come!"
+        "I came only to toughen myself and my\n",
+        "Pokémon!"
       ]
     },
     {
       "id": "FightAreaPokecenter1F_Text_KinseyIntro_Unused",
       "en_US": [
-        "We’re doing a feature on tough Trainers\n",
-        "in the Battle Zone.\r",
-        "That’s where you come in.\n",
-        "We need you to battle us!"
+        "We’re featuring tough Trainers. Will you\n",
+        "battle us?"
       ]
     },
     {
@@ -50,10 +43,8 @@
     {
       "id": "FightAreaPokecenter1F_Text_KinseyPostBattle_Unused",
       "en_US": [
-        "I go after interviews like my favorite\n",
-        "Pokémon move--I tackle them!\r",
-        "Of course, I don’t use Tackle in\n",
-        "battles, though."
+        "I tackle interviews! I don’t use Tackle\n",
+        "in battles, though."
       ]
     },
     {

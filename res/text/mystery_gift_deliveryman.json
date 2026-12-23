@@ -4,36 +4,29 @@
     {
       "id": "MysteryGiftDeliveryman_Text_MorningGreeting",
       "en_US": [
-        "Good morning. You must be\n",
-        "{STRVAR_1 3, 0, 0}.\r",
-        "I’ve received a gift for you.\n",
-        "Here you go!\r"
+        "Good morning, {STRVAR_1 3, 0, 0}. I’ve\n",
+        "received a gift for you!\r"
       ]
     },
     {
       "id": "MysteryGiftDeliveryman_Text_MiddayGreeting",
       "en_US": [
-        "Good day. You must be\n",
-        "{STRVAR_1 3, 0, 0}.\r",
-        "I’ve received a gift for you.\n",
-        "Here you go!\r"
+        "Good day, {STRVAR_1 3, 0, 0}. I’ve received a\n",
+        "gift for you!\r"
       ]
     },
     {
       "id": "MysteryGiftDeliveryman_Text_EveningGreeting",
       "en_US": [
-        "Good evening. You must be\n",
-        "{STRVAR_1 3, 0, 0}.\r",
-        "I’ve received a gift for you.\n",
-        "Here you go!\r"
+        "Good evening, {STRVAR_1 3, 0, 0}. I’ve\n",
+        "received a gift for you!\r"
       ]
     },
     {
       "id": "MysteryGiftDeliveryman_Text_NoMoreGifts",
       "en_US": [
-        "I haven’t received any other gifts\n",
-        "for you.\r",
-        "We look forward to your next visit."
+        "I have no other gifts for you. Please\n",
+        "come again."
       ]
     },
     {
@@ -148,19 +141,15 @@
     {
       "id": "MysteryGiftDeliveryman_Text_HaventObtainedPoketch",
       "en_US": [
-        "...Uh-oh. {STRVAR_1 3, 0, 0}, you haven’t\n",
-        "obtained a Pokétch yet.\r",
-        "I can’t give you this app if you don’t\n",
-        "have a Pokétch."
+        "{STRVAR_1 3, 0, 0}, I can’t give you this app\n",
+        "until you have a Pokétch."
       ]
     },
     {
       "id": "MysteryGiftDeliveryman_Text_WasAwardedRibbon",
       "en_US": [
-        "{STRVAR_1 3, 0, 0} was awarded\n",
-        "the {COLOR 1}{STRVAR_1 39, 1, 0}{COLOR 0}!\r",
-        "The {STRVAR_1 39, 1, 0}\n",
-        "was given to {STRVAR_1 1, 2, 0}.\r"
+        "{STRVAR_1 1, 2, 0} received the\n",
+        "{COLOR 1}{STRVAR_1 39, 1, 0}{COLOR 0}!\r"
       ]
     }
   ]

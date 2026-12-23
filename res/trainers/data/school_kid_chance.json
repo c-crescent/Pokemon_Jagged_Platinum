@@ -6,22 +6,37 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GASTLY",
+            "species": "SPECIES_DUSKULL",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 29,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
+                "MOVE_WILL_O_WISP",
                 "MOVE_NIGHT_SHADE",
-                "MOVE_SUCKER_PUNCH",
-                "MOVE_CONFUSE_RAY",
-                "MOVE_HYPNOSIS"
+                "MOVE_PAIN_SPLIT",
+                "MOVE_SHADOW_SNEAK"
             ],
-            "iv_scale": 10,
+            "iv_scale": 173,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAROWAK",
+            "form": 0,
+            "level": 29,
+            "item": "ITEM_SOFT_SAND",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_SHADOW_SNEAK",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_ROCK_SLIDE"
+            ],
+            "iv_scale": 180,
             "ball_seal": 0
         }
     ],
@@ -43,10 +58,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Whatever happens in life, it’s better to\n",
-                "try to enjoy it the best one can.\r",
-                "Being in the dark here, I came to\n",
-                "realize that.\n"
+                "The dark taught me to enjoy whatever\n",
+                "happens in life.\n"
             ]
         }
     ]

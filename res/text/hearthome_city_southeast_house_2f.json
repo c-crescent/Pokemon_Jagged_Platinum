@@ -11,12 +11,8 @@
     {
       "id": "HearthomeCitySoutheastHouse2F_Text_RegainHPWhenInflictingDamage",
       "en_US": [
-        "The {STRVAR_1 8, 0, 0} should be held by\n",
-        "a Pokémon in battles.\r",
-        "The holder regains HP a little every\n",
-        "time it inflicts damage.\r",
-        "That was given to me when I was on\n",
-        "vacation, but I already had one."
+        "The {STRVAR_1 8, 0, 0} restores its\n",
+        "holder’s HP when it deals damage."
       ]
     },
     {

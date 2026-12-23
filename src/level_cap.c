@@ -28,14 +28,22 @@
 //   LEVEL_CAP_REQ_FLAG         value is an event flag (FLAG_*, see
 //                              generated/vars_flags.txt), met when it is set.
 //
-// The default values are the level of the next Gym Leader's / Elite Four
-// member's / Champion's strongest Pokemon, in Platinum's gym order. The cap
-// never goes down: the highest cap reached is kept in LEVEL_CAP_HIGHEST_VAR.
+// The gym values follow the strongest Pokemon of the next Gym Leader, in
+// Platinum's gym order. The cap never goes down: the highest cap reached is
+// kept in LEVEL_CAP_HIGHEST_VAR.
+//
+// The Pokemon League must keep ONE flat cap, for the first run and for the
+// rematches. If each member raised it, a player could:
+//   - beat one member, lose to the next, and come back levelled past the cap
+//     that the earlier members are meant to be fought at;
+//   - leave a Pokemon just below the cap, so it evolves as soon as it rises.
+// Cynthia is meant to be above the cap: Lv78 the first time, Lv100 in the
+// rematch.
 
 // Set to FALSE to turn the level cap off completely.
 #define LEVEL_CAP_ENABLED TRUE
 
-// Cap before any rule below is met (Roark's strongest Pokemon).
+// Cap before any rule below is met (for Roark).
 #define LEVEL_CAP_START 17
 
 // The cap is removed once this flag is set. Use 0 to never remove it.
@@ -59,28 +67,19 @@ typedef struct LevelCapRule {
 
 static const LevelCapRule sLevelCapRules[] = {
     // Gyms
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_COAL, 24 }, // Next: Gardenia
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_FOREST, 31 }, // Next: Fantina
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_RELIC, 36 }, // Next: Maylene
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_COBBLE, 42 }, // Next: Crasher Wake
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_FEN, 48 }, // Next: Byron
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_MINE, 53 }, // Next: Candice
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_ICICLE, 58 }, // Next: Volkner
-    { LEVEL_CAP_REQ_BADGE, BADGE_ID_BEACON, 65 }, // Next: Aaron
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_COAL, 26 }, // Next: Gardenia
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_FOREST, 33 }, // Next: Fantina
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_RELIC, 39 }, // Next: Maylene
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_COBBLE, 44 }, // Next: Crasher Wake
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_FEN, 53 }, // Next: Byron
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_MINE, 56 }, // Next: Candice
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_ICICLE, 62 }, // Next: Volkner
+    { LEVEL_CAP_REQ_BADGE, BADGE_ID_BEACON, 72 }, // Next: the whole Pokemon League
 
-    // Elite Four, first time. The League scripts set these trainer flags on a
-    // win, and they are never cleared.
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_AARON, 65 }, // Next: Bertha
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_BERTHA, 65 }, // Next: Flint
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_FLINT, 65 }, // Next: Lucian
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_LUCIAN, 65 }, // Next: Cynthia
-
-    // Elite Four rematches (after Charon is arrested at Stark Mountain).
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA, 80 }, // Next: Aaron (rematch)
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_AARON_REMATCH, 80 }, // Next: Bertha (rematch)
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_BERTHA_REMATCH, 80 }, // Next: Flint (rematch)
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_FLINT_REMATCH, 80 }, // Next: Lucian (rematch)
-    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_ELITE_FOUR_LUCIAN_REMATCH, 80 }, // Next: Cynthia (rematch)
+    // Post-game
+    { LEVEL_CAP_REQ_FLAG, FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA, 84 }, // Next: Stark Mountain
+    { LEVEL_CAP_REQ_FLAG, FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, 90 }, // Next: Gym Leader rematches and the rival
+    { LEVEL_CAP_REQ_FLAG, FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, 95 }, // Next: the whole Pokemon League rematch
 };
 
 // ============================================================================

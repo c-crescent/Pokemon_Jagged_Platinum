@@ -30,6 +30,36 @@
             "x": 16,
             "z": 15,
             "y": 1
+        },
+        {
+            "id": "LOCALID_LATIAS",
+            "graphics_id": "OBJ_EVENT_GFX_LATIAS",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_FULLMOON_ISLAND_FOREST_LATIAS",
+            "script": "FullmoonIslandForest_Latias",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 14,
+            "z": 14,
+            "y": 1
+        },
+        {
+            "id": "LOCALID_LATIOS",
+            "graphics_id": "OBJ_EVENT_GFX_LATIOS",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_FULLMOON_ISLAND_FOREST_LATIOS",
+            "script": "FullmoonIslandForest_Latios",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 18,
+            "z": 14,
+            "y": 1
         }
     ],
     "warp_events": [

@@ -4,12 +4,8 @@
     {
       "id": "PokemonMansionMaidsRoom_Text_PutThisOnPokemon",
       "en_US": [
-        "You know how you can catch Pokémon\n",
-        "in the trophy garden?\r",
-        "If you put this on a caught Pokémon,\n",
-        "it warms up to you faster.\r",
-        "I’ll share one with you, so give it\n",
-        "a try.\r"
+        "This makes a caught Pokémon warm up\n",
+        "to you faster. Take one.\r"
       ]
     },
     {
@@ -22,10 +18,8 @@
     {
       "id": "PokemonMansionMaidsRoom_Text_ImNotLoafing",
       "en_US": [
-        "I’m not loafing.\n",
-        "I’m just taking a personal break.\r",
-        "It’s my official policy to sleep in a bed\n",
-        "when I’m officially loafing."
+        "I’m not loafing. I’m on a personal\n",
+        "break."
       ]
     },
     {

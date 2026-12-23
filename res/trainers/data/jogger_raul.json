@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_JOGGER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_STARAVIA",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 33,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_RETURN",
+                "MOVE_AERIAL_ACE",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLOATZEL",
+            "form": 0,
+            "level": 33,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_CRUNCH",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -39,18 +59,15 @@
         {
             "type": "TRMSG_NOT_MORNING_UNUSED",
             "en_US": [
-                "When I was jogging the other day,\n",
-                "a wild Pokémon came after me.\r",
-                "I ran so fast, I was on top of the\n",
-                "waves, I swear!"
+                "I ran from a wild Pokémon so fast, I was\n",
+                "on top of the waves!"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Jogging is about rhythm.\n",
-                "Battling is about rhythm, too.\f",
-                "Our rematch is also about rhythm!\r"
+                "Jogging, battling, rematches... They’re\n",
+                "all about rhythm!\r"
             ]
         }
     ]

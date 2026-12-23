@@ -11,10 +11,8 @@
     {
       "id": "Route208_Text_GoToRoute209",
       "en_US": [
-        "Go to Route 209!\n",
-        "Go underground!\r",
-        "Listen to the stone pillar!\n",
-        "Talk to people underground!"
+        "Go to Route 209! Listen to the\n",
+        "stone pillar! Talk underground!"
       ]
     },
     {
@@ -42,13 +40,17 @@
       "id": "Route208_Text_TrainerTipsWatchBerrySoilColor",
       "en_US": [
         "Trainer Tips\r",
-        "After a Berry is planted, watch the\n",
-        "color of the soil.\r",
-        "If the soil is dark, it means it has\n",
-        "plenty of moisture.\r",
-        "If the soil is lighter in color,\n",
+        "If a Berry’s soil is light in color,\n",
         "water it with your Sprayduck."
       ]
+    },
+    {
+      "id": "Route208_Text_RaikouCry",
+      "en_US": "Rraooh!\r"
+    },
+    {
+      "id": "Route208_Text_RaikouRanOff",
+      "en_US": "RAIKOU ran off somewhere..."
     }
   ]
 }

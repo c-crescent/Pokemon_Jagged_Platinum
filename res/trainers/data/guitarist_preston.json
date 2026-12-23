@@ -3,26 +3,52 @@
     "class": "TRAINER_CLASS_GUITARIST",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_LUXIO",
+            "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 10,
+            "level": 58,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_DISCHARGE",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
+            ],
+            "iv_scale": 184,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LUXIO",
+            "species": "SPECIES_MANECTRIC",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 10,
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLAMETHROWER",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 184,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAGNEZONE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_MAGNET_RISE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 184,
             "ball_seal": 0
         }
     ],
@@ -30,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Spark!\r",
-                "This is what our Gym Leader did\n",
-                "to the Gym out of boredom!\r"
+                "Spark! Our Gym Leader did this to the\n",
+                "Gym out of boredom!\r"
             ]
         },
         {
@@ -42,9 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "We were lacking energy...\r",
-                "No, we lacked more than that. We\n",
-                "didn’t want the win enough.\n"
+                "We lacked energy... We didn’t want the\n",
+                "win enough.\n"
             ]
         }
     ]

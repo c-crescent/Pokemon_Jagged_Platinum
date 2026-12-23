@@ -5,11 +5,31 @@
 
     ScriptEntry StarkMountainOutside_OnTransition
     ScriptEntry StarkMountainOutside_OnFrame_TeamGalactic
+    ScriptEntry StarkMountainRoom1_OnLoad
+    ScriptEntry StarkMountainRoom1_Groudon
     ScriptEntryEnd
 
 StarkMountainOutside_OnTransition:
     SetFlag FLAG_FIRST_ARRIVAL_STARK_MOUNTAIN_INTERIOR
     SetFlag FLAG_HIDE_ROUTE_227_BUCK
+    GoToIfUnset FLAG_CAUGHT_LATIAS, StarkMountainRoom1_HideGroudon
+    GoToIfUnset FLAG_CAUGHT_LATIOS, StarkMountainRoom1_HideGroudon
+    GoToIfSet FLAG_CAUGHT_GROUDON, StarkMountainRoom1_HideGroudon
+    ClearFlag FLAG_HIDE_STARK_MOUNTAIN_ROOM_1_GROUDON
+    End
+
+StarkMountainRoom1_HideGroudon:
+    SetFlag FLAG_HIDE_STARK_MOUNTAIN_ROOM_1_GROUDON
+    End
+
+StarkMountainRoom1_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, StarkMountainRoom1_RemoveGroudon
+    End
+
+StarkMountainRoom1_RemoveGroudon:
+    SetFlag FLAG_HIDE_STARK_MOUNTAIN_ROOM_1_GROUDON
+    RemoveObject LOCALID_GROUDON
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     End
 
 StarkMountainOutside_OnFrame_TeamGalactic:
@@ -30,6 +50,11 @@ StarkMountainOutside_OnFrame_TeamGalactic:
     ApplyMovement LOCALID_JUPITER, StarkMountainRoom1_Movement_JupiterWalkOnSpotWestSouth
     WaitMovement
     Message StarkMountainRoom1_Text_IllGoUpNext
+    CloseMessage
+    PlayFanfare SEQ_ASA_sseq
+    WaitFanfare
+    HealParty
+    Message StarkMountainRoom1_Text_PokemonFullyHealed
     CloseMessage
     ApplyMovement LOCALID_JUPITER, StarkMountainRoom1_Movement_JupiterWalkSouth
     WaitMovement
@@ -84,6 +109,37 @@ StarkMountainOutside_OnFrame_TeamGalactic:
     End
 
 StarkMountainRoom1_LostBattle:
+    BlackOutFromBattle
+    ReleaseAll
+    End
+
+StarkMountainRoom1_Groudon:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_GROUDON
+    Message StarkMountainRoom1_Text_GroudonCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_GROUDON, 70
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, StarkMountainRoom1_BlackOutGroudon
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, StarkMountainRoom1_GroudonStompedOff
+    SetFlag FLAG_CAUGHT_GROUDON
+    ReleaseAll
+    End
+
+StarkMountainRoom1_GroudonStompedOff:
+    Message StarkMountainRoom1_Text_GroudonStompedOff
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+StarkMountainRoom1_BlackOutGroudon:
     BlackOutFromBattle
     ReleaseAll
     End

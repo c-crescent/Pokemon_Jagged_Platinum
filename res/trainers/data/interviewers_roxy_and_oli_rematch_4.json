@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_INTERVIEWERS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": true,
     "party": [
         {
             "species": "SPECIES_MAGNEZONE",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_TRI_ATTACK"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GARDEVOIR",
             "form": 0,
-            "level": 59,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_PSYCHIC",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PORYGON_Z",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_TRI_ATTACK",
+                "MOVE_DARK_PULSE",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GALLADE",
+            "form": 0,
+            "level": 86,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

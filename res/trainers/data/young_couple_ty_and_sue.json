@@ -3,36 +3,37 @@
     "class": "TRAINER_CLASS_YOUNG_COUPLE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_BUNEARY",
+            "species": "SPECIES_VOLBEAT",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_FORESIGHT",
-                "MOVE_JUMP_KICK",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_DEFENSE_CURL"
+                "MOVE_TAIL_GLOW",
+                "MOVE_BUG_BUZZ",
+                "MOVE_THUNDERBOLT",
+                "MOVE_PROTECT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUIZEL",
+            "species": "SPECIES_ILLUMISE",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_AQUA_JET",
-                "MOVE_SWIFT",
-                "MOVE_PURSUIT",
-                "MOVE_SONIC_BOOM"
+                "MOVE_BUG_BUZZ",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_HELPING_HAND"
             ],
-            "iv_scale": 0,
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -61,9 +62,8 @@
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_1",
             "en_US": [
-                "Ty: I don’t want to do anything\n",
-                "without Sue...\r",
-                "Bring two Pokémon at least, OK?\n"
+                "Ty: Not without Sue... Bring at least\n",
+                "two Pokémon, OK?\n"
             ]
         },
         {
@@ -76,9 +76,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Sue: Huh?\n",
-                "You want to battle with me?\r",
-                "I will if I can team with Ty!\r"
+                "Sue: You want to battle? I will if I can\n",
+                "team with Ty!\r"
             ]
         },
         {
@@ -95,9 +94,8 @@
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_2",
             "en_US": [
-                "Sue: I only want to battle next to my\n",
-                "sweet Ty.\r",
-                "Don’t you have two Pokémon?\n"
+                "Sue: I only battle next to Ty. Don’t\n",
+                "you have two Pokémon?\n"
             ]
         },
         {

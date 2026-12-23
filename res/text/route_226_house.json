@@ -4,96 +4,61 @@
     {
       "id": "Route226House_Text_ImTheMeister",
       "en_US": [
-        "Hey, konnichiwa!\n",
-        "Glad to meet you, guten tag!\r",
-        "I’m the Meister.\r",
-        "In this language’s parlance I would\n",
-        "be called a craftsman.\r",
-        "Something like that, n’est ce pas?\n",
-        "Comprendo?\r"
+        "Konnichiwa! Guten tag! I am the\n",
+        "Meister!\r"
       ]
     },
     {
       "id": "Route226House_Text_PowerUpPokedex",
       "en_US": [
-        "So, sniff, sniff, I smell you!\n",
-        "I smell something about you!\r",
-        "There is no question! You are a lover\n",
-        "of Pokémon just like me!\r",
-        "This is wunderbar!\n",
-        "So, this is what I will do.\r",
-        "I will power up your Pokédex so you\n",
-        "can read the descriptions of Pokémon\f",
-        "in other languages!\r",
-        "Je suis desolee, but not for all\n",
-        "Pokémon, however.\r",
-        "Only the Pokémon of countries I,\n",
-        "the Meister, have visited.\r",
-        "Now, may I see your Pokédex?\n",
-        "So, I change this setting here...\f",
-        "Fool with this here... And done!\r",
-        "Now, you may read the descriptions\n",
-        "of the Meister’s Pokémon favorites\f",
-        "in other languages. How uber!"
+        "You love Pokémon just like me!\n",
+        "Wunderbar!\r",
+        "I will let your Pokédex show other\n",
+        "languages!\r",
+        "Je suis desolee, only for the countries\n",
+        "I have visited. And done!"
       ]
     },
     {
       "id": "Route226House_Text_AskTradeFinneonForMagikarp",
       "en_US": [
-        "Hey, konnichiwa!\n",
-        "Bonjour and all the rest!\r",
-        "Have you a Pokémon named FINNEON?\n",
-        "C’est un Pokémon fish-style?\r",
-        "If you will be so kind, trade it will\n",
-        "you for my precious MAGIKARP?"
+        "Bonjour! Will you trade a FINNEON for\n",
+        "my precious MAGIKARP?"
       ]
     },
     {
       "id": "Route226House_Text_DankeSchon",
       "en_US": [
-        "Danke schon, arigato, gracias,\n",
-        "and what-have-you!\r",
-        "That MAGIKARP, it accompanied me from\n",
-        "the country of my birth.\r",
-        "Be good to it, I beseech you!"
+        "Danke schon! Be good to my MAGIKARP,\n",
+        "I beseech you!"
       ]
     },
     {
       "id": "Route226House_Text_ThatIsNoFinneon",
       "en_US": [
-        "Oh, non, non! That is no FINNEON!\n",
-        "What I want is a FINNEON!\f",
-        "You have made the Meister melancholy!"
+        "Oh, non, non! What I want is a\n",
+        "FINNEON!"
       ]
     },
     {
       "id": "Route226House_Text_ThisIsATragedy",
       "en_US": [
-        "Oh! This is a tragedy!\n",
-        "A tragedy, I tell you!\r",
-        "But one day, you will trade me\n",
-        "the Pokémon I want!\r",
-        "The Meister knows this because I have\n",
-        "traveled the world!"
+        "Oh! This is a tragedy! But one day, you\n",
+        "will trade me!"
       ]
     },
     {
       "id": "Route226House_Text_MakeFriendsAnywhere",
       "en_US": [
-        "Because there are Pokémon, I can\n",
-        "make friends anywhere in the world.\r",
-        "It so inspires me knowing that.\n",
-        "It’s so wonderful in a wonderful way!"
+        "Because of Pokémon, I make friends\n",
+        "anywhere in the world!"
       ]
     },
     {
       "id": "Route226House_Text_VisitedOver150Countries",
       "en_US": [
-        "There is something scribbled on this\n",
-        "notice.\r",
-        "“The world-traveling Meister has\n",
-        "visited over 150 countries!\r",
-        "“But the world remains as big as ever!”"
+        "“The Meister has visited over 150\n",
+        "countries!”"
       ]
     }
   ]

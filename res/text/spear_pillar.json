@@ -6,10 +6,7 @@
       "en_US": [
         "Our boss is about to do something\n",
         "spectacular!\r",
-        "Don’t get in the way!\n",
-        "Of course you will, won’t you?\r",
-        "That’s why the two of us will team up\n",
-        "to take you down in an epic duel!\r"
+        "The two of us will take you down!\r"
       ]
     },
     {
@@ -17,47 +14,37 @@
       "en_US": [
         "Our boss is about to do something\n",
         "spectacular!\r",
-        "Don’t get in the way!\n",
-        "Of course you will, won’t you?\r",
-        "That’s why the two of us will team up\n",
-        "to take you down in an epic duel!\r",
-        "What? You only have one Pokémon?\n",
-        "Bah, come back when you’re ready!\r"
+        "What? You only have one Pokémon? Come\n",
+        "back when you’re ready!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_WeLetYouPass",
       "en_US": [
-        "We are not capable of slowing you.\r",
-        "We will let you pass so you can get\n",
-        "pulverized by our bosses!"
+        "Fine, pass, so our bosses can pulverize\n",
+        "you!"
       ]
     },
     {
       "id": "SpearPillar_Text_GoThroughMeFirst",
       "en_US": [
-        "Mars: Where do you think you’re going?\n",
-        "I won’t let you disturb our boss.\r",
-        "If you’re not going to listen, you’ll\n",
-        "have to go through me first.\r",
-        "After all, you’ve made me look bad\n",
-        "more times than I care to remember!\r"
+        "Mars: I won’t let you disturb our boss.\r",
+        "You’ve made me look bad too many\n",
+        "times!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_IllBeNext",
       "en_US": [
-        "Jupiter: And I’ll be next.\r",
-        "You might be tough, but this time,\n",
-        "the gloves are coming off!\r"
+        "Jupiter: And I’ll be next. The gloves\n",
+        "are coming off!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_DontPartyWithoutMe",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hold on one second!\r",
-        "Don’t you start the party without\n",
-        "me!\r"
+        "{STRVAR_1 3, 0, 0}: Don’t you start the party\n",
+        "without me!\r"
       ]
     },
     {
@@ -71,28 +58,21 @@
     {
       "id": "SpearPillar_Text_ImHereForRevenge",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Remember me?\n",
-        "I’m here to get my revenge!\r"
+        "{STRVAR_1 3, 0, 0}: Remember me? I’m here for\n",
+        "my revenge!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_LetsBattleTwoOnTwo",
       "en_US": [
-        "Jupiter: Ha!\n",
-        "If it isn’t that little boy.\f",
-        "The little crybaby from Lake Acuity.\r",
-        "Did you toughen up a bit?\n",
-        "Sure, let’s battle two-on-two!\r"
+        "Jupiter: The little crybaby from Lake\n",
+        "Acuity? Fine, two-on-two!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_IllHelpYou",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: ...Heh.\n",
-        "My Pokémon are tough, right?\f",
-        "I can get even tougher!\r",
-        "...But, you know, that’s it for us.\n",
-        "We’ve hit the wall...\r",
+        "{STRVAR_1 3, 0, 0}: ...Heh. That’s it for us.\n",
         "{STRVAR_1 3, 1, 0}, I’ll help you with this!\r"
       ]
     },
@@ -106,27 +86,17 @@
     {
       "id": "SpearPillar_Text_ItsYourShowNow",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}!\n",
-        "This is it! It’s your show now!\r"
+        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}! It’s your\n",
+        "show now!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_EverythingIsReady",
       "en_US": [
-        "Cyrus: ...\n",
-        "...\r",
-        "Everything is ready for the creation\n",
-        "of a new world.\r",
-        "Now, all will end.\n",
-        "And everything will begin.\r",
-        "With this, the Red Chain made from the\n",
-        "crystals of the three lake Pokémon...\r",
-        "And this, the Red Chain I replicated\n",
-        "with technological means...\r",
-        "With these Red Chains I will pry open\n",
-        "the portal to another dimension.\r",
-        "I command that you unleash your power\n",
-        "for me...\r"
+        "Cyrus: Now, all will end. And everything\n",
+        "will begin.\r",
+        "These Red Chains will pry open the\n",
+        "portal to another dimension!\r"
       ]
     },
     {
@@ -142,11 +112,7 @@
     },
     {
       "id": "SpearPillar_Text_PalkiaMasterOfSpace",
-      "en_US": [
-        "...And the other.\r",
-        "PALKIA, the mythical Pokémon, and\n",
-        "the master of space and dimensions!\r"
-      ]
+      "en_US": "...And PALKIA, the master of space!\r"
     },
     {
       "id": "SpearPillar_Text_Dummy17",
@@ -155,73 +121,40 @@
     {
       "id": "SpearPillar_Text_IWillCreateNewWorld",
       "en_US": [
-        "Cyrus: I’ve waited so long for this\n",
-        "moment, DIALGA and PALKIA.\r",
-        "Shaping this world is a double spiral\n",
-        "of time and space.\r",
-        "Yes, the very things that you have the\n",
-        "ability to control!\r",
-        "You will do my bidding!\n",
-        "I will have your abilities as mine!\r",
-        "With the power I wield, I will create\n",
-        "an entirely new world!\r"
+        "Cyrus: DIALGA and PALKIA, you will do\n",
+        "my bidding!\r",
+        "With your power, I will create an\n",
+        "entirely new world!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_NothingCanRemain",
       "en_US": [
-        "The incomplete and ugly world we have\n",
-        "now can disappear.\r",
-        "I am resetting everything to zero.\n",
-        "Nothing can remain.\r",
-        "It is all for making the ultimate world.\n",
-        "A world of complete perfection.\r",
-        "Nothing so vague and incomplete as\n",
-        "spirit can remain.\r"
+        "This ugly world can disappear. Not even\n",
+        "spirit will remain!\r"
       ]
     },
     {
       "id": "SpearPillar_Text_IShouldHaveExpectedAsMuch",
       "en_US": [
-        "Cyrus: ...I should have expected as\n",
-        "much.\r",
-        "UXIE, “The Being of Knowledge.”\r",
-        "AZELF, “The Being of Willpower.”\r",
-        "And MESPRIT, “The Being of Emotion”...\r"
+        "Cyrus: ...UXIE, AZELF, and MESPRIT. I\n",
+        "expected as much.\r"
       ]
     },
     {
       "id": "SpearPillar_Text_CantMaintainBalance",
       "en_US": [
-        "The Pokémon have come to protect\n",
-        "Sinnoh? Pathetic and worthless.\r",
-        "It takes the three of them, the three\n",
-        "lake Pokémon that symbolize spirit,\f",
-        "to balance either the Pokémon of time\f",
-        "or space.\r",
-        "But they can’t maintain balance against\n",
-        "the two.\r",
-        "Not when both DIALGA and PALKIA are\n",
-        "here.\r",
-        "Their coming here is in vain.\n",
-        "So much meaningless drama.\r"
+        "You came to protect Sinnoh? Pathetic.\r",
+        "You three can balance time or space,\n",
+        "but not both.\r"
       ]
     },
     {
       "id": "SpearPillar_Text_MyDreamWillBeReality",
       "en_US": [
-        "Now, {STRVAR_1 3, 0, 0}.\r",
-        "You’ve constantly interfered with my\n",
-        "plans, but you will be forgiven.\r",
-        "After all, there will remain no spirit\n",
-        "for all time when I am done.\r",
-        "All spirit will disappear.\n",
-        "It will be ripped away...\r",
-        "From you!\n",
-        "From your Pokémon!\f",
-        "From those precious to you...!\r",
-        "It is time!\n",
-        "My dream will be my reality!\r"
+        "Now, {STRVAR_1 3, 0, 0}. Your interference is\n",
+        "forgiven.\r",
+        "All spirit will disappear! It is time!\r"
       ]
     },
     {
@@ -234,18 +167,15 @@
     {
       "id": "SpearPillar_Text_PokemonThatAppearsAsShadow",
       "en_US": [
-        "Cyrus: Interesting.\r",
-        "So, there is a Pokémon that can only\n",
-        "appear as a shadow.\r"
+        "Cyrus: A Pokémon that can only appear\n",
+        "as a shadow? Interesting.\r"
       ]
     },
     {
       "id": "SpearPillar_Text_IHaveHarnessedPowers",
       "en_US": [
-        "Regardless, the effort is rash and\n",
-        "foolish.\r",
-        "I have harnessed the powers of DIALGA\n",
-        "and PALKIA...\r"
+        "It is foolish. I have the powers of\n",
+        "DIALGA and PALKIA...\r"
       ]
     },
     {

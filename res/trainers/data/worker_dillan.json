@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_WORKER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MACHOP",
+            "species": "SPECIES_MAGMAR",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_PSYCHIC",
+                "MOVE_CROSS_CHOP"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MACHOKE",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MACHAMP",
+            "form": 0,
+            "level": 46,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],
@@ -41,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I toughened up my muscles from\n",
-                "honest work.\r",
-                "Pokémon have nothing on me!\n"
+                "Honest work gave me muscles. Pokémon\n",
+                "have nothing on me!\n"
             ]
         }
     ]

@@ -10,17 +10,45 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_MAGMORTAR",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_HEAT_WAVE",
+                "MOVE_THUNDERBOLT",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 189,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_STARMIE",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_HYDRO_PUMP",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 196,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_DRAPION",
             "form": 0,
-            "level": 61,
-            "item": null,
+            "level": 79,
+            "item": "ITEM_BLACK_SLUDGE",
             "moves": [
-                "MOVE_CROSS_POISON",
-                "MOVE_CRUNCH",
-                "MOVE_X_SCISSOR",
-                "MOVE_AERIAL_ACE"
+                "MOVE_SWORDS_DANCE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_POISON_JAB",
+                "MOVE_AQUA_TAIL"
             ],
-            "iv_scale": 50,
+            "iv_scale": 194,
             "ball_seal": 0
         }
     ],

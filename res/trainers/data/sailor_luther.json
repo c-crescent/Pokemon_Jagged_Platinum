@@ -3,35 +3,65 @@
     "class": "TRAINER_CLASS_SAILOR",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WINGULL",
+            "species": "SPECIES_PELIPPER",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_AIR_SLASH",
+                "MOVE_U_TURN",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_KINGLER",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CRABHAMMER",
+                "MOVE_X_SCISSOR",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_WATERFALL",
+                "MOVE_BRICK_BREAK",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GASTRODON",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_EARTH_POWER",
+                "MOVE_ICE_BEAM",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -39,9 +69,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My dream’s a big one!\r",
                 "I want to battle every kind of Pokémon\n",
-                "from around the world!\r"
+                "in the world!\r"
             ]
         },
         {
@@ -61,9 +90,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "All right, you!\r",
-                "Help me realize my dream of battling\n",
-                "every kind of Pokémon there is!\r"
+                "Help me with my dream of battling every\n",
+                "kind of Pokémon!\r"
             ]
         }
     ]

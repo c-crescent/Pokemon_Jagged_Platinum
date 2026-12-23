@@ -3,17 +3,52 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_LUMINEON",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 64,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_RAIN_DANCE",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 139,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CLOYSTER",
+            "form": 0,
+            "level": 64,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_ICICLE_SPEAR",
+                "MOVE_SPIKE_CANNON",
+                "MOVE_EXPLOSION"
+            ],
+            "iv_scale": 138,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KINGDRA",
+            "form": 0,
+            "level": 64,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_DRAGON_PULSE",
+                "MOVE_ICE_BEAM",
+                "MOVE_SIGNAL_BEAM"
+            ],
+            "iv_scale": 139,
             "ball_seal": 0
         }
     ],
@@ -32,10 +67,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Losing won’t make me quit.\n",
-                "I mean, this is my dream!\r",
-                "The Pokémon League isn’t going\n",
-                "anywhere, either.\n"
+                "Losing won’t stop my dream! The\n",
+                "Pokémon League isn’t going anywhere.\n"
             ]
         },
         {

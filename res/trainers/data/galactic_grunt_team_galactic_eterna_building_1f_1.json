@@ -3,25 +3,50 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_ZUBAT",
+            "species": "SPECIES_CROAGUNK",
             "form": 0,
-            "level": 17,
-            "item": null,
-            "moves": null,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_POISON_JAB",
+                "MOVE_REVENGE",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VIGOROTH",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_BODY_SLAM",
+                "MOVE_FAINT_ATTACK",
+                "MOVE_BULK_UP",
+                "MOVE_ENCORE"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_STUNKY",
             "form": 0,
-            "level": 17,
-            "item": null,
-            "moves": null,
+            "level": 23,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SECRET_POWER",
+                "MOVE_TAUNT"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }
@@ -30,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We are acquiring Pokémon for a most\n",
-                "astonishing undertaking!\r",
-                "Your meddling won’t be tolerated!\r"
+                "We need Pokémon for an astonishing\n",
+                "undertaking! Don’t meddle!\r"
             ]
         },
         {
@@ -42,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Our astonishing undertaking is\n",
-                "most certainly breathtaking.\r",
-                "If you ever hope to see its glorious\n",
-                "unveiling, then don’t meddle with us!\n"
+                "If you want to see our astonishing\n",
+                "undertaking, don’t meddle!\n"
             ]
         }
     ]

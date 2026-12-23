@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_SWIMMER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SEALEO",
+            "species": "SPECIES_GASTRODON",
             "form": 0,
-            "level": 53,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_EARTH_POWER",
+                "MOVE_ICE_BEAM",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GASTRODON",
+            "species": "SPECIES_SEAKING",
             "form": 0,
-            "level": 53,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_MEGAHORN",
+                "MOVE_POISON_JAB",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLOATZEL",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_BULK_UP",
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_WALREIN",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_BODY_SLAM",
+                "MOVE_AVALANCHE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
             "ball_seal": 1
         }
     ],
@@ -51,10 +90,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Hi! You’re that kid who’s great with\n",
-                "Pokémon!\r",
-                "I’ll battle with an even more dynamic\n",
-                "form than before! Watch me now!\r"
+                "It’s you! I’ll battle with even more\n",
+                "dynamic form! Watch me!\r"
             ]
         }
     ]

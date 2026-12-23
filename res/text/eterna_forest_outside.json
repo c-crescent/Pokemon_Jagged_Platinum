@@ -4,18 +4,15 @@
     {
       "id": "EternaForestOutside_Text_AreYouCollectingAccessories",
       "en_US": [
-        "Oh, are you collecting Accessories?\n",
-        "I’ve got something for you.\r"
+        "Collecting Accessories? I’ve got\n",
+        "something for you.\r"
       ]
     },
     {
       "id": "EternaForestOutside_Text_ITradeBerriesForAccessories",
       "en_US": [
-        "I collect Berries and trade them for\n",
-        "Accessories in Floaroma Town.\r",
-        "I sometimes worry for days on end\n",
-        "about what Accessories I should be\f",
-        "putting on my Pokémon."
+        "I trade Berries for Accessories in\n",
+        "Floaroma Town."
       ]
     },
     {

@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_YOUNGSTER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_SANDSHREW",
+            "form": 0,
+            "level": 10,
+            "item": null,
+            "moves": [
+                "MOVE_RAPID_SPIN",
+                "MOVE_ROLLOUT",
+                "MOVE_DEFENSE_CURL",
+                "MOVE_METAL_CLAW"
+            ],
+            "iv_scale": 33,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_SHINX",
             "form": 0,
-            "level": 8,
+            "level": 10,
             "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "moves": [
+                "MOVE_THUNDER_FANG",
+                "MOVE_ICE_FANG",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_LEER"
+            ],
+            "iv_scale": 33,
             "ball_seal": 0
         }
     ],
@@ -42,9 +62,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m always with my Pokémon.\r",
-                "Actually, you’re always with your\n",
-                "Pokémon too, aren’t you?\r"
+                "I’m always with my Pokémon. You are\n",
+                "too, aren’t you?\r"
             ]
         }
     ]

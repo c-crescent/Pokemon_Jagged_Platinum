@@ -3,35 +3,51 @@
     "class": "TRAINER_CLASS_CYCLIST_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_STARLY",
+            "species": "SPECIES_PIDGEOTTO",
             "form": 0,
-            "level": 17,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 25,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_AIR_SLASH",
+                "MOVE_HEAT_WAVE",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STARLY",
+            "species": "SPECIES_DODUO",
             "form": 0,
-            "level": 18,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 25,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_AERIAL_ACE",
+                "MOVE_FACADE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STARLY",
+            "species": "SPECIES_STARAVIA",
             "form": 0,
-            "level": 19,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_WING_ATTACK",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_PURSUIT",
+                "MOVE_ENDEAVOR"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         }
     ],
@@ -39,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The both of us are on Bikes, and we\n",
-                "both have Pokémon!\r",
-                "I can’t let you get the better of me!\r"
+                "We both have Bikes and Pokémon! You\n",
+                "won’t get the better of me!\r"
             ]
         },
         {

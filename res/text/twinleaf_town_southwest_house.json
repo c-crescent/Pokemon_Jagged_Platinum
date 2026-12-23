@@ -4,13 +4,8 @@
     {
       "id": "TwinleafTownSouthwestHouse_Text_PokemonProfessorReturned",
       "en_US": [
-        "Did you hear?\r",
-        "The Pokémon Professor returned\n",
-        "to the next town over.\r",
-        "They say he was gone for four long\n",
-        "years.\r",
-        "I wonder if he found some amazing\n",
-        "Pokémon while he was gone?"
+        "The Pokémon Professor is back in\n",
+        "the next town after four years!"
       ]
     },
     {
@@ -30,8 +25,7 @@
     {
       "id": "TwinleafTownSouthwestHouse_Text_CanIBeFriendsWithPokemon",
       "en_US": [
-        "Listen, listen, {STRVAR_1 3, 0, 0}.\r",
-        "Do you think I can be friends with\n",
+        "{STRVAR_1 3, 0, 0}, could I be friends with\n",
         "Pokémon like you are?"
       ]
     }

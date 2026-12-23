@@ -93,7 +93,38 @@ PastoriaGym_WakeCannotGiveTM55:
 
 PastoriaGym_WakeAlreadyHaveFenBadge:
     GoToIfUnset FLAG_RECEIVED_WAKE_TM55, PastoriaGym_WakeTryGiveTM55
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PastoriaGym_WakeRematch
+    GoTo PastoriaGym_WakeAfterBadgeMessage
+    End
+
+PastoriaGym_WakeAfterBadgeMessage:
     Message PastoriaGym_Text_WakeAfterbadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+PastoriaGym_WakeRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_CRASHER_WAKE, PastoriaGym_WakeAfterBadgeMessage
+    Message PastoriaGym_Text_WakeRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, PastoriaGym_WakeRematchDeclined
+    Message PastoriaGym_Text_WakeRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_WAKE_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, PastoriaGym_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_CRASHER_WAKE
+    SetTrainerFlag TRAINER_LEADER_WAKE_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message PastoriaGym_Text_WakeRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+PastoriaGym_WakeRematchDeclined:
+    Message PastoriaGym_Text_WakeRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

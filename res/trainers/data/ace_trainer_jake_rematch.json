@@ -10,31 +10,73 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_STARAPTOR",
+            "species": "SPECIES_CLAYDOL",
             "form": 0,
-            "level": 54,
-            "item": null,
+            "level": 76,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_BRAVE_BIRD",
-                "MOVE_TAKE_DOWN",
-                "MOVE_ENDEAVOR",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTH_POWER",
+                "MOVE_PSYCHIC",
+                "MOVE_ICE_BEAM"
             ],
-            "iv_scale": 50,
+            "iv_scale": 181,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_GIRAFARIG",
             "form": 0,
-            "level": 55,
-            "item": null,
+            "level": 76,
+            "item": "ITEM_COLBUR_BERRY",
             "moves": [
+                "MOVE_NASTY_PLOT",
                 "MOVE_PSYCHIC",
-                "MOVE_DOUBLE_HIT",
-                "MOVE_CRUNCH",
-                "MOVE_THUNDER_WAVE"
+                "MOVE_HYPER_VOICE",
+                "MOVE_THUNDERBOLT"
             ],
-            "iv_scale": 50,
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CHARIZARD",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_CHARTI_BERRY",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_AIR_SLASH",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_EXEGGUTOR",
+            "form": 0,
+            "level": 76,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEAF_STORM",
+                "MOVE_PSYCHIC",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 181,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ABSOL",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 181,
             "ball_seal": 0
         }
     ],
@@ -42,10 +84,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Last time, you beat me before I had\n",
-                "a chance to show you my skill.\r",
-                "This time, I’ll shows you why they\n",
-                "consider me an ace!\r"
+                "I stumbled last time. Now I’ll show you\n",
+                "an Ace Trainer’s might!\r"
             ]
         },
         {

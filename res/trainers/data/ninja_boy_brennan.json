@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_NINJA_BOY",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ZUBAT",
+            "species": "SPECIES_CROBAT",
             "form": 0,
-            "level": 30,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 43,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CROSS_POISON",
+                "MOVE_X_SCISSOR",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SKORUPI",
+            "species": "SPECIES_NINJASK",
             "form": 0,
-            "level": 32,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 43,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_X_SCISSOR",
+                "MOVE_AERIAL_ACE",
+                "MOVE_NIGHT_SLASH"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_DRAPION",
+            "form": 0,
+            "level": 43,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_KNOCK_OFF",
+                "MOVE_POISON_JAB",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AQUA_TAIL"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],
@@ -41,18 +66,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "While I hid in the tall grass, I\n",
-                "sensed Pokémon all around me!\r",
-                "Furtive sounds of movement...\n",
-                "Stifled cries... I heard them!\n"
+                "In the tall grass, I sensed Pokémon all\n",
+                "around me!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "You don’t remember me?\n",
-                "I am one of the Ninja Trio!\f",
-                "Being discovered means I must battle!\r"
+                "I am one of the Ninja Trio! If\n",
+                "discovered, I must battle!\r"
             ]
         }
     ]

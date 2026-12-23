@@ -5,50 +5,65 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_HOPPIP",
+            "species": "SPECIES_NINETALES",
             "form": 0,
-            "level": 58,
-            "item": null,
+            "level": 85,
+            "item": "ITEM_HEAT_ROCK",
             "moves": [
-                "MOVE_STUN_SPORE",
-                "MOVE_SUNNY_DAY",
-                "MOVE_GIGA_DRAIN",
-                "MOVE_AERIAL_ACE"
+                "MOVE_NASTY_PLOT",
+                "MOVE_FLAMETHROWER",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_HYPNOSIS"
             ],
-            "iv_scale": 0,
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_CHERRIM",
             "form": 0,
-            "level": 58,
-            "item": null,
+            "level": 85,
+            "item": "ITEM_MIRACLE_SEED",
             "moves": [
                 "MOVE_SOLAR_BEAM",
-                "MOVE_SUNNY_DAY",
+                "MOVE_WEATHER_BALL",
                 "MOVE_LEECH_SEED",
-                "MOVE_MAGICAL_LEAF"
+                "MOVE_SYNTHESIS"
             ],
-            "iv_scale": 0,
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_JUMPLUFF",
+            "form": 0,
+            "level": 85,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEECH_SEED",
+                "MOVE_SEED_BOMB",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_BELLOSSOM",
             "form": 0,
-            "level": 58,
-            "item": null,
+            "level": 86,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_PETAL_DANCE",
-                "MOVE_ATTRACT",
-                "MOVE_STUN_SPORE",
-                "MOVE_MAGICAL_LEAF"
+                "MOVE_SLEEP_POWDER",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_MOONLIGHT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],

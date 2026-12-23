@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_BIRD_KEEPER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_NOCTOWL",
             "form": 0,
-            "level": 45,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 66,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_PSYCHIC",
+                "MOVE_AIR_SLASH",
+                "MOVE_HEAT_WAVE"
+            ],
+            "iv_scale": 179,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_TOGETIC",
+            "species": "SPECIES_DODRIO",
             "form": 0,
-            "level": 47,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 66,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_HI_JUMP_KICK",
+                "MOVE_KNOCK_OFF",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 177,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PIDGEOT",
+            "form": 0,
+            "level": 66,
+            "item": "ITEM_WISE_GLASSES",
+            "moves": [
+                "MOVE_AIR_SLASH",
+                "MOVE_HEAT_WAVE",
+                "MOVE_HYPER_VOICE",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 177,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TOGEKISS",
+            "form": 0,
+            "level": 66,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_AIR_SLASH",
+                "MOVE_AURA_SPHERE",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 170,
             "ball_seal": 0
         }
     ],
@@ -41,9 +80,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The wings of freedom...\r",
-                "I know I’ll find them if I can win\n",
-                "my way through the Pokémon League...\n"
+                "I’ll find the wings of freedom at the\n",
+                "Pokémon League...\n"
             ]
         }
     ]

@@ -29,10 +29,8 @@
     {
       "id": "VeilstoneCitySoutheastHouse_Text_ForOurWinnerACoinCase",
       "en_US": [
-        "Bravo!\n",
-        "A winner is you!\r",
-        "For our winner, I have here...\n",
-        "A Coin Case!\r"
+        "Bravo! A winner is you! I have\n",
+        "here... A Coin Case!\r"
       ]
     },
     {
@@ -45,10 +43,8 @@
     {
       "id": "VeilstoneCitySoutheastHouse_Text_ThereAreManyMagicians",
       "en_US": [
-        "There are many magicians in the world.\n",
-        "You know, the performance artists?\r",
-        "Don’t you think that maybe, say,\n",
-        "five percent are actually psychics?"
+        "Maybe a few of the world’s magicians\n",
+        "are really psychics?"
       ]
     }
   ]

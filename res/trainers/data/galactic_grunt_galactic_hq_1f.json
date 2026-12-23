@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_GLAMEOW",
+            "species": "SPECIES_RATICATE",
             "form": 0,
-            "level": 41,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_HYPER_FANG",
+                "MOVE_CRUNCH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BANETTE",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_SPELL_TAG",
+            "moves": [
+                "MOVE_SHADOW_CLAW",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SHADOW_SNEAK",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MUK",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_ICE_PUNCH",
+                "MOVE_SHADOW_PUNCH",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -35,10 +69,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "In our HQ, we get around by taking\n",
-                "warp panels.\r",
-                "I’d like to see you figure out how\n",
-                "they connect.\n"
+                "Our HQ uses warp panels. Try and figure\n",
+                "out how they connect!\n"
             ]
         }
     ]

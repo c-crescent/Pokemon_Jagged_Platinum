@@ -16,28 +16,10 @@
       ]
     },
     {
-      "id": "PokemonLeagueHallwayToHallOfFame_Text_HelloProfessorRowan",
-      "en_US": "Cynthia: Oh, hello, Professor Rowan.\r"
-    },
-    {
       "id": "PokemonLeagueHallwayToHallOfFame_Text_GrownIntoRealChampion",
       "en_US": [
-        "Rowan: Hm!\r",
-        "A child I enlisted for my Pokédex\n",
-        "project has come this far...\r",
-        "It’s only natural that I come and\n",
-        "witness the child’s crowning glory.\r",
-        "{STRVAR_1 3, 0, 0}!\n",
-        "I shouldn’t call you a child anymore.\f",
-        "You’ve grown into a real Champion!\r"
-      ]
-    },
-    {
-      "id": "PokemonLeagueHallwayToHallOfFame_Text_YouStillEnjoyEnthusiasm",
-      "en_US": [
-        "Cynthia: Professor, you still enjoy\n",
-        "the enthusiasm kids bring to your\f",
-        "research, don’t you?\r"
+        "Rowan: Hm! You’ve grown from a child\n",
+        "into a real Champion!\r"
       ]
     },
     {

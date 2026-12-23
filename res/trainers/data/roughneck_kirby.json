@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_ROUGHNECK",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CLEFFA",
+            "species": "SPECIES_CLEFABLE",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 33,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_ICE_BEAM",
+                "MOVE_THUNDERBOLT",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CUBONE",
+            "form": 0,
+            "level": 33,
+            "item": "ITEM_THICK_CLUB",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_RETURN"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -21,10 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon were taken from me...\n",
-                "Team Galactic did it...\r",
-                "Ever since, I’ve never forgiven\n",
-                "their faces...\r"
+                "Team Galactic took my Pokémon... I’ll\n",
+                "never forgive them...\r"
             ]
         },
         {
@@ -34,10 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’m not doing my Pokémon any favors\n",
-                "by ruining its memory like this...\r",
-                "I can’t be wallowing around forever.\n",
-                "I gotta move on and turn the page."
+                "Wallowing does my Pokémon no favors. I\n",
+                "gotta move on."
             ]
         }
     ]

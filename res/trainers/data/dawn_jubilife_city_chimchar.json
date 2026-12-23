@@ -14,11 +14,13 @@
         {
             "species": "SPECIES_TURTWIG",
             "form": 0,
-            "level": 13,
-            "item": null,
+            "level": 15,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
-                "MOVE_ABSORB",
-                "MOVE_TACKLE"
+                "MOVE_RAZOR_LEAF",
+                "MOVE_BODY_SLAM",
+                "MOVE_ROCK_SMASH",
+                "MOVE_REFLECT"
             ],
             "iv_scale": 30,
             "ball_seal": 0

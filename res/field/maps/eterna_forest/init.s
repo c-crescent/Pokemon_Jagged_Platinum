@@ -3,6 +3,7 @@
 
     InitScriptEntry_OnTransition 11
     InitScriptEntry_OnFrameTable InitScriptFrameTable
+    InitScriptEntry_OnLoad 13
     InitScriptEntryEnd
 
 InitScriptFrameTable:

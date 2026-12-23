@@ -103,21 +103,6 @@
             "x": 14,
             "z": 15,
             "y": 0
-        },
-        {
-            "id": "LOCALID_WALL_BLOCKING_ROTOMS_ROOM",
-            "graphics_id": "OBJ_EVENT_GFX_WALL_BLOCKING_ROTOMS_ROOM",
-            "movement_type": "MOVEMENT_TYPE_NONE",
-            "trainer_type": "TRAINER_TYPE_NONE",
-            "hidden_flag": "FLAG_HIDE_TEAM_GALACTIC_ETERNA_BUILDING_1F_WALL_BLOCKING_ROTOMS_ROOM",
-            "script": "TeamGalacticEternaBuilding1F_WallBlockingRotomsRoom",
-            "initial_dir": "DIR_NORTH",
-            "data": [],
-            "movement_range_x": 0,
-            "movement_range_z": 0,
-            "x": 1,
-            "z": 5,
-            "y": 0
         }
     ],
     "warp_events": [

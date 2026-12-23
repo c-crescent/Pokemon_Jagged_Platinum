@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_CYCLIST_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_VOLTORB",
+            "form": 0,
+            "level": 24,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_TAUNT",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_LIGHT_SCREEN"
+            ],
+            "iv_scale": 50,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ELECTRIKE",
+            "form": 0,
+            "level": 25,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_FLAMETHROWER",
+                "MOVE_CRUNCH"
+            ],
+            "iv_scale": 50,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_PIKACHU",
             "form": 0,
-            "level": 21,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_LIGHT_BALL",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_GRASS_KNOT",
+                "MOVE_ENCORE",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         }
     ],
@@ -32,18 +66,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Aww!\n",
-                "Why did you beat me?!\r",
-                "I hope you get so lost in Wayward Cave\n",
-                "you cry! Boo-hoo-hoo!\n"
+                "Aww! I hope you get lost in Wayward\n",
+                "Cave! Boo-hoo-hoo!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I had to get my revenge on you.\r",
-                "I trained my Pokémon while wandering\f",
-                "lost in Wayward Cave!\r"
+                "I trained while lost in Wayward Cave to\n",
+                "get my revenge!\r"
             ]
         }
     ]

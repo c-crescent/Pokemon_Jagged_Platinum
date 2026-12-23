@@ -11,10 +11,8 @@
     {
       "id": "VeilstoneStore1F_Text_EnsureCustomerSatisfaction",
       "en_US": [
-        "This department store knows how to\n",
-        "ensure customer satisfaction.\r",
-        "They really look after you once you\n",
-        "become a regular customer."
+        "This store looks after its regular\n",
+        "customers."
       ]
     },
     {
@@ -28,17 +26,12 @@
       "id": "VeilstoneStore1F_Text_IMadeAnAccessory",
       "en_US": [
         "I made an Accessory modeled after\n",
-        "the Pokémon of a Trainer I met.\r",
-        "Would you like one?\r"
+        "a Pokémon. Would you like one?\r"
       ]
     },
     {
       "id": "VeilstoneStore1F_Text_DifferentLookForContests",
-      "en_US": [
-        "It’s a {STRVAR_1 31, 0, 0}.\r",
-        "It will give your Pokémon a\n",
-        "different look for Contests."
-      ]
+      "en_US": "It’s a {STRVAR_1 31, 0, 0} for Contests."
     },
     {
       "id": "VeilstoneStore1F_Text_DiscoverANewYou",

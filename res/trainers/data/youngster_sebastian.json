@@ -3,20 +3,37 @@
     "class": "TRAINER_CLASS_YOUNGSTER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MACHOP",
+            "species": "SPECIES_MAKUHITA",
             "form": 0,
-            "level": 8,
+            "level": 10,
             "item": null,
             "moves": [
+                "MOVE_ARM_THRUST",
+                "MOVE_VITAL_THROW",
+                "MOVE_BULLET_PUNCH",
+                "MOVE_TACKLE"
+            ],
+            "iv_scale": 33,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MACHOP",
+            "form": 0,
+            "level": 10,
+            "item": null,
+            "moves": [
+                "MOVE_KARATE_CHOP",
                 "MOVE_LOW_KICK",
+                "MOVE_FOCUS_ENERGY",
                 "MOVE_LEER"
             ],
-            "iv_scale": 0,
+            "iv_scale": 33,
             "ball_seal": 0
         }
     ],
@@ -45,10 +62,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’m about ready to challenge the\n",
-                "Pokémon Gym Leader.\r",
-                "But before I do, let me test my\n",
-                "strength on you again!\r"
+                "Before I challenge the Gym Leader, let\n",
+                "me battle you again!\r"
             ]
         }
     ]

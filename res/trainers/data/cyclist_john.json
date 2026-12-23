@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_CYCLIST_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_STARLY",
+            "species": "SPECIES_STARAVIA",
             "form": 0,
-            "level": 18,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 25,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_WING_ATTACK",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_U_TURN",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_STARAVIA",
+            "species": "SPECIES_FARFETCHD",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_STICK",
+            "moves": [
+                "MOVE_BRICK_BREAK",
+                "MOVE_AERIAL_ACE",
+                "MOVE_KNOCK_OFF",
+                "MOVE_SWORDS_DANCE"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         }
     ],
@@ -30,10 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "That Bike you’ve got there...it’s the\n",
-                "type that can change gears!\r",
-                "You gotta love that!\n",
-                "Sure, I’ll give you a battle!\r"
+                "Your Bike can change gears! Gotta love\n",
+                "that! Let’s battle!\r"
             ]
         },
         {
@@ -43,9 +52,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "The 3-speed makes for easy turning,\n",
-                "and the 4-speed’s for going fast.\r",
-                "I love them both!\n"
+                "3-speed is for easy turning, and\n",
+                "4-speed’s for going fast.\n"
             ]
         },
         {

@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_POLICEMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_NOCTOWL",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_PSYCHIC",
+                "MOVE_AIR_SLASH",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_MIGHTYENA",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_TAUNT",
+                "MOVE_CRUNCH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_POISON_FANG"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MACHAMP",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DYNAMIC_PUNCH",
+                "MOVE_STONE_EDGE",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],

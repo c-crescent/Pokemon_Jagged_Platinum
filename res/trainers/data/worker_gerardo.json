@@ -3,34 +3,52 @@
     "class": "TRAINER_CLASS_WORKER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_FORRETRESS",
             "form": 0,
-            "level": 35,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_SUPERSONIC",
-                "MOVE_MAGNET_BOMB",
-                "MOVE_SPARK"
+                "MOVE_SPIKES",
+                "MOVE_GYRO_BALL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_EXPLOSION"
             ],
-            "iv_scale": 10,
+            "iv_scale": 219,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_PROBOPASS",
             "form": 0,
-            "level": 35,
-            "item": null,
+            "level": 49,
+            "item": "ITEM_SHUCA_BERRY",
             "moves": [
                 "MOVE_THUNDER_WAVE",
-                "MOVE_MAGNET_BOMB",
-                "MOVE_SPARK"
+                "MOVE_POWER_GEM",
+                "MOVE_FLASH_CANNON",
+                "MOVE_EARTH_POWER"
             ],
-            "iv_scale": 10,
+            "iv_scale": 171,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MAGNEZONE",
+            "form": 0,
+            "level": 49,
+            "item": "ITEM_CHOPLE_BERRY",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_TRI_ATTACK"
+            ],
+            "iv_scale": 185,
             "ball_seal": 0
         }
     ],
@@ -38,10 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Pokémon and people have worked\n",
-                "together for many years.\r",
-                "Let us show you an example of that\n",
-                "history!\r"
+                "People and Pokémon have long worked\n",
+                "together. We’ll show you!\r"
             ]
         },
         {

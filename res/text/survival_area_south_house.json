@@ -4,20 +4,16 @@
     {
       "id": "SurvivalAreaSouthHouse_Text_YouWantTM",
       "en_US": [
-        "There’s a move that doubles in power\n",
-        "if the Pokémon using it is poisoned,\f",
-        "paralyzed, or burned.\r",
-        "I’ve got the Technical Machine for\n",
-        "it right here. You want it?\r"
+        "One move doubles in power if its user\n",
+        "is poisoned, paralyzed, or burned.\r",
+        "Want the TM?\r"
       ]
     },
     {
       "id": "SurvivalAreaSouthHouse_Text_ExplainFacade",
       "en_US": [
-        "Facade’s a good move for your Pokémon\n",
-        "to have.\r",
-        "Your opponent will think twice about\n",
-        "poisoning or paralyzing your Pokémon."
+        "Facade makes foes think twice about\n",
+        "poisoning your Pokémon."
       ]
     }
   ]

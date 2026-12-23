@@ -4,44 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BIDOOF",
+            "species": "SPECIES_CUBONE",
             "form": 0,
-            "level": 4,
+            "level": 9,
             "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "moves": [
+                "MOVE_BONE_CLUB",
+                "MOVE_DOUBLE_KICK",
+                "MOVE_GROWL",
+                "MOVE_TAIL_WHIP"
+            ],
+            "iv_scale": 33,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUDEW",
+            "species": "SPECIES_LEDYBA",
             "form": 0,
-            "level": 4,
+            "level": 9,
             "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_STARLY",
-            "form": 0,
-            "level": 4,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "moves": [
+                "MOVE_COMET_PUNCH",
+                "MOVE_BUG_BITE",
+                "MOVE_SUPERSONIC",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 33,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_ABRA",
             "form": 0,
-            "level": 4,
+            "level": 9,
             "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "moves": [
+                "MOVE_SMELLING_SALT",
+                "MOVE_CHARGE_BEAM",
+                "MOVE_ENCORE",
+                "MOVE_BARRIER"
+            ],
+            "iv_scale": 33,
             "ball_seal": 0
         }
     ],

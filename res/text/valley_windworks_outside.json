@@ -4,59 +4,34 @@
     {
       "id": "ValleyWindworksOutside_Text_BattleMeForIt",
       "en_US": [
-        "Don’t you dare go into the Valley\n",
-        "Windworks.\r",
-        "I got ordered to keep everyone out\n",
-        "if they’re not part of Team Galactic.\r",
-        "You’re giving me a look that makes\n",
-        "me think you’re gonna try to get in.\r",
-        "OK, then.\n",
+        "Only Team Galactic may enter the\n",
+        "Valley Windworks.\r",
         "You’ll have to battle me for it!\r"
       ]
     },
     {
       "id": "ValleyWindworksOutside_Text_GettingOwnedBySomeKid",
       "en_US": [
-        "Isn’t that just great.\n",
-        "Getting owned by some kid.\r",
-        "But you can’t do a thing if I lock\n",
-        "myself in with my Works Key!\r",
-        "That’s right, the other Works Key’s\n",
-        "not here!\r",
-        "My cohorts in the flower patch have\n",
-        "the only other one!\r",
-        "Hahaha! In that sense, I’m no longer\n",
-        "the loser!\r"
+        "I’ll lock myself in with my Works Key!\r",
+        "The only other one is with my cohorts\n",
+        "in the flower patch! Hahaha!\r"
       ]
     },
     {
       "id": "ValleyWindworksOutside_Text_IShallInvestigateInside",
       "en_US": [
-        "Looker: Ah, yes.\n",
-        "It is you, yes.\r",
-        "I have heard that the Team Galactic\n",
-        "appeared at this power plant.\r",
-        "I have, therefore, come running.\n",
-        "So, the Team Galactic. Where are they?\r",
-        "...\r",
-        "You have run them off, you say?\n",
-        "You are a Trainer, but...?\r",
-        "Very well!\n",
-        "I shall go investigate inside!\r"
+        "Looker: Ah, it is you. The Team\n",
+        "Galactic, where are they?\r",
+        "You have run them off? I shall go\n",
+        "investigate inside!\r"
       ]
     },
     {
       "id": "ValleyWindworksOutside_Text_HideoutIsInEternaCity",
       "en_US": [
-        "Looker: Magnificent! Yes, it is!\n",
-        "What you have said, it is all true!\r",
-        "Superb! Though you are young, you are\n",
-        "a Trainer through and through!\r",
-        "Very well!\n",
-        "I shall pursue the culprits!\r",
-        "I have received tips that the Team\n",
-        "Galactic hideout is in Eterna City.\r",
-        "To there, I must be off!\r"
+        "Looker: Magnificent! It is all true!\r",
+        "Their hideout, it is in Eterna City. I\n",
+        "must be off!\r"
       ]
     },
     {
@@ -69,16 +44,13 @@
     },
     {
       "id": "ValleyWindworksOutside_Text_UseTheWorksKey",
-      "en_US": [
-        "It’s locked from inside!\r",
-        "Use the Works Key?"
-      ]
+      "en_US": "It’s locked. Use the Works Key?"
     },
     {
       "id": "ValleyWindworksOutside_Text_KerchunkTheDoorOpened",
       "en_US": [
-        "Ker-chunk!\r",
-        "The door to Valley Windworks opened!"
+        "Ker-chunk! The door to Valley\n",
+        "Windworks opened!"
       ]
     },
     {
@@ -91,6 +63,14 @@
         "Valley Windworks\n",
         "Ecological, Wind-Driven Energy"
       ]
+    },
+    {
+      "id": "ValleyWindworksOutside_Text_ZapdosCry",
+      "en_US": "Gyaoo!\r"
+    },
+    {
+      "id": "ValleyWindworksOutside_Text_ZapdosFlewOff",
+      "en_US": "ZAPDOS flew off somewhere..."
     }
   ]
 }

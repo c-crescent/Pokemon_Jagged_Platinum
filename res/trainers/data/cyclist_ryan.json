@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_CYCLIST_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SHINX",
+            "species": "SPECIES_GROWLITHE",
             "form": 0,
-            "level": 21,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 25,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_FLAME_WHEEL",
+                "MOVE_CRUNCH",
+                "MOVE_BODY_SLAM",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 50,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LUXIO",
+            "form": 0,
+            "level": 26,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDER_FANG",
+                "MOVE_BITE",
+                "MOVE_ICE_FANG",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 50,
             "ball_seal": 0
         }
     ],
@@ -21,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A bike will carry you a long way.\r",
-                "The only thing that limits you is your\n",
-                "own endurance!\r"
+                "On a bike, only your own endurance\n",
+                "limits you!\r"
             ]
         },
         {

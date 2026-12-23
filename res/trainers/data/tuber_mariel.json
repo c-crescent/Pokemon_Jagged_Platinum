@@ -3,26 +3,52 @@
     "class": "TRAINER_CLASS_TUBER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_WEATHER"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MARILL",
+            "species": "SPECIES_HORSEA",
             "form": 0,
-            "level": 31,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_DAMP_ROCK",
+            "moves": [
+                "MOVE_RAIN_DANCE",
+                "MOVE_SURF",
+                "MOVE_DRAGON_PULSE",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MARILL",
+            "species": "SPECIES_BUIZEL",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 45,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_WATERFALL",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 108,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_AZUMARILL",
+            "form": 0,
+            "level": 45,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_ICE_PUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 108,
             "ball_seal": 0
         }
     ],
@@ -48,10 +74,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh! You’re the Trainer who played\n",
-                "with us before!\r",
-                "Can you see if my Pokémon have grown\n",
-                "stronger?\r"
+                "You played with us before! Are my\n",
+                "Pokémon stronger now?\r"
             ]
         }
     ]

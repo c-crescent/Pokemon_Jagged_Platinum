@@ -531,7 +531,6 @@ static BOOL FieldTask_LoadSavedGameMap(FieldTask *task)
         }
 
         sub_02053494(fieldSystem);
-        FieldSystem_RandomizeRoamingPokemonLocations(fieldSystem);
         *state = 2;
         break;
     case 2:

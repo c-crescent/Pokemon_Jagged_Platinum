@@ -12,43 +12,57 @@
         {
             "species": "SPECIES_SEVIPER",
             "form": 0,
-            "level": 56,
-            "item": null,
+            "level": 78,
+            "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_NIGHT_SLASH",
-                "MOVE_POISON_FANG",
-                "MOVE_WRING_OUT",
-                "MOVE_GLARE"
+                "MOVE_POISON_JAB",
+                "MOVE_DRAGON_CLAW",
+                "MOVE_EARTHQUAKE",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 208,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ZANGOOSE",
+            "form": 0,
+            "level": 78,
+            "item": "ITEM_TOXIC_ORB",
+            "moves": [
+                "MOVE_FACADE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 207,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_PERSIAN",
             "form": 0,
-            "level": 56,
-            "item": null,
+            "level": 78,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_NIGHT_SLASH",
-                "MOVE_POWER_GEM",
-                "MOVE_FAINT_ATTACK",
-                "MOVE_FAKE_OUT"
+                "MOVE_NASTY_PLOT",
+                "MOVE_SWIFT",
+                "MOVE_DARK_PULSE",
+                "MOVE_THUNDERBOLT"
             ],
-            "iv_scale": 50,
+            "iv_scale": 202,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_ABSOL",
             "form": 0,
-            "level": 56,
-            "item": null,
+            "level": 78,
+            "item": "ITEM_SCOPE_LENS",
             "moves": [
+                "MOVE_SWORDS_DANCE",
                 "MOVE_NIGHT_SLASH",
-                "MOVE_PSYCHO_CUT",
-                "MOVE_SLASH",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_SUPERPOWER"
             ],
-            "iv_scale": 50,
+            "iv_scale": 198,
             "ball_seal": 0
         }
     ],
@@ -56,10 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The world is huge, and there are\n",
-                "so many different Pokémon!\r",
-                "What kinds of Pokémon are with you?\n",
-                "Please, I want to have a look!\r"
+                "There are so many Pokémon! Please,\n",
+                "show me yours!\r"
             ]
         },
         {
@@ -72,10 +84,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "There is always something to like\n",
-                "about any Pokémon.\r",
-                "It’s so hard to decide which ones\n",
-                "I should raise.\n"
+                "I like every Pokémon. It’s hard to\n",
+                "decide which to raise.\n"
             ]
         },
         {

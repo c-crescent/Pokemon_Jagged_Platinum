@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BEAUTIFLY",
+            "species": "SPECIES_LUXRAY",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_VOLT_TACKLE",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_ROSERADE",
             "form": 0,
-            "level": 33,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_SLEEP_POWDER",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VICTREEBEL",
+            "form": 0,
+            "level": 47,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_LEAF_BLADE",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],
@@ -30,9 +55,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, thank you for the last battle.\r",
-                "May I please trouble you for\n",
-                "another one?\r"
+                "Thank you for that last battle. May I\n",
+                "have another?\r"
             ]
         },
         {

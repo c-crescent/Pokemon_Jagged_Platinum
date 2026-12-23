@@ -10,31 +10,45 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_JYNX",
+            "form": 0,
+            "level": 75,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_LOVELY_KISS",
+                "MOVE_BLIZZARD",
+                "MOVE_PSYCHIC",
+                "MOVE_FOCUS_BLAST"
+            ],
+            "iv_scale": 196,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MAROWAK",
             "form": 0,
-            "level": 54,
-            "item": null,
+            "level": 75,
+            "item": "ITEM_THICK_CLUB",
             "moves": [
-                "MOVE_BONE_RUSH",
-                "MOVE_STONE_EDGE",
-                "MOVE_SWORDS_DANCE",
-                "MOVE_ENDEAVOR"
+                "MOVE_BONEMERANG",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_FIRE_PUNCH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 192,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_KANGASKHAN",
             "form": 0,
-            "level": 57,
-            "item": null,
+            "level": 75,
+            "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_DIZZY_PUNCH",
-                "MOVE_CRUNCH",
-                "MOVE_OUTRAGE",
-                "MOVE_EARTHQUAKE"
+                "MOVE_FAKE_OUT",
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_HAMMER_ARM",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 50,
+            "iv_scale": 195,
             "ball_seal": 0
         }
     ],
@@ -56,10 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It’s not that you’ve won.\n",
-                "It’s just that I lost!\r",
-                "...It’s all the same.\n",
-                "Go, me.\n"
+                "You didn’t win. I just lost! ...It’s all\n",
+                "the same. Go, me.\n"
             ]
         }
     ]

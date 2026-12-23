@@ -6,17 +6,36 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_BIDOOF",
             "form": 0,
-            "level": 6,
+            "level": 8,
             "item": null,
-            "moves": null,
-            "iv_scale": 10,
+            "moves": [
+                "MOVE_TACKLE",
+                "MOVE_ROLLOUT",
+                "MOVE_DEFENSE_CURL",
+                "MOVE_GROWL"
+            ],
+            "iv_scale": 16,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_STARYU",
+            "form": 0,
+            "level": 8,
+            "item": null,
+            "moves": [
+                "MOVE_WATER_GUN",
+                "MOVE_ICY_WIND",
+                "MOVE_SWIFT",
+                "MOVE_HARDEN"
+            ],
+            "iv_scale": 16,
             "ball_seal": 0
         }
     ],

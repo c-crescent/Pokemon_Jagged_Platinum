@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_JOGGER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_STARAVIA",
+            "species": "SPECIES_GROWLITHE",
             "form": 0,
-            "level": 25,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 35,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_FLARE_BLITZ",
+                "MOVE_CRUNCH",
+                "MOVE_RETURN",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_STARAPTOR",
+            "form": 0,
+            "level": 35,
+            "item": "ITEM_SHARP_BEAK",
+            "moves": [
+                "MOVE_RETURN",
+                "MOVE_AERIAL_ACE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -40,8 +60,7 @@
             "type": "TRMSG_NOT_MORNING_UNUSED",
             "en_US": [
                 "Running-huff is-huff good-huff.\n",
-                "Over-huff doing-huff it isn’t-huff!\f",
-                "Huff-huff, huff-huff.\n"
+                "Huff-huff.\n"
             ]
         },
         {

@@ -3,13 +3,7 @@
   "messages": [
     {
       "id": "CommonStrings_Text_PokecenterGreeting_Day",
-      "en_US": [
-        "Hello, and welcome to\n",
-        "the Pokémon Center.\r",
-        "We restore your tired Pokémon\n",
-        "to full health.\r",
-        "Would you like to rest your Pokémon?"
-      ]
+      "en_US": "Hello! Shall I heal your Pokémon?"
     },
     {
       "id": "CommonStrings_Text_PokecenterTakeYourPokemon",
@@ -20,11 +14,7 @@
     },
     {
       "id": "CommonStrings_Text_PokecenterRestoredYourPokemon",
-      "en_US": [
-        "Thank you for waiting.\r",
-        "We’ve restored your Pokémon to full\n",
-        "health.\r"
-      ]
+      "en_US": "Your Pokémon are fully healed.\r"
     },
     {
       "id": "CommonStrings_Text_PokecenterHopeToSeeYouAgain1",
@@ -32,26 +22,15 @@
     },
     {
       "id": "CommonStrings_Text_PokecenterGreeting_Interrupted",
-      "en_US": [
-        "Hello, and welcome to\n",
-        "the Pokémon Center.\r",
-        "We restore your tired Pokémon\n",
-        "to full health.\r",
-        "Would you like to...\r"
-      ]
+      "en_US": "Hello! Would you like to...\r"
     },
     {
       "id": "CommonStrings_Text_PokecenterThatTrainerCard",
       "en_US": [
-        "Th-that Trainer Card!\r",
-        "That sparkling color!\n",
-        "And all those stars!\r",
-        "I’ve seen several Trainers with Silver\n",
-        "Trainer Cards up to now...\r",
-        "But you’re the first to top them\n",
-        "with that Trainer Card.\r",
-        "Please, {STRVAR_1 3, 0, 0}, may I have\n",
-        "the honor of healing your Pokémon?"
+        "Th-that Trainer Card! It beats even\n",
+        "the Silver ones I’ve seen!\r",
+        "{STRVAR_1 3, 0, 0}, may I have the honor of\n",
+        "healing your Pokémon?"
       ]
     },
     {
@@ -79,20 +58,15 @@
     {
       "id": "CommonStrings_Text_PokecenterPokemonMayBeInfected",
       "en_US": [
-        "Your Pokémon may be infected with\n",
-        "the Pokérus.\r",
-        "Little is known about the Pokérus\n",
-        "except that they are microscopic\f",
-        "life-forms that attach to Pokémon.\r",
-        "While infected, Pokémon are said to\n",
-        "grow exceptionally well."
+        "Your Pokémon may have the Pokerus.\r",
+        "It’s harmless, and helps Pokémon grow\n",
+        "well."
       ]
     },
     {
       "id": "CommonStrings_Text_OutOfPokemonVisionDimmed",
       "en_US": [
-        "{STRVAR_1 3, 0, 0} is out of battle-ready\n",
-        "Pokémon!\r",
+        "{STRVAR_1 3, 0, 0} is out of usable Pokémon!\n",
         "{STRVAR_1 3, 0, 0}’s vision dimmed!"
       ]
     },
@@ -125,13 +99,9 @@
     {
       "id": "CommonStrings_Text_00017",
       "en_US": [
-        "Warning!\n",
-        "There is already a saved game file.\r",
-        "If you save now, the other file’s\n",
-        "adventure, including items and\f",
-        "Pokémon, will be entirely lost.\r",
-        "Are you sure you want to save now\n",
-        "and overwrite the other save file?"
+        "Another save file already exists.\n",
+        "Saving now will erase it forever.\r",
+        "Overwrite the other save file?"
       ]
     },
     {
@@ -148,13 +118,10 @@
     {
       "id": "CommonStrings_Text_ImpossibleToSave",
       "en_US": [
-        "There is already a saved game file.\n",
-        "It is impossible to save.\r",
-        "Please refer to the Instruction\n",
-        "Booklet for details.\r",
-        "Press Up + SELECT + B Button on\n",
-        "the title screen if you want to erase\f",
-        "the current saved game file."
+        "Another save file exists, so you can’t\n",
+        "save.\r",
+        "To erase it, press Up + SELECT + B\n",
+        "Button on the title screen."
       ]
     },
     {
@@ -229,10 +196,6 @@
       ]
     },
     {
-      "id": "CommonStrings_Text_BootedUpThePC",
-      "en_US": "{STRVAR_1 3, 0, 0} booted up the PC.\r"
-    },
-    {
       "id": "CommonStrings_Text_AccessWhichPC",
       "en_US": "Which PC should be accessed?"
     },
@@ -242,10 +205,6 @@
         "The Pokémon Storage System\n",
         "was accessed.\r"
       ]
-    },
-    {
-      "id": "CommonStrings_Text_AccessedPlayersPC",
-      "en_US": "Accessed {STRVAR_1 3, 0, 0}’s PC.\r"
     },
     {
       "id": "CommonStrings_Text_CantDoThatRightNow",
@@ -276,48 +235,26 @@
     {
       "id": "CommonStrings_Text_YouHadQuiteTheExperienceOutThere",
       "en_US": [
-        "Mom: {STRVAR_1 3, 0, 0}!\n",
-        "Welcome home.\r",
-        "It sounds like you had quite the\n",
-        "experience out there.\r",
-        "Maybe you should take a quick\n",
-        "rest so you can relax.\r",
-        "...\n",
-        "..."
+        "Mom: {STRVAR_1 3, 0, 0}! Welcome home. Take a\n",
+        "quick rest."
       ]
     },
     {
       "id": "CommonStrings_Text_PokemonLookingGreatBeforePokedex",
       "en_US": [
-        "Mom: Oh, good! You and your\n",
-        "Pokémon are looking great.\r",
-        "Oh, yes, I heard from Professor\n",
-        "Rowan.\r",
-        "He said that a Pokémon’s energy is\n",
-        "measured in HP (Hit Points).\r",
-        "If your Pokémon lose their HP,\n",
-        "you can restore it at any\f",
-        "Pokémon Center.\r",
-        "If you’re going to travel far away,\n",
-        "the smart Trainer stocks up on\f",
-        "Potions at the Pokémon Mart.\r",
-        "Make me proud, honey!\n",
-        "Take care!"
+        "Mom: You and your Pokémon look great!\r",
+        "If they lose HP, visit a Pokémon\n",
+        "Center.\r",
+        "Buy Potions at the Poké Mart, too.\r",
+        "Take care, honey!"
       ]
     },
     {
       "id": "CommonStrings_Text_PokemonLookingGreatAfterPokedex",
       "en_US": [
-        "Mom: Oh, good! You and your\n",
-        "Pokémon are looking great.\r",
-        "Oh yes, {STRVAR_1 3, 0, 0}, your Pokémon\n",
-        "will faint if it runs out of HP.\r",
-        "If your Pokémon loses its HP, come\n",
-        "home before it faints.\r",
-        "It will be healed to full health by\n",
-        "taking a rest.\r",
-        "Well, honey, make me proud!\n",
-        "Take care!"
+        "Mom: You and your Pokémon look great!\r",
+        "Come home if your Pokémon need a rest.\n",
+        "Take care, honey!"
       ]
     },
     {
@@ -337,12 +274,8 @@
     {
       "id": "CommonStrings_Text_PokecenterGoodLuckTrainer",
       "en_US": [
-        "Please visit a Pokémon Center when\n",
-        "your Pokémon’s HP goes down.\r",
-        "If you’re planning to travel any\n",
-        "distance, you should stock up on\f",
-        "Potions at a Pokémon Mart.\r",
-        "Good luck, Trainer!"
+        "Heal at a Pokémon Center, and buy\n",
+        "Potions at a Poké Mart. Good luck!"
       ]
     },
     {
@@ -507,10 +440,8 @@
     {
       "id": "CommonStrings_Text_UndergroundOffLimits",
       "en_US": [
-        "I’m very sorry.\r",
-        "We are working underground right now.\n",
-        "It’s off-limits to the public.\r",
-        "Please try later on."
+        "Sorry, the Underground is off-limits\n",
+        "right now. Try again later."
       ]
     },
     {
@@ -702,44 +633,34 @@
     {
       "id": "CommonStrings_Text_Engraving1PlateObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
-        "“When the universe was created,\n",
-        "its shards became this Plate.”\r"
+        "“When the universe was created, its\n",
+        "shards became this Plate.”\r"
       ]
     },
     {
       "id": "CommonStrings_Text_Engraving2PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
-        "“The power of defeated giants\n",
-        "infuses this Plate.”\r"
+        "“The power of defeated giants infuses\n",
+        "this Plate.”\r"
       ]
     },
     {
       "id": "CommonStrings_Text_Engraving3PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
-        "“Two beings of time and space set\n",
-        "free from the Original One.”\r"
+        "“Two beings of time and space set free\n",
+        "from the Original One.”\r"
       ]
     },
     {
       "id": "CommonStrings_Text_Engraving4PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
-        "“Three beings were born to bind\n",
-        "time and space.”\r"
+        "“Three beings were born to bind time\n",
+        "and space.”\r"
       ]
     },
     {
       "id": "CommonStrings_Text_Engraving5PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
         "“Two make matter, and three make\n",
         "spirit, shaping the world.”\r"
       ]
@@ -747,8 +668,6 @@
     {
       "id": "CommonStrings_Text_Engraving6PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
         "“The Original One breathed alone\n",
         "before the universe came.”\r"
       ]
@@ -756,8 +675,6 @@
     {
       "id": "CommonStrings_Text_Engraving7PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
         "“The powers of Plates are shared\n",
         "among Pokémon.”\r"
       ]
@@ -765,10 +682,8 @@
     {
       "id": "CommonStrings_Text_Engraving8PlatesObtained",
       "en_US": [
-        "There is text engraved in the back\n",
-        "of the obtained Plate...\r",
-        "“The rightful bearer of a Plate\n",
-        "draws from the Plate it holds.”\r"
+        "“The rightful bearer of a Plate draws\n",
+        "from the Plate it holds.”\r"
       ]
     },
     {
@@ -788,30 +703,19 @@
     {
       "id": "CommonStrings_Text_PokecenterGreeting_Morning",
       "en_US": [
-        "Good morning!\n",
-        "Welcome to the Pokémon Center.\r",
-        "We restore your tired Pokémon\n",
-        "to full health.\r",
-        "Would you like to rest your Pokémon?"
+        "Good morning! Shall I heal your\n",
+        "Pokémon?"
       ]
     },
     {
       "id": "CommonStrings_Text_PokecenterGreeting_Night",
-      "en_US": [
-        "Hello, and welcome to\n",
-        "the Pokémon Center.\r",
-        "We restore your tired Pokémon\n",
-        "to full health.\r",
-        "Would you like to rest your Pokémon?"
-      ]
+      "en_US": "Hello! Shall I heal your Pokémon?"
     },
     {
       "id": "CommonStrings_Text_AskBlowIntoAzureFlute",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}’s Azure Flute is making\n",
-        "a sound!\r",
-        "Would you like to blow into the\n",
-        "Azure Flute?"
+        "The Azure Flute is making a sound! Blow\n",
+        "into it?"
       ]
     },
     {
@@ -825,9 +729,8 @@
     {
       "id": "CommonStrings_Text_MeaninglessUsingAzureFlute",
       "en_US": [
-        "The Azure Flute echoed hollowly...\r",
-        "It appears to be meaningless using\n",
-        "the Azure Flute here..."
+        "The Azure Flute echoed hollowly... It\n",
+        "does nothing here."
       ]
     },
     {
@@ -861,17 +764,15 @@
     {
       "id": "CommonStrings_Text_GriseousOrbCouldNotBeRemoved",
       "en_US": [
-        "Your Bag is full.\r",
-        "The Griseous Orb could not be removed,\n",
-        "so you cannot enter."
+        "Your Bag is full, so the Griseous Orb\n",
+        "can’t be removed. You cannot enter."
       ]
     },
     {
       "id": "CommonStrings_Text_HallOfFameDataCorrupted",
       "en_US": [
-        "Your Hall of Fame data is corrupted.\r",
-        "It will be fixed if you enter the\n",
-        "Hall of Fame again.\r"
+        "Your Hall of Fame data is corrupted.\n",
+        "Enter it again to fix it.\r"
       ]
     },
     {

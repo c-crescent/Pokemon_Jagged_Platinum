@@ -4,17 +4,36 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_SUNKERN",
+            "form": 0,
+            "level": 10,
+            "item": null,
+            "moves": [
+                "MOVE_MEGA_DRAIN",
+                "MOVE_LEECH_SEED",
+                "MOVE_GROWTH",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 33,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_PSYDUCK",
             "form": 0,
-            "level": 8,
+            "level": 10,
             "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "moves": [
+                "MOVE_WATER_GUN",
+                "MOVE_CONFUSE_RAY",
+                "MOVE_SCRATCH",
+                "MOVE_TAIL_WHIP"
+            ],
+            "iv_scale": 33,
             "ball_seal": 0
         }
     ],
@@ -40,8 +59,7 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I got a nifty-keen Gym Badge from\n",
-                "the Gym Leader in Oreburgh City!\r",
+                "I got a Gym Badge in Oreburgh City!\n",
                 "...Did I show you already?\r"
             ]
         }

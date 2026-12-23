@@ -4,82 +4,44 @@
     {
       "id": "CelesticTownNorthHouse_Text_LikeToKnowMesprit",
       "en_US": [
-        "Where are you from?\r",
-        "...\r",
-        "Hm, Twinleaf Town, you say.\n",
-        "Isn’t that close to Lake Verity?\r",
-        "That lake is said to be home to MESPRIT,\n",
-        "“The Being of Emotion.”\r",
-        "That Pokémon may well be watching\n",
-        "over you.\r",
-        "Would you like to know more about\n",
-        "MESPRIT?"
+        "You’re from Twinleaf Town? MESPRIT,\n",
+        "“The Being of Emotion,” lives nearby.\r",
+        "Would you like to know more?"
       ]
     },
     {
       "id": "CelesticTownNorthHouse_Text_MespritInfo",
       "en_US": [
-        "MESPRIT is the legendary Pokémon\n",
-        "that symbolizes the emotions.\r",
-        "Beside it are also UXIE, “The Being of\n",
-        "Knowledge,” and AZELF, “The Being of\f",
-        "Willpower.”\r",
-        "These three Pokémon are said to have\n",
-        "strong and compassionate spirits.\r",
-        "The power of their spirits maintains\n",
-        "the natural balance of Sinnoh."
+        "There are also UXIE, “Knowledge,” and\n",
+        "AZELF, “Willpower.”\r",
+        "The three maintain the natural balance\n",
+        "of Sinnoh."
       ]
     },
     {
       "id": "CelesticTownNorthHouse_Text_YouWouldnt",
-      "en_US": [
-        "Hahaha!\n",
-        "Well, of course you wouldn’t.\r",
-        "It’s a tale from so long ago.\n",
-        "It’s no wonder you weren’t interested."
-      ]
+      "en_US": "Hahaha! Well, of course you wouldn’t."
     },
     {
       "id": "CelesticTownNorthHouse_Text_UsingSurfGoPlaces",
-      "en_US": [
-        "Using the move Surf, you’ll be able to\n",
-        "go to places that were inaccessible.\r",
-        "You’d be surprised where you can go."
-      ]
+      "en_US": "Surf will take you to many new places."
     },
     {
       "id": "CelesticTownNorthHouse_Text_CelesticOldestTown",
       "en_US": [
-        "Celestic Town is the oldest town in\n",
-        "all of Sinnoh.\r",
-        "The town was founded to honor\n",
-        "Pokémon from the distant past.\r",
-        "Or at least that’s the legend..."
+        "Celestic Town is Sinnoh’s oldest town.\n",
+        "It honors ancient Pokémon."
       ]
     },
     {
       "id": "CelesticTownNorthHouse_Text_IDidSomeResearch",
       "en_US": [
-        "Well, hello!\n",
-        "You look good.\r",
-        "I did some research of my own since\n",
-        "that spot of trouble last time.\r",
-        "Mt. Coronet’s acting up had me very\n",
-        "concerned, too.\r",
-        "Well, this is what I found in the shrine.\r",
-        "It’s a book, and it’s quite old.\n",
-        "Let me read a bit for you.\r",
-        "“The bearer of the shining Adamant Orb\n",
-        "summons DIALGA to the Spear Pillar.\r",
-        "“The guardian Pokémon of time will\n",
-        "answer the call.\r",
-        "“The bearer of the shining Lustrous\n",
-        "Orb summons PALKIA to the Spear Pillar.\r",
-        "“The Pokémon that binds the spatial\n",
-        "dimensions will answer the call.”\r",
-        "It seems the people of long ago met\n",
-        "both DIALGA and PALKIA, the Pokémon\f",
-        "of time and space."
+        "Well, hello! I found an old book in the\n",
+        "shrine. Listen:\r",
+        "“The Adamant Orb summons DIALGA to\n",
+        "the Spear Pillar.\r",
+        "“The Lustrous Orb summons PALKIA to\n",
+        "the Spear Pillar.”"
       ]
     },
     {
@@ -103,15 +65,8 @@
     {
       "id": "CelesticTownNorthHouse_Text_MySisterStudiesMyths",
       "en_US": [
-        "My big sister is studying the myths\n",
-        "of Sinnoh.\r",
-        "She wants to know how people and\n",
-        "Pokémon interacted in the days of\f",
-        "myths.\r",
-        "Were things different back then?\n",
-        "Or were they the same as now?\r",
-        "She says that’s the focus of her\n",
-        "research."
+        "My big sister studies how people and\n",
+        "Pokémon lived in Sinnoh’s myths."
       ]
     },
     {
@@ -124,17 +79,37 @@
     {
       "id": "CelesticTownNorthHouse_Text_OldBook",
       "en_US": [
-        "It’s an old book.\n",
-        "{STRVAR_1 3, 0, 0} began reading it.\r",
-        "“When that Pokémon was born,\n",
-        "intelligence bloomed among us,\f",
-        "enriching our lives.\r",
-        "“When that Pokémon was born,\n",
-        "emotions bloomed among us,\f",
-        "giving us joy and sorrow.\r",
-        "“When that Pokémon was born,\n",
-        "willpower bloomed among us,\f",
-        "spurring us into action...”"
+        "It’s an old book. {STRVAR_1 3, 0, 0} began\n",
+        "reading it.\r",
+        "“That Pokémon’s birth brought us\n",
+        "intelligence. Another’s, emotions.\r",
+        "“Another’s, willpower...”"
+      ]
+    },
+    {
+      "id": "CelesticTownNorthHouse_Text_BookSpeaksOfPlates",
+      "en_US": [
+        "The book also speaks of sixteen Plates\n",
+        "across Sinnoh.\r",
+        "If you gather all sixteen, bring them\n",
+        "here."
+      ]
+    },
+    {
+      "id": "CelesticTownNorthHouse_Text_AllSixteenPlates",
+      "en_US": [
+        "You have gathered all sixteen Plates!\r",
+        "They hold the power of the one that\n",
+        "shaped this world.\r",
+        "Take this flute from our shrine. It was\n",
+        "waiting for you.\r"
+      ]
+    },
+    {
+      "id": "CelesticTownNorthHouse_Text_PlayAtSpearPillar",
+      "en_US": [
+        "Climb Mt. Coronet, and play it as you\n",
+        "step out onto the Spear Pillar."
       ]
     }
   ]

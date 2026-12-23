@@ -3,17 +3,51 @@
     "class": "TRAINER_CLASS_SKIER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SNOVER",
+            "species": "SPECIES_ABOMASNOW",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 50,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_LEECH_SEED",
+                "MOVE_PROTECT",
+                "MOVE_WOOD_HAMMER",
+                "MOVE_BLIZZARD"
+            ],
+            "iv_scale": 129,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CLOYSTER",
+            "form": 0,
+            "level": 50,
+            "item": "ITEM_SPLASH_PLATE",
+            "moves": [
+                "MOVE_ICICLE_SPEAR",
+                "MOVE_SPIKE_CANNON",
+                "MOVE_POISON_JAB",
+                "MOVE_ICE_SHARD"
+            ],
+            "iv_scale": 117,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FROSLASS",
+            "form": 0,
+            "level": 50,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BLIZZARD",
+                "MOVE_SHADOW_BALL",
+                "MOVE_THUNDERBOLT",
+                "MOVE_CONFUSE_RAY"
+            ],
+            "iv_scale": 133,
             "ball_seal": 0
         }
     ],
@@ -32,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It’s so cold here, but here you are,\n",
-                "so full of energy.\r",
-                "I guess you kids are made tougher\n",
-                "than people my age.\n"
+                "So full of energy in this cold! Kids are\n",
+                "tougher than us.\n"
             ]
         },
         {

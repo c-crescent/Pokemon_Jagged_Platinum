@@ -8,28 +8,18 @@
     {
       "id": "Route217_Text_GoingToSnowpointCity",
       "en_US": [
-        "Um, are you maybe on your way to\n",
-        "Snowpoint City?\r",
-        "That’s where I’m going, too.\r",
-        "If I use Fly, I can get there instantly,\n",
-        "but I’m walking for my training.\r",
-        "I have no problem with this.\r",
-        "I’m used to the cold because I go\n",
-        "barefoot and lightly dressed.\r",
-        "...Achoo!\r",
-        "Oh, that was nothing.\n",
-        "Really, I’m not cold at all.\r",
-        "I’ll be going now.\n",
+        "Um, are you going to Snowpoint City?\n",
+        "Me, too.\r",
+        "I’m walking to train. I’m not cold at\n",
+        "all. ...Achoo!\r",
         "Please take care!\r"
       ]
     },
     {
       "id": "Route217_Text_ImUsingDowsingMachine",
       "en_US": [
-        "I’m using the Dowsing Machine on\n",
-        "my Pokétch.\r",
-        "I’m looking for things buried under\n",
-        "the snow."
+        "I’m using the Dowsing Machine app to\n",
+        "find things in the snow."
       ]
     },
     {

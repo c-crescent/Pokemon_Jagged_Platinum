@@ -4,66 +4,44 @@
     {
       "id": "GalacticHQ1F_Text_ThisIsGalacticVeilstoneBuilding",
       "en_US": [
-        "Welcome.\n",
-        "This is Team Galactic Headqu...\r",
-        "I’m sorry, this is the Galactic\n",
-        "Veilstone Building.\r",
-        "Cosmic energy for the win!\r",
-        "Wouldn’t it be wonderful if we\n",
-        "could harness that boundless energy?"
+        "Welcome to Team Galactic Headqu... I\n",
+        "mean, the Galactic Veilstone Building.\r",
+        "Cosmic energy for the win!"
       ]
     },
     {
       "id": "GalacticHQ1F_Text_WeHaveNoPlansNow",
       "en_US": [
-        "Welcome.\n",
-        "This is Team Galactic Headqu...\r",
-        "I’m sorry, this is the Galactic\n",
-        "Veilstone Building.\r",
-        "I’m not certain if it’s a good thing or\n",
-        "not, but we have no plans now."
+        "Welcome to the Galactic Veilstone\n",
+        "Building. We have no plans now."
       ]
     },
     {
       "id": "GalacticHQ1F_Text_GalacticConductsRnD",
       "en_US": [
-        "Team Galactic conducts R&D around\n",
-        "the clock here.\r",
-        "We focus on the development of new\n",
-        "energy resources."
+        "Team Galactic develops new energy\n",
+        "resources here."
       ]
     },
     {
       "id": "GalacticHQ1F_Text_ThisIsWhereWeWork",
       "en_US": [
-        "This is where we, Team Galactic, work.\n",
-        "What are we supposed to do?\r",
-        "I’m not sure how, but we’re supposed\n",
-        "to chase our dream.\r",
-        "Our dream of making a wonderful\n",
-        "new world!"
+        "We chase our dream of making a\n",
+        "wonderful new world!"
       ]
     },
     {
       "id": "GalacticHQ1F_Text_WeWillTakeEverything",
       "en_US": [
-        "We, Team Galactic, will take everything\n",
-        "that can be taken!\r",
-        "We will eliminate everything that is\n",
-        "not needed!\r",
-        "That is Team Galactic’s policy!"
+        "We take what can be taken, and\n",
+        "eliminate what is not needed!"
       ]
     },
     {
       "id": "GalacticHQ1F_Text_NothingLeftNow",
       "en_US": [
-        "We, Team Galactic, will take everything\n",
-        "that can be taken!\r",
-        "We will eliminate everything that is\n",
-        "not needed!\r",
-        "That is Team Galactic’s policy!\r",
-        "At least it used to be.\n",
-        "There’s nothing left now..."
+        "We take everything we can! At least,\n",
+        "we used to..."
       ]
     },
     {
@@ -80,30 +58,12 @@
     {
       "id": "GalacticHQ1F_Text_WhatToDo",
       "en_US": [
-        "Saturn: So, it’s you...\r",
-        "I’ve heard about you and what took\n",
-        "place at the Spear Pillar.\r",
-        "Our leader, Master Cyrus, hated the\n",
-        "very idea of spirit.\r",
-        "He hated spirit for being incomplete.\r",
-        "And yet, using fiery exhortations,\n",
-        "he rallied the spirit of others.\r",
-        "What he hated most, he used to control\n",
-        "others. Isn’t that ironic?\r",
-        "That fascinated me.\n",
-        "I wanted to see what he would do.\r",
-        "And I did. At his side.\n",
-        "But it’s over.\r",
-        "A world without spirit...\n",
-        "Who would want such a thing?!\r",
-        "So, what now...?\n",
-        "What to do with Team Galactic?\r",
-        "But I’ve learned that extremism\n",
-        "is never the solution...\r",
-        "Perhaps we should really be searching\n",
-        "for new sources of energy.\r",
-        "Instead of lying about it through our\n",
-        "commercials."
+        "Saturn: So, it’s you... Master Cyrus\n",
+        "hated spirit,\r",
+        "yet he used it to control us all. But\n",
+        "it’s over.\r",
+        "Perhaps Team Galactic should really\n",
+        "search for new energy."
       ]
     },
     {
@@ -116,9 +76,8 @@
     {
       "id": "GalacticHQ1F_Text_UseGalacticKey",
       "en_US": [
-        "The door is locked.\n",
-        "A special key is needed.\r",
-        "Use the Galactic Key?"
+        "The door is locked. Use the Galactic\n",
+        "Key?"
       ]
     },
     {
@@ -128,10 +87,8 @@
     {
       "id": "GalacticHQ1F_Text_TeamGalacticCredo",
       "en_US": [
-        "The Team Galactic credo!\n",
-        "Everything belongs to Team Galactic!\r",
-        "Look beyond the world--space will\n",
-        "become Team Galactic’s!"
+        "Everything belongs to Team Galactic!\n",
+        "Even space!"
       ]
     }
   ]

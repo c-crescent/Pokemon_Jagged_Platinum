@@ -3,16 +3,50 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_MURKROW",
             "form": 0,
-            "level": 19,
-            "item": null,
-            "moves": null,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_WING_ATTACK",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MANKEY",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_BRICK_BREAK",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_U_TURN",
+                "MOVE_PAYBACK"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GRIMER",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_SHADOW_SNEAK",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_DISABLE"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }
@@ -21,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our objectives are incredible!\n",
-                "Too incredible for me to understand!\r",
-                "I’ll fight blindly to defend them,\n",
-                "and your intrusion won’t be forgiven!\r"
+                "Our goals are too incredible for me to\n",
+                "understand! Get out!\r"
             ]
         },
         {
@@ -34,10 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "What do you have against taking\n",
-                "Pokémon from others?\r",
-                "Look in any field or forest!\n",
-                "Those things aren’t exactly rare!\n"
+                "So what if we take Pokémon? They’re\n",
+                "not exactly rare!\n"
             ]
         }
     ]

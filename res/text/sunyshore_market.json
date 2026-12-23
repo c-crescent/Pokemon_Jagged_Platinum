@@ -11,10 +11,8 @@
     {
       "id": "SunyshoreMarket_Text_ItWorkedStupendouslyHard",
       "en_US": [
-        "It worked stupendously hard,\n",
-        "didn’t it?\r",
-        "As its reward, please give it this\n",
-        "Effort Ribbon.\r"
+        "It worked so hard! Please give it\n",
+        "this Effort Ribbon.\r"
       ]
     },
     {
@@ -34,9 +32,8 @@
     {
       "id": "SunyshoreMarket_Text_ItNeedsToWorkHarder",
       "en_US": [
-        "It needs to work a little harder.\r",
-        "If it does, I’ll give your Pokémon\n",
-        "something nice."
+        "If your Pokémon works a little\n",
+        "harder, I’ll give it something nice."
       ]
     },
     {
@@ -55,20 +52,14 @@
     },
     {
       "id": "SunyshoreMarket_Text_ALittleTimeIfYouWill",
-      "en_US": [
-        "Ah, please, allow me a little of your\n",
-        "time, if you will. You won’t regret it.\r"
-      ]
+      "en_US": "Ah, a moment of your time, please!\r"
     },
     {
       "id": "SunyshoreMarket_Text_NoSealCase",
       "en_US": [
-        "Ah, please, allow me a little of your\n",
-        "time, if you will. You won’t regret it.\r",
-        "...Oh, but, no, no, no!\n",
-        "You have no Seal Case?\r",
-        "You must return to the town with the\n",
-        "ruins and obtain a Seal Case!"
+        "Ah, a moment... Oh, you have no Seal\n",
+        "Case!\r",
+        "Get one in the town with the ruins!"
       ]
     },
     {
@@ -92,10 +83,8 @@
     {
       "id": "SunyshoreMarket_Text_HugeFanOfWiFiPlaza",
       "en_US": [
-        "I love Tap Toys!\n",
-        "Plaza Games are great, too!\r",
-        "I’m a huge fan of the Wi-Fi Plaza, so\n",
-        "I’m promoting it on my own."
+        "I love Tap Toys, Plaza Games and the\n",
+        "whole Wi-Fi Plaza!"
       ]
     }
   ]

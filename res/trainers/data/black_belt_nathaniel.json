@@ -4,35 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_HITMONTOP",
+            "form": 0,
+            "level": 35,
+            "item": "ITEM_BLACK_BELT",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_TRIPLE_KICK",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 83,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_CROAGUNK",
             "form": 0,
-            "level": 21,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 35,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_POISON_JAB",
+                "MOVE_CROSS_CHOP",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MEDITITE",
+            "species": "SPECIES_MACHOKE",
             "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_MACHOP",
-            "form": 0,
-            "level": 24,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 35,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_ICE_PUNCH",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -61,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "We’re going to win this time!\r",
-                "Don’t believe me?\n",
-                "Then you test it out!\r"
+                "We’ll win this time! Don’t believe me?\n",
+                "Test it out!\r"
             ]
         }
     ]

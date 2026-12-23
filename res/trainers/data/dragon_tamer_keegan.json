@@ -10,21 +10,59 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_TRAPINCH",
+            "species": "SPECIES_SALAMENCE",
             "form": 0,
-            "level": 55,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_DRAGON_PULSE",
+                "MOVE_FLAMETHROWER",
+                "MOVE_HYDRO_PUMP",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_VIBRAVA",
+            "species": "SPECIES_DRAGONITE",
             "form": 0,
-            "level": 57,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 79,
+            "item": "ITEM_YACHE_BERRY",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_OUTRAGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_FIRE_PUNCH"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_TYRANITAR",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_DRAGON_DANCE",
+                "MOVE_STONE_EDGE",
+                "MOVE_CRUNCH",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FLYGON",
+            "form": 0,
+            "level": 79,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_OUTRAGE",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
@@ -32,9 +70,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Dragon Pokémon are sacred beings...\n",
-                "That’s what my master taught me.\r",
-                "And now I’ll prove it to you!\r"
+                "Dragon Pokémon are sacred beings. I’ll\n",
+                "prove it!\r"
             ]
         },
         {
@@ -47,19 +84,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "It’s not good enough for a Pokémon\n",
-                "to just be tough.\r",
-                "It’s not good enough for a Trainer\n",
-                "to just work hard.\r",
-                "Both have to grow together!"
+                "A Pokémon and its Trainer have to grow\n",
+                "together!"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "This time we’ll get it right!\r",
-                "Marvel at the exquisite combination of\n",
-                "my Pokémon and myself!\r"
+                "This time, marvel at the bond between\n",
+                "me and my Pokémon!\r"
             ]
         }
     ]

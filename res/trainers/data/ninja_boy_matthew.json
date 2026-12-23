@@ -3,27 +3,58 @@
     "class": "TRAINER_CLASS_NINJA_BOY",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GOLBAT",
+            "species": "SPECIES_NINJASK",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 5
+            "level": 51,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_X_SCISSOR",
+                "MOVE_AERIAL_ACE",
+                "MOVE_NIGHT_SLASH"
+            ],
+            "iv_scale": 138,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KECLEON",
+            "form": 0,
+            "level": 51,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_RETURN",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 139,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CROBAT",
+            "form": 0,
+            "level": 51,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_BRAVE_BIRD",
+                "MOVE_CROSS_POISON",
+                "MOVE_U_TURN",
+                "MOVE_ROOST"
+            ],
+            "iv_scale": 113,
+            "ball_seal": 0
         }
     ],
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": [
-                "Poof!\r",
-                "You’ve got a good eye spotting me!\r"
-            ]
+            "en_US": "Poof! You’ve got a good eye!\r"
         },
         {
             "type": "TRMSG_DEFEAT",
@@ -41,10 +72,7 @@
         },
         {
             "type": "TRMSG_REMATCH",
-            "en_US": [
-                "Poof!\r",
-                "You saw through my camouflage again!\r"
-            ]
+            "en_US": "Poof! You saw through me again!\r"
         }
     ]
 }

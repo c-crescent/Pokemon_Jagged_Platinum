@@ -4,19 +4,15 @@
     {
       "id": "VictoryRoad1F_Text_AimForPokemonLeague",
       "en_US": [
-        "Let me size you up...\r",
-        "Aim for the Pokémon League!\n",
-        "That’s all you should be thinking about."
+        "Let me size you up... Aim for the\n",
+        "Pokémon League!"
       ]
     },
     {
       "id": "VictoryRoad1F_Text_YoullMeetManyPokemon",
       "en_US": [
-        "Let me size you up...\r",
-        "You’ll meet many, many Pokémon.\n",
-        "That’s what you should be thinking.\r",
-        "Eventually, the world will appear bigger\n",
-        "to you!"
+        "Let me size you up... You’ll meet many\n",
+        "Pokémon!"
       ]
     },
     {
@@ -62,6 +58,14 @@
     {
       "id": "VictoryRoad1F_Text_Dummy12",
       "garbage": 11
+    },
+    {
+      "id": "VictoryRoad1F_Text_MoltresCry",
+      "en_US": "Gyaoo!\r"
+    },
+    {
+      "id": "VictoryRoad1F_Text_MoltresFlewOff",
+      "en_US": "MOLTRES flew off somewhere..."
     }
   ]
 }

@@ -11,27 +11,22 @@
     {
       "id": "Route218GateToJubilifeCity_Text_OldRodGoodRight",
       "en_US": [
-        "Yes, sir!\n",
-        "An Old Rod is a good thing!\r",
-        "You think so too, am I right?"
+        "An Old Rod is a good thing! Am I\n",
+        "right?"
       ]
     },
     {
       "id": "Route218GateToJubilifeCity_Text_HereYouGo",
       "en_US": [
-        "Yes! Good answer!\n",
-        "We can be friends!\r",
-        "Here you go.\n",
-        "That’s my {STRVAR_1 8, 0, 0}!\r"
+        "Good answer! Here you go. That’s my\n",
+        "{STRVAR_1 8, 0, 0}!\r"
       ]
     },
     {
       "id": "Route218GateToJubilifeCity_Text_DidYouNeedTips",
       "en_US": [
-        "You should fish wherever there is\n",
-        "a body of water.\r",
-        "Oh, and by the way, did you need\n",
-        "any tips on using that fishing rod?"
+        "Fish wherever there’s water. Want\n",
+        "any tips?"
       ]
     },
     {
@@ -44,21 +39,15 @@
     {
       "id": "Route218GateToJubilifeCity_Text_ExplainFishing",
       "en_US": [
-        "First, you face any body of water,\n",
-        "then you use your fishing rod.\r",
-        "Next, you focus!\n",
-        "If a Pokémon bites, “!” appears.\f",
-        "That’s your cue to reel it in!"
+        "Face the water and use your rod.\n",
+        "When “!” appears, reel it in!"
       ]
     },
     {
       "id": "Route218GateToJubilifeCity_Text_FishingTwiceTheFun",
       "en_US": [
-        "When you’re fishing for Pokémon,\n",
-        "the first hurdle is getting a bite.\r",
-        "When you reel the Pokémon in, you’ve\n",
-        "got to battle it.\r",
-        "So, fishing gives you twice the fun!"
+        "Hooking a Pokémon and battling it\n",
+        "makes fishing twice the fun!"
       ]
     }
   ]

@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_WORKER",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_GEODUDE",
             "form": 0,
-            "level": 6,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 12,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_ROCK_THROW",
+                "MOVE_ROLLOUT",
+                "MOVE_DEFENSE_CURL",
+                "MOVE_TACKLE"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MACHOP",
             "form": 0,
-            "level": 8,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 12,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_KARATE_CHOP",
+                "MOVE_ROCK_TOMB",
+                "MOVE_BULLET_PUNCH",
+                "MOVE_PAYBACK"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
         }
     ],
@@ -44,9 +55,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "I’d better get on back to work...\r",
-                "You know, I’d rather be traveling\n",
-                "around with Pokémon the way you do.\n"
+                "Back to work... I’d rather travel with\n",
+                "Pokémon like you.\n"
             ]
         }
     ]

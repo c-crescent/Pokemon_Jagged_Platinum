@@ -3,26 +3,51 @@
     "class": "TRAINER_CLASS_SWIMMER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WINGULL",
+            "species": "SPECIES_SEAKING",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 63,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_MEGAHORN",
+                "MOVE_POISON_JAB",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 136,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SEAKING",
+            "species": "SPECIES_WAILORD",
             "form": 0,
-            "level": 44,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 63,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WATER_SPOUT",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_BODY_SLAM"
+            ],
+            "iv_scale": 135,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CORSOLA",
+            "form": 0,
+            "level": 63,
+            "item": "ITEM_RINDO_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_POWER_GEM",
+                "MOVE_SURF",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 145,
             "ball_seal": 0
         }
     ],
@@ -30,9 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Your Pokémon doesn’t seem to be tiring\n",
-                "at all from carrying you on its back.\r",
-                "Let me see how strong it is!\r"
+                "Your Pokémon carries you without\n",
+                "tiring! Show me its strength!\r"
             ]
         },
         {
@@ -45,18 +69,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "While floating here, I think about\n",
-                "everything and nothing.\r",
-                "Like how I should battle next, and\n",
-                "what’s for dinner tomorrow, and...\n"
+                "I float here and think about battles,\n",
+                "and dinner, and...\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "How much stronger have your Pokémon\n",
-                "become?\r",
-                "Let me check ’em out, OK?\r"
+                "How much stronger are your Pokémon?\n",
+                "Let me check, OK?\r"
             ]
         }
     ]

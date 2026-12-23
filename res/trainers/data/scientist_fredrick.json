@@ -6,36 +6,52 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_EXPERT"
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT",
+        "AI_FLAG_WEATHER"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_KIRLIA",
+            "species": "SPECIES_CASTFORM",
             "form": 0,
-            "level": 40,
-            "item": null,
+            "level": 53,
+            "item": "ITEM_DAMP_ROCK",
             "moves": [
-                "MOVE_PSYCHIC",
-                "MOVE_MAGICAL_LEAF",
-                "MOVE_HYPNOSIS",
-                "MOVE_FUTURE_SIGHT"
+                "MOVE_RAIN_DANCE",
+                "MOVE_WEATHER_BALL",
+                "MOVE_THUNDER",
+                "MOVE_ENERGY_BALL"
             ],
-            "iv_scale": 0,
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_KADABRA",
+            "species": "SPECIES_MAGNEZONE",
             "form": 0,
-            "level": 40,
-            "item": null,
+            "level": 53,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDER",
+                "MOVE_FLASH_CANNON",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
+            ],
+            "iv_scale": 124,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ALAKAZAM",
+            "form": 0,
+            "level": 53,
+            "item": "ITEM_TWISTEDSPOON",
             "moves": [
                 "MOVE_PSYCHIC",
-                "MOVE_PSYCHO_CUT",
-                "MOVE_THUNDER_WAVE",
-                "MOVE_RECOVER"
+                "MOVE_SHADOW_BALL",
+                "MOVE_FOCUS_BLAST",
+                "MOVE_REFLECT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -43,10 +59,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey, now! Our HQ is a state-of-the-\n",
-                "art facility!\r",
-                "A snot-nosed kid like you ought to\n",
-                "keep your dirty hands to yourself!\r"
+                "Hey, now! Keep your dirty hands off our\n",
+                "state-of-the-art HQ!\r"
             ]
         },
         {
@@ -59,10 +73,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Our boss is trying to create an\n",
-                "entirely new world.\r",
-                "A world only for us!\n",
-                "For Team Galactic!\n"
+                "Our boss will create a new world just\n",
+                "for Team Galactic!\n"
             ]
         }
     ]

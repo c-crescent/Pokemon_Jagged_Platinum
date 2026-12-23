@@ -3,26 +3,65 @@
     "class": "TRAINER_CLASS_ARTIST",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_SMEARGLE",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SPORE",
+                "MOVE_SPIKES",
+                "MOVE_SUPER_FANG"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MR_MIME",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_PSYCHIC",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_SUDOWOODO",
             "form": 0,
-            "level": 43,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_STONE_EDGE",
+                "MOVE_WOOD_HAMMER",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SMEARGLE",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SPORE",
+                "MOVE_BELLY_DRUM",
+                "MOVE_EXTREME_SPEED",
+                "MOVE_SHADOW_CLAW"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],
@@ -30,10 +69,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "The key to becoming a good painter\n",
-                "is to be observant.\r",
-                "That is the same for battling.\n",
-                "One must be observant!\r"
+                "Painters must be observant. So must\n",
+                "battlers!\r"
             ]
         },
         {

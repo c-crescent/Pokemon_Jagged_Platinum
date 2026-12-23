@@ -6,26 +6,65 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNETON",
+            "species": "SPECIES_ELECTRODE",
             "form": 0,
-            "level": 46,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_TAUNT",
+                "MOVE_THUNDER",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_EXPLOSION"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_KADABRA",
+            "species": "SPECIES_MAGNETON",
             "form": 0,
-            "level": 42,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 57,
+            "item": "ITEM_SHUCA_BERRY",
+            "moves": [
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDER",
+                "MOVE_FLASH_CANNON",
+                "MOVE_TRI_ATTACK"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_OMASTAR",
+            "form": 0,
+            "level": 57,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SPIKES",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_EARTH_POWER"
+            ],
+            "iv_scale": 132,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PORYGON_Z",
+            "form": 0,
+            "level": 58,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_TRI_ATTACK",
+                "MOVE_DARK_PULSE",
+                "MOVE_THUNDER"
+            ],
+            "iv_scale": 132,
             "ball_seal": 0
         }
     ],
@@ -33,9 +72,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, how do you do? May I investigate\n",
-                "how much tougher you’ve become since\f",
-                "our last encounter?\r"
+                "May I investigate how much tougher\n",
+                "you’ve become?\r"
             ]
         },
         {

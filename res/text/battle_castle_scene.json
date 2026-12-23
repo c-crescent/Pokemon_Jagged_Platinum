@@ -4,30 +4,21 @@
     {
       "id": "BattleCastleScene_Text_TakingItemsFirstTime",
       "en_US": [
-        "Welcome to the Battle Castle.\n",
-        "My name is Darach.\r",
-        "I will be your host on behalf of Lady\n",
-        "Caitlin, the owner of the castle.\r",
-        "First, I must ask you for any items\n",
-        "your Pokémon are holding.\r",
-        "They will be returned to you when you\n",
-        "leave.\r",
-        "Next, I have here 10 Castle Points, CP,\n",
-        "that can be used only here.\r",
-        "They are for you.\n",
-        "Please accept them.\r"
+        "Welcome to the Battle Castle. I am\n",
+        "Darach, serving Lady Caitlin, its owner.\r",
+        "I’ll keep your Pokémon’s held items\n",
+        "until you leave.\r",
+        "Here are 10 Castle Points (CP) to use\n",
+        "in the castle.\r"
       ]
     },
     {
       "id": "BattleCastleScene_Text_TakingItems",
       "en_US": [
-        "Welcome.\r",
-        "{STRVAR_1 3, 0, 0}, as per the rules, I must\n",
-        "ask for your Pokémon’s held items.\r",
-        "They will be returned to you when you\n",
-        "leave.\r",
-        "I also have for you 10 Castle Points,\n",
-        "CP, that can only be used here.\r"
+        "Welcome, {STRVAR_1 3, 0, 0}. I’ll keep your\n",
+        "Pokémon’s held items until you leave.\r",
+        "Here are 10 Castle Points (CP) to use\n",
+        "in the castle.\r"
       ]
     },
     {
@@ -182,17 +173,15 @@
     {
       "id": "BattleCastleScene_Text_NotEnoughCP",
       "en_US": [
-        "I’m terribly sorry.\n",
-        "You have insufficient CP.\r"
+        "I’m terribly sorry. You have\n",
+        "insufficient CP.\r"
       ]
     },
     {
       "id": "BattleCastleScene_Text_PassInstruction",
       "en_US": [
-        "From here on, you may choose “Pass”\n",
-        "and avoid battling a Trainer.\r",
-        "If you don’t wish to battle a certain\n",
-        "Trainer, choose “Pass.”\r"
+        "From now on, you may choose “Pass” to\n",
+        "skip battling a Trainer.\r"
       ]
     },
     {
@@ -262,9 +251,7 @@
     {
       "id": "BattleCastleScene_Text_BPEarned",
       "en_US": [
-        "Darach: Congratulations on clearing\n",
-        "seven consecutive battles.\r",
-        "For your valiant effort, {STRVAR_1 3, 0, 0},\n",
+        "Darach: Seven wins in a row. {STRVAR_1 3, 0, 0},\n",
         "please accept this BP.\r"
       ]
     },
@@ -274,10 +261,7 @@
     },
     {
       "id": "BattleCastleScene_Text_ReturnItems",
-      "en_US": [
-        "We’ll return any items that we were\n",
-        "holding for you.\r"
-      ]
+      "en_US": "Here are the items we held for you.\r"
     },
     {
       "id": "BattleCastleScene_Text_Saving2",
@@ -328,81 +312,45 @@
     {
       "id": "BattleCastleScene_Text_CastleValetApproaching",
       "en_US": [
-        "Darach: {STRVAR_1 3, 0, 0}, congratulations!\r",
-        "You are to be commended on your\n",
-        "mastery for keeping the streak alive.\r",
-        "Our owner, recognizing your worth,\n",
-        "demands you battle the Castle Valet.\r",
+        "Darach: {STRVAR_1 3, 0, 0}, congratulations!\n",
+        "You must now battle the Castle Valet.\r",
         "You are prepared, yes?\r"
       ]
     },
     {
       "id": "BattleCastleScene_Text_DarachIntro",
       "en_US": [
-        "Darach: Welcome.\r",
-        "I am Darach, as you know, and I am\n",
-        "the Castle Valet.\r",
-        "Lady Caitlin, my employer, is not one\n",
-        "to accept defeat willingly.\r",
-        "However, for a reason I’m not at\n",
-        "liberty to disclose, she cannot battle.\r",
-        "Consequently, I will do battle in her\n",
-        "ladyship’s place.\r",
-        "...Let me assure you that you won’t be\n",
-        "shortchanged by facing me.\r",
-        "En garde!\r"
+        "Darach: Welcome. I am the Castle Valet.\r",
+        "Lady Caitlin cannot battle, so I will do\n",
+        "so in her place.\r",
+        "You won’t be shortchanged. En garde!\r"
       ]
     },
     {
       "id": "BattleCastleScene_Text_DarachIntroGold",
       "en_US": [
-        "Darach: Your mastery of Pokémon is as\n",
+        "Darach: {STRVAR_1 3, 0, 0}, your mastery is as\n",
         "breathtaking as ever.\r",
-        "{STRVAR_1 3, 0, 0}, you certainly are to be\n",
-        "commended.\r",
-        "...However, if I may say so, I noticed\n",
-        "something about the way you battle.\r",
-        "After all, I have had the opportunity\n",
-        "to watch you closely firsthand.\r",
-        "So, what is it that I noticed?\r",
-        "As a Trainer myself, it is but proper\n",
-        "etiquette to show you in a battle.\r",
-        "Let us begin!\n",
-        "En garde!\r"
+        "But I noticed something in how you\n",
+        "battle. Let me show you! En garde!\r"
       ]
     },
     {
       "id": "BattleCastleScene_Text_BeatDarach",
       "en_US": [
-        "Darach: {STRVAR_1 3, 0, 0}, you are truly in\n",
-        "possession of a superlative talent!\r",
-        "I drew on every reserve of experience\n",
-        "and etiquette handed down through\f",
-        "our heritage of glorious servitude.\r",
-        "But even then, I failed to fend off your\n",
-        "inspired and inspiring challenge.\r",
-        "I shall see to appeasing Lady Caitlin’s\n",
-        "displeasure at my loss.\r",
-        "{STRVAR_1 3, 0, 0}, please do return to our\n",
-        "Battle Castle.\r",
-        "We will be delighted and honored to have\n",
-        "you back!\r"
+        "Darach: {STRVAR_1 3, 0, 0}, your talent is\n",
+        "superlative!\r",
+        "I shall see to Lady Caitlin’s\n",
+        "displeasure. Please do return!\r"
       ]
     },
     {
       "id": "BattleCastleScene_Text_BeatDarachGold",
       "en_US": [
-        "Darach: I am humbled...\r",
-        "What I’d perceived to be a weakness\n",
-        "was only illusory...\r",
-        "Or, perhaps you corrected it in the\n",
-        "course of our battle.\r",
-        "Regardless, your performance was\n",
-        "stunning again.\r",
-        "Though she cannot say it, Lady Caitlin\n",
-        "appears quite taken by your style.\r",
-        "For her sake at the very least, please\n",
-        "do return to our Battle Castle!\r"
+        "Darach: I am humbled... The weakness I\n",
+        "saw was only illusory.\r",
+        "Lady Caitlin seems quite taken by your\n",
+        "style. Please do return!\r"
       ]
     }
   ]

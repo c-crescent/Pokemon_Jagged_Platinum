@@ -8,18 +8,15 @@
     {
       "id": "GameCorner_Text_NoCoinCaseToHoldCoins",
       "en_US": [
-        "Did you want some Coins for the\n",
-        "slots?\r",
-        "Oh, I’m sorry, you don’t have\n",
-        "a Coin Case to hold your Coins."
+        "Sorry, you need a Coin Case to buy\n",
+        "Coins."
       ]
     },
     {
       "id": "GameCorner_Text_1000For50Coins",
       "en_US": [
-        "Did you want some game Coins?\r",
-        "It’s $1000 for 50 Coins.\n",
-        "Would you like some?"
+        "It’s $1000 for 50 Coins. Would you like\n",
+        "some?"
       ]
     },
     {
@@ -53,12 +50,8 @@
     {
       "id": "GameCorner_Text_MementoForBonusRounds",
       "en_US": [
-        "Ten straight bonus rounds on\n",
-        "the slots! That’s amazing!\r",
-        "I would say you had an explosion\n",
-        "of good luck!\r",
-        "So, please take this Technical Machine\n",
-        "as a memento!\r"
+        "Ten straight bonus rounds! Amazing!\n",
+        "Please take this TM!\r"
       ]
     },
     {
@@ -78,12 +71,8 @@
     {
       "id": "GameCorner_Text_StillAmazedTakeMemento",
       "en_US": [
-        "We’re still amazed by your ten straight\n",
-        "bonus rounds on the slots before.\r",
-        "I would say you had an explosion\n",
-        "of good luck!\r",
-        "So, please take this Technical Machine\n",
-        "as a memento!\r"
+        "You had ten straight bonus rounds!\n",
+        "Please take this TM!\r"
       ]
     },
     {
@@ -96,76 +85,55 @@
     {
       "id": "GameCorner_Text_ExplainSlotMachines",
       "en_US": [
-        "I’ll explain how the slot machines\n",
-        "work at this Game Corner.\r",
-        "During regular play, you should\n",
-        "stop the reels from the left.\r",
-        "During the bonus round, watch\n",
-        "where CLEFAIRY points and stop\f",
-        "the reels in that order."
+        "In regular play, stop the reels from\n",
+        "the left.\r",
+        "In the bonus round, stop them in the\n",
+        "order CLEFAIRY points."
       ]
     },
     {
       "id": "GameCorner_Text_ManNextDoorHadCoinCase",
       "en_US": [
-        "Hey, kid, if you want to play here,\n",
-        "you need a Coin Case.\r",
-        "I think the young man next door\n",
-        "had one."
+        "You need a Coin Case to play. Try the\n",
+        "young man next door."
       ]
     },
     {
       "id": "GameCorner_Text_IveBeenWinningATonToday",
       "en_US": [
-        "I’ve been winning a ton today.\n",
-        "Here, take some Coins!\r",
-        "{STRVAR_1 3, 0, 0} received 20 Coins\n",
-        "from the man.\r",
-        "{STRVAR_1 3, 0, 0} put the Coins away in\n",
-        "the Coin Case."
+        "I’m winning a ton today. Here!\r",
+        "{STRVAR_1 3, 0, 0} received 20 Coins from the\n",
+        "man."
       ]
     },
     {
       "id": "GameCorner_Text_ListenWhenClefairyAppears",
       "en_US": [
-        "Listen, when CLEFAIRY appears, that’s\n",
-        "your chance to line up sevens.\r",
-        "Line those babies up and you’re into\n",
-        "the bonus round!"
+        "When CLEFAIRY appears, line up sevens\n",
+        "for the bonus round!"
       ]
     },
     {
       "id": "GameCorner_Text_ItsDrivingMeBananas",
       "en_US": [
-        "Woohoo! CLEFAIRY! Look at it!\n",
-        "It’s driving me bananas!\r",
-        "Oh, if only you had a Coin Case!\n",
-        "Then you’d know what fun this is!"
+        "Woohoo! CLEFAIRY! If only you had a\n",
+        "Coin Case!"
       ]
     },
     {
       "id": "GameCorner_Text_ItsACarnival",
       "en_US": [
-        "Woohoo! CLEFAIRY! Look!\n",
-        "Yeahah! It’s a carnival!\r",
-        "Let me share some of my joy with\n",
-        "you!\r",
-        "{STRVAR_1 3, 0, 0} received 50 Coins\n",
-        "from the man.\r",
-        "{STRVAR_1 3, 0, 0} put the Coins away in\n",
-        "the Coin Case."
+        "Woohoo! CLEFAIRY! Let me share my\n",
+        "joy!\r",
+        "{STRVAR_1 3, 0, 0} received 50 Coins from the\n",
+        "man."
       ]
     },
     {
       "id": "GameCorner_Text_ClefairyIsAdorable",
       "en_US": [
-        "Woohoo! CLEFAIRY! It’s adorable!\n",
-        "Just seeing it gets my pulse racing!\r",
-        "Oh, let me impart a piece of advice\n",
-        "to you!\r",
-        "If the moon turns red, you don’t\n",
-        "want to get a replay because it\f",
-        "makes CLEFAIRY tired!"
+        "Woohoo! CLEFAIRY! If the moon turns\n",
+        "red, avoid replays!"
       ]
     },
     {
@@ -178,72 +146,47 @@
     {
       "id": "GameCorner_Text_WhenAPokeBallAppears",
       "en_US": [
-        "When a Poké Ball appears, it’s a\n",
-        "chance to line up slot marks.\r",
-        "Replays and PIKACHU line up even if\n",
-        "you don’t make an effort.\r",
-        "But you need to aim for better marks,\n",
-        "like Poké Balls and Moon Stones."
+        "When a Poké Ball appears, aim for good\n",
+        "marks, like Moon Stones."
       ]
     },
     {
       "id": "GameCorner_Text_AFriendScoredTonOfCoins",
       "en_US": [
-        "A friend in my group scored a ton of\n",
-        "Coins here.\r",
-        "Why mess with a good thing?\n",
-        "I’ll try the same spot, too!"
+        "My friend won big at this spot, so I’m\n",
+        "trying it!"
       ]
     },
     {
       "id": "GameCorner_Text_NothingGoingMyWay",
       "en_US": [
-        "Sigh...\n",
-        "Nothing’s going my way today...\r",
-        "Are you a Trainer?\n",
-        "Did you battle the Gym Leader?\r",
-        "She happens to be my daughter.\n",
-        "She’s some kind of tough!"
+        "I’m losing today... The tough Gym\n",
+        "Leader is my daughter, you know."
       ]
     },
     {
       "id": "GameCorner_Text_Looker",
       "en_US": [
-        "Looker: Ah, it is you, yes.\r",
-        "Examine, if you will, the reels.\n",
-        "The Team Galactic logo, it is here.\r",
-        "Further investigation is needed, and\n",
-        "I am just the man to do it.\r",
-        "Also, where the masses gather, so too\n",
-        "does information.\r",
-        "...Ack. My streak is broken."
+        "Looker: The slots, they bear the Team\n",
+        "Galactic logo.\r",
+        "I must investigate further. ...Ack. My\n",
+        "streak is broken."
       ]
     },
     {
       "id": "GameCorner_Text_Looker_PostStarkMountain",
       "en_US": [
-        "Looker: Ah, it is you, yes.\r",
-        "I have decided to use the opportunity\n",
-        "of being here in Sinnoh.\r",
-        "I am therefore trying to teach moves\n",
-        "to Pokémon that I have captured.\r",
-        "Also, if I have nothing to do, it means\n",
-        "the world, it is at peace.\r",
+        "Looker: I am teaching moves to my\n",
+        "Pokémon. The world, it is at peace.\r",
         "...Ack. My streak is broken."
       ]
     },
     {
       "id": "GameCorner_Text_ShootFor10",
       "en_US": [
-        "Shoot for 10!\n",
-        "Line up those bonus rounds!\r",
-        "If you accomplish the feat of completing\n",
-        "10 uninterrupted bonus rounds,\f",
-        "please go to the counter.\r",
-        "You will be presented with a fabulous\n",
-        "prize!\r",
-        "The current record sits at\n",
-        "{STRVAR_1 52, 0, 0} straight bonus rounds!"
+        "Get 10 straight bonus rounds for a\n",
+        "fabulous prize at the counter!\r",
+        "The record is {STRVAR_1 52, 0, 0}!"
       ]
     },
     {

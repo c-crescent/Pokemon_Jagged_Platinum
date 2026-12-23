@@ -4,7 +4,6 @@
 #define POKEPLATINUM_GLOBAL_SCRIPT_LABELS_COMMON_H
 
 #include "macros/scrcmd.inc"
-#include "generated/distribution_events.h"
 #include "generated/player_transitions.h"
 #include "generated/time_of_day.h"
 #include "generated/tutor_locations.h"
@@ -91,6 +90,7 @@
     ScriptEntry CommonScript_FadeToDefaultMusic_4
     ScriptEntry CommonScript_GriseousOrbCouldNotBeRemoved
     ScriptEntry CommonScript_PocketPC
+    ScriptEntry CommonScript_CheckBeatAllGymLeaderRematches
     ScriptEntryEnd
 
 CommonScript_Dummy2010:
@@ -897,7 +897,6 @@ CommonScript_PC:
     PlaySE SEQ_SE_DP_PC_ON_sseq
     Call CommonScript_PCBootUpAnimation
     BufferPlayerName 0
-    Message CommonStrings_Text_BootedUpThePC
     GoTo CommonScript_AccessWhichPC
 
 CommonScript_PCBootUpAnimation:
@@ -1072,7 +1071,6 @@ CommonScript_PCFadeInAccessWhichPC:
 CommonScript_PlayersPC:
     PlaySE SEQ_SE_DP_PC_LOGIN_sseq
     BufferPlayerName 0
-    Message CommonStrings_Text_AccessedPlayersPC
     GoTo CommonScript_PlayersPCMenu
 
 CommonScript_PlayersPCMenu:
@@ -1625,8 +1623,6 @@ CommonScript_AskUseAzureFlute:
     GoToIfEq VAR_MAP_LOCAL_0x00, FALSE, CommonScript_CantUseAzureFlute
     GetNationalDexEnabled VAR_MAP_LOCAL_0x00
     GoToIfEq VAR_MAP_LOCAL_0x00, FALSE, CommonScript_CantUseAzureFlute
-    CheckDistributionEvent DISTRIBUTION_EVENT_ARCEUS, VAR_MAP_LOCAL_0x00
-    GoToIfEq VAR_MAP_LOCAL_0x00, FALSE, CommonScript_CantUseAzureFlute
     GoToIfSet FLAG_CAUGHT_ARCEUS, CommonScript_CantUseAzureFlute
     BufferPlayerName 0
     Message CommonStrings_Text_AskBlowIntoAzureFlute
@@ -1773,6 +1769,25 @@ CommonScript_CheckObtainedAllGoldPrints:
     End
 
 CommonScript_CheckObtainedAllGoldPrintsEnd:
+    ReturnCommonScript
+    End
+
+// Call this after winning a Gym Leader rematch and setting that rematch's trainer flag. Beating all
+// eight raises the level cap (src/level_cap.c) and unlocks the Pokemon League rematches.
+CommonScript_CheckBeatAllGymLeaderRematches:
+    GoToIfNotDefeated TRAINER_LEADER_ROARK_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_GARDENIA_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_FANTINA_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_MAYLENE_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_WAKE_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_BYRON_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_CANDICE_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    GoToIfNotDefeated TRAINER_LEADER_VOLKNER_REMATCH, CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    SetFlag FLAG_BEAT_ALL_GYM_LEADER_REMATCHES
+    GoTo CommonScript_CheckBeatAllGymLeaderRematchesEnd
+    End
+
+CommonScript_CheckBeatAllGymLeaderRematchesEnd:
     ReturnCommonScript
     End
 

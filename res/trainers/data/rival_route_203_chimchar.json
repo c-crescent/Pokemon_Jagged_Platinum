@@ -12,25 +12,43 @@
         {
             "species": "SPECIES_STARLY",
             "form": 0,
-            "level": 7,
-            "item": null,
+            "level": 10,
+            "item": "ITEM_NONE",
             "moves": [
+                "MOVE_WING_ATTACK",
                 "MOVE_QUICK_ATTACK",
-                "MOVE_GROWL"
+                "MOVE_GROWL",
+                "MOVE_PURSUIT"
             ],
-            "iv_scale": 30,
+            "iv_scale": 205,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SHINX",
+            "form": 0,
+            "level": 10,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_TACKLE",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_LEER",
+                "MOVE_CHARGE"
+            ],
+            "iv_scale": 74,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_PIPLUP",
             "form": 0,
-            "level": 9,
-            "item": null,
+            "level": 11,
+            "item": "ITEM_ORAN_BERRY",
             "moves": [
                 "MOVE_POUND",
-                "MOVE_GROWL"
+                "MOVE_BUBBLE",
+                "MOVE_GROWL",
+                "MOVE_YAWN"
             ],
-            "iv_scale": 30,
+            "iv_scale": 238,
             "ball_seal": 0
         }
     ],

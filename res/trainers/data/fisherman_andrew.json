@@ -3,62 +3,51 @@
     "class": "TRAINER_CLASS_FISHERMAN",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_MAGIKARP",
             "form": 0,
-            "level": 8,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 20,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_BOUNCE",
+                "MOVE_TACKLE",
+                "MOVE_SPLASH",
+                "MOVE_NONE"
+            ],
+            "iv_scale": 40,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_FEEBAS",
+            "form": 0,
+            "level": 20,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_WATERFALL",
+                "MOVE_ICE_BEAM",
+                "MOVE_HYPNOSIS",
+                "MOVE_CONFUSE_RAY"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_MAGIKARP",
             "form": 0,
-            "level": 10,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_MAGIKARP",
-            "form": 0,
-            "level": 12,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_MAGIKARP",
-            "form": 0,
-            "level": 12,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_MAGIKARP",
-            "form": 0,
-            "level": 14,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 0
-        },
-        {
-            "species": "SPECIES_MAGIKARP",
-            "form": 0,
-            "level": 16,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 20,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_BOUNCE",
+                "MOVE_TACKLE",
+                "MOVE_SPLASH",
+                "MOVE_NONE"
+            ],
+            "iv_scale": 40,
             "ball_seal": 0
         }
     ],
@@ -77,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "!\r",
-                "Yank your fishing rod when that\n",
-                "appears. That’s how you fish.\n"
+                "Yank your fishing rod when “!” appears.\n",
+                "That’s how you fish.\n"
             ]
         },
         {

@@ -10,21 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CARNIVINE",
+            "species": "SPECIES_KECLEON",
             "form": 0,
-            "level": 28,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 40,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_RETURN",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_DRAIN_PUNCH"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_LUXIO",
+            "species": "SPECIES_CARNIVINE",
             "form": 0,
-            "level": 30,
-            "item": null,
-            "moves": null,
-            "iv_scale": 50,
+            "level": 40,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_SWORDS_DANCE",
+                "MOVE_SEED_BOMB",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 157,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LUXRAY",
+            "form": 0,
+            "level": 40,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_THUNDER_FANG",
+                "MOVE_SUPERPOWER",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_FANG"
+            ],
+            "iv_scale": 162,
             "ball_seal": 0
         }
     ],

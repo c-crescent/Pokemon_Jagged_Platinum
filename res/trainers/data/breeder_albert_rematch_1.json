@@ -3,44 +3,65 @@
     "class": "TRAINER_CLASS_BREEDER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_HITMONTOP",
             "form": 0,
-            "level": 32,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_HI_JUMP_KICK",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BONSLY",
+            "species": "SPECIES_CHIMECHO",
             "form": 0,
-            "level": 32,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_CALM_MIND",
+                "MOVE_PSYCHIC",
+                "MOVE_FLASH_CANNON",
+                "MOVE_RECOVER"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PIKACHU",
+            "species": "SPECIES_MR_MIME",
             "form": 0,
-            "level": 32,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 46,
+            "item": "ITEM_LIGHT_CLAY",
+            "moves": [
+                "MOVE_REFLECT",
+                "MOVE_LIGHT_SCREEN",
+                "MOVE_PSYCHIC",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_EEVEE",
+            "species": "SPECIES_SUDOWOODO",
             "form": 0,
-            "level": 32,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 47,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_STONE_EDGE",
+                "MOVE_WOOD_HAMMER",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

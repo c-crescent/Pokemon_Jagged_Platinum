@@ -4,40 +4,22 @@
     {
       "id": "Route211East_Text_ImStrong",
       "en_US": [
-        "I’m strong!\n",
-        "I’m strong!\f",
-        "I’m strong!\f",
-        "I’m strong!\f",
-        "I’m strong!\f",
-        "I’m strong!\f",
-        "I’m strong!\f",
-        "I’m strong!\f",
-        "...Am I really?\f",
-        "No, I am strong!\f",
-        "I’m strong!\f",
-        "OK! I’m all good to go!\r"
+        "I’m strong! I’m strong! ...Am I\n",
+        "really? OK! I’m good to go!\r"
       ]
     },
     {
       "id": "Route211East_Text_YouStartledMe",
       "en_US": [
-        "Wah!\n",
-        "You startled me good!\r",
-        "I think you’ll understand what I was\n",
-        "doing when you see this TM.\r"
+        "Wah! You startled me! This TM will\n",
+        "explain.\r"
       ]
     },
     {
       "id": "Route211East_Text_ExplainPsychUp",
       "en_US": [
-        "Let me explain how that move works\n",
-        "without getting too technical.\r",
-        "Let’s say your opponent raises its\n",
-        "Defense using Harden.\r",
-        "Your Pokémon can use Psych Up to get\n",
-        "the same Defense boost as its foe.\r",
-        "Basically, your Pokémon gets the same\n",
-        "status boosts as its target."
+        "Psych Up copies the stat boosts of\n",
+        "its target."
       ]
     },
     {
@@ -51,11 +33,8 @@
       "id": "Route211East_Text_TrainerTipsCheckSupply",
       "en_US": [
         "Trainer Tips\r",
-        "Even Veterans can get lost inside of\n",
-        "Mt. Coronet.\r",
-        "Trainers should check their supply\n",
-        "of medicine and items before trying\f",
-        "to venture through."
+        "Check your medicine and items before\n",
+        "entering Mt. Coronet."
       ]
     },
     {
@@ -64,6 +43,14 @@
         "Rt. 211\n",
         "Celestic Town"
       ]
+    },
+    {
+      "id": "Route211East_Text_EnteiCry",
+      "en_US": "Gau gau!\r"
+    },
+    {
+      "id": "Route211East_Text_EnteiRanOff",
+      "en_US": "ENTEI ran off somewhere..."
     }
   ]
 }

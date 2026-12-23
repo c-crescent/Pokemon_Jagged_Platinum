@@ -545,7 +545,7 @@ ScriptCommand(SCRCMD_GETRANDOMSEENSPECIES,                                 ScrCm
 ScriptCommand(SCRCMD_SETNEWSPRESSDEADLINE,                                 ScrCmd_SetNewsPressDeadline)
 ScriptCommand(SCRCMD_GETNEWSPRESSDEADLINE,                                 ScrCmd_GetNewsPressDeadline)
 ScriptCommand(SCRCMD_ENABLESWARMS,                                         ScrCmd_EnableSwarms)
-ScriptCommand(SCRCMD_ACTIVATEROAMINGPOKEMON,                               ScrCmd_ActivateRoamingPokemon)
+ScriptCommand(SCRCMD_UNUSED_21C,                                           ScrCmd_Unused_21C)
 ScriptCommand(SCRCMD_DOGROUPCONNECTIONACTION,                              ScrCmd_DoGroupConnectionAction)
 ScriptCommand(SCRCMD_DUMMY21E,                                             ScrCmd_Dummy21E)
 ScriptCommand(SCRCMD_CHECKHASLEARNABLEREMINDERMOVES,                       ScrCmd_CheckHasLearnableReminderMoves)

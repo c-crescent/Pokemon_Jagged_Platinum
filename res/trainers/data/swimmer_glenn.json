@@ -3,26 +3,79 @@
     "class": "TRAINER_CLASS_SWIMMER_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_OCTILLERY",
+            "species": "SPECIES_POLIWHIRL",
             "form": 0,
-            "level": 53,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_WACAN_BERRY",
+            "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_TOXIC",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_POLIWHIRL",
+            "species": "SPECIES_POLITOED",
             "form": 0,
-            "level": 53,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 77,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_HYPNOSIS",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_PSYCHIC"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_OCTILLERY",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LAPRAS",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_THUNDER",
+                "MOVE_ICE_BEAM",
+                "MOVE_CONFUSE_RAY"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KABUTOPS",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_LUM_BERRY",
+            "moves": [
+                "MOVE_SWORDS_DANCE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 165,
             "ball_seal": 0
         }
     ],
@@ -44,9 +97,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You ride atop the waves while riding on\n",
-                "a Pokémon!\r",
-                "And you rode right over me!\n"
+                "You ride the waves on a Pokémon, and\n",
+                "rode right over me!\n"
             ]
         },
         {

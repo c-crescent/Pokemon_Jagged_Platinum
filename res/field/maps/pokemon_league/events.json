@@ -102,6 +102,21 @@
             "x": 849,
             "z": 580,
             "y": 0
+        },
+        {
+            "id": "LOCALID_RAYQUAZA",
+            "graphics_id": "OBJ_EVENT_GFX_RAYQUAZA",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_POKEMON_LEAGUE_RAYQUAZA",
+            "script": "PokemonLeague_Rayquaza",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 847,
+            "z": 573,
+            "y": 0
         }
     ],
     "warp_events": [

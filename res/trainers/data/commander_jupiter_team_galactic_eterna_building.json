@@ -7,33 +7,76 @@
         "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_ZUBAT",
+            "species": "SPECIES_ARBOK",
             "form": 0,
-            "level": 21,
-            "item": "ITEM_NONE",
+            "level": 27,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_GIGA_DRAIN",
-                "MOVE_WING_ATTACK",
-                "MOVE_BITE"
+                "MOVE_EARTHQUAKE",
+                "MOVE_POISON_JAB",
+                "MOVE_ICE_FANG",
+                "MOVE_GLARE"
             ],
-            "iv_scale": 100,
+            "iv_scale": 230,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_KOFFING",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_WILL_O_WISP",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_FLAMETHROWER",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 252,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ARIADOS",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_POISON_BARB",
+            "moves": [
+                "MOVE_TOXIC_SPIKES",
+                "MOVE_BUG_BITE",
+                "MOVE_POISON_JAB",
+                "MOVE_SUCKER_PUNCH"
+            ],
+            "iv_scale": 254,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_GOLBAT",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_WISE_GLASSES",
+            "moves": [
+                "MOVE_NASTY_PLOT",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_HEAT_WAVE",
+                "MOVE_GIGA_DRAIN"
+            ],
+            "iv_scale": 219,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_SKUNTANK",
             "form": 0,
-            "level": 23,
-            "item": "ITEM_SITRUS_BERRY",
+            "level": 27,
+            "item": "ITEM_BLACKGLASSES",
             "moves": [
-                "MOVE_NIGHT_SLASH",
-                "MOVE_POISON_GAS",
-                "MOVE_SCREECH",
-                "MOVE_SMOKE_SCREEN"
+                "MOVE_CRUNCH",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_POISON_JAB",
+                "MOVE_TAUNT"
             ],
-            "iv_scale": 100,
+            "iv_scale": 242,
             "ball_seal": 0
         }
     ],

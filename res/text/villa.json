@@ -4,15 +4,9 @@
     {
       "id": "Villa_Text_OriginalFurnitureIsGone",
       "en_US": [
-        "The original owner’s furniture is gone,\n",
-        "and I didn’t buy any.\r",
-        "So, yeah, I know, it’s barren.\n",
-        "Still, not bad, eh?\r",
-        "But anyway, I feel kind of bad just\n",
-        "imposing the place on you for nothing.\r",
-        "I’ll tell you what, order a Table from\n",
-        "this order form.\r",
-        "That’ll do as my thanks to you!"
+        "It’s barren, but not bad, eh?\r",
+        "Order a Table from this form. That’s my\n",
+        "thanks to you!"
       ]
     },
     {
@@ -25,32 +19,24 @@
     {
       "id": "Villa_Text_DontGoYet",
       "en_US": [
-        "Whoa, whoa!\n",
-        "Don’t go yet!\r",
-        "Not until you order a Table from this\n",
-        "order form!\r"
+        "Whoa! Order a Table from this form\n",
+        "first!\r"
       ]
     },
     {
       "id": "Villa_Text_DeliveringOrderKeepOrdering",
       "en_US": [
-        "Thank you for waiting!\n",
-        "I’m delivering your order!\r",
-        "We hope you’ll keep ordering quality\n",
-        "furnishings from us!\r"
+        "Here’s your order! Please keep\n",
+        "ordering from us!\r"
       ]
     },
     {
       "id": "Villa_Text_FinallyRidOfVilla",
       "en_US": [
-        "The furniture place’s service is great.\n",
-        "They’re real eager for business.\r",
-        "Look, they left another order form on\n",
-        "the Table they delivered.\r",
-        "Anyway, I’m finally rid of this Villa\n",
-        "thanks to you.\r",
-        "Now I can go back to traveling\n",
-        "like I always wanted.\r"
+        "They left another order form on the\n",
+        "Table.\r",
+        "Now I can go back to traveling. Thanks\n",
+        "to you!\r"
       ]
     },
     {
@@ -63,83 +49,57 @@
     },
     {
       "id": "Villa_Text_DeliveringOrder",
-      "en_US": [
-        "Thank you for waiting!\n",
-        "I’m delivering your order!\r"
-      ]
+      "en_US": "Here’s your order!\r"
     },
     {
       "id": "Villa_Text_DeliveringOrderOutOfFurniture",
       "en_US": [
-        "Thank you for waiting!\n",
-        "I’m delivering your order!\r",
-        "Also, and I hate to say this, but...\n",
-        "Well, the truth of the matter is...\r",
-        "We’re completely out of furniture that\n",
-        "we could sell you...\r",
-        "Thank you so very, very much for your\n",
-        "long-standing patronage and support!\r"
+        "Here’s your order! We’ve now sold you\n",
+        "everything we have...\r",
+        "Thank you so very much!\r"
       ]
     },
     {
       "id": "Villa_Text_RivalMessageEntry",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}!\n",
-        "You got yourself a Villa now?\r",
-        "Woohoo, that’s wicked awesome!\n",
-        "You must be rich! Gimme something!\r",
-        "OK, this is what I’m gonna do.\n",
-        "I’ll tell everybody you got a Villa!\r"
+        "{STRVAR_1 3, 0, 0}: Hey, {STRVAR_1 3, 1, 0}! You got a\n",
+        "Villa? That’s wicked awesome!\r",
+        "I’ll tell everybody!\r"
       ]
     },
     {
       "id": "Villa_Text_DawnMessageEntry",
       "en_US": [
-        "Dawn: Wow, {STRVAR_1 3, 1, 0}, this sofa is\n",
-        "so sumptuous!\r",
-        "You know, I think we have similar\n",
-        "tastes, {STRVAR_1 3, 1, 0}.\r"
+        "Dawn: Wow, {STRVAR_1 3, 1, 0}, this sofa is so\n",
+        "sumptuous!\r"
       ]
     },
     {
       "id": "Villa_Text_LucasMessageEntry",
       "en_US": [
-        "Lucas: Is this sofa to your taste,\n",
-        "{STRVAR_1 3, 1, 0}?\r",
-        "I can’t get comfortable sitting on\n",
-        "something this expensive looking.\r"
+        "Lucas: This sofa looks too expensive to\n",
+        "sit on, {STRVAR_1 3, 1, 0}.\r"
       ]
     },
     {
       "id": "Villa_Text_RowanMessageEntry",
       "en_US": [
         "Rowan: Hm, that’s rather a good\n",
-        "Bookshelf.\r",
-        "The curved surfaces describe sublime\n",
-        "lines of an indefinable charm.\r",
-        "Here, allow me to give you this book\n",
-        "I’ve been reading as a gift.\r"
+        "Bookshelf. Have this book for it.\r"
       ]
     },
     {
       "id": "Villa_Text_GardeniaMessageEntry",
       "en_US": [
-        "Gardenia: Oh, hey! A Houseplant!\r",
-        "It’s really nice!\n",
-        "Maybe I’ll get some for my Gym...\r",
-        "The green coloring and the aroma...\n",
-        "It’s very nice.\r"
+        "Gardenia: Oh, hey! A Houseplant! Maybe\n",
+        "I’ll get some for my Gym...\r"
       ]
     },
     {
       "id": "Villa_Text_CynthiaMessageEntry",
       "en_US": [
-        "Cynthia: Oh...?\n",
-        "This is a good piano.\r",
-        "I love the sound a piano makes.\n",
-        "I savor every note with my entire being.\r",
-        "It’s not only my ears; my spirit hears\n",
-        "the music it makes...\r",
+        "Cynthia: Oh...? A good piano. My spirit\n",
+        "hears its music...\r",
         "Ehehe, I made myself cringe saying\n",
         "that.\r"
       ]
@@ -147,352 +107,247 @@
     {
       "id": "Villa_Text_RivalMessage0",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Too slooooow!\r",
-        "You keep me waiting all the time!\n",
-        "I’m fining you...$1 billion!"
+        "{STRVAR_1 3, 0, 0}: Too slooooow! I’m fining\n",
+        "you...$1 billion!"
       ]
     },
     {
       "id": "Villa_Text_RivalMessage1",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: So, anyway, how are\n",
-        "things at the Battle Frontier?\r",
-        "Me? You know I’m on top of it.\n",
-        "I lose at the Tower sometimes, but..."
+        "{STRVAR_1 3, 0, 0}: I’m on top of the Battle\n",
+        "Frontier! I lose sometimes, but..."
       ]
     },
     {
       "id": "Villa_Text_RivalMessage2",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Oh, yeah, the other day\n",
-        "at the Battle Tower...\r",
-        "Aww, never mind!\n",
-        "I’m not telling you I battled my daddy!"
+        "{STRVAR_1 3, 0, 0}: The other day at the Battle\n",
+        "Tower, I... Aww, never mind!"
       ]
     },
     {
       "id": "Villa_Text_RivalMessage3",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: This is a cool place you\n",
-        "have here.\r",
-        "I’ve kind of got to like it, so I’ll drop\n",
-        "in for no reason at all from now on!"
+        "{STRVAR_1 3, 0, 0}: Cool place! I’ll drop in for\n",
+        "no reason from now on!"
       ]
     },
     {
       "id": "Villa_Text_RivalMessage4",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: You know, I’ve been\n",
-        "thinking lately...\r",
-        "If we didn’t meet Prof. Rowan then,\n",
-        "what would we be doing now?"
+        "{STRVAR_1 3, 0, 0}: What if we’d never met Prof.\n",
+        "Rowan?"
       ]
     },
     {
       "id": "Villa_Text_DawnMessage0",
       "en_US": [
-        "Dawn: {STRVAR_1 3, 1, 0}, are you going to\n",
-        "collect furniture now?\r",
-        "Are you maybe the type who can’t bear\n",
-        "to use Technical Machines?\r",
-        "The sort of person who ends up making\n",
-        "a collection of them?"
+        "Dawn: {STRVAR_1 3, 1, 0}, are you a collector?\n",
+        "Do you hoard TMs, too?"
       ]
     },
     {
       "id": "Villa_Text_DawnMessage1",
       "en_US": [
-        "Dawn: I had no idea that you can get\n",
-        "a Villa as a gift.\r",
-        "Who knows what can happen in life?"
+        "Dawn: A Villa as a gift? Who knows what\n",
+        "can happen in life?"
       ]
     },
     {
       "id": "Villa_Text_DawnMessage2",
       "en_US": [
-        "Dawn: I’m envious of you having your\n",
-        "own place.\r",
-        "I have to share a bedroom with my\n",
-        "little sister!"
+        "Dawn: I’m envious! I share a bedroom\n",
+        "with my little sister!"
       ]
     },
     {
       "id": "Villa_Text_DawnMessage3",
       "en_US": [
-        "Dawn: Sigh...\r",
-        "To be with that special someone in a\n",
-        "wonderful Villa like this...\r",
-        "I think it’s a nice dream to have."
+        "Dawn: Sigh... I dream of a Villa with\n",
+        "someone special..."
       ]
     },
     {
       "id": "Villa_Text_DawnMessage4",
       "en_US": [
-        "Dawn: You run into so many Pokémon in\n",
-        "the Battle Zone. It’s a bit much.\r",
-        "So, {STRVAR_1 3, 1, 0}, please let me catch\n",
-        "a little rest."
+        "Dawn: The Battle Zone’s Pokémon are\n",
+        "tiring. Please let me rest here."
       ]
     },
     {
       "id": "Villa_Text_LucasMessage0",
       "en_US": [
-        "Lucas: {STRVAR_1 3, 1, 0}, are you collecting\n",
-        "furniture, too, now?\r",
-        "Are you one of those people who can’t\n",
-        "stand to use Technical Machines?\r",
-        "One of those types that end up with\n",
-        "a TM collection out of hoarding?"
+        "Lucas: {STRVAR_1 3, 1, 0}, are you a collector?\n",
+        "Do you hoard TMs, too?"
       ]
     },
     {
       "id": "Villa_Text_LucasMessage1",
       "en_US": [
-        "Lucas: You could get a Villa as a\n",
-        "gift? I did not know that.\r",
-        "I wish someone’d give me a Villa.\r",
-        "That way, I’d be able to assist the\n",
-        "professor even more!"
+        "Lucas: I wish someone’d give me a Villa,\n",
+        "too."
       ]
     },
     {
       "id": "Villa_Text_LucasMessage2",
       "en_US": [
-        "Lucas: The Battle Zone’s intense and\n",
-        "fun, huh?\r",
-        "So many different kinds of Pokémon,\n",
-        "and Trainers of every variety...\r",
-        "I’d like to go to even more places."
+        "Lucas: So many Pokémon and Trainers in\n",
+        "the Battle Zone! Fun, huh?"
       ]
     },
     {
       "id": "Villa_Text_LucasMessage3",
       "en_US": [
-        "Lucas: Having this Villa must be\n",
-        "convenient.\r",
-        "It must be useful for checking up on\n",
-        "the Pokémon in the Battle Zone."
+        "Lucas: This Villa must be handy for the\n",
+        "Battle Zone."
       ]
     },
     {
       "id": "Villa_Text_LucasMessage4",
       "en_US": [
-        "Lucas: You can find so many different\n",
-        "kinds of Pokémon in the Battle Zone.\r",
-        "{STRVAR_1 3, 1, 0}, you don’t mind if I rest\n",
-        "for a bit, do you?"
+        "Lucas: The Battle Zone’s Pokémon are\n",
+        "tiring. Mind if I rest here?"
       ]
     },
     {
       "id": "Villa_Text_RowanMessage0",
       "en_US": [
-        "Rowan: Hm!\n",
-        "How are things going for you lately?\r",
-        "Even if you manage to see every kind\n",
-        "of Pokémon, that’s not the end.\r",
-        "It would be impossible to know all about\n",
-        "them based on sightings alone.\r",
-        "There’s much to be learned from\n",
-        "traveling with Pokémon."
+        "Rowan: Hm! Seeing every Pokémon is only\n",
+        "the start.\r",
+        "Travel with them to learn more."
       ]
     },
     {
       "id": "Villa_Text_RowanMessage1",
       "en_US": [
-        "Rowan: Hm!\n",
-        "You seem well.\r",
-        "Incidentally, did you know there are\n",
-        "some Pokémon that evolve only at\f",
-        "specific locations?\r",
-        "For example, several Pokémon evolve by\n",
-        "leveling up in Mt. Coronet.\r",
-        "The variations of evolution...\n",
-        "How many could there be?"
+        "Rowan: Hm! Some Pokémon evolve only in\n",
+        "certain places, like Mt. Coronet."
       ]
     },
     {
       "id": "Villa_Text_RowanMessage2",
       "en_US": [
-        "Rowan: Hm!\n",
-        "You seem well.\r",
-        "Incidentally, did you know there are\n",
-        "some Pokémon that require the use of\f",
-        "specific items to evolve?\r",
-        "MAGMAR and ELECTABUZZ are examples\n",
-        "of such Pokémon.\r",
-        "I never imagined that there would be\n",
-        "new patterns of evolution.\r",
-        "The variations of evolution...\n",
-        "How many could there be?"
+        "Rowan: Hm! Some Pokémon, like MAGMAR\n",
+        "and ELECTABUZZ, need items to evolve."
       ]
     },
     {
       "id": "Villa_Text_RowanMessage3",
       "en_US": [
-        "Rowan: Hm!\n",
-        "You look well.\r",
-        "It’s commonly accepted that Pokémon\n",
-        "evolve to grow more powerful.\r",
-        "There must be other reasons than that.\n",
-        "I would like to know during my lifetime."
+        "Rowan: Hm! Pokémon must evolve for\n",
+        "reasons other than power."
       ]
     },
     {
       "id": "Villa_Text_RowanMessage4",
       "en_US": [
-        "Rowan: Hmm...\r",
-        "This place feels like the home I shared\n",
-        "with a friend long ago.\r",
-        "It has the same sort of atmosphere."
+        "Rowan: Hmm... This feels like the home I\n",
+        "shared with a friend long ago."
       ]
     },
     {
       "id": "Villa_Text_MomMessage0",
       "en_US": [
-        "Mom: Oh, {STRVAR_1 3, 1, 0}!\n",
-        "I’d heard from {STRVAR_1 3, 0, 0}, but...\r",
-        "This is quite grand for a Villa.\n",
-        "This makes me happy, dear!\f",
+        "Mom: Oh, {STRVAR_1 3, 1, 0}! What a grand Villa!\n",
         "I’ll have a fun place to visit!"
       ]
     },
     {
       "id": "Villa_Text_MomMessage1",
       "en_US": [
-        "Mom: {STRVAR_1 3, 1, 0}, this Villa, if I\n",
-        "were to give it a grade...\r",
-        "It would earn a perfect score!\n",
-        "It makes me happy just being here."
+        "Mom: {STRVAR_1 3, 1, 0}, this Villa earns a\n",
+        "perfect score!"
       ]
     },
     {
       "id": "Villa_Text_MomMessage2",
       "en_US": [
-        "Mom: If it were me, I would put that\n",
-        "piece of furniture over there...\r",
-        "Oops, sorry.\n",
-        "This is your place, {STRVAR_1 3, 1, 0}."
+        "Mom: I’d move that furniture... Oops,\n",
+        "it’s your place, {STRVAR_1 3, 1, 0}."
       ]
     },
     {
       "id": "Villa_Text_MomMessage3",
       "en_US": [
-        "Mom: It must make you happy collecting\n",
-        "the furniture.\r",
-        "But I’m wondering: do you collect\n",
-        "Accessories?\r",
-        "Even if you don’t enter Contests, it’s\n",
-        "fun to dress up Pokémon."
+        "Mom: Do you collect Accessories, too?\n",
+        "Dressing up Pokémon is fun!"
       ]
     },
     {
       "id": "Villa_Text_MomMessage4",
       "en_US": [
-        "Mom: I think Contests and home designs\n",
-        "say a lot about the person.\r",
-        "If the person’s character shines\n",
-        "through, I think people respond to it."
+        "Mom: Contests and home designs show a\n",
+        "person’s character."
       ]
     },
     {
       "id": "Villa_Text_RoarkMessage0",
       "en_US": [
-        "Roark: The Underground extends\n",
-        "even underneath the Resort Area.\r",
-        "I wonder... If I really tried, would\n",
-        "I be able to extend it to even places\f",
-        "like Kanto and Johto?"
+        "Roark: Could I dig the Underground all\n",
+        "the way to Kanto and Johto?"
       ]
     },
     {
       "id": "Villa_Text_RoarkMessage1",
       "en_US": [
-        "Roark: If it were me, I would display\n",
-        "the things I dig up.\r",
-        "You know, from places like the mine and\n",
-        "the Underground.\r",
-        "I would turn the place into my personal\n",
-        "museum."
+        "Roark: I would turn this into a museum\n",
+        "of things I dig up."
       ]
     },
     {
       "id": "Villa_Text_RoarkMessage2",
       "en_US": [
-        "Roark: If it were me, I’d like to put\n",
-        "a Fossil over there.\r",
-        "You don’t think so? No?\n",
-        "I think a Fossil would match this decor."
+        "Roark: I’d put a Fossil over there. You\n",
+        "don’t think so?"
       ]
     },
     {
       "id": "Villa_Text_RoarkMessage3",
       "en_US": [
-        "Roark: This place feels different from\n",
-        "an underground Secret Base.\r",
-        "That reminds me: what color is your\n",
-        "underground Flag now?"
+        "Roark: What color is your underground\n",
+        "Flag now?"
       ]
     },
     {
       "id": "Villa_Text_RoarkMessage4",
       "en_US": [
-        "Roark: What I think about while digging\n",
-        "underground...\r",
-        "What did the Pokémon see before they\n",
-        "became Fossils?\r",
-        "I’d love to go back and see them as\n",
-        "they were back then."
+        "Roark: I’d love to see Fossil Pokémon\n",
+        "as they were back then."
       ]
     },
     {
       "id": "Villa_Text_GardeniaMessage0",
       "en_US": [
-        "Gardenia: Sigh... This is so dreamy...\n",
-        "The Resort Area’s a nice place.\r",
-        "Of course, Eterna is a good place, too.\n",
-        "We have the huge forest, first of all."
+        "Gardenia: The Resort Area’s so\n",
+        "dreamy... Eterna’s nice, too, though."
       ]
     },
     {
       "id": "Villa_Text_GardeniaMessage1",
       "en_US": [
-        "Gardenia: I know it’s a little abrupt,\n",
-        "but don’t you think Grass-type Pokémon\f",
-        "smell nice?\r",
-        "It makes me happy just being around\n",
-        "them."
+        "Gardenia: Don’t you think Grass-type\n",
+        "Pokémon smell nice?"
       ]
     },
     {
       "id": "Villa_Text_GardeniaMessage2",
       "en_US": [
-        "Gardenia: I could tell you ten good\n",
-        "things about Grass-type Pokémon.\r",
-        "Which kind of Pokémon can you say\n",
-        "good things about?\r",
-        "Ooh, maybe ten won’t be enough."
+        "Gardenia: I could name ten good things\n",
+        "about Grass-type Pokémon!"
       ]
     },
     {
       "id": "Villa_Text_GardeniaMessage3",
       "en_US": [
-        "Gardenia: Do you remember those rumors\n",
-        "about the Old Chateau?\r",
-        "They say there really were ghost\n",
-        "Pokémon there in the old days.\r",
-        "...That’s so scary.\n",
-        "What if they suddenly came back?"
+        "Gardenia: What if the Old Chateau’s\n",
+        "ghosts came back? So scary..."
       ]
     },
     {
       "id": "Villa_Text_GardeniaMessage4",
       "en_US": [
-        "Gardenia: ...I’m in a dilemma now.\r",
-        "You see, I don’t like ghost Pokémon\n",
-        "very much.\r",
-        "But, what if...\r",
-        "What if there was a Grass-type ghost\n",
-        "Pokémon? What then?"
+        "Gardenia: I don’t like ghosts, but what\n",
+        "about a Grass-type ghost?"
       ]
     },
     {
@@ -505,258 +360,166 @@
     {
       "id": "Villa_Text_FantinaMessage1",
       "en_US": [
-        "Fantina: Whenever and wherever, dance,\n",
-        "dance, dance!\r",
-        "If you dance all the time, the dancing\n",
-        "at the Contests, they become\f",
-        "challenges no longer."
+        "Fantina: Dance, dance, dance! Then\n",
+        "Contests are no challenge."
       ]
     },
     {
       "id": "Villa_Text_FantinaMessage2",
       "en_US": [
-        "Fantina: Ooh la la!\n",
-        "This is very nice!\r",
-        "It is often that I come to the Resort\n",
-        "Area also.\r",
-        "It is because the Ribbon Syndicate, it\n",
-        "is here.\r",
-        "Therefore, I will visit your Villa\n",
-        "often also!"
+        "Fantina: Ooh la la! The Ribbon Syndicate\n",
+        "is near, so I will visit often!"
       ]
     },
     {
       "id": "Villa_Text_FantinaMessage3",
       "en_US": [
-        "Fantina: Ooh la la!\n",
-        "I have an inspiration!\r",
-        "The combination of moves for a Contest,\n",
-        "it has come to me in a flash!\r",
-        "Very well! We shall meet at the Contest\n",
-        "Hall, yes?"
+        "Fantina: Ooh la la! An inspiration! We\n",
+        "meet at the Contest Hall, yes?"
       ]
     },
     {
       "id": "Villa_Text_FantinaMessage4",
       "en_US": [
-        "Fantina: You!\r",
-        "Have you met Dahlia?\n",
-        "She of the Battle Arcade?\r",
-        "That woman! The way she dances!\n",
-        "Especially the way she wiggles!\f",
-        "Ooh la la! I love her style!"
+        "Fantina: Dahlia of the Battle Arcade, I\n",
+        "love her dancing style!"
       ]
     },
     {
       "id": "Villa_Text_MayleneMessage0",
       "en_US": [
-        "Maylene: {STRVAR_1 3, 1, 0}, please hear how\n",
-        "my training is going.\r",
-        "Thanks to my training, it doesn’t feel\n",
-        "so cold to be in deep snow!\r",
+        "Maylene: {STRVAR_1 3, 1, 0}, thanks to training,\n",
+        "deep snow doesn’t feel cold!\r",
         "Well, just a little..."
       ]
     },
     {
       "id": "Villa_Text_MayleneMessage1",
       "en_US": [
-        "Maylene: {STRVAR_1 3, 1, 0}, please hear how\n",
-        "my training is going.\r",
-        "Thanks to my training, my handwriting\n",
-        "has improved tenfold!\r",
-        "...Yes. It has absolutely nothing to do\n",
-        "with how strong I am as a Gym Leader."
+        "Maylene: {STRVAR_1 3, 1, 0}, training improved\n",
+        "my handwriting tenfold!"
       ]
     },
     {
       "id": "Villa_Text_MayleneMessage2",
       "en_US": [
-        "Maylene: {STRVAR_1 3, 1, 0}, please hear how\n",
-        "my training is going.\r",
-        "Thanks to my training, I can tell how\n",
-        "strong my opponent is beforehand.\r",
-        "Oh, yes, {STRVAR_1 3, 1, 0}, you’re\n",
-        "ridiculously tough."
+        "Maylene: {STRVAR_1 3, 1, 0}, I can now sense\n",
+        "strength. You’re ridiculously tough!"
       ]
     },
     {
       "id": "Villa_Text_MayleneMessage3",
       "en_US": [
-        "Maylene: {STRVAR_1 3, 1, 0}, please hear how\n",
-        "my training is going.\r",
-        "Thanks to my training, I’m beginning to\n",
-        "understand the feelings of Pokémon.\r",
-        "It lets me choose moves with much more\n",
-        "confidence!"
+        "Maylene: {STRVAR_1 3, 1, 0}, training helps me\n",
+        "understand Pokémon’s feelings!"
       ]
     },
     {
       "id": "Villa_Text_MayleneMessage4",
       "en_US": [
-        "Maylene: {STRVAR_1 3, 1, 0}, please hear how\n",
-        "my training is going.\r",
-        "Lately, my father has been overseeing\n",
-        "my training!\r",
-        "Well, only when he wins at the Game\n",
-        "Corner, but...\r",
-        "I’m still delighted he does this with me!"
+        "Maylene: {STRVAR_1 3, 1, 0}, my father trains\n",
+        "with me now!\r",
+        "Well, when he wins at the Game\n",
+        "Corner..."
       ]
     },
     {
       "id": "Villa_Text_WakeMessage0",
       "en_US": [
-        "Wake: Hey!\n",
-        "{STRVAR_1 3, 0, 0} told me to come.\r",
-        "This is some spread you’ve got here!\n",
-        "It’s spectacular, yeah!\r",
-        "How would I put it now...?\r",
-        "It’s, uh, spectacular!\n",
-        "It is what it is!"
+        "Wake: Hey! {STRVAR_1 3, 0, 0} told me to come.\n",
+        "Spectacular place!"
       ]
     },
     {
       "id": "Villa_Text_WakeMessage1",
       "en_US": [
-        "Wake: Mmmmm...!\n",
-        "Listen, you!\r",
-        "How would you like to decorate these\n",
-        "premises with my trophies?\r",
-        "No, scrap that thought!\n",
-        "How about a wrestling ring?"
+        "Wake: Mmmmm...! How about a wrestling\n",
+        "ring in here?"
       ]
     },
     {
       "id": "Villa_Text_WakeMessage2",
       "en_US": [
-        "Wake: I’ve been thinking, though.\r",
-        "That pal of yours, {STRVAR_1 3, 0, 0}, and\n",
-        "Palmer are father and son all right.\r",
-        "I mean, just seeing them, they’re\n",
-        "hilariously alike.\r",
-        "Their overall atmosphere and their\n",
-        "mannerisms and such...\r",
-        "Seeing them cracks me up."
+        "Wake: {STRVAR_1 3, 0, 0} and Palmer are\n",
+        "hilariously alike!"
       ]
     },
     {
       "id": "Villa_Text_WakeMessage3",
       "en_US": [
-        "Wake: ...This place here...\n",
-        "You don’t have a microphone handy?\r",
-        "How am I supposed to perform my\n",
-        "signature song, I’d like to know?\r",
-        "Ah, ah, ah.\n",
-        "The ring is my roiling sea. ♫"
+        "Wake: No microphone? Then how do I\n",
+        "sing? ♫"
       ]
     },
     {
       "id": "Villa_Text_WakeMessage4",
       "en_US": [
-        "Wake: I was meaning to ask you, by the\n",
-        "way...\r",
-        "You’re tuning in to my wrestling\n",
-        "matches on TV, aren’t you?\r",
-        "In wrestling, you always have to be\n",
-        "aware of what the other guy’s doing.\r",
-        "That’s the same as Pokémon battling,\n",
-        "wouldn’t you say?\r",
-        "So, what I’m saying is, watch me wrestle\n",
-        "if you want to get better at battling!"
+        "Wake: Wrestling is like Pokémon\n",
+        "battling. Watch my matches!"
       ]
     },
     {
       "id": "Villa_Text_ByronMessage0",
       "en_US": [
-        "Byron: Gwahahahaha!\r",
-        "I spent a long time living on Iron\n",
-        "Island.\r",
-        "A place this fancy, I feel a little out\n",
-        "of place.\r",
-        "Don’t get me wrong, it’s a great place.\n",
-        "It’s nothing like my son’s!"
+        "Byron: Gwahahahaha! After Iron\n",
+        "Island, this feels too fancy!"
       ]
     },
     {
       "id": "Villa_Text_ByronMessage1",
       "en_US": [
-        "Byron: Well...\r",
-        "I have to admit I’m not very interested\n",
-        "in furniture and the like.\r",
-        "My interests run more to things like\n",
-        "digging tools, obviously.\r",
-        "The shapes of Pokémon fangs and claws\n",
-        "are interesting, too."
+        "Byron: I prefer digging tools to\n",
+        "furniture."
       ]
     },
     {
       "id": "Villa_Text_ByronMessage2",
       "en_US": [
-        "Byron: Digging underneath Iron Island\n",
-        "was a good time in my life.\r",
-        "Working alongside Pokémon constantly\n",
-        "for iron ore...\r",
-        "But that’s all in the past.\r",
-        "The young people today should find\n",
-        "their own paths to happiness."
+        "Byron: I miss digging under Iron\n",
+        "Island.\r",
+        "The young must find their own way."
       ]
     },
     {
       "id": "Villa_Text_ByronMessage3",
       "en_US": [
-        "Byron: Roark is still a boy, but at the\n",
-        "same time, he’s a man in his own right.\r",
-        "That’s why our opinions clash at times,\n",
-        "and why we break out in battle.\r",
-        "Gwahahaha!\n",
-        "You weren’t supposed to hear that!\f",
-        "Forget I said it!"
+        "Byron: Roark is his own man, so we\n",
+        "clash. Gwahahaha! Forget I said it!"
       ]
     },
     {
       "id": "Villa_Text_ByronMessage4",
       "en_US": [
-        "Byron: You’re acquainted with a fellow\n",
-        "named Riley, aren’t you?\r",
-        "He’s a mystifying sort, that one.\r",
-        "I have no idea how old he is, to tell you\n",
-        "the truth."
+        "Byron: You know Riley? I have no idea\n",
+        "how old he is."
       ]
     },
     {
       "id": "Villa_Text_CandiceMessage0",
       "en_US": [
-        "Candice: Giving you an Icicle Badge made\n",
-        "me think.\r",
-        "It made me realize this one thing.\r",
-        "I don’t have to act cool out of\n",
-        "character. I just have to be me!"
+        "Candice: You made me realize I just\n",
+        "have to be me!"
       ]
     },
     {
       "id": "Villa_Text_CandiceMessage1",
       "en_US": [
-        "Candice: In a battle, when both sides\n",
-        "are down to their last Pokémon...\r",
-        "What do you think about then?\r",
-        "I put all my trust in that Pokémon\n",
-        "and cheer it on.\r",
-        "That’s all you can do!"
+        "Candice: When I’m down to my last\n",
+        "Pokémon, I put all my trust in it!"
       ]
     },
     {
       "id": "Villa_Text_CandiceMessage2",
       "en_US": [
-        "Candice: Whew...\n",
-        "The Resort Area is pretty warm.\f",
-        "Maybe Candice is overdressed?"
+        "Candice: Whew... Maybe I’m overdressed\n",
+        "for the Resort Area?"
       ]
     },
     {
       "id": "Villa_Text_CandiceMessage3",
       "en_US": [
-        "Candice: This furniture...\n",
-        "Oh, I get it... It’s like this...\r",
-        "Oh, please don’t mind me."
+        "Candice: This furniture... Oh, I get\n",
+        "it... Don’t mind me."
       ]
     },
     {
@@ -770,115 +533,80 @@
     {
       "id": "Villa_Text_VolknerMessage0",
       "en_US": [
-        "Volkner: I was told by Flint that we’re\n",
-        "meeting here.\r",
-        "...That’s funny.\n",
-        "You haven’t heard anything about it?"
+        "Volkner: Flint said to meet here. ...He\n",
+        "didn’t tell you?"
       ]
     },
     {
       "id": "Villa_Text_VolknerMessage1",
       "en_US": [
-        "Volkner: Every one of my Pokémon are\n",
-        "top class in potential.\r",
-        "They’re all potential game breakers!"
+        "Volkner: My Pokémon are all potential\n",
+        "game breakers!"
       ]
     },
     {
       "id": "Villa_Text_VolknerMessage2",
       "en_US": [
-        "Volkner: Oh, yeah.\n",
-        "I decided not to join the Elite Four.\r",
-        "I got an earful about not renovating\n",
-        "the Pokémon League building.\r",
-        "Well, no. I’d rather be a Gym Leader\n",
-        "where I could meet ordinary folks."
+        "Volkner: I decided not to join the Elite\n",
+        "Four. I like being a Gym Leader."
       ]
     },
     {
       "id": "Villa_Text_VolknerMessage3",
       "en_US": [
         "Volkner: My ELECTIVIRE is a force of\n",
-        "nature to be reckoned with.\r",
-        "No, don’t get me started.\n",
-        "I’ll tell you another time."
+        "nature! Don’t get me started."
       ]
     },
     {
       "id": "Villa_Text_VolknerMessage4",
       "en_US": [
-        "Volkner: Hmm...\r",
-        "This place gives me ideas about how\n",
-        "I can renovate my Gym."
+        "Volkner: Hmm... This gives me ideas for\n",
+        "renovating my Gym."
       ]
     },
     {
       "id": "Villa_Text_CynthiaMessage0",
       "en_US": [
-        "Cynthia: I think I could get to like\n",
-        "this atmosphere.\r",
-        "It gives me an idea about the kind of\n",
-        "person that lives here.\r",
-        "Yes... An honest person who loves\n",
-        "Pokémon..."
+        "Cynthia: I can tell an honest person\n",
+        "who loves Pokémon lives here..."
       ]
     },
     {
       "id": "Villa_Text_CynthiaMessage1",
       "en_US": [
-        "Cynthia: It’s so relaxing here...\r",
-        "Sigh...\n",
-        "I don’t want to go home.\r",
-        "It’s a complete mess with all my\n",
-        "research papers strewn about.\r",
-        "My house?\r",
-        "Even the region is a secret!"
+        "Cynthia: It’s so relaxing... My own\n",
+        "house is a mess of papers."
       ]
     },
     {
       "id": "Villa_Text_CynthiaMessage2",
       "en_US": [
-        "Cynthia: What’s necessary to become\n",
-        "stronger?\r",
-        "I think it’s important to never lose\n",
-        "your love of Pokémon.\r",
-        "That’s all I can say because that’s\n",
-        "how it was for me..."
+        "Cynthia: To become stronger, never\n",
+        "lose your love of Pokémon."
       ]
     },
     {
       "id": "Villa_Text_CynthiaMessage3",
       "en_US": [
-        "Cynthia: The Spear Pillar...\n",
-        "The Distortion World...\r",
-        "Did the people in the distant past see\n",
-        "the same things as us?\r",
-        "Could that be what led them to leave\n",
-        "the cave painting of Celestic Town?"
+        "Cynthia: Did ancient people see the\n",
+        "Distortion World, too?"
       ]
     },
     {
       "id": "Villa_Text_CynthiaMessage4",
       "en_US": [
-        "Cynthia: When you are facing a Trainer\n",
-        "in a battle, you can learn everything\f",
-        "about them.\r",
-        "What Pokémon they have.\n",
-        "What moves they’ve taught.\f",
-        "What items they make Pokémon hold.\r",
-        "There’s no need for words then.\r",
-        "That’s why I’d like you to come see me\n",
-        "again at the Pokémon League."
+        "Cynthia: A battle tells you everything\n",
+        "about a Trainer.\r",
+        "Come see me again at the Pokémon\n",
+        "League."
       ]
     },
     {
       "id": "Villa_Text_FlintMessage0",
       "en_US": [
-        "Flint: Hey, you!\r",
-        "You used my prize money to buy this\n",
-        "furniture, didn’t you?\r",
-        "So, I’ve got a right to lounge here,\n",
-        "am I right?"
+        "Flint: You bought this with my prize\n",
+        "money, so I can lounge here!"
       ]
     },
     {
@@ -891,106 +619,69 @@
     {
       "id": "Villa_Text_FlintMessage1",
       "en_US": [
-        "Flint: Hey, listen, you!\r",
-        "If that Volkner tries to sell you on\n",
-        "Electric-type Pokémon, ignore him!\r",
-        "You have to go with Fire-type Pokémon.\n",
-        "It’s the way of the future!"
+        "Flint: Ignore Volkner! Fire-type\n",
+        "Pokémon are the future!"
       ]
     },
     {
       "id": "Villa_Text_FlintAndVolknerMessage1",
       "en_US": [
-        "Volkner: When I got my first Gym Badge,\n",
-        "I used the move Thunderbolt.\r",
-        "Ever since, I’ve stuck with the Electric\n",
-        "type even as I got better.\r",
-        "I do it because I don’t want to ever\n",
-        "forget how happy I was when I won.\r",
-        "Incidentally, Flint’s fascination with\n",
-        "the Fire type is only from his name.\r",
-        "Someone told him that a flint is what’s\n",
-        "used to spark a fire, and that was it."
+        "Volkner: I won my first Badge with\n",
+        "Thunderbolt.\r",
+        "I’ve loved Electric types since.\r",
+        "Flint picked Fire because of his name."
       ]
     },
     {
       "id": "Villa_Text_FlintAndVolknerMessage2",
       "en_US": [
-        "Flint: ...Volkner.\r",
-        "Volkner: What?\r",
-        "Flint: Let’s say I’m in a battle, OK?\n",
-        "What if I didn’t use my Poké Balls?\r",
-        "Instead, I can have my guys come in\n",
-        "and out of my Afro to battle.\r",
-        "That’d bewilder the other guy, huh?\n",
-        "Wouldn’t that be hilarious?\r",
-        "Volkner: ...Maybe.\n",
-        "Don’t ruin things for others, though."
+        "Flint: What if my Pokémon came out of my\n",
+        "Afro?\r",
+        "Volkner: ...Don’t ruin things for\n",
+        "others."
       ]
     },
     {
       "id": "Villa_Text_FlintAndVolknerMessage3",
       "en_US": [
-        "Flint: Hmm...\r",
-        "Volkner: What’s wrong?\n",
-        "You’re looking serious for a change.\r",
-        "Flint: It’s this place.\n",
-        "You know how drab the League is?\r",
-        "Don’t you think the place should be\n",
-        "more, you know, festive?\r",
-        "With more decorations, awards, and\n",
-        "things like that?\r",
-        "Volkner: Don’t start! That will make\n",
-        "my Gym stand out less."
+        "Flint: Shouldn’t the League be more\n",
+        "festive?\r",
+        "Volkner: Don’t! My Gym would stand out\n",
+        "less."
       ]
     },
     {
       "id": "Villa_Text_FlintAndVolknerMessage4",
       "en_US": [
-        "Flint: Say, hey, Volkner.\n",
-        "What do you say we battle here?\r",
-        "Volkner: ...Are you kidding?\r",
-        "That’s why you Elite Four are called\n",
-        "irresponsible.\r",
-        "Flint: What, we are?\r",
-        "Volkner: Well, at least you are.\n",
-        "I tell everyone you’re irresponsible."
+        "Flint: Say, Volkner, want to battle\n",
+        "here?\r",
+        "Volkner: ...That’s why I call you\n",
+        "irresponsible."
       ]
     },
     {
       "id": "Villa_Text_MayleneAndCandiceMessage0",
       "en_US": [
-        "Maylene: What makes a Gym Leader a\n",
-        "good one?\r",
-        "Candice: Gee, I wouldn’t know.\n",
-        "That’s a tough question.\r",
-        "...Maybe we should ask Gardenia\n",
-        "sometime."
+        "Maylene: What makes a good Gym Leader?\r",
+        "Candice: Gee... Maybe we should ask\n",
+        "Gardenia sometime."
       ]
     },
     {
       "id": "Villa_Text_MayleneAndCandiceMessage1",
       "en_US": [
-        "Maylene: ...You know those Accessories\n",
-        "for Pokémon?\r",
-        "Would it be funny if someone were to\n",
-        "wear those?\r",
-        "Candice: What is it, Maylene?\n",
-        "Did you want some Accessories?\f",
-        "I’ll give you some of my favorites.\r",
-        "Maylene: ...!\n",
-        "Th-thank you so much!"
+        "Maylene: Could a person wear Pokémon\n",
+        "Accessories?\r",
+        "Candice: I’ll give you some of mine!\r",
+        "Maylene: ...! Th-thank you so much!"
       ]
     },
     {
       "id": "Villa_Text_MayleneAndCandiceMessage2",
       "en_US": [
-        "Maylene: ...Candice?\r",
-        "Candice: Yes?\r",
-        "Maylene: Oh, sorry, it’s nothing!\n",
-        "I didn’t say anything!\r",
-        "Candice: Giggle...\n",
-        "I like lounging here.\r"
+        "Maylene: ...Candice? Oh, sorry, it’s\n",
+        "nothing!\r",
+        "Candice: Giggle... I like lounging here.\r"
       ]
     },
     {
@@ -998,22 +689,16 @@
       "en_US": [
         "Maylene: Candice, what does it mean to\n",
         "be strong?\r",
-        "Candice: I can’t answer that!\r",
-        "Let’s go look for that answer\n",
-        "together.\r",
-        "We’ve got Pokémon and {STRVAR_1 3, 1, 0} on\n",
-        "our side, after all.\r",
-        "Maylene: Yes, please!"
+        "Candice: Let’s look for that answer\n",
+        "together."
       ]
     },
     {
       "id": "Villa_Text_MayleneAndCandiceMessage4",
       "en_US": [
         "Maylene: ...This is delicious!\r",
-        "Candice: Then have some more.\r",
-        "Maylene: Yes, please.\r",
-        "Candice: There’s plenty to drink.\n",
-        "You’re a growing girl!"
+        "Candice: Then have some more. You’re a\n",
+        "growing girl!"
       ]
     },
     {

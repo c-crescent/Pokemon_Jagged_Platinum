@@ -4,130 +4,82 @@
     {
       "id": "Route202_Text_DawnDidYouTellYourFamily",
       "en_US": [
-        "Dawn: {STRVAR_1 3, 1, 0}?!\r",
-        "Did you tell your family that you’re\n",
-        "helping the professor?\r",
-        "...You didn’t, did you?\r",
-        "I know that you’re really eager to\n",
-        "see all kinds of Pokémon.\r",
-        "But you shouldn’t make your mom\n",
-        "worry that you’ve disappeared.\r"
+        "Dawn: {STRVAR_1 3, 1, 0}?! You didn’t tell\n",
+        "your family yet, did you?\r",
+        "Don’t make your mom worry.\r"
       ]
     },
     {
       "id": "Route202_Text_DawnGoTellYourFamily",
       "en_US": [
-        "Dawn: You should go tell your family\n",
-        "that you’re helping the professor.\r",
-        "The faster the better, too.\r"
+        "Dawn: Go tell your family that you’re\n",
+        "helping the professor.\r"
       ]
     },
     {
       "id": "Route202_Text_DawnIllDemonstrateHowToCatch",
       "en_US": [
-        "Dawn: Oh, that’s right!\r",
-        "{STRVAR_1 3, 1, 0}, I haven’t shown you\n",
-        "how to catch a Pokémon.\r",
-        "Do you want me to show you\n",
-        "how to catch one?"
+        "Dawn: {STRVAR_1 3, 1, 0}, want me to show you\n",
+        "how to catch a Pokémon?"
       ]
     },
     {
       "id": "Route202_Text_DawnIllGiveYouFivePokeBalls",
       "en_US": [
-        "Dawn: Giggle...\n",
-        "See? Isn’t it neat?\r",
-        "Actually, it’s better to lower your\n",
-        "target’s HP more than I did.\r",
-        "It’s important to get the Pokémon’s\n",
-        "HP down as low as possible.\r",
-        "This is because a healthy Pokémon\n",
-        "is very difficult to catch.\r",
-        "Oh, Pokémon also get easier to catch\n",
-        "if you make them sleep or something\f",
-        "by using a Pokémon’s move.\r",
-        "OK, {STRVAR_1 3, 0, 0}, to get you\n",
-        "started, I’ll give you ten\f",
-        "Poké Balls!\r"
+        "Dawn: See? Lower its HP first. Sleep\n",
+        "and the like also help.\r",
+        "{STRVAR_1 3, 0, 0}, here are ten Poké Balls!\r"
       ]
     },
     {
       "id": "Route202_Text_DawnByeNow",
       "en_US": [
-        "If you have lots of Pokémon with you,\n",
-        "it will be safer on long trips.\r",
-        "Plus, it will be a lot more fun\n",
-        "having your Pokémon friends along.\r",
-        "OK, I need to get going.\n",
-        "Bye, now!\r"
+        "It’s safer with lots of Pokémon. OK,\n",
+        "bye now!\r"
       ]
     },
     {
       "id": "Route202_Text_LucasDidYouTellYourFamily",
       "en_US": [
-        "Lucas: {STRVAR_1 3, 1, 0}?!\r",
-        "Did you tell your family that you’re\n",
-        "helping the professor?\r",
-        "...I bet you didn’t, did you?\r",
-        "I know that you’re eager to\n",
-        "see all kinds of Pokémon.\r",
-        "But you shouldn’t make your mom\n",
-        "worry like that.\r"
+        "Lucas: {STRVAR_1 3, 1, 0}?! You didn’t tell\n",
+        "your family yet, did you?\r",
+        "Don’t make your mom worry.\r"
       ]
     },
     {
       "id": "Route202_Text_LucasGoTellYourFamily",
       "en_US": [
-        "Lucas: Why don’t you go tell your\n",
-        "family that the professor asked for\f",
-        "your help?\r",
-        "You should do it right away.\r"
+        "Lucas: Go tell your family that the\n",
+        "professor needs your help.\r"
       ]
     },
     {
       "id": "Route202_Text_LucasIllDemonstrateHowToCatch",
       "en_US": [
-        "Lucas: {STRVAR_1 3, 1, 0}, do you know\n",
-        "how to catch a Pokémon?\r",
-        "Do you want me to show you\n",
-        "how to catch one?"
+        "Lucas: {STRVAR_1 3, 1, 0}, want me to show\n",
+        "you how to catch a Pokémon?"
       ]
     },
     {
       "id": "Route202_Text_LucasIllGiveYouFivePokeBalls",
       "en_US": [
-        "Lucas: And that’s how it’s done.\r",
-        "Actually, I should have lowered the\n",
-        "target’s HP some more.\r",
-        "Yup, the important thing is to lower\n",
-        "the Pokémon’s HP as much as possible.\r",
-        "See, a healthy Pokémon isn’t easy to\n",
-        "catch.\r",
-        "Oh, yeah. They also get easier to\n",
-        "catch if you make one of your\f",
-        "Pokémon put them to sleep or such.\r",
-        "Here, {STRVAR_1 3, 0, 0}, I’ll give you\n",
-        "ten Poké Balls to get you started.\r"
+        "Lucas: Lower its HP first. Sleep and\n",
+        "the like also help.\r",
+        "{STRVAR_1 3, 0, 0}, here are ten Poké Balls!\r"
       ]
     },
     {
       "id": "Route202_Text_LucasSeeYouAround",
       "en_US": [
-        "If you have lots of Pokémon with you,\n",
-        "you’ll be able to travel farther.\r",
-        "That way, you’ll have a better shot\n",
-        "at meeting more Pokémon.\r",
-        "See you around!\r"
+        "It’s safer with lots of Pokémon. See\n",
+        "you around!\r"
       ]
     },
     {
       "id": "Route202_Text_SomePokemonOnlyInTheMorning",
       "en_US": [
         "Some Pokémon only appear in the\n",
-        "morning.\r",
-        "Some only come out at night.\r",
-        "I’ll keep looking till I’ve seen them\n",
-        "all!"
+        "morning, and some only at night."
       ]
     },
     {
@@ -148,27 +100,22 @@
       "id": "Route202_Text_TrainerTipsEarnExpPoints",
       "en_US": [
         "Trainer Tips!\r",
-        "All Pokémon that are involved in\n",
-        "a battle earn Exp. Points!\r",
-        "The more your Pokémon battle,\n",
-        "the stronger they will become."
+        "All Pokémon involved in a battle earn\n",
+        "Exp. Points!"
       ]
     },
     {
       "id": "Route202_Text_DawnSkipTutorialGivePokeBalls",
       "en_US": [
-        "Dawn: OK! You already know how,\n",
-        "then.\r",
-        "{STRVAR_1 3, 0, 0}, to get you started,\n",
-        "I’ll give you ten Poké Balls!\r"
+        "Dawn: You already know how? Then\n",
+        "here are ten Poké Balls, {STRVAR_1 3, 0, 0}!\r"
       ]
     },
     {
       "id": "Route202_Text_LucasSkipTutorialGivePokeBalls",
       "en_US": [
-        "Lucas: Oh, you already know how?\r",
-        "Here, {STRVAR_1 3, 0, 0}, I’ll give you\n",
-        "ten Poké Balls to get you started.\r"
+        "Lucas: You already know how? Then\n",
+        "here are ten Poké Balls, {STRVAR_1 3, 0, 0}!\r"
       ]
     }
   ]

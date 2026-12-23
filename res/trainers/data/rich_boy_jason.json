@@ -5,17 +5,37 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_AZUMARILL",
+            "form": 0,
+            "level": 29,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_AQUA_JET",
+                "MOVE_ICE_PUNCH",
+                "MOVE_SUPERPOWER"
+            ],
+            "iv_scale": 76,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_PRINPLUP",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 29,
+            "item": "ITEM_MYSTIC_WATER",
+            "moves": [
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_GRASS_KNOT",
+                "MOVE_YAWN"
+            ],
+            "iv_scale": 76,
             "ball_seal": 23
         }
     ],
@@ -23,27 +43,22 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon sleeps in a bed I got from\n",
-                "overseas.\r",
-                "I’m very well off, if you haven’t\n",
-                "noticed!\r"
+                "I’m rich! My Pokémon sleeps in a bed\n",
+                "from overseas.\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What? Over already?\n",
-                "Well, that’s fine.\f",
-                "Rich people like me don’t fight.\n"
+                "Over already? That’s fine. Rich people\n",
+                "don’t fight.\n"
             ]
         },
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Oh, no.\n",
-                "My Pokémon is worn out.\r",
-                "I’d better let it sleep it off in the\n",
-                "bed I had sent from overseas.\n"
+                "My Pokémon needs to sleep in its bed\n",
+                "from overseas.\n"
             ]
         },
         {

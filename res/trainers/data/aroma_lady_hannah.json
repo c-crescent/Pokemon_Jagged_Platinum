@@ -4,36 +4,60 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_ROSELIA",
+            "species": "SPECIES_SUNFLORA",
             "form": 0,
-            "level": 18,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 1
+            "level": 27,
+            "item": "ITEM_MIRACLE_SEED",
+            "moves": [
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_LEECH_SEED",
+                "MOVE_SYNTHESIS"
+            ],
+            "iv_scale": 66,
+            "ball_seal": 0
         },
         {
-            "species": "SPECIES_COMBEE",
+            "species": "SPECIES_VESPIQUEN",
             "form": 0,
-            "level": 22,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_ATTACK_ORDER",
+                "MOVE_AIR_SLASH",
+                "MOVE_DEFEND_ORDER",
+                "MOVE_TOXIC"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_ROSELIA",
+            "form": 0,
+            "level": 28,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_ENERGY_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_STUN_SPORE",
+                "MOVE_TOXIC_SPIKES"
+            ],
+            "iv_scale": 66,
+            "ball_seal": 1
         }
     ],
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh, you want to have a battle?\r",
-                "I was meaning to enter a Contest,\n",
-                "but beating you won’t take long...\r"
+                "A battle? It won’t take long. Then I’ll\n",
+                "enter a Contest...\r"
             ]
         },
         {
@@ -43,18 +67,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "You and your Pokémon have so much\n",
-                "energy.\r",
-                "I think you would do well in\n",
-                "Contests, too.\n"
+                "You have so much energy. You’d do well\n",
+                "in Contests, too.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "Oh, didn’t we meet before?\r",
-                "I was meaning to enter a Contest,\n",
-                "but let’s have a quick battle first.\r"
+                "Have we met? Let’s have a quick battle\n",
+                "before my Contest.\r"
             ]
         }
     ]

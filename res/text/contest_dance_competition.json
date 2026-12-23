@@ -36,12 +36,8 @@
     {
       "id": "DanceCompetition_Text_CompetitionIsReady",
       "en_US": [
-        "The Dance Competition is ready to\n",
-        "get under way!\r",
-        "Can the backup dancers flawlessly\n",
-        "follow the main dancer’s steps?!\r",
-        "OK! Everybody, let’s dance!\n",
-        "Start the music!\r"
+        "It’s time for the Dance Competition!\n",
+        "Everybody, let’s dance!\r"
       ]
     },
     {
@@ -83,35 +79,22 @@
     {
       "id": "DanceCompetition_Text_AnnounceLeadingMon",
       "en_US": [
-        "That’s it for the Dance Competition!\r",
-        "Leading in points right now is\n",
-        "{STRVAR_1 3, 0, 0}!\r",
-        "Can anyone turn things around in the\n",
-        "Acting Competition?\r"
+        "{STRVAR_1 3, 0, 0} is in the lead! Next is the\n",
+        "Acting Competition!\r"
       ]
     },
     {
       "id": "DanceCompetition_Text_ThanksForJoiningPracticeContest",
       "en_US": [
-        "Welcome! Thanks for joining our\n",
-        "practice Contest!\r",
-        "Feel free to practice all you want\n",
-        "and train for the big show!\r",
-        "I’ll be taking part to practice up\n",
-        "on being an MC!\r"
+        "Welcome to dance practice! I’m\n",
+        "practicing to be an MC!\r"
       ]
     },
     {
       "id": "DanceCompetition_Text_EveryoneHereForPracticeContest",
       "en_US": [
-        "Looks like everyone’s here, so let’s\n",
-        "get on with our dance practice!\r",
-        "{STRVAR_1 1, 0, 0}, you need to dance just\n",
-        "like the main dancer.\r",
-        "After dancing twice, the main dancer\n",
-        "switches with a backup dancer.\r",
-        "You get to be the main dancer last.\n",
-        "Do a dance that no one can imitate!\r",
+        "{STRVAR_1 1, 0, 0}, copy the main dancer.\n",
+        "You’ll be the main dancer last.\r",
         "OK! Start it up!\r"
       ]
     }

@@ -467,13 +467,11 @@ SandgemTown_OnFrame_ExitLab:
     End
 
 SandgemTown_DawnIDidntKnowProfessorHadTMs:
-    Message SandgemTown_Text_DawnIDidntKnowProfessorHadTMs
     CloseMessage
     GoTo SandgemTown_CounterpartWillShowYouAround
     End
 
 SandgemTown_LucasWellIllBeProfessorHadTMs:
-    Message SandgemTown_Text_LucasWellIllBeProfessorHadTMs
     CloseMessage
     GoTo SandgemTown_CounterpartWillShowYouAround
     End

@@ -4,19 +4,17 @@
     {
       "id": "RockPeakRuins_Text_FromSomewhereSomethingSpokeOut",
       "en_US": [
-        "It’s a statue of a Pokémon.\n",
-        "It seems to exude power...\r",
-        "From somewhere, something spoke out.\r",
-        "“With our Master, upon every lighted\n",
-        "tile you must tread.”"
+        "The statue seems to exude power...\n",
+        "Something spoke.\r",
+        "“Upon every lighted tile you must\n",
+        "tread.”"
       ]
     },
     {
       "id": "RockPeakRuins_Text_SomethingChangedInTheAir",
       "en_US": [
-        "Something changed in the air...\r",
-        "An indescribable power is emanating\n",
-        "from the Pokémon statue..."
+        "Power is emanating from the Pokémon\n",
+        "statue..."
       ]
     },
     {

@@ -3,18 +3,52 @@
     "class": "TRAINER_CLASS_TUBER_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MARILL",
+            "species": "SPECIES_HORSEA",
             "form": 0,
-            "level": 28,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
-            "ball_seal": 9
+            "level": 39,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_AGILITY",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_DRAGON_PULSE"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SEEL",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_AQUA_TAIL",
+                "MOVE_ICE_SHARD",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_AZUMARILL",
+            "form": 0,
+            "level": 40,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_AQUA_TAIL",
+                "MOVE_SUPERPOWER",
+                "MOVE_ICE_PUNCH",
+                "MOVE_AQUA_JET"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
         }
     ],
     "messages": [

@@ -3,26 +3,37 @@
     "class": "TRAINER_CLASS_BELLE_AND_PA",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": true,
     "party": [
         {
             "species": "SPECIES_PONYTA",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 34,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_HEAT_WAVE",
+                "MOVE_RETURN",
+                "MOVE_WILL_O_WISP",
+                "MOVE_PROTECT"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_PONYTA",
+            "species": "SPECIES_FLAAFFY",
             "form": 0,
-            "level": 23,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 34,
+            "item": "ITEM_MAGNET",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_LIGHT_SCREEN"
+            ],
+            "iv_scale": 83,
             "ball_seal": 0
         }
     ],
@@ -30,9 +41,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "It makes no difference where we are.\r",
-                "If you have Pokémon with you,\n",
-                "I reckon you ought to battle.\r"
+                "If you have Pokémon, I reckon you\n",
+                "ought to battle anywhere.\r"
             ]
         },
         {
@@ -45,10 +55,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
             "en_US": [
-                "Over a long life, you’ll be certain\n",
-                "to have some sad farewells.\r",
-                "But I reckon there are also some\n",
-                "new beginnings.\n"
+                "Life has sad farewells, but new\n",
+                "beginnings, too.\n"
             ]
         },
         {
@@ -72,10 +80,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",
             "en_US": [
-                "Them graves here in Lost Tower...\n",
-                "Right’n here, inside my heart...\r",
-                "Those are the places where my\n",
-                "Pokémon remain...\n"
+                "My Pokémon remain in Lost Tower, and\n",
+                "here in my heart...\n"
             ]
         },
         {

@@ -11,17 +11,15 @@
     {
       "id": "EternaCityHerbShop_Text_YourPokemonWontLikeThem",
       "en_US": [
-        "Herbal meds work most impressively.\n",
-        "But your Pokémon won’t like them.\f",
-        "They’re horribly bitter and smelly!"
+        "Herbal meds work well, but Pokémon\n",
+        "hate the bitter taste!"
       ]
     },
     {
       "id": "EternaCityHerbShop_Text_InventNonBitterMedicine",
       "en_US": [
         "Someone ought to invent herbal\n",
-        "medicine that isn’t bitter.\r",
-        "That would be a medical breakthrough!"
+        "medicine that isn’t bitter."
       ]
     }
   ]

@@ -3,47 +3,52 @@
     "class": "TRAINER_CLASS_SAILOR",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_WINGULL",
+            "species": "SPECIES_MANTINE",
             "form": 0,
-            "level": 29,
-            "item": null,
+            "level": 41,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_WATER_PULSE",
-                "MOVE_WING_ATTACK",
-                "MOVE_SUPERSONIC"
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_CONFUSE_RAY"
             ],
-            "iv_scale": 10,
+            "iv_scale": 210,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_SHELLOS",
-            "form": 0,
-            "level": 30,
-            "item": null,
+            "species": "SPECIES_GASTRODON",
+            "form": 1,
+            "level": 41,
+            "item": "ITEM_RINDO_BERRY",
             "moves": [
-                "MOVE_WATER_PULSE",
-                "MOVE_MUD_BOMB",
-                "MOVE_RAIN_DANCE"
+                "MOVE_SURF",
+                "MOVE_EARTH_POWER",
+                "MOVE_ICE_BEAM",
+                "MOVE_YAWN"
             ],
-            "iv_scale": 10,
+            "iv_scale": 182,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_GOLDUCK",
+            "species": "SPECIES_SLOWBRO",
             "form": 0,
-            "level": 31,
-            "item": null,
+            "level": 41,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_FURY_SWIPES",
-                "MOVE_CONFUSION",
-                "MOVE_WATER_PULSE"
+                "MOVE_CALM_MIND",
+                "MOVE_SURF",
+                "MOVE_PSYCHIC",
+                "MOVE_SLACK_OFF"
             ],
-            "iv_scale": 10,
+            "iv_scale": 192,
             "ball_seal": 0
         }
     ],
@@ -51,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Like the raging sea, I crash down\n",
-                "and wash away everything before me!\r",
-                "That’s just how I roll!\r"
+                "I crash down like the raging sea!\n",
+                "That’s how I roll!\r"
             ]
         },
         {

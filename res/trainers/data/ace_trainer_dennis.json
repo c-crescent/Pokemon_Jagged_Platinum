@@ -12,43 +12,43 @@
         {
             "species": "SPECIES_GLIGAR",
             "form": 0,
-            "level": 24,
-            "item": null,
+            "level": 35,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_SCREECH",
-                "MOVE_FAINT_ATTACK",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_POISON_STING"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_U_TURN"
             ],
-            "iv_scale": 50,
+            "iv_scale": 151,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_BUIZEL",
+            "species": "SPECIES_GYARADOS",
             "form": 0,
-            "level": 24,
-            "item": null,
+            "level": 35,
+            "item": "ITEM_WACAN_BERRY",
             "moves": [
-                "MOVE_AQUA_JET",
-                "MOVE_SWIFT",
-                "MOVE_PURSUIT",
-                "MOVE_QUICK_ATTACK"
+                "MOVE_AQUA_TAIL",
+                "MOVE_EARTHQUAKE",
+                "MOVE_AVALANCHE",
+                "MOVE_THUNDER_WAVE"
             ],
-            "iv_scale": 50,
+            "iv_scale": 161,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_DRIFBLIM",
             "form": 0,
-            "level": 25,
-            "item": null,
+            "level": 35,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_SWALLOW",
-                "MOVE_GUST",
-                "MOVE_STOCKPILE",
-                "MOVE_OMINOUS_WIND"
+                "MOVE_CALM_MIND",
+                "MOVE_SHADOW_BALL",
+                "MOVE_THUNDERBOLT",
+                "MOVE_WILL_O_WISP"
             ],
-            "iv_scale": 50,
+            "iv_scale": 147,
             "ball_seal": 0
         }
     ],
@@ -70,19 +70,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "In a Pokémon battle, it doesn’t\n",
-                "matter how old or young you are.\r",
-                "Your gender doesn’t matter, either.\n",
-                "Nothing like that means anything!\n"
+                "Age and gender mean nothing in a\n",
+                "Pokémon battle!\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I’ll battle against people who’ve\n",
-                "beaten me again and again.\r",
-                "By doing that, we both grow a little\n",
-                "as Trainers.\r"
+                "Battling people who beat me helps us\n",
+                "both grow.\r"
             ]
         }
     ]

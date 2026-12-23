@@ -102,12 +102,8 @@
     {
       "id": "BattleTowerBattleRoom_Text_TowerTycoonApproaching",
       "en_US": [
-        "Congratulations on your winning\n",
-        "streak, challenger!\r",
-        "The Frontier Brain has sent word\n",
-        "that he is impressed with you.\r",
-        "He recognizes your skill, and he’d\n",
-        "like to challenge you to a battle!\r",
+        "The Frontier Brain is impressed, and\n",
+        "wants to challenge you!\r",
         "Are you ready to battle the Tower\n",
         "Tycoon?"
       ]
@@ -115,87 +111,50 @@
     {
       "id": "BattleTowerBattleRoom_Text_PalmerIntro",
       "en_US": [
-        "Hi!\n",
-        "My name’s Palmer.\r",
-        "I remember you from when you were\n",
-        "in Twinleaf, {STRVAR_1 3, 0, 0}.\r",
-        "You were always playing with my son\n",
-        "{STRVAR_1 3, 1, 0}, right?\r",
-        "You’ve grown up since then, and most\n",
-        "impressively, too!\r",
-        "So, I’d like you to show me.\r",
-        "Show me the bond you’ve built with\n",
-        "your Pokémon.\r",
-        "Show me the skill you’ve acquired\n",
-        "as a Trainer!\r"
+        "I’m Palmer.\r",
+        "You were always playing with my\n",
+        "daughter {STRVAR_1 3, 1, 0} in Twinleaf, right?\r",
+        "You’ve grown up! Show me your skill,\n",
+        "and your bond with your Pokémon!\r"
       ]
     },
     {
       "id": "BattleTowerBattleRoom_Text_PalmerIntroGold",
       "en_US": [
-        "Palmer: So, you’ve come this far!\r",
-        "As the Tower Tycoon, I’ll have to\n",
-        "give you my best effort.\r",
-        "That’s how the best Trainers show\n",
-        "respect to each other.\r",
-        "By battling all out as dedicated\n",
-        "students of Pokémon!\r"
+        "Palmer: You’ve come this far! I’ll show\n",
+        "my respect by going all out!\r"
       ]
     },
     {
       "id": "BattleTowerBattleRoom_Text_BeatPalmer",
       "en_US": [
-        "Bravo!\r",
-        "I imagine many great Trainers will come\n",
-        "to challenge me as you have just done.\r",
-        "That’s something I look forward\n",
-        "to a great deal.\r",
-        "You will become even more skilled,\n",
-        "the very same way your father did.\r",
-        "Keep battling Trainers from around\n",
-        "the world and keep growing greater\f",
-        "in stature!\r"
+        "Bravo! You’ll grow ever stronger, just\n",
+        "like your father did.\r",
+        "Keep battling, and keep growing!\r"
       ]
     },
     {
       "id": "BattleTowerBattleRoom_Text_BeatPalmerGold",
       "en_US": [
-        "Bravo!\n",
-        "I feel inspired in my heart!\r",
-        "It brings back a memory of that day\n",
-        "long ago as a child...\r",
-        "I went out to the lake with your father\n",
-        "that day...\r",
-        "We were attacked by a wild Pokémon.\r",
-        "We fended it off, but I don’t recall \n",
-        "how. It was that desperate.\r",
+        "Bravo! It reminds me of fending off a\n",
+        "wild Pokémon with your father.\r",
         "That was my first step as a Trainer.\r",
-        "I wonder if the professor is doing\n",
-        "well?\r",
-        "...That’s enough reminiscing.\r",
-        "My young friend, the world and your\n",
-        "future hold infinite promise.\r",
-        "Go on, you can be all that you desire!\n",
-        "There is no limit to where you can go!\r"
+        "You can be all that you desire, my\n",
+        "young friend!\r"
       ]
     },
     {
       "id": "BattleTowerBattleRoom_Text_BPEarned",
       "en_US": [
-        "You have cleared your seventh match!\n",
-        "Congratulations!\r",
-        "In honor of your talent, we present\n",
-        "you BP!\r"
+        "Seven wins in a row! Congratulations!\n",
+        "Here is your BP!\r"
       ]
     },
     {
       "id": "BattleTowerBattleRoom_Text_BPFromTycoon",
       "en_US": [
-        "Congratulations!\r",
-        "Your victory over the Tower Tycoon\n",
-        "was an inspiration!\r",
-        "In honor of your talent, we present\n",
-        "you BP!\r"
+        "You beat the Tower Tycoon! What an\n",
+        "inspiration! Here is your BP!\r"
       ]
     },
     {

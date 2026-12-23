@@ -3,17 +3,37 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_BUNEARY",
+            "species": "SPECIES_EEVEE",
             "form": 0,
-            "level": 22,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 27,
+            "item": "ITEM_SILK_SCARF",
+            "moves": [
+                "MOVE_FACADE",
+                "MOVE_QUICK_ATTACK",
+                "MOVE_BITE",
+                "MOVE_YAWN"
+            ],
+            "iv_scale": 66,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_LOPUNNY",
+            "form": 0,
+            "level": 28,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_JUMP_KICK",
+                "MOVE_STRENGTH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_ENCORE"
+            ],
+            "iv_scale": 66,
             "ball_seal": 0
         }
     ],
@@ -21,9 +41,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hush now, lost little Pokémon, don’t\n",
-                "you cry.\r",
-                "I’m here to take care of you!\r"
+                "Don’t cry, lost little Pokémon. I’m\n",
+                "here to take care of you!\r"
             ]
         },
         {

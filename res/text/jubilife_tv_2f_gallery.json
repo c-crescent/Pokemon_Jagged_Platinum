@@ -8,16 +8,10 @@
     {
       "id": "JubilifeTV2FGallery_Text_DressUpYourPokemon",
       "en_US": [
-        "Ooh, your Pokémon are so very\n",
-        "charming! How enchanting!\r",
-        "They’re so charming I will even hang\n",
-        "a picture of one right beside me!\r",
-        "I’m only doing this especially for\n",
-        "you! Exciting, don’t you think?\r",
-        "Dress up your Pokémon in my boudoir\n",
-        "and make it a sight to behold!\r",
-        "I will snap a photo when you’re done.\n",
-        "You will do this, won’t you?"
+        "Ooh, your Pokémon are so charming!\n",
+        "I’ll hang a picture of one!\r",
+        "Will you dress one up for me to\n",
+        "photograph?"
       ]
     },
     {
@@ -30,10 +24,8 @@
     {
       "id": "JubilifeTV2FGallery_Text_ShouldIExplainDressUp",
       "en_US": [
-        "Ooh, ooh, yes! How nice!\n",
-        "Let’s not delay!\r",
-        "Should I explain to you how to dress\n",
-        "up your Pokémon?"
+        "Ooh, yes! Should I explain how to\n",
+        "dress up your Pokémon?"
       ]
     },
     {
@@ -53,32 +45,21 @@
     {
       "id": "JubilifeTV2FGallery_Text_ExplainDressUp",
       "en_US": [
-        "You have a Fashion Case, don’t you?\n",
-        "Ah, oui, wonderful!\r",
-        "Just choose the Accessories and put\n",
-        "them on your Pokémon.\r",
-        "When you’re done, I will snap a photo\n",
-        "and put it up beside me!\r",
-        "If you mix your records with others,\n",
-        "you can get their photos, too!\r",
-        "I think it will be much easier if \n",
-        "you will just try!"
+        "Choose Accessories from your Fashion\n",
+        "Case and put them on your Pokémon.\r",
+        "Then I’ll take a photo! Mix records to\n",
+        "get others’ photos, too!"
       ]
     },
     {
       "id": "JubilifeTV2FGallery_Text_ItNeedsATitle",
-      "en_US": [
-        "Ooh, nice work!\n",
-        "Let’s display the photo right away!\f",
-        "Oh, but it needs to have a title!"
-      ]
+      "en_US": "Ooh, nice work! Now it needs a title!"
     },
     {
       "id": "JubilifeTV2FGallery_Text_IGetItNow",
       "en_US": [
-        "{STRVAR_1 28, 0, 0}...\r",
-        "Ooh, yes, yes! I get it now!\n",
-        "Your aesthetics shine through!\r"
+        "{STRVAR_1 28, 0, 0}... Ooh, yes! Your\n",
+        "aesthetics shine through!\r"
       ]
     },
     {
@@ -98,10 +79,8 @@
     {
       "id": "JubilifeTV2FGallery_Text_WouldYouLikeToDressUp",
       "en_US": [
-        "If you dress up any Pokémon again,\n",
-        "the photo here will be changed.\r",
-        "Would you like to dress up\n",
-        "a Pokémon, dearie?"
+        "Dressing up a Pokémon again replaces\n",
+        "this photo. Do it, dearie?"
       ]
     },
     {
@@ -111,8 +90,8 @@
     {
       "id": "JubilifeTV2FGallery_Text_ThatsAnEgg",
       "en_US": [
-        "Ooh, non, non, non! That’s an Egg!\n",
-        "It’s too young to be dressing up!\r"
+        "Ooh, non, non! An Egg is too young to\n",
+        "be dressing up!\r"
       ]
     },
     {
@@ -132,10 +111,8 @@
     {
       "id": "JubilifeTV2FGallery_Text_DisplayTrainersMixedRecordsWith",
       "en_US": [
-        "They display photos from Trainers\n",
-        "you been mixin’ records with, right?\r",
-        "I hope you collect yerself some good\n",
-        "photos of dressed-up Pokémon!"
+        "They show photos from Trainers you\n",
+        "mix records with, right?"
       ]
     },
     {

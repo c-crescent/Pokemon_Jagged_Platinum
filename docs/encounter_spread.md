@@ -1,10 +1,34 @@
-# Pre-Post-Game Encounter Spread by Line
+# Wild Encounters Before the Post-Game: Rules and Spread by Line
 
-Every Regular evolution line (212; Legendary and Mythical excluded), sorted by how many pre-post-game locations have a member of it in the wild, from fewest to most. Reflects the rarity smoothing in [rarity_smoothing_plan.md](rarity_smoothing_plan.md).
+Two goals are met: every Regular evolution line can be obtained without relying on post-game areas (0.3.0), and every line with wild
+encounter slots has at least 5, except the special lines below (0.3.1). What moved where is in the CHANGELOG and in `res/field/maps/*/encounters.json`.
 
-- **Location:** a pre-post-game map from [encounters_by_level.md](encounters_by_level.md). Maps with identical encounter tables (e.g. the 9 Old Chateau rooms, each Turnback Cave pillar) count as one.
-- **Counted:** land, day/night, surf and all rods, if the method's rate is above 0. Swarms are not counted. Honey trees are flagged separately (🍯) since they are not tied to one route.
-- A line counts at a location if any member (babies included) appears there.
+## How things are counted
+
+- **Regular line:** any evolution line that isn't Legendary or Mythical (Phione counts as Mythical). There are 212, babies included.
+- **Location:** a pre-post-game map from [encounters_by_level.md](encounters_by_level.md). Maps with identical encounter tables
+  (e.g. the 9 Old Chateau rooms, each Turnback Cave pillar) count as one. A line counts there if any member appears.
+- **Counted:** land, day/night, surf and all rods, if the method's rate is above 0. Swarms are not counted. Honey trees are flagged
+  separately (🍯) since they are not tied to one route.
+- **No encounter slots:** the 7 fossil lines (fossils sold at Canalave Mart), Togepi (Cynthia's egg), Spiritomb (Odd Keystone), Rotom
+  (special encounter, repeatable after the first Hall of Fame entry) and the lines found only on honey trees.
+- **Special lines, left out of the 5-slot goal:** the starters, the Trophy Garden-only lines (Pikachu, Jigglypuff, Meowth, Ditto, Eevee,
+  Porygon, Plusle, Minun, Castform) and Unown, whose ruins need their slots for its forms.
+
+## Rules for changing encounters
+
+- **No line loses its last location,** and common lines give up slots first. No line that had 10 or more locations should drop below 10.
+- **Slots:** each slot keeps its level, and the line member placed is the stage it would be at that level. Swarms overwrite land slots
+  0–1 and day/night overwrites 2–3 (`src/overlay006/wild_encounters.c`), so only slots 4–11 always appear.
+- **Shared tables:** maps that share one encounter table get the same edit on every map.
+- **Type:** the new Pokémon shares a type with the one it replaces where possible.
+- **Level:** the new area's average is within about 10 levels of the line's other locations. Weaker lines go to lower-level areas.
+- **Habitat:** caves take no Grass lines, and no Bug/Flying lines unless they are also Rock/Ground/Steel/Ghost/Dark.
+  Lost Tower and Old Chateau take only Ghost/Psychic/Dark. Snow areas take only Ice/Water. Only Water lines (and Dratini) go into surf
+  or rod slots, with sea lines in the sea and freshwater lines in fresh water.
+- **Rods:** levels are the same on every map (Old Rod Lv3–15, Good Rod Lv10–35, Super Rod Lv20–55).
+
+## Lines by number of locations
 
 | Locations | Lines |
 |---|---|
@@ -30,6 +54,8 @@ Every Regular evolution line (212; Legendary and Mythical excluded), sorted by h
 | 23 | 1 |
 | 27 | 1 |
 | 44 | 1 |
+
+## Every line, fewest locations first
 
 | # | Line | Locations | Honey | Where (lowest level first; first 4 shown) |
 |---|---|---|---|---|

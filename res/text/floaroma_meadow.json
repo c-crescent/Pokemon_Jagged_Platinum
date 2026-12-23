@@ -3,88 +3,53 @@
   "messages": [
     {
       "id": "FloaromaMeadow_Text_HandOverThatHoney",
-      "en_US": [
-        "Grunt 1: Enough arguing!\n",
-        "Hand over that sweet Honey!\r"
-      ]
+      "en_US": "Grunt 1: Hand over that sweet Honey!\r"
     },
     {
       "id": "FloaromaMeadow_Text_DoAsWeSay",
       "en_US": [
-        "Grunt 2: Do as we say!\n",
-        "Team Galactic will have that Honey!\r",
-        "We must have it to attract Pokémon\n",
-        "in great numbers!\r"
+        "Grunt 2: Team Galactic needs it to\n",
+        "attract Pokémon!\r"
       ]
     },
     {
       "id": "FloaromaMeadow_Text_WhatllWeDo",
-      "en_US": [
-        "Grunt 1: Hey! This kid is a witness!\n",
-        "What’ll we do?\r"
-      ]
+      "en_US": "Grunt 1: Hey! This kid saw us!\r"
     },
     {
       "id": "FloaromaMeadow_Text_EnsureTheBratStaysQuiet",
-      "en_US": [
-        "Grunt 2: We don’t need the brat\n",
-        "running off to get help...\r",
-        "The solution’s simple!\n",
-        "We ensure the brat stays quiet!\r"
-      ]
+      "en_US": "Grunt 2: Then we keep the brat quiet!\r"
     },
     {
       "id": "FloaromaMeadow_Text_ThisIsSoLame",
-      "en_US": [
-        "Grunt 1: This is so lame...\n",
-        "They’re going to dock my pay!\r"
-      ]
+      "en_US": "Grunt 1: They’re going to dock my pay!\r"
     },
     {
       "id": "FloaromaMeadow_Text_ImUpNextHeheheh",
       "en_US": [
-        "Grunt 2: I’m up next!\n",
-        "Heheheh...\r",
-        "Battling you right after my cohort\n",
-        "weakened you gives me the edge!\r"
+        "Grunt 2: I’m up next! My cohort\n",
+        "weakened you! Heheheh...\r"
       ]
     },
     {
       "id": "FloaromaMeadow_Text_LetsGetBackToWindworks",
       "en_US": [
-        "Grunt 1: This brat’s tough!\n",
-        "Like, really, really tough!\r",
-        "Tougher than I can put into words,\n",
-        "and I know a lot of words!\r",
-        "We’re done for here... Let’s get back\n",
-        "to the Valley Windworks.\r"
+        "Grunt 1: This brat’s really tough!\n",
+        "Back to the Valley Windworks!\r"
       ]
     },
     {
       "id": "FloaromaMeadow_Text_KeyMustBeForWindworks",
       "en_US": [
-        "Oh, what’s this thing?\n",
-        "They seem to have forgotten it...\r",
-        "It’s a Works Key...\n",
-        "It must be for the Valley Windworks!\r",
-        "It’s of no use to me.\n",
-        "You may as well have it.\r"
+        "They forgot this Works Key for the\n",
+        "Valley Windworks! You take it.\r"
       ]
     },
     {
       "id": "FloaromaMeadow_Text_ThankYouTakeALot",
       "en_US": [
-        "Thank you!\n",
-        "You surely saved me.\r",
-        "Those goons were trying to rob me\n",
-        "of my sweet, sweet Honey.\r",
-        "They sure were weird, though.\n",
-        "You saw how they were dressed.\r",
-        "What they were saying didn’t make\n",
-        "a whole lot of sense, either.\r",
-        "Oh! I need to thank you!\n",
-        "This sweet, sweet Honey!\f",
-        "Go on, take a whole lot!\r"
+        "Thank you! They wanted my Honey.\r",
+        "Here, take some of it!\r"
       ]
     },
     {
@@ -108,10 +73,8 @@
     {
       "id": "FloaromaMeadow_Text_YourBagsFull",
       "en_US": [
-        "Oh, too bad!\n",
-        "Seems to me your Bag’s full.\r",
-        "You can’t hold any more Honey, a shame\n",
-        "though it is."
+        "Too bad! Your Bag’s full. You can’t\n",
+        "hold any more Honey."
       ]
     },
     {

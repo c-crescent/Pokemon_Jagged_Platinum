@@ -67,7 +67,38 @@ SnowpointGym_CandiceCannotGiveTM72:
 
 SnowpointGym_CandiceAfterBadge:
     GoToIfUnset FLAG_RECEIVED_CANDICE_TM72, SnowpointGym_CandiceTryGiveTM72
+    GoToIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, SnowpointGym_CandiceRematch
+    GoTo SnowpointGym_CandiceAfterBadgeMessage
+    End
+
+SnowpointGym_CandiceAfterBadgeMessage:
     Message SnowpointGym_Text_CandiceAfterBadge
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+SnowpointGym_CandiceRematch:
+    GoToIfSet FLAG_DAILY_DEFEATED_BATTLEGROUND_CANDICE, SnowpointGym_CandiceAfterBadgeMessage
+    Message SnowpointGym_Text_CandiceRematchAsk
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, SnowpointGym_CandiceRematchDeclined
+    Message SnowpointGym_Text_CandiceRematchAccepted
+    CloseMessage
+    StartTrainerBattle TRAINER_LEADER_CANDICE_REMATCH
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, SnowpointGym_LostBattle
+    SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_CANDICE
+    SetTrainerFlag TRAINER_LEADER_CANDICE_REMATCH
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
+    Message SnowpointGym_Text_CandiceRematchWon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+SnowpointGym_CandiceRematchDeclined:
+    Message SnowpointGym_Text_CandiceRematchDeclined
     WaitButton
     CloseMessage
     ReleaseAll

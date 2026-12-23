@@ -4,26 +4,50 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_GEODUDE",
+            "species": "SPECIES_BALTOY",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_EARTH_POWER",
+                "MOVE_PSYCHIC",
+                "MOVE_ICE_BEAM",
+                "MOVE_STEALTH_ROCK"
+            ],
+            "iv_scale": 58,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_NOSEPASS",
             "form": 0,
-            "level": 20,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_ROCK_SLIDE",
+                "MOVE_EARTH_POWER",
+                "MOVE_THUNDER_WAVE",
+                "MOVE_THUNDERBOLT"
+            ],
+            "iv_scale": 58,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SANDSLASH",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_SOFT_SAND",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_X_SCISSOR",
+                "MOVE_ROCK_SLIDE"
+            ],
+            "iv_scale": 58,
             "ball_seal": 0
         }
     ],
@@ -52,9 +76,8 @@
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "I just got through Mt. Coronet,\n",
-                "and who do I see?\r",
-                "A Trainer who we’ve battled before!\r"
+                "I just got through Mt. Coronet, and\n",
+                "it’s you again!\r"
             ]
         }
     ]

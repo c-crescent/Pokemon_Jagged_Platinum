@@ -113,9 +113,9 @@ SurvivalArea_Rival:
     End
 
 SurvivalArea_SetRivalTeamPiplup:
-    GetLeagueVictories VAR_RESULT
-    GoToIfLt VAR_RESULT, 20, SurvivalArea_SetRivalTeamPiplup1
-    GoToIfGe VAR_RESULT, 20, SurvivalArea_SetRivalTeamPiplup2
+    GoToIfEq VAR_SURVIVAL_AREA_RIVAL_TEAM, 1, SurvivalArea_SetRivalTeamPiplup2
+    GoToIfEq VAR_SURVIVAL_AREA_RIVAL_TEAM, 2, SurvivalArea_SetRivalTeamPiplup3
+    GoTo SurvivalArea_SetRivalTeamPiplup1
     End
 
 SurvivalArea_SetRivalTeamPiplup1:
@@ -128,10 +128,15 @@ SurvivalArea_SetRivalTeamPiplup2:
     GoTo SurvivalArea_CheckWonRivalBattle
     End
 
+SurvivalArea_SetRivalTeamPiplup3:
+    StartTrainerBattle TRAINER_RIVAL_SURVIVAL_AREA_3_PIPLUP
+    GoTo SurvivalArea_CheckWonRivalBattle
+    End
+
 SurvivalArea_SetRivalTeamTurtwig:
-    GetLeagueVictories VAR_RESULT
-    GoToIfLt VAR_RESULT, 20, SurvivalArea_SetRivalTeamTurtwig1
-    GoToIfGe VAR_RESULT, 20, SurvivalArea_SetRivalTeamTurtwig2
+    GoToIfEq VAR_SURVIVAL_AREA_RIVAL_TEAM, 1, SurvivalArea_SetRivalTeamTurtwig2
+    GoToIfEq VAR_SURVIVAL_AREA_RIVAL_TEAM, 2, SurvivalArea_SetRivalTeamTurtwig3
+    GoTo SurvivalArea_SetRivalTeamTurtwig1
     End
 
 SurvivalArea_SetRivalTeamTurtwig1:
@@ -144,10 +149,15 @@ SurvivalArea_SetRivalTeamTurtwig2:
     GoTo SurvivalArea_CheckWonRivalBattle
     End
 
+SurvivalArea_SetRivalTeamTurtwig3:
+    StartTrainerBattle TRAINER_RIVAL_SURVIVAL_AREA_3_TURTWIG
+    GoTo SurvivalArea_CheckWonRivalBattle
+    End
+
 SurvivalArea_SetRivalTeamChimchar:
-    GetLeagueVictories VAR_RESULT
-    GoToIfLt VAR_RESULT, 20, SurvivalArea_SetRivalTeamChimchar1
-    GoToIfGe VAR_RESULT, 20, SurvivalArea_SetRivalTeamChimchar2
+    GoToIfEq VAR_SURVIVAL_AREA_RIVAL_TEAM, 1, SurvivalArea_SetRivalTeamChimchar2
+    GoToIfEq VAR_SURVIVAL_AREA_RIVAL_TEAM, 2, SurvivalArea_SetRivalTeamChimchar3
+    GoTo SurvivalArea_SetRivalTeamChimchar1
     End
 
 SurvivalArea_SetRivalTeamChimchar1:
@@ -160,12 +170,24 @@ SurvivalArea_SetRivalTeamChimchar2:
     GoTo SurvivalArea_CheckWonRivalBattle
     End
 
+SurvivalArea_SetRivalTeamChimchar3:
+    StartTrainerBattle TRAINER_RIVAL_SURVIVAL_AREA_3_CHIMCHAR
+    GoTo SurvivalArea_CheckWonRivalBattle
+    End
+
 SurvivalArea_CheckWonRivalBattle:
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, SurvivalArea_LostRivalBattle
     SetFlag FLAG_DAILY_DEFEATED_SURVIVAL_AREA_RIVAL
+    // The rival moves on to his next team after each loss.
+    AddVar VAR_SURVIVAL_AREA_RIVAL_TEAM, 1
+    CallIfGe VAR_SURVIVAL_AREA_RIVAL_TEAM, 3, SurvivalArea_ResetRivalTeam
     GoTo SurvivalArea_PostRivalBattle
     End
+
+SurvivalArea_ResetRivalTeam:
+    SetVar VAR_SURVIVAL_AREA_RIVAL_TEAM, 0
+    Return
 
 SurvivalArea_PostRivalBattle:
     BufferRivalName 0

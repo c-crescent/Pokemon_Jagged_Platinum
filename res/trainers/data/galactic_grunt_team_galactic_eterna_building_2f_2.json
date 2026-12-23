@@ -3,16 +3,50 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_FEMALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_GLAMEOW",
+            "species": "SPECIES_WEEPINBELL",
             "form": 0,
-            "level": 19,
-            "item": null,
-            "moves": null,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_GIGA_DRAIN",
+                "MOVE_ACID",
+                "MOVE_KNOCK_OFF"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CACNEA",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_SEED_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_LEECH_SEED"
+            ],
+            "iv_scale": 0,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VENONAT",
+            "form": 0,
+            "level": 23,
+            "item": "ITEM_NONE",
+            "moves": [
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_CONFUSION",
+                "MOVE_STUN_SPORE",
+                "MOVE_TOXIC_SPIKES"
+            ],
             "iv_scale": 0,
             "ball_seal": 0
         }
@@ -32,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Wimpy little Pokémon...\r",
-                "When I get promoted, I’ll demand\n",
-                "better stolen Pokémon.\n"
+                "Wimpy Pokémon... Once promoted, I’ll\n",
+                "demand better stolen ones.\n"
             ]
         }
     ]

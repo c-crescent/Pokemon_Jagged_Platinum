@@ -3,35 +3,51 @@
     "class": "TRAINER_CLASS_GALACTIC_GRUNT_MALE",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
-    "double_battle": false,
+    "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_GLAMEOW",
+            "species": "SPECIES_SHIFTRY",
             "form": 0,
-            "level": 37,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_MIRACLE_SEED",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_SEED_BOMB",
+                "MOVE_SUCKER_PUNCH",
+                "MOVE_ROCK_SLIDE"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MURKROW",
+            "species": "SPECIES_GENGAR",
             "form": 0,
-            "level": 38,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_BLACK_SLUDGE",
+            "moves": [
+                "MOVE_SHADOW_BALL",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_THUNDERBOLT",
+                "MOVE_TAUNT"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_SLAKING",
             "form": 0,
-            "level": 39,
-            "item": null,
-            "moves": null,
-            "iv_scale": 30,
+            "level": 53,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_BODY_SLAM",
+                "MOVE_HAMMER_ARM",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_YAWN"
+            ],
+            "iv_scale": 124,
             "ball_seal": 0
         }
     ],
@@ -39,10 +55,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m, like, this close to getting my\n",
-                "promotion to Commander.\r",
-                "I’ll impress our great boss by making\n",
-                "you my newest trophy!\r"
+                "I’m this close to being a Commander.\n",
+                "You’ll be my trophy!\r"
             ]
         },
         {
@@ -52,9 +66,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Losing sets me back to square one...\r",
-                "I’ll probably get busted down to the\n",
-                "gruntiest of the grunts... Humph!"
+                "I’ll get busted down to the gruntiest\n",
+                "of grunts... Humph!"
             ]
         }
     ]

@@ -17,11 +17,41 @@ are listed here.
 - Press Y on the battle action menu to throw the last Poké Ball you used at a wild Pokémon, without opening the Bag. It follows the same rules as the Bag (two wild Pokémon, a hidden or Substituted target and a full PC all block it) and shows the reason.
 - The start menu shows the current level cap. On the summary screen, a Pokémon at the cap reads CAP in place of the Exp. to its next level.
 
+### Removed
+
+- Legendary Pokémon no longer roam Sinnoh. Mesprit, Cresselia, Articuno, Zapdos and Moltres now wait in one place each, and come back when you re-enter the area until you catch them.
+- Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
+- Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
+
 ### Updated
 
 - Every Egg now hatches on the first step taken with it, one Egg per step. Flame Body and Magma Armor no longer affect hatching.
 - The Day Care now has an Egg ready on the next step whenever the two Pokémon in it are compatible and no Egg is already waiting.
-- Fixed the descriptions of Double Slap, Fury Swipes, Defog, Rapid Spin, Knock Off and Extreme Speed to match what they do.
+- Fixed the descriptions of Double Slap, Fury Swipes, Rapid Spin, Knock Off and Extreme Speed to match what they do.
+- NeverMeltIce now works like an evolution stone: use it on Eevee at any time of day to get Glaceon, instead of leveling up Eevee while it holds it by day. It still boosts Ice-type moves when held.
+- Eevee now evolves into Umbreon with a Dusk Stone and Espeon with a Dawn Stone (they were the other way around).
+- Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
+- Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas. They are now level 60 (was 30) and Regigigas is level 70 (was 1).
+- Darkrai can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Member Card event. Waking the sick boy in Canalave City with the Lunar Wing opens the Harbor Inn, which leads to Newmoon Island. Darkrai is now level 68 (was 50).
+- Shaymin can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Oak's Letter event. Prof. Oak waits by the stone tablet on Route 224, and writing on it opens Seabreak Path to Flower Paradise.
+- Arceus can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Azure Flute event. The elder in Celestic Town gives the Azure Flute to players who have all 16 Plates in the Bag.
+- Stark Mountain now hides one of each Plate: 15 new hidden items join the Flame Plate that was already there.
+- Mesprit (level 50) and Cresselia (level 68, was 50) are battled where they stand, in Verity Cavern and on Fullmoon Island. Cresselia leaves the Lunar Wing behind after the first battle, caught or not.
+- Articuno (Mt. Coronet's snowy slopes), Zapdos (the island behind the Valley Windworks) and Moltres (Victory Road 1F) appear at level 60 once Prof. Oak in Eterna City mentions them, and have new overworld sprites.
+- Latias and Latios (level 68) wait on Fullmoon Island after the credits once you've caught Cresselia. Catching both brings Kyogre (level 70, on an island in the lake in Mt. Coronet B1F) and Groudon (level 70, in Stark Mountain's first room), and catching those two brings Rayquaza (level 70, below the waterfall at the Pokémon League). They come back when you re-enter the area until you catch them, and have new overworld sprites.
+- Manaphy hatches from an Egg that Mr. Backlot offers in his office at the Pokémon Mansion, after Prof. Oak's Pokédex upgrade and the scene with his butler. Breeding Manaphy with Ditto gives Phione, as before.
+- Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
+- Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
+- Mewtwo can be caught at level 70 after the credits, in the far western room of Oreburgh Gate B1F. It comes back until you catch it, and has a new overworld sprite.
+- Deoxys can be caught at level 70 after the credits, by touching either meteorite in the southeastern pit of Veilstone City. It comes back until you catch it, and has a new overworld sprite.
+- Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
+- Mew (level 60) can be caught on Route 201 after the credits. First find it disguised as a Shroomish on Route 203, a Buneary on Route 209 and a Torchic in Pastoria City, in that order.
+- Celebi (level 60) appears when you touch the Moss Rock in Eterna Forest with the GS Ball, a new key item from the shrine in Celestic Town. The shrine only gives it after the credits.
+- Jirachi (level 60) waits in the last room of the Solaceon Ruins after the credits.
+- Mew, Celebi and Jirachi have new overworld sprites and can be battled again until you catch them.
+- Lugia (Route 220) and Ho-Oh (top floor of the Lost Tower) can be caught at level 70 after the credits. Prof. Oak in Eterna City mentions Lugia once you have caught the three legendary birds, and Ho-Oh once you have caught Raikou, Entei and Suicune. Both have new overworld sprites and come back until you catch them.
+- The two old women at the top of the Lost Tower give their items right away, without Defog.
+- Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 
 ## [0.4.0]
 

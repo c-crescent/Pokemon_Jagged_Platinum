@@ -4,9 +4,8 @@
     {
       "id": "BattleTower_Text_WelcomeToSingleDoubleBattleRooms",
       "en_US": [
-        "Welcome to the Battle Tower!\r",
-        "I am your guide to the Single\n",
-        "and Double Battle Rooms.\r"
+        "Welcome to the Battle Tower’s Single\n",
+        "and Double Battle Rooms!\r"
       ]
     },
     {
@@ -23,25 +22,12 @@
     {
       "id": "BattleTower_Text_ExplainSingleDoubleChallenge",
       "en_US": [
-        "The Battle Tower is a facility for Single\n",
-        "or Double Battle challenges.\r",
-        "Once entered, your challenge lasts\n",
-        "until you lose.\r",
-        "In Single Battle format, you enter with\n",
-        "three Pokémon.\r",
-        "In Double Battle format, you enter with\n",
-        "four Pokémon.\r",
-        "The battles are held in Battle Rooms,\n",
-        "of which there are many in the Tower.\r",
-        "In each of the Battle Rooms, seven\n",
-        "Trainers await your challenge.\r",
-        "If you manage to defeat all seven,\n",
-        "you will earn Battle Points (BP).\r",
-        "If you want to interrupt your\n",
-        "challenge, please save the game.\r",
-        "If you don’t save, you will be\n",
-        "disqualified from your challenge.\r",
-        "Please be aware of that!\r"
+        "Enter with three Pokémon for Single\n",
+        "Battles, or four for Double Battles.\r",
+        "You battle until you lose. Beat all\n",
+        "seven Trainers in a room to earn BP.\r",
+        "Save if you stop partway, or you’ll be\n",
+        "disqualified!\r"
       ]
     },
     {
@@ -92,12 +78,8 @@
     {
       "id": "BattleTower_Text_BeatenTycoonReceivedBP",
       "en_US": [
-        "Congratulations!\n",
-        "You’ve beaten the Tower Tycoon!\r",
-        "We present you with these Battle\n",
-        "Points in recognition of your talent!\r",
-        "{STRVAR_1 3, 0, 0} received\n",
-        "{STRVAR_1 50, 1, 0} BP!\r"
+        "You’ve beaten the Tower Tycoon!\n",
+        "{STRVAR_1 3, 0, 0} received {STRVAR_1 50, 1, 0} BP!\r"
       ]
     },
     {
@@ -114,9 +96,8 @@
     {
       "id": "BattleTower_Text_SaveBeforeEntering",
       "en_US": [
-        "We’ve been waiting for you!\r",
-        "Before entering a Battle Room, your\n",
-        "progress will be saved. Please wait."
+        "We’ve been waiting for you! We must\n",
+        "save before you go in."
       ]
     },
     {
@@ -130,19 +111,15 @@
     {
       "id": "BattleTower_Text_DidntSaveBeforeQuit",
       "en_US": [
-        "Excuse me!\r",
-        "You didn’t save before you quit your\n",
-        "challenge last time.\r",
-        "Because of that, you have been\n",
-        "disqualified from your challenge!\r"
+        "You didn’t save before you quit, so\n",
+        "you’ve been disqualified!\r"
       ]
     },
     {
       "id": "BattleTower_Text_WelcomeToMultiBattleRooms",
       "en_US": [
-        "Welcome to the Battle Tower!\r",
-        "I am your guide to the Multi\n",
-        "Battle Rooms.\r"
+        "Welcome to the Battle Tower’s Multi\n",
+        "Battle Rooms!\r"
       ]
     },
     {
@@ -159,29 +136,13 @@
     {
       "id": "BattleTower_Text_ExplainMultiBattleRoom",
       "en_US": [
-        "The Battle Tower’s Multi Battle Rooms\n",
-        "are for Multi Battles with a partner.\r",
-        "To enter, join another Trainer and\n",
-        "compete with two Pokémon each.\r",
-        "Inside the tower is a room named the\n",
-        "Battle Salon where you can meet other\f",
-        "Trainers.\r",
-        "There, you can find a Trainer to act\n",
-        "as your partner in the Multi Battles.\r",
-        "You can also partner up with a friend\n",
-        "over wireless communications.\r",
-        "Once you have partnered up, you will\n",
-        "be shown to a Multi Battle Room.\r",
-        "In the Multi Battle Room, seven\n",
-        "tag teams await your challenge.\r",
-        "If you manage to defeat all seven\n",
-        "teams, you will earn Battle Points.\r",
-        "If you want to interrupt your\n",
-        "challenge, please save the game.\r",
-        "If you don’t save, you will be\n",
-        "disqualified from your challenge.\r",
-        "Also, if you are on a tag team with\n",
-        "a friend, you may not interrupt your\f",
+        "You and a partner enter two Pokémon\n",
+        "each.\r",
+        "Find a partner in the Battle Salon,\r",
+        "or team up with a friend over wireless.\r",
+        "Beat all seven teams to earn BP. Save\n",
+        "if you stop, or you’ll be disqualified!\r",
+        "With a friend, you can’t interrupt your\n",
         "challenge.\r"
       ]
     },
@@ -203,10 +164,8 @@
     {
       "id": "BattleTower_Text_BecomeLeaderOrJoinGroup",
       "en_US": [
-        "One Trainer should select\n",
-        "“BECOME LEADER.”\r",
-        "The other Trainer must select\n",
-        "“JOIN GROUP.”"
+        "One Trainer picks “BECOME LEADER,” the\n",
+        "other “JOIN GROUP.”"
       ]
     },
     {
@@ -235,31 +194,23 @@
     {
       "id": "BattleTower_Text_BothTrainersChoseThisPokemon",
       "en_US": [
-        "Both Trainers have chosen the\n",
-        "Pokémon {STRVAR_1 0, 0, 0}.\r",
-        "Please confer with the other Trainer\n",
-        "and choose different Pokémon.\r"
+        "You both chose {STRVAR_1 0, 0, 0}. Please\n",
+        "choose different Pokémon.\r"
       ]
     },
     {
       "id": "BattleTower_Text_BothTrainersChoseThesePokemon",
       "en_US": [
-        "Both Trainers have chosen the Pokémon\n",
-        "{STRVAR_1 0, 0, 0} and {STRVAR_1 0, 1, 0}.\r",
-        "Please confer with the other Trainer\n",
-        "and choose different Pokémon.\r"
+        "You both chose {STRVAR_1 0, 0, 0} and\n",
+        "{STRVAR_1 0, 1, 0}.\r",
+        "Please choose different Pokémon.\r"
       ]
-    },
-    {
-      "id": "BattleTower_Text_ShowYouToBattleSalon",
-      "en_US": "I will now show you to the Battle Salon.\r"
     },
     {
       "id": "BattleTower_Text_WelcomeToWiFiBattleRooms",
       "en_US": [
-        "Welcome to the Battle Tower!\r",
-        "I am your guide to the Wi-Fi Battle\n",
-        "Rooms.\r"
+        "Welcome to the Battle Tower’s Wi-Fi\n",
+        "Battle Rooms!\r"
       ]
     },
     {
@@ -272,31 +223,14 @@
     {
       "id": "BattleTower_Text_ExplainWiFiBattleRoom",
       "en_US": [
-        "The Battle Tower’s Wi-Fi Battle Rooms\n",
-        "are places to conduct battles over\f",
-        "Nintendo Wi-Fi Connection.\r",
-        "As a result, you will be battling\n",
-        "Trainers from around the world.\r",
-        "Inside the Battle Tower, there are\n",
-        "many Battle Rooms.\r",
-        "In each of the Battle Rooms, seven\n",
-        "Trainers await your challenge.\r",
-        "If you manage to defeat all seven,\n",
-        "you will earn Battle Points.\r",
-        "Depending on how you do, you may\n",
-        "even become the room’s leader!\r",
-        "Also, the Wi-Fi Battle Rooms are\n",
-        "operated on a ranking system.\r",
-        "Trainers will go up in rank if they\n",
-        "keep winning Wi-Fi Battles.\r",
-        "Contrarily, their rankings could go\n",
-        "down if they lose consistently.\r",
-        "To raise your rank, keep winning,\n",
-        "especially against tougher Trainers.\r",
-        "If you want to interrupt your\n",
-        "challenge, please save the game.\r",
-        "If you don’t save, you will be\n",
-        "disqualified from your challenge.\r"
+        "Here, you battle Trainers from around\n",
+        "the world over Nintendo WFC.\r",
+        "Beat all seven Trainers in a room to\n",
+        "earn BP, and maybe become its leader!\r",
+        "Win to go up in rank. Lose too often,\n",
+        "and you’ll drop.\r",
+        "Save if you stop partway, or you’ll be\n",
+        "disqualified!\r"
       ]
     },
     {
@@ -334,9 +268,8 @@
     {
       "id": "BattleTower_Text_DirectYouToBattleRoom",
       "en_US": [
-        "OK. I’ll direct you to your Battle Room\n",
-        "now.\r",
-        "Are you ready?"
+        "I’ll show you to your Battle Room.\n",
+        "Ready?"
       ]
     },
     {
@@ -361,10 +294,8 @@
     {
       "id": "BattleTower_Text_ConfirmPastLeaderHistory",
       "en_US": [
-        "I’ve downloaded the Rank {STRVAR_1 51, 0, 0} Battle\n",
-        "Room {STRVAR_1 52, 1, 0}’s past leader history.\r",
-        "Please confirm it on the Performance\n",
-        "Monitor next to me."
+        "See the past leaders of Rank {STRVAR_1 51, 0, 0} Battle\n",
+        "Room {STRVAR_1 52, 1, 0} on the Performance Monitor."
       ]
     },
     {
@@ -402,10 +333,8 @@
     {
       "id": "BattleTower_Text_ReceivedBP7WinStreak",
       "en_US": [
-        "For your 7-win streak, we present\n",
-        "you with the BP you have earned!\r",
-        "{STRVAR_1 3, 0, 0} received\n",
-        "{STRVAR_1 50, 1, 0} BP.\r"
+        "Here is the BP you earned! {STRVAR_1 3, 0, 0}\n",
+        "received {STRVAR_1 50, 1, 0} BP.\r"
       ]
     },
     {
@@ -422,10 +351,8 @@
     {
       "id": "BattleTower_Text_AskSendPreviousResults",
       "en_US": [
-        "It’s good to see you back.\r",
-        "Your previous results were not sent\n",
-        "out using Nintendo WFC.\r",
-        "Would you like to send them now?"
+        "Your last results weren’t sent over\n",
+        "Nintendo WFC. Send them now?"
       ]
     },
     {
@@ -469,18 +396,15 @@
     {
       "id": "BattleTower_Text_RibbonsForAchievingRank",
       "en_US": [
-        "Congratulations on achieving Rank {STRVAR_1 51, 0, 0}.\r",
-        "Your winning Pokémon team has won\n",
-        "special Ribbons for this feat!"
+        "You reached Rank {STRVAR_1 51, 0, 0}! Your team won\n",
+        "special Ribbons!"
       ]
     },
     {
       "id": "BattleTower_Text_AwardForConsecutiveWins",
       "en_US": [
-        "Congratulations on achieving {STRVAR_1 52, 0, 0}\n",
-        "consecutive wins!\r",
-        "Your winning Pokémon team has been\n",
-        "given a special award for this feat!"
+        "{STRVAR_1 52, 0, 0} wins in a row! Your team won a\n",
+        "special award!"
       ]
     },
     {
@@ -490,49 +414,36 @@
     {
       "id": "BattleTower_Text_WonRibbonsFor50WinStreak",
       "en_US": [
-        "Congratulations on achieving your\n",
-        "50-win streak.\r",
-        "Your winning Pokémon team has won\n",
-        "special Ribbons for this feat!"
+        "A 50-win streak! Your team won special\n",
+        "Ribbons!"
       ]
     },
     {
       "id": "BattleTower_Text_UsedToLiveInHoenn",
       "en_US": [
-        "Yeah, I used to live in a place\n",
-        "called Hoenn.\r",
-        "There was a place like this back\n",
-        "there, too."
+        "I used to live in Hoenn. They had a\n",
+        "place like this, too."
       ]
     },
     {
       "id": "BattleTower_Text_FullOfSurprises",
       "en_US": [
-        "The Wi-Fi Battle Rooms are full of\n",
-        "surprises.\r",
-        "Can you imagine running into an old\n",
-        "rival who moved far away?\r",
-        "Who knows what cool encounters you’ll\n",
-        "have?"
+        "You might run into an old rival in the\n",
+        "Wi-Fi Battle Rooms!"
       ]
     },
     {
       "id": "BattleTower_Text_ProfileOnTV",
       "en_US": [
-        "They profile you on TV if you set\n",
-        "a good record here.\r",
-        "This is my only chance to regain\n",
-        "my glory as an Idol!"
+        "A good record here gets you on TV.\n",
+        "It’s my chance to shine as an Idol!"
       ]
     },
     {
       "id": "BattleTower_Text_TrainedLittleGuy",
       "en_US": [
-        "I trained my little guy till we\n",
-        "couldn’t take any more.\r",
-        "He’s going to do a 100-win streak\n",
-        "for sure...\r",
-        "Right, PIKACHU?"
+        "My little guy’s going for 100 wins in a\n",
+        "row... Right, PIKACHU?"
       ]
     },
     {
@@ -542,19 +453,15 @@
     {
       "id": "BattleTower_Text_YouLookPowerful",
       "en_US": [
-        "Ooh-la-la!\n",
-        "You look tremendously powerful!\r",
-        "Verily, I shall look forward to\n",
-        "engaging you in a battle."
+        "Ooh-la-la! You look powerful! I look\n",
+        "forward to battling you."
       ]
     },
     {
       "id": "BattleTower_Text_ManyToughTrainers",
       "en_US": [
-        "There are so many tough Trainers\n",
-        "around...\r",
-        "It’s scary, but let’s do our best,\n",
-        "PIKACHU!"
+        "So many tough Trainers! Let’s do our\n",
+        "best, PIKACHU!"
       ]
     },
     {
@@ -564,36 +471,29 @@
     {
       "id": "BattleTower_Text_RibbonsFor50WinStreak",
       "en_US": [
-        "Congratulations on achieving\n",
-        "a 50-win streak!\r",
-        "The Pokémon on your team will be\n",
-        "provided with commemorative Ribbons."
+        "A 50-win streak! Your team gets\n",
+        "commemorative Ribbons!"
       ]
     },
     {
       "id": "BattleTower_Text_RibbonsForAdvancingToRank",
       "en_US": [
-        "Congratulations on advancing to\n",
-        "Rank {STRVAR_1 50, 0, 0}!\r",
-        "The Pokémon on your team will be\n",
-        "provided with commemorative Ribbons."
+        "You reached Rank {STRVAR_1 50, 0, 0}! Your team gets\n",
+        "commemorative Ribbons!"
       ]
     },
     {
       "id": "BattleTower_Text_RibbonsForDefeatingTycoon",
       "en_US": [
-        "Congratulations on defeating\n",
-        "the Tower Tycoon!\r",
-        "The Pokémon on your team will be\n",
-        "provided with commemorative Ribbons."
+        "You beat the Tower Tycoon! Your team\n",
+        "gets commemorative Ribbons!"
       ]
     },
     {
       "id": "BattleTower_Text_CommemorativePrint",
       "en_US": [
-        "Congratulations!\r",
-        "In honor of your victory, we present\n",
-        "you this commemorative print!\r"
+        "Congratulations! Please take this\n",
+        "commemorative print!\r"
       ]
     },
     {
@@ -613,19 +513,15 @@
     {
       "id": "BattleTower_Text_TrophyForWinStreak",
       "en_US": [
-        "Congratulations on achieving your\n",
-        "{STRVAR_1 52, 0, 0}-win streak!\r",
-        "Please accept this trophy for your\n",
-        "fantastic achievement!\r"
+        "A {STRVAR_1 52, 0, 0}-win streak! Please accept this\n",
+        "trophy!\r"
       ]
     },
     {
       "id": "BattleTower_Text_NoRoomForGoods",
       "en_US": [
-        "...Uh-oh... You’ve run out of room\n",
-        "for decoration goods.\r",
-        "Please make room, and come back\n",
-        "for your prize."
+        "You have no room for decorations. Make\n",
+        "room, and come back for your prize."
       ]
     },
     {
@@ -635,257 +531,177 @@
     {
       "id": "BattleTower_Text_Banlist",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
-        "Eggs are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
+        "Eggs are not allowed to enter."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist2",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
-        "Eggs and {STRVAR_1 0, 1, 0} are not allowed\n",
-        "to enter.\r",
-        "Please come see me when you are ready."
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
+        "Eggs and {STRVAR_1 0, 1, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist3",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, and {STRVAR_1 0, 2, 0}\n",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist4",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
-        "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
-        "and {STRVAR_1 0, 3, 0} are not allowed.\r",
-        "Please come see me when you are ready."
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
+        "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0}, and\n",
+        "{STRVAR_1 0, 3, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist5",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
-        "{STRVAR_1 0, 3, 0}, and {STRVAR_1 0, 4, 0}\f",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 3, 0}, and {STRVAR_1 0, 4, 0}\r",
+        "are not allowed to enter."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist6",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
-        "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, and\f",
-        "{STRVAR_1 0, 5, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0}, and\r",
+        "{STRVAR_1 0, 5, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist7",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
-        "{STRVAR_1 0, 5, 0}, and {STRVAR_1 0, 6, 0} \n",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 5, 0}, and {STRVAR_1 0, 6, 0} are not\n",
+        "allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist8",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0}, and\n",
-        "{STRVAR_1 0, 7, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 7, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist9",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
-        "{STRVAR_1 0, 7, 0}, and {STRVAR_1 0, 8, 0}\f",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 7, 0}, and {STRVAR_1 0, 8, 0}\r",
+        "are not allowed to enter."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist10",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
-        "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0}, and\f",
-        "{STRVAR_1 0, 9, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0}, and\r",
+        "{STRVAR_1 0, 9, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist11",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
         "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\r",
-        "{STRVAR_1 0, 9, 0}, and {STRVAR_1 0, 10, 0}\n",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 9, 0}, and {STRVAR_1 0, 10, 0} are not\n",
+        "allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist12",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
         "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\r",
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0}, and\n",
-        "{STRVAR_1 0, 11, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 11, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist13",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
         "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\r",
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0},\n",
-        "{STRVAR_1 0, 11, 0}, and {STRVAR_1 0, 12, 0}\f",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 11, 0}, and {STRVAR_1 0, 12, 0}\r",
+        "are not allowed to enter."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist14",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
         "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\r",
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0},\n",
-        "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0}, and\f",
-        "{STRVAR_1 0, 13, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0}, and\r",
+        "{STRVAR_1 0, 13, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist15",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
         "{STRVAR_1 0, 7, 0}, {STRVAR_1 0, 8, 0},\r",
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0},\n",
         "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0},\r",
-        "{STRVAR_1 0, 13, 0}, and {STRVAR_1 0, 14, 0}\n",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 13, 0}, and {STRVAR_1 0, 14, 0} are not\n",
+        "allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist16",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
@@ -893,19 +709,14 @@
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0},\n",
         "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0},\r",
         "{STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0}, and\n",
-        "{STRVAR_1 0, 15, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 15, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist17",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
@@ -913,20 +724,15 @@
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0},\n",
         "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0},\r",
         "{STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\n",
-        "{STRVAR_1 0, 15, 0}, and {STRVAR_1 0, 16, 0}\f",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 15, 0}, and {STRVAR_1 0, 16, 0}\r",
+        "are not allowed to enter."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist18",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
@@ -934,20 +740,15 @@
         "{STRVAR_1 0, 9, 0}, {STRVAR_1 0, 10, 0},\n",
         "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0},\r",
         "{STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\n",
-        "{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0}, and\f",
-        "{STRVAR_1 0, 17, 0} are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0}, and\r",
+        "{STRVAR_1 0, 17, 0} are not allowed."
       ]
     },
     {
       "id": "BattleTower_Text_Banlist19",
       "en_US": [
-        "Excuse me!\r",
-        "You don’t have {STRVAR_1 50, 0, 0} eligible Pokémon.\r",
-        "You must have {STRVAR_1 50, 0, 0} different Pokémon\n",
-        "to enter.\r",
-        "They also must be holding different\n",
-        "kinds of items.\r",
+        "You need {STRVAR_1 50, 0, 0} different Pokémon holding\n",
+        "different items.\r",
         "Eggs, {STRVAR_1 0, 1, 0}, {STRVAR_1 0, 2, 0},\n",
         "{STRVAR_1 0, 3, 0}, {STRVAR_1 0, 4, 0},\r",
         "{STRVAR_1 0, 5, 0}, {STRVAR_1 0, 6, 0},\n",
@@ -956,9 +757,8 @@
         "{STRVAR_1 0, 11, 0}, {STRVAR_1 0, 12, 0},\r",
         "{STRVAR_1 0, 13, 0}, {STRVAR_1 0, 14, 0},\n",
         "{STRVAR_1 0, 15, 0}, {STRVAR_1 0, 16, 0},\r",
-        "{STRVAR_1 0, 17, 0}, and {STRVAR_1 0, 18, 0}\n",
-        "are not allowed to enter.\r",
-        "Please come see me when you are ready."
+        "{STRVAR_1 0, 17, 0}, and {STRVAR_1 0, 18, 0} are not\n",
+        "allowed."
       ]
     },
     {
@@ -989,15 +789,8 @@
     {
       "id": "BattleTower_Text_JudgeExplanation",
       "en_US": [
-        "You can call me the Judge.\r",
-        "Heheh, it’s actually not my real name,\n",
-        "but that’s what everyone calls me.\r",
-        "It’s because of this weird power I\n",
-        "have. It’s a gift, really.\r",
-        "I can discern, judge you can say, the\n",
-        "overall potential of individual Pokémon.\r",
-        "If you’d like, I could judge the\n",
-        "intriguing potential of your Pokémon.\r"
+        "They call me the Judge. I can judge the\n",
+        "potential of your Pokémon. Want me to?\r"
       ]
     },
     {
@@ -1024,37 +817,29 @@
     {
       "id": "BattleTower_Text_DecentPotential",
       "en_US": [
-        "I see, I see...\r",
         "This Pokémon’s potential is decent all\n",
-        "around.\r",
-        "That’s my judgment, and it’s final.\r"
+        "around.\r"
       ]
     },
     {
       "id": "BattleTower_Text_AboveAveragePotential",
       "en_US": [
-        "I see, I see...\r",
         "This Pokémon’s potential is above\n",
-        "average overall.\r",
-        "That’s my judgment, and it’s final.\r"
+        "average overall.\r"
       ]
     },
     {
       "id": "BattleTower_Text_RelativelySuperiorPotential",
       "en_US": [
-        "I see, I see...\r",
         "This Pokémon has relatively superior\n",
-        "potential overall.\r",
-        "That’s my judgment, and it’s final.\r"
+        "potential overall.\r"
       ]
     },
     {
       "id": "BattleTower_Text_OutstandingPotential",
       "en_US": [
-        "I see, I see...\r",
         "This Pokémon has outstanding potential\n",
-        "overall.\r",
-        "That’s my judgment, and it’s final.\r"
+        "overall.\r"
       ]
     },
     {

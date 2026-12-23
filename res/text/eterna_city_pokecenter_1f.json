@@ -4,29 +4,20 @@
     {
       "id": "EternaCityPokecenter1F_Text_FaintMeansNoPowerToBattle",
       "en_US": [
-        "When a Pokémon faints, it just means\n",
-        "it doesn’t have the power to battle.\r",
-        "But it can still use hidden moves\n",
-        "outside of battle!"
+        "A fainted Pokémon can still use hidden\n",
+        "moves outside of battle!"
       ]
     },
     {
       "id": "EternaCityPokecenter1F_Text_TeamGalacticTookMyPokemon",
       "en_US": [
-        "Team Galactic took my Pokémon away.\n",
-        "They took other people’s, too.\r",
-        "Something should be done, but Team\n",
-        "Galactic creeps everyone out...\r",
-        "What are they doing to my Pokémon?"
+        "Team Galactic took our Pokémon! What\n",
+        "are they doing to them?"
       ]
     },
     {
       "id": "EternaCityPokecenter1F_Text_IGotMyPokemonBack",
-      "en_US": [
-        "I got my Pokémon back!\r",
-        "I’m so happy, I feel like riding my Bike\n",
-        "down Cycling Road together with it!"
-      ]
+      "en_US": "I got my Pokémon back! I’m so happy!"
     },
     {
       "id": "EternaCityPokecenter1F_Text_BunearyBunbun",
@@ -35,10 +26,8 @@
     {
       "id": "EternaCityPokecenter1F_Text_ShowHowClosePokemonFeel",
       "en_US": [
-        "Hi, you cute little Trainer!\n",
-        "What kinds of Pokémon are with you?\r",
-        "This Pokétch app will show how\n",
-        "close your Pokémon feel to you.\r"
+        "Hi! This Pokétch app shows how close\n",
+        "your Pokémon feel to you.\r"
       ]
     },
     {
@@ -51,9 +40,8 @@
     {
       "id": "EternaCityPokecenter1F_Text_OhYourPokemon",
       "en_US": [
-        "Hi, you cute little Trainer!\n",
-        "What kinds of Pokémon are with you?\r",
-        "Oh, your {STRVAR_1 0, 0, 0}...\r"
+        "Hi, you cute little Trainer! Oh, your\n",
+        "{STRVAR_1 0, 0, 0}...\r"
       ]
     },
     {
@@ -80,10 +68,8 @@
     {
       "id": "EternaCityPokecenter1F_Text_OliNotEnoughPokemon_Unused",
       "en_US": [
-        "Two Pokémon!\n",
-        "That’s what we need.\r",
-        "We’re looking for a Trainer who’s\n",
-        "traveling with at least two Pokémon."
+        "We’re looking for a Trainer with at\n",
+        "least two Pokémon."
       ]
     },
     {
@@ -110,19 +96,15 @@
     {
       "id": "EternaCityPokecenter1F_Text_OliPostBattle_Unused",
       "en_US": [
-        "Whee!\n",
-        "Wasn’t that battle smoking hot?\r",
-        "You should make a Battle Video of it and\n",
-        "share it with the world!"
+        "Whee! Make a Battle Video of that\n",
+        "smoking hot battle!"
       ]
     },
     {
       "id": "EternaCityPokecenter1F_Text_RoxyNotEnoughPokemon_Unused",
       "en_US": [
-        "Oh, dear!\n",
-        "You only have one Pokémon with you?\r",
-        "That’s very commendable, but we can’t\n",
-        "battle with you that way."
+        "Oh, dear! You need two Pokémon to\n",
+        "battle us."
       ]
     },
     {
@@ -148,11 +130,7 @@
     },
     {
       "id": "EternaCityPokecenter1F_Text_RoxyPostBattle_Unused",
-      "en_US": [
-        "That was a good match.\r",
-        "It adds flair and drama when many\n",
-        "eager Pokémon get involved."
-      ]
+      "en_US": "That was a good match."
     }
   ]
 }

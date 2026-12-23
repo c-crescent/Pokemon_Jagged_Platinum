@@ -10,12 +10,45 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CHIMCHAR",
+            "species": "SPECIES_TRAPINCH",
             "form": 0,
-            "level": 22,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 26,
+            "item": "ITEM_SOFT_SAND",
+            "moves": [
+                "MOVE_EARTHQUAKE",
+                "MOVE_CRUNCH",
+                "MOVE_ROCK_SLIDE",
+                "MOVE_QUICK_ATTACK"
+            ],
+            "iv_scale": 58,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_CHARMELEON",
+            "form": 0,
+            "level": 26,
+            "item": "ITEM_CHARCOAL",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_DRAGON_CLAW",
+                "MOVE_SHADOW_CLAW",
+                "MOVE_WILL_O_WISP"
+            ],
+            "iv_scale": 58,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MONFERNO",
+            "form": 0,
+            "level": 27,
+            "item": "ITEM_ORAN_BERRY",
+            "moves": [
+                "MOVE_FLAMETHROWER",
+                "MOVE_MACH_PUNCH",
+                "MOVE_BRICK_BREAK",
+                "MOVE_U_TURN"
+            ],
+            "iv_scale": 58,
             "ball_seal": 0
         }
     ],
@@ -37,9 +70,8 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "Dig for Fossils in the Underground.\r",
-                "The mining museum might be able to\n",
-                "bring back the ancient Pokémon!\n"
+                "Dig up Fossils underground! The\n",
+                "Oreburgh museum may revive them!\n"
             ]
         },
         {

@@ -3,21 +3,38 @@
     "class": "TRAINER_CLASS_LASS",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_DUSKULL",
+            "form": 0,
+            "level": 29,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WILL_O_WISP",
+                "MOVE_SHADOW_BALL",
+                "MOVE_PAIN_SPLIT",
+                "MOVE_ICE_BEAM"
+            ],
+            "iv_scale": 161,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_MISDREAVUS",
             "form": 0,
-            "level": 23,
-            "item": null,
+            "level": 30,
+            "item": "ITEM_SPELL_TAG",
             "moves": [
-                "MOVE_PAIN_SPLIT",
-                "MOVE_PSYBEAM",
-                "MOVE_CONFUSE_RAY"
+                "MOVE_SHADOW_BALL",
+                "MOVE_THUNDERBOLT",
+                "MOVE_WILL_O_WISP",
+                "MOVE_CALM_MIND"
             ],
-            "iv_scale": 10,
+            "iv_scale": 176,
             "ball_seal": 0
         }
     ],

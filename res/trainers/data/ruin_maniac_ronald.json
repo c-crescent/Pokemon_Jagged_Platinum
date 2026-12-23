@@ -10,12 +10,31 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SHIELDON",
+            "species": "SPECIES_BASTIODON",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_METAL_BURST",
+                "MOVE_IRON_HEAD",
+                "MOVE_ROAR"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RELICANTH",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_STONE_EDGE",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         }
     ],
@@ -37,19 +56,15 @@
         {
             "type": "TRMSG_POST_BATTLE",
             "en_US": [
-                "There are mysteries waiting for me\n",
-                "to investigate around the world.\r",
-                "This is no time to be feeling sorry\n",
-                "for myself.\n"
+                "With mysteries around the world, I’ve\n",
+                "no time for self-pity.\n"
             ]
         },
         {
             "type": "TRMSG_REMATCH",
             "en_US": [
-                "There’s an endless supply of\n",
-                "mysteries around the world.\r",
-                "Running into you here just happens\n",
-                "to be one such mystery!\r"
+                "The world is full of mysteries. Meeting\n",
+                "you is one!\r"
             ]
         }
     ]

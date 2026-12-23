@@ -1155,38 +1155,47 @@ Battleground_SetFlagDefeatedTrainer:
     CallIfEq VAR_MAP_LOCAL_0x01, OBJ_EVENT_GFX_MARLEY, Battleground_SetFlagDefeatedMarley
     CallIfEq VAR_MAP_LOCAL_0x01, OBJ_EVENT_GFX_BUCK, Battleground_SetFlagDefeatedBuck
     CallIfEq VAR_MAP_LOCAL_0x01, OBJ_EVENT_GFX_MIRA, Battleground_SetFlagDefeatedMira
+    CallCommonScript CommonScript_CheckBeatAllGymLeaderRematches
     Return
 
 Battleground_SetFlagDefeatedRoark:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_ROARK
+    SetTrainerFlag TRAINER_LEADER_ROARK_REMATCH
     Return
 
 Battleground_SetFlagDefeatedGardenia:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_GARDENIA
+    SetTrainerFlag TRAINER_LEADER_GARDENIA_REMATCH
     Return
 
 Battleground_SetFlagDefeatedWake:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_CRASHER_WAKE
+    SetTrainerFlag TRAINER_LEADER_WAKE_REMATCH
     Return
 
 Battleground_SetFlagDefeatedMaylene:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_MAYLENE
+    SetTrainerFlag TRAINER_LEADER_MAYLENE_REMATCH
     Return
 
 Battleground_SetFlagDefeatedFantina:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_FANTINA
+    SetTrainerFlag TRAINER_LEADER_FANTINA_REMATCH
     Return
 
 Battleground_SetFlagDefeatedCandice:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_CANDICE
+    SetTrainerFlag TRAINER_LEADER_CANDICE_REMATCH
     Return
 
 Battleground_SetFlagDefeatedByron:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_BYRON
+    SetTrainerFlag TRAINER_LEADER_BYRON_REMATCH
     Return
 
 Battleground_SetFlagDefeatedVolkner:
     SetFlag FLAG_DAILY_DEFEATED_BATTLEGROUND_VOLKNER
+    SetTrainerFlag TRAINER_LEADER_VOLKNER_REMATCH
     Return
 
 Battleground_SetFlagDefeatedCheryl:

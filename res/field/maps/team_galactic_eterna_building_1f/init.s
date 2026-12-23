@@ -1,7 +1,7 @@
 #include "macros/scrcmd.inc"
 
 
-    InitScriptEntry_OnTransition 7
+    InitScriptEntry_OnTransition 6
     InitScriptEntry_OnFrameTable InitScriptFrameTable
     InitScriptEntryEnd
 

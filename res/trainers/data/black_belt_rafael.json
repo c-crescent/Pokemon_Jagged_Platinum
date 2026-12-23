@@ -4,33 +4,51 @@
     "items": [],
     "ai_flags": [
         "AI_FLAG_BASIC",
-        "AI_FLAG_PRIORITIZE_EXTREMES"
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_CROAGUNK",
+            "species": "SPECIES_HITMONTOP",
             "form": 0,
-            "level": 26,
-            "item": null,
+            "level": 35,
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_SWAGGER",
-                "MOVE_REVENGE",
-                "MOVE_FAINT_ATTACK"
+                "MOVE_FAKE_OUT",
+                "MOVE_TRIPLE_KICK",
+                "MOVE_STONE_EDGE",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 40,
+            "iv_scale": 178,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_HITMONLEE",
             "form": 0,
-            "level": 26,
-            "item": null,
+            "level": 35,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_KARATE_CHOP",
-                "MOVE_FORESIGHT"
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_STONE_EDGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_SUCKER_PUNCH"
             ],
-            "iv_scale": 40,
+            "iv_scale": 186,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HITMONCHAN",
+            "form": 0,
+            "level": 35,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_FIRE_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULLET_PUNCH"
+            ],
+            "iv_scale": 185,
             "ball_seal": 0
         }
     ],
@@ -38,9 +56,8 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for hope with my\n",
-                "fist! Hiyah, hoooooooooooooope!\r"
+                "We’re the Karate Quads! I strike for\n",
+                "hope! Hiyah, hoooooope!\r"
             ]
         },
         {

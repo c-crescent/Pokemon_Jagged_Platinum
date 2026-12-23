@@ -16,17 +16,17 @@ PokemonLeagueFlintRoom_Flint:
     CallIfUnset FLAG_GAME_COMPLETED, PokemonLeagueFlintRoom_FlintIntro
     CallIfSet FLAG_GAME_COMPLETED, PokemonLeagueFlintRoom_FlintGameCompletedIntro
     CloseMessage
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueFlintRoom_StartFlintBattle
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueFlintRoom_StartFlintRematchBattle
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueFlintRoom_StartFlintBattle
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueFlintRoom_StartFlintRematchBattle
     CheckWonBattle VAR_RESULT
     GoToIfEq VAR_RESULT, FALSE, PokemonLeagueFlintRoom_BlackOut
     SetFlag FLAG_DEFEATED_FLINT
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueFlintRoom_SetTrainerFlagFlint
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueFlintRoom_SetTrainerFlagRematchFlint
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueFlintRoom_SetTrainerFlagFlint
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueFlintRoom_SetTrainerFlagRematchFlint
     PlaySE SEQ_SE_DP_KI_GASYAN_sseq
     RemoveObject LOCALID_EXIT_DOOR
-    CallIfUnset FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueFlintRoom_CreateJournalEventDefeatedFlint
-    CallIfSet FLAG_ARRESTED_CHARON_STARK_MOUNTAIN, PokemonLeagueFlintRoom_CreateJournalEventDefeatedRematchFlint
+    CallIfUnset FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueFlintRoom_CreateJournalEventDefeatedFlint
+    CallIfSet FLAG_BEAT_ALL_GYM_LEADER_REMATCHES, PokemonLeagueFlintRoom_CreateJournalEventDefeatedRematchFlint
     CallIfUnset FLAG_GAME_COMPLETED, PokemonLeagueFlintRoom_FlintDefeat
     CallIfSet FLAG_GAME_COMPLETED, PokemonLeagueFlintRoom_FlintGameCompletedDefeat
     WaitButton

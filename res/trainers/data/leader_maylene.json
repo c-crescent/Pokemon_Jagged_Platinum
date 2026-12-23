@@ -10,45 +10,87 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MEDITITE",
+            "species": "SPECIES_GRANBULL",
             "form": 0,
-            "level": 28,
-            "item": "ITEM_NONE",
+            "level": 39,
+            "item": "ITEM_LUM_BERRY",
             "moves": [
-                "MOVE_DRAIN_PUNCH",
-                "MOVE_CONFUSION",
-                "MOVE_ROCK_TOMB",
-                "MOVE_FAKE_OUT"
+                "MOVE_THUNDER_WAVE",
+                "MOVE_CLOSE_COMBAT",
+                "MOVE_CRUNCH",
+                "MOVE_ICE_PUNCH"
             ],
-            "iv_scale": 200,
+            "iv_scale": 243,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_MACHOKE",
+            "species": "SPECIES_MEDICHAM",
             "form": 0,
-            "level": 29,
-            "item": "ITEM_NONE",
+            "level": 39,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_KARATE_CHOP",
-                "MOVE_ROCK_TOMB",
-                "MOVE_STRENGTH",
-                "MOVE_FOCUS_ENERGY"
+                "MOVE_FAKE_OUT",
+                "MOVE_HI_JUMP_KICK",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_THUNDER_PUNCH"
             ],
-            "iv_scale": 200,
+            "iv_scale": 238,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_HITMONCHAN",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_DRAIN_PUNCH",
+                "MOVE_ICE_PUNCH",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_MACH_PUNCH"
+            ],
+            "iv_scale": 238,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_POLIWRATH",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_WATERFALL",
+                "MOVE_BRICK_BREAK",
+                "MOVE_ICE_PUNCH",
+                "MOVE_BULK_UP"
+            ],
+            "iv_scale": 243,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_BLAZIKEN",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_EXPERT_BELT",
+            "moves": [
+                "MOVE_BLAZE_KICK",
+                "MOVE_SUPERPOWER",
+                "MOVE_THUNDER_PUNCH",
+                "MOVE_SHADOW_CLAW"
+            ],
+            "iv_scale": 237,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_LUCARIO",
             "form": 0,
-            "level": 32,
-            "item": "ITEM_NONE",
+            "level": 39,
+            "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_DRAIN_PUNCH",
-                "MOVE_FORCE_PALM",
-                "MOVE_METAL_CLAW",
-                "MOVE_BONE_RUSH"
+                "MOVE_SWORDS_DANCE",
+                "MOVE_CROSS_CHOP",
+                "MOVE_CRUNCH",
+                "MOVE_EXTREME_SPEED"
             ],
-            "iv_scale": 200,
+            "iv_scale": 242,
             "ball_seal": 0
         }
     ],

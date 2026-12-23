@@ -3,36 +3,66 @@
     "class": "TRAINER_CLASS_DOUBLE_TEAM",
     "items": [],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
+        "AI_FLAG_EXPERT"
     ],
     "double_battle": true,
     "party": [
         {
-            "species": "SPECIES_LUMINEON",
+            "species": "SPECIES_NINETALES",
             "form": 0,
-            "level": 50,
-            "item": null,
+            "level": 68,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_WATER_PULSE",
-                "MOVE_AQUA_RING",
-                "MOVE_CAPTIVATE",
-                "MOVE_SILVER_WIND"
+                "MOVE_HEAT_WAVE",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_WILL_O_WISP",
+                "MOVE_PROTECT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 172,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_VICTREEBEL",
+            "form": 0,
+            "level": 68,
+            "item": "ITEM_LIFE_ORB",
+            "moves": [
+                "MOVE_SLEEP_POWDER",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_SLUDGE_BOMB",
+                "MOVE_PROTECT"
+            ],
+            "iv_scale": 178,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_MEDICHAM",
+            "form": 0,
+            "level": 68,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_FAKE_OUT",
+                "MOVE_HI_JUMP_KICK",
+                "MOVE_ZEN_HEADBUTT",
+                "MOVE_ICE_PUNCH"
+            ],
+            "iv_scale": 172,
             "ball_seal": 0
         },
         {
             "species": "SPECIES_RAPIDASH",
             "form": 0,
-            "level": 50,
-            "item": null,
+            "level": 68,
+            "item": "ITEM_CHARCOAL",
             "moves": [
-                "MOVE_FIRE_BLAST",
-                "MOVE_STOMP",
-                "MOVE_QUICK_ATTACK",
-                "MOVE_IRON_TAIL"
+                "MOVE_FLARE_BLITZ",
+                "MOVE_MEGAHORN",
+                "MOVE_WILL_O_WISP",
+                "MOVE_PROTECT"
             ],
-            "iv_scale": 0,
+            "iv_scale": 173,
             "ball_seal": 0
         }
     ],
@@ -54,9 +84,8 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
             "en_US": [
-                "Pat: The combination of you and\n",
-                "your awesome Pokémon...\r",
-                "It’s the ultimate tag team!\n"
+                "Pat: You and your Pokémon are the\n",
+                "ultimate tag team!\n"
             ]
         },
         {
@@ -69,9 +98,8 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Jo: We form a combination that’s\n",
-                "in perfect sync!\r",
-                "How do you expect to counter that?\r"
+                "Jo: We’re in perfect sync! Can you\n",
+                "counter that?\r"
             ]
         },
         {
@@ -84,19 +112,15 @@
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",
             "en_US": [
-                "Jo: Yup, the way you battle is\n",
-                "fantastic!\r",
-                "You should try to take the Elite Four\n",
-                "right now--not later!\n"
+                "Jo: You’re fantastic! Go and take on\n",
+                "the Elite Four!\n"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_NOT_ENOUGH_POKEMON_2",
             "en_US": [
-                "Jo: We want to have a battle\n",
-                "without an advantage.\r",
-                "Please come back when you have\n",
-                "at least two Pokémon!\n"
+                "Jo: To be fair, come back with at least\n",
+                "two Pokémon!\n"
             ]
         }
     ]

@@ -4,34 +4,29 @@
     {
       "id": "PokemonLeagueHallOfFame_Text_BeenAWhileSinceIEnteredThisRoom",
       "en_US": [
-        "Rowan: It’s been a long while since\n",
-        "I last entered this room...\r"
+        "Rowan: It’s been a long while since I\n",
+        "last entered this room...\r"
       ]
     },
     {
       "id": "PokemonLeagueHallOfFame_Text_AlwaysStraighterThanUsual",
       "en_US": [
-        "Rowan: No matter how many times\n",
-        "I come here, I always find myself\f",
-        "standing up straighter than usual.\r"
+        "Rowan: I always stand up straighter\n",
+        "in here.\r"
       ]
     },
     {
       "id": "PokemonLeagueHallOfFame_Text_LastTimeWasLongTimeAgo",
       "en_US": [
-        "Cynthia: If your last time here was\n",
-        "when I became Champion, then yes,\f",
-        "that would be quite a long time ago.\r"
+        "Cynthia: Not since I became Champion,\n",
+        "Professor.\r"
       ]
     },
     {
       "id": "PokemonLeagueHallOfFame_Text_LegacyToPokemonAndTrainers",
       "en_US": [
-        "Cynthia: It’s a natural reaction,\n",
-        "Professor.\r",
-        "This room is a legacy to the hopes,\n",
-        "dreams, and struggles of Pokémon\f",
-        "and their Trainers to excel.\r"
+        "Cynthia: This room honors the dreams\n",
+        "of Pokémon and Trainers.\r"
       ]
     },
     {
@@ -51,17 +46,10 @@
     {
       "id": "PokemonLeagueHallOfFame_Text_RecordYourNameAndPokemon",
       "en_US": [
-        "Your names will be recorded for\n",
-        "posterity here.\r",
-        "What you are leaving are the memories\n",
-        "of your adventure so far.\r",
-        "It’s time to record your names.\n",
-        "You and your Pokémon.\r",
-        "Remember, your Pokémon are partners\n",
-        "that grew with you through\f",
-        "many challenging battles.\r",
-        "This machine will make a permanent\n",
-        "record of your achievement.\r"
+        "This machine will record you and your\n",
+        "Pokémon\r",
+        "as partners who overcame every\n",
+        "battle together.\r"
       ]
     }
   ]

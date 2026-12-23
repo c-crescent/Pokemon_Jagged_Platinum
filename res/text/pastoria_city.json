@@ -4,111 +4,71 @@
     {
       "id": "PastoriaCity_Text_PackageHasntArrived",
       "en_US": [
-        "Grr... The package hasn’t arrived\n",
-        "from the Veilstone warehouse yet...\r",
-        "I have to wait here until then?\n",
-        "I’m going batty from this wait...\r",
-        "Oh, man, I wish I could do something\n",
-        "that involved lots of explosives!\r",
-        "Yup, this is going to be a smashing\n",
-        "job for Team Galactic..."
+        "Grr... The package from Veilstone isn’t\n",
+        "here yet...\r",
+        "I want to set off some explosives!"
       ]
     },
     {
       "id": "PastoriaCity_Text_WhereShouldISetItOff",
       "en_US": [
-        "Grr...\n",
-        "This is so annoying...\r",
-        "What is it, you? Oh, some kid with\n",
-        "only three Gym Badges.\r",
-        "Little rascals like you should know\n",
-        "to stay out of Team Galactic’s way!\r",
-        "...Now, this package from Veilstone...\n",
-        "Where should I set it off...?\r",
-        "Yup, this is going to be a smashing\n",
-        "job for Team Galactic..."
+        "Grr... Stay out of Team Galactic’s way,\n",
+        "kid!\r",
+        "Now, where should I set off this\n",
+        "package from Veilstone...?"
       ]
     },
     {
       "id": "PastoriaCity_Text_IllTestYouUnused",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Whoops!\r",
-        "Hehehe! I’m not always going to plow\n",
-        "into you every time we meet!\r",
-        "So how’s it going, {STRVAR_1 3, 1, 0}?\n",
-        "Buffing up your Pokémon, eh?\r",
-        "I’ll test you and your Pokémon out\n",
-        "to see how buff and tough you are!\r"
+        "{STRVAR_1 3, 0, 0}: Whoops! Hey, {STRVAR_1 3, 1, 0}!\n",
+        "Let’s see how tough you are!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_YouDidGetTougherUnused",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Heh, yeah, maybe you\n",
-        "did get a bit tougher since last time.\r",
-        "That even shocked me a bit, so yeah,\n",
-        "I got beat ’cause I was careless.\r",
-        "So, hey, what was that Team Galactic\n",
-        "guy all freaking out about?\r",
-        "I don’t know what he’s up to, but\n",
-        "you should chase him down!\r",
-        "If you’re not a Pokémon, and you run\n",
-        "like that... You’re a bad guy.\r",
-        "All right, {STRVAR_1 3, 1, 0}!\n",
-        "Next time, I’m not holding back!\r"
+        "{STRVAR_1 3, 0, 0}: OK, you got tougher. I was\n",
+        "careless!\r",
+        "That Team Galactic guy is up to\n",
+        "something. Chase him!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_MrWakeWentToVeilstone",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Oh, hey, {STRVAR_1 3, 1, 0}.\n",
-        "You’re out of luck, though.\r",
-        "The Gym Leader, Crasher Wake, I mean\n",
-        "Mr. Wake’s gone off to Veilstone.\r",
-        "They said he had a practice match with\n",
-        "Veilstone’s Gym Leader Maylene.\r",
-        "Sheesh!\n",
-        "I ended up missing him completely!"
+        "{STRVAR_1 3, 0, 0}: Crasher Wake’s gone to\n",
+        "Veilstone to train with Maylene."
       ]
     },
     {
       "id": "PastoriaCity_Text_IllTestYou",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Whoops!\r",
-        "Hehehe! I’m not always going to plow\n",
-        "into you every time we meet!\r",
-        "So how’s it going, {STRVAR_1 3, 1, 0}?\n",
-        "Buffing up your Pokémon, eh?\r",
-        "I’ll test you and your Pokémon out\n",
-        "to see how buff and tough you are!\r"
+        "{STRVAR_1 3, 0, 0}: Whoops! Hey, {STRVAR_1 3, 1, 0}!\n",
+        "Let’s see how tough you are!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_YouDidGetTougher",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Heh, yeah, maybe you\n",
-        "did get a bit tougher since last time.\r",
-        "That even shocked me a bit, so yeah,\n",
-        "I got beat ’cause I was careless.\r",
+        "{STRVAR_1 3, 0, 0}: OK, you got tougher. I was\n",
+        "careless!\r",
         "Oh, yeah, I joined Mr. Wake as an\n",
-        "apprentice!\r",
-        "Like, I want my own theme song!\r"
+        "apprentice!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_YouGotTheGymBadge",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Oh, hey!\n",
-        "You got the Gym Badge here, huh?\r",
-        "What’d I tell you? Mr. Wake--I mean,\n",
-        "the master--is pretty awesome, hey?\r"
+        "{STRVAR_1 3, 0, 0}: You got the Gym Badge! My\n",
+        "master is awesome, hey?\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_WhatsThisRacket",
       "en_US": [
-        "Wake: What’s this racket, then?\n",
-        "Oh, it’s you two.\r"
+        "Wake: What’s this racket? Oh, it’s you\n",
+        "two.\r"
       ]
     },
     {
@@ -118,38 +78,23 @@
     {
       "id": "PastoriaCity_Text_ListenKid",
       "en_US": [
-        "Wake: ...Listen, kid.\n",
-        "I know your father. I won’t deny that.\r",
-        "But I don’t recall ever taking you on\n",
-        "as an apprentice. Not in the least.\r"
-      ]
-    },
-    {
-      "id": "PastoriaCity_Text_YouDontNeedMe",
-      "en_US": [
-        "Besides, you two don’t need me.\r",
-        "You can become strong on your own\n",
-        "without being my apprentice.\r"
+        "Wake: Listen, kid. I never took you on\n",
+        "as an apprentice.\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_TheresTroubleBrewing",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: It doesn’t matter.\n",
-        "I made you my master! I decided!\r",
-        "But forget that!\n",
-        "There’s trouble brewing!\r",
-        "There’s a Team Galactic goon in front \n",
-        "of the Observatory Gate.\r",
-        "He said something about using a bomb!\r"
+        "{STRVAR_1 3, 0, 0}: Forget that! A Galactic\n",
+        "goon’s at the Observatory Gate!\r",
+        "He said something about a bomb!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_NoOneMessesWithPastoria",
       "en_US": [
-        "Wake: WHAAAAT?!\r",
-        "No one messes with Pastoria!\n",
-        "Not on my watch!\r"
+        "Wake: WHAAAAT?! No one messes with\n",
+        "Pastoria!\r"
       ]
     },
     {
@@ -176,9 +121,8 @@
     {
       "id": "PastoriaCity_Text_DontForgetImHere",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey!\r",
-        "What am I, chopped liver?\n",
-        "Don’t forget I’m here, too!\r"
+        "{STRVAR_1 3, 0, 0}: Hey! Don’t forget I’m here,\n",
+        "too!\r"
       ]
     },
     {
@@ -195,24 +139,15 @@
     },
     {
       "id": "PastoriaCity_Text_WhatveYouDone",
-      "en_US": [
-        "Wake: YOU!\n",
-        "What’ve you done?!\r"
-      ]
+      "en_US": "Wake: YOU! What’ve you done?!\r"
     },
     {
       "id": "PastoriaCity_Text_IPushedTheButton",
       "en_US": [
-        "Grunt: What’ve I done, you’re asking?\n",
-        "Well, technically speaking, it wasn’t me.\r",
-        "The package that arrived, see, that\n",
-        "was a bomb, named the Galactic Bomb.\r",
-        "Me, I was told to push the button.\n",
-        "So I did. Like, “Poink!”\r",
-        "Oh, that’s right! Mustn’t forget!\n",
-        "The test results need reporting!\r",
-        "Cheerio, then!\n",
-        "You daft codger, your mask’s absurd!\r"
+        "Grunt: I just pushed the Galactic\n",
+        "Bomb’s button. “Poink!”\r",
+        "I must report the results! Cheerio,\n",
+        "you daft codger!\r"
       ]
     },
     {
@@ -222,49 +157,36 @@
     {
       "id": "PastoriaCity_Text_DoNotFollowMe",
       "en_US": [
-        "You two! Do NOT follow me!\n",
-        "Don’t let anyone else in, either!\r",
-        "There’d be big trouble if there’s any\n",
-        "of that bomb left!\r"
+        "You two! Do NOT follow me! There may be\n",
+        "more bombs!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_GoAfterThatGoon",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: Hey! {STRVAR_1 3, 1, 0}!\n",
-        "You go after that Galactic goon!\r",
-        "I’m staying here like Master said!\n",
-        "Gotta keep others from going in!\r",
-        "Don’t let that Galactic guy get away!"
+        "{STRVAR_1 3, 0, 0}: {STRVAR_1 3, 1, 0}! Go after that\n",
+        "Galactic goon! I’ll guard the gate!"
       ]
     },
     {
       "id": "PastoriaCity_Text_WhyArentYouGone",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: What’s the matter?!\n",
-        "Why aren’t you gone already?!\r",
-        "Go after that Galactic goon!\r"
+        "{STRVAR_1 3, 0, 0}: Why aren’t you gone\n",
+        "already?! Go after that goon!\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_WhyArentYouGone2",
       "en_US": [
-        "{STRVAR_1 3, 0, 0}: What’s the matter?!\n",
-        "Why aren’t you gone already?!\r",
-        "Go after that Galactic goon!"
+        "{STRVAR_1 3, 0, 0}: Why aren’t you gone\n",
+        "already?! Go after that goon!"
       ]
     },
     {
       "id": "PastoriaCity_Text_StopChasingMe",
       "en_US": [
-        "What’s with you?\n",
-        "Stop chasing after me, you.\r",
-        "I’ve half a mind to pulverize you with\n",
-        "my Pokémon!\r",
-        "But I have to be on my way to the\n",
-        "lake ASAP! So, you’re lucky! I’m out!\r",
-        "All right, do I make myself clear?\n",
-        "Don’t you dare follow me!\r"
+        "Stop chasing me! I have to get to the\n",
+        "lake! Don’t you dare follow!\r"
       ]
     },
     {
@@ -284,49 +206,36 @@
     {
       "id": "PastoriaCity_Text_SomeTrainersPreventEvolution",
       "en_US": [
-        "Some Trainers deliberately prevent\n",
-        "their Pokémon from evolving.\r",
-        "They wait until the Pokémon levels up\n",
-        "and learns certain moves."
+        "Some Trainers delay evolution to learn\n",
+        "certain moves."
       ]
     },
     {
       "id": "PastoriaCity_Text_ImVisitingTheGreatMarsh",
       "en_US": [
-        "I’m visiting here to see the Great\n",
-        "Marsh.\r",
-        "I’m staying at the lakeside hotel."
+        "I’m visiting the Great Marsh. I’m\n",
+        "staying at the lakeside hotel."
       ]
     },
     {
       "id": "PastoriaCity_Text_GymLeaderIsAwesome",
       "en_US": [
-        "Pastoria’s Gym Leader is awesome with\n",
-        "his water attacks.\r",
-        "You’ll know what I mean when you\n",
-        "challenge him."
+        "Pastoria’s Gym Leader has awesome\n",
+        "water attacks."
       ]
     },
     {
       "id": "PastoriaCity_Text_GymLeaderWrestles",
       "en_US": [
-        "Wasn’t the Pastoria Gym Leader kind of\n",
-        "awesome in all sorts of ways?\r",
-        "But don’t judge him by the way he looks\n",
-        "and acts.\r",
-        "I hear he enters professional\n",
-        "wrestling matches for prize money.\r",
-        "That money goes to help people and\n",
-        "Pokémon in trouble."
+        "The Gym Leader wrestles to raise money\n",
+        "for those in trouble."
       ]
     },
     {
       "id": "PastoriaCity_Text_GreatMarshKeepsWeatherCool",
       "en_US": [
-        "The Great Marsh keeps the weather\n",
-        "cool in the summertime.\r",
-        "This is a good town for Water-type\n",
-        "Pokémon."
+        "The Great Marsh keeps this town cool\n",
+        "for Water-type Pokémon."
       ]
     },
     {
@@ -336,25 +245,17 @@
     {
       "id": "PastoriaCity_Text_TryDressingUpPokemon",
       "en_US": [
-        "You’re just like a totally impatient\n",
-        "boy I met earlier.\r",
-        "Just like you, he was very close with\n",
-        "his Pokémon.\r",
-        "Hey, thanks for making me smile!\n",
-        "This might put a smile on your face.\r",
-        "Try dressing up a Pokémon with\n",
-        "this {STRVAR_1 31, 0, 0}.\r"
+        "You’re like an impatient girl I met.\n",
+        "Thanks for the smile!\r",
+        "Dress up a Pokémon with this\n",
+        "{STRVAR_1 31, 0, 0}.\r"
       ]
     },
     {
       "id": "PastoriaCity_Text_ICookedPoffins",
       "en_US": [
-        "Someone gave me a Berry, so I\n",
-        "planted it and grew some more.\r",
-        "Then, I took the Berries and cooked\n",
-        "them into Poffins.\r",
-        "All the work is worth it when I see\n",
-        "how happy they make my Pokémon!"
+        "My Pokémon love the Poffins I make from\n",
+        "my own Berries!"
       ]
     },
     {
@@ -367,10 +268,8 @@
     {
       "id": "PastoriaCity_Text_HaveYouBeenToPokemonMansion",
       "en_US": [
-        "Have you been to the Pokémon Mansion?\n",
-        "It’s on Route 212.\r",
-        "The owner, Mr. Backlot, likes to brag\n",
-        "about his herd of rare Pokémon."
+        "Mr. Backlot at the Pokémon Mansion on\n",
+        "Route 212 has rare Pokémon."
       ]
     },
     {
@@ -400,6 +299,24 @@
       "en_US": [
         "Try the Safari Game in\n",
         "Pastoria’s Great Marsh!"
+      ]
+    },
+    {
+      "id": "PastoriaCity_Text_TorchicIsStaring",
+      "en_US": "The Torchic is staring at you...\r"
+    },
+    {
+      "id": "PastoriaCity_Text_TorchicWasMew",
+      "en_US": [
+        "What?\n",
+        "The Torchic was Mew in disguise!\r"
+      ]
+    },
+    {
+      "id": "PastoriaCity_Text_MewFlewAway",
+      "en_US": [
+        "Mew flew away to the west,\n",
+        "toward Twinleaf Town..."
       ]
     }
   ]
