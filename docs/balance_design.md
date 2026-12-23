@@ -1,31 +1,47 @@
-# Pokémon balance pass: design decisions
+# Pokémon balance pass: rules and decisions
 
 Goal: bring the power of fully-evolved, non-legendary Pokémon closer together. Read this before
-changing any base stats or abilities. The current ranking is in `docs/balance_pass.md`.
+changing any base stats or abilities. The current ranking is in `docs/balance_pass.md`, which is generated.
 
-## Hard rules
+## Status
+
+- 73 Pokémon changed, all on `main`. **Nothing has been tested in a battle or in game.**
+- The cutoff is an eBST of **490** (the user chose to go on through the 470–489 group). **Next: Cacturne**, then lowest eBST first.
+- What's left is every Pokémon under "Buff candidates" in `docs/balance_pass.md` that has no entry in the decisions log below. The special
+  cases marked ⚑ there are judged by hand, not by eBST.
+
+## Rules
 
 - **Buffs only. Never nerf.** No base stat or ability may get worse. That includes Pokémon already
   at the top, like Slaking and the pseudo-legendaries. Only the user can make an exception (so far:
   Camerupt's Speed, lowered for Trick Room); never propose one.
 - **Scope:** final evolutions only (species with no `evolutions` in `res/pokemon/<name>/data.json`),
-  excluding legendaries and mythicals. That is 229 species. The excluded list is `LEG` in
-  `tools/balance/1_extract.py`.
-- **Case by case.** The user decides each Pokémon's buff together with the agent. Don't apply bulk
-  formula-driven changes. Propose a change and get approval before editing data.
-- **One Pokémon at a time.** Never batch several Pokémon into one proposal.
-- **For each Pokémon, analyse what it lacks**: stats, ability, movepool (level-up, TM, tutor, egg)
-  and typing. Then propose possible solutions as options, which can be stat buffs, ability changes
-  or learnset additions, with a recommendation. The user picks.
-- **Don't put moves at level 1 only.** A level 1 move never comes up during a playthrough. Give new
-  moves a real level. To free a slot, drop the level 1 copy of a repeated move, not the leveled one.
+  excluding legendaries and mythicals (`LEG` in `tools/balance/1_extract.py`). That is 229 species.
 - **No hidden traits.** Never give a species an effect the player can't see, such as a code check
-  keyed to it. Reworking a named ability is fine if its description is updated.
-- **Wait for confirmation.** Plan and revise until the user clearly says to apply it.
+  keyed to it. Use stats, types, abilities and moves. Reworking a named ability is fine if its description is updated.
+- **Don't put moves at level 1 only.** A level 1 move never comes up during a playthrough. Give new
+  moves a real level. To free one of the 20 learnset slots, drop the level 1 copy of a repeated move, not the leveled one.
 - **Keep a move listed at the evolution level.** A move at the level a Pokémon evolves at (for
   example Beedrill's Fury Attack at 10) is what it learns on evolving. It isn't a duplicate, so
   don't remove it.
 - **Judge strength by eBST, not raw BST.** Abilities are part of a Pokémon's power.
+- Buffs should reinforce the Pokémon's existing role. For example, push a weak attacker's main
+  attacking stat past 90, or add speed or bulk. Keep each to roughly +60–80 BST, so nothing jumps more than one tier at once.
+- Starters and pseudo-legendaries should stay on top. Gimmick Pokémon like Delibird, Luvdisc, Unown and Spinda should get a
+  role, not a full climb to the cutoff.
+- The user likes ideas from Megas and later forms, new type combinations, and niches for double battles (they are adding more of
+  them), and dislikes two Pokémon filling the same role (Fearow was reworked to differ from Dodrio).
+
+## How to work with the user
+
+1. **One Pokémon at a time**, never in bulk or by formula (a natural pair together only if the user asks).
+2. Gather its data, what the hack already changed (Chatter is already 200 power), and Renegade Platinum's and Platinum Kaizo's changes.
+3. Say what it lacks: stats, ability, movepool (level-up, TM, tutor, egg) and typing. Then give a short table of options
+   (stat buffs, ability changes or learnset additions) with a recommendation.
+4. **Edit nothing until the user clearly confirms** ("do B", "apply"). A tweak such as "make the stats
+   higher" means revise the plan and ask again.
+5. Apply, add a line to the decisions log, regenerate the report, run `make`.
+6. Commit only when asked. "Next" means plan the next Pokémon.
 
 ## Classification (from the user's spec)
 
@@ -44,65 +60,64 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 - A multiplier counts only on the attacking stat the Pokémon actually uses. Hustle on Togekiss
   is worth 0.
 - **Truant is seriously detrimental:** it halves both attacking stats, so Slaking's BST of 670
-  becomes an eBST of 493. Slaking is therefore a buff candidate, but its Truant and stats must
-  not be nerfed.
+  becomes an eBST of 493.
 - **Normalize (changed in this hack):** all moves become Normal and get 1.5× power
   (`battle_lib.c`, power calculation). It's valued as 1.5× on the best attacking stat, minus 25
   for losing type coverage.
 - Utility abilities get small flat values: Intimidate +15, Levitate +10, Shadow Tag +20,
   Normalize −10, Klutz −15, and so on. All values are in `tools/balance/2_ability_adjust.py`.
-- **Special cases decided by hand, not by eBST:** Shedinja (Wonder Guard), Smeargle, Ditto and
-  Wobbuffet.
 
 ## Weather
 
-- **Automatic weather setters:**
-  - Sun (Drought): Torkoal and Ninetales.
-  - Rain (Drizzle): Politoed and Pelipper.
-  - Hail (Snow Warning): Froslass, alongside Abomasnow, which always had it.
-
-  The sun and rain setters are applied in slot 1. Slot 2 keeps White Smoke, Flash Fire, Water Absorb and Keen Eye
-  respectively. Politoed lost Damp, since a species only has two slots.
+- **Automatic weather setters:** Drought on Torkoal and Ninetales, Drizzle on Politoed and Pelipper, and Snow Warning on Froslass
+  and Jynx, alongside Abomasnow, which always had it. All are in slot 1. Slot 2 of the sun and rain setters keeps White Smoke,
+  Flash Fire, Water Absorb and Keen Eye respectively. Politoed lost Damp, since a species only has two slots.
 - **Setters get a huge bonus.** Each is valued at 1.5× on its attacking stat (permanent
   weather-boosted STAB), plus +25 for the team.
 - Swift Swim and Chlorophyll count as 1.5× speed. The real effect is 2× in weather, discounted
   because it needs a setter on the team.
-- Solar Power counts as 1.35×. Rain Dish, Hydration and Dry Skin are +10 each, Flower Gift +20,
-  Forecast +15.
+- Solar Power and Flower Gift count as 1.35×. Rain Dish, Hydration and Dry Skin are +10 each, and Forecast +15.
 - Fire and Water attackers with no weather ability get no credit for a teammate's weather.
 
-## Working targets (not final, still to be decided)
-
-- Tiers by eBST: A ≥ 535, B 490–534, C 440–489, D < 440. Candidates are those below the floor
-  (about 470–490, not yet chosen).
-- Buffs should reinforce the Pokémon's existing role. For example, push a weak attacker's main
-  attacking stat past 90, or add speed or bulk.
-- Keep each buff to roughly +60–80 BST, so nothing jumps more than one tier at once.
-- Starters and pseudo-legendaries should stay on top.
-- Gimmick Pokémon like Delibird, Luvdisc, Unown and Spinda should get a role, not a full climb to
-  the floor.
-
-## Regenerating the report
+## Tools and reference hacks
 
 ```
+tools/balance/fetch_references.sh      # rebuilds docs/reference/ (git-ignored)
 python3 tools/balance/1_extract.py && python3 tools/balance/2_ability_adjust.py && python3 tools/balance/3_report.py
+make                                   # not bare ninja, which fails on the NitroSDK PCH
+                                       # after adding a constant, the AI script can assemble too early: run make again
 ```
 
-Run this from the repo root. Build the ROM with `make`, not bare `ninja -C build`, which fails on the NitroSDK PCH. It writes `docs/balance_pass.md`. When an ability is applied to the
-data, remove it from `PLANNED` in `2_ability_adjust.py`. If the hack changes how an ability works,
-update its value.
+Run these from the repo root. The second line rewrites `docs/balance_pass.md`. If the hack changes how an ability works,
+update its value in `2_ability_adjust.py`.
 
-## Reference hacks
-
-Check how other Platinum hacks handled each Pokémon before proposing a buff, and include their
-approach as an option. Local copies are in `docs/reference/`, which is git-ignored. If it's
-missing, rebuild it with `tools/balance/fetch_references.sh`.
-- **Renegade Platinum** (Drayano): `docs/reference/renegade_platinum/Pokemon_Changes.txt` has stats,
+- **Renegade Platinum** (Drayano): `docs/reference/renegade_platinum/Pokemon_Changes.txt` (headed `NNN - Name`) has stats,
   abilities, types and full level-up/TM changes per species. Also Move, Type and Evolution changes.
 - **Platinum Kaizo** (SinisterHoodedFigure): `docs/reference/platinum_kaizo/*.tsv` has the Pokédex
-  (stats, types, abilities, catch rate), move changes and evolution changes. It has no learnsets.
-  Per-species learnsets are at romhackguides.com/hacks/platinum-kaizo/pokemon/<name>/.
+  (stats, types, abilities, catch rate), move changes and evolution changes. Learnsets are only at
+  `romhackguides.com/hacks/platinum-kaizo/pokemon/<name>/`.
 - Later-generation evolutions and forms (Sirfetch'd, Iron Bundle and so on) are also valid inspiration.
+- Several moves differ from vanilla (power, replaced moves), so read `res/moves/<move>/data.json`
+  rather than relying on memory. There is no Fairy type.
+- **Report limits:** eBST ignores typing, moves, Plus/Minus and held items, and overrates Luvdisc
+  (Swift Swim on a wall). It reads only Wormadam's Plant form.
+
+## Open items
+
+- **Toxic Orb:** only found as a Battle Frontier item; Zangoose wants an earlier source.
+- **Thick Club:** the user will add a guaranteed way to get one. Marowak's stats assume it.
+- **Sableye:** Magic Bounce or Magic Guard was left open.
+- **CHANGELOG.md:** the balance changes have not been written up there.
+
+## Needs testing in battle
+
+The decisions log says what each change does. Test all of them: Color Change, Plus/Minus, Normalize, Flower Gift, Tail Glow, Attack
+Order, Defend Order, Growth, Toxic Boost, Extreme Speed, Sturdy and the retyped Pokémon (effectiveness and the summary screen). Also check:
+
+- **Color Change:** switching resets the type; try Hidden Power, Sleep Talk, Snatch and Magic Coat.
+- **Flower Gift:** Solar Beam and Weather Ball damage, and the Sunshine form change.
+- **Defend Order and Growth in sun:** they say "sharply rose" for each stat and stop at +6.
+- **Toxic Boost:** try Toxic Orb; check the name and description on the summary screen and the in-battle party screen.
 
 ## Decisions log
 
@@ -432,7 +447,7 @@ missing, rebuild it with `tools/balance/fetch_references.sh`.
   Description updated. Heal Order was left unchanged by user choice.
 - **Slot 1 abilities for trainers:** enemy trainers always get slot 1, so the better ability now sits there
   for 92 species. Slots were only swapped, so wild odds are unchanged. When adding an ability, put the one
-  trainers should have in slot 1. The list is in `docs/trainer_difficulty_plan.md`.
+  trainers should have in slot 1. Notes for trainer teams are in `docs/trainer_difficulty_plan.md`.
 - **Swinub, Piloswine, Mamoswine:** Oblivious/Snow Cloak → **Thick Fat**/Snow Cloak.
 - **Qwilfish:** Poison Point/Swift Swim → **Swift Swim**/Poison Point, for Saturn's rain team.
 - **Growth:** +1 SpA → **+1 Atk and SpA, or +2 each in sun**, as in Gen 5 and later. Cloud Nine and Air Lock stop the
