@@ -26,9 +26,11 @@
     ScriptEntry PastoriaCity_CoordEvent_Bomb
     ScriptEntry PastoriaCity_CoordEvent_BlockGreatMarsh
     ScriptEntry PastoriaCity_CoordEvent_FaceBoard
+    ScriptEntry PastoriaCity_DisguisedMew
     ScriptEntryEnd
 
 PastoriaCity_OnTransition:
+    Call PastoriaCity_SetMewVisibility
     SetVar VAR_PASTORIA_CITY_CROAGUNK_SCENE_STATE, 0
     SetFlag FLAG_HIDE_ROUTE_212_BLOCKADE
     CallIfEq VAR_PASTORIA_CITY_STATE, 5, PastoriaCity_SetRivalPositionAfterExplosion
@@ -36,6 +38,17 @@ PastoriaCity_OnTransition:
     CallIfEq VAR_PASTORIA_CITY_STATE, 4, PastoriaCity_SetCrasherWakePositionAfterGym
     GoToIfSet FLAG_PASTORIA_CITY_GRUNT_M_MOVED_EAST, PastoriaCity_SetGruntMEastPosition
     End
+
+PastoriaCity_SetMewVisibility:
+    GoToIfUnset FLAG_FOUND_ROUTE_209_MEW, PastoriaCity_HideMew
+    GoToIfSet FLAG_FOUND_PASTORIA_CITY_MEW, PastoriaCity_HideMew
+    SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_TORCHIC
+    ClearFlag FLAG_HIDE_PASTORIA_CITY_MEW
+    Return
+
+PastoriaCity_HideMew:
+    SetFlag FLAG_HIDE_PASTORIA_CITY_MEW
+    Return
 
 PastoriaCity_SetGruntMEastPosition:
     SetObjectEventPos LOCALID_GRUNT_M, 637, 812
@@ -983,3 +996,34 @@ PastoriaCity_Movement_CroagunkLeave:
 PastoriaCity_Movement_PlayerWalkOnSpotSouth:
     WalkOnSpotNormalSouth
     EndMovement
+
+PastoriaCity_DisguisedMew:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_TORCHIC
+    Message PastoriaCity_Text_TorchicIsStaring
+    CloseMessage
+    WaitCry
+    ReleaseObject LOCALID_DISGUISED_MEW
+    FlickerObject LOCALID_DISGUISED_MEW, 6, 4
+    RemoveObject LOCALID_DISGUISED_MEW
+    SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_MEW
+    ClearFlag FLAG_HIDE_PASTORIA_CITY_MEW
+    AddObject LOCALID_DISGUISED_MEW
+    LockObject LOCALID_DISGUISED_MEW
+    PlayCry SPECIES_MEW
+    Message PastoriaCity_Text_TorchicWasMew
+    CloseMessage
+    WaitCry
+    ReleaseObject LOCALID_DISGUISED_MEW
+    FlickerObject LOCALID_DISGUISED_MEW, 6, 4
+    RemoveObject LOCALID_DISGUISED_MEW
+    SetFlag FLAG_FOUND_PASTORIA_CITY_MEW
+    Message PastoriaCity_Text_MewFlewAway
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+    .balign 4, 0

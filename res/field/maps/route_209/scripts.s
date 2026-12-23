@@ -1,5 +1,6 @@
 #include "macros/scrcmd.inc"
 #include "res/text/bank/route_209.h"
+#include "res/field/maps/locals/route_209.h"
 
 
     ScriptEntry Route209_PokefanM
@@ -11,13 +12,26 @@
     ScriptEntry Route209_JoggerRaul
     ScriptEntry Route209_OnTransition
     ScriptEntry Route209_TrainerTipsSignpost
+    ScriptEntry Route209_DisguisedMew
     ScriptEntryEnd
 
 Route209_OnTransition:
+    Call Route209_SetMewVisibility
     GetTimeOfDay VAR_MAP_LOCAL_0x00
     GoToIfEq VAR_MAP_LOCAL_0x00, TIMEOFDAY_MORNING, Route209_SetJoggersBattle
     GoToIfInRange VAR_MAP_LOCAL_0x00, TIMEOFDAY_DAY, TIMEOFDAY_LATE_NIGHT, Route209_SetJoggersNoBattle
     End
+
+Route209_SetMewVisibility:
+    GoToIfUnset FLAG_FOUND_ROUTE_203_MEW, Route209_HideMew
+    GoToIfSet FLAG_FOUND_ROUTE_209_MEW, Route209_HideMew
+    SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_BUNEARY
+    ClearFlag FLAG_HIDE_ROUTE_209_MEW
+    Return
+
+Route209_HideMew:
+    SetFlag FLAG_HIDE_ROUTE_209_MEW
+    Return
 
 Route209_SetJoggersBattle:
     ClearFlag FLAG_HIDE_ROUTE_209_JOGGER_RICHARD
@@ -152,6 +166,35 @@ Route209_JoggerRichard:
 
 Route209_JoggerRaul:
     NPCMessage Route209_Text_PokemonChasedAfterMe
+    End
+
+Route209_DisguisedMew:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    PlayCry SPECIES_BUNEARY
+    Message Route209_Text_BunearyIsStaring
+    CloseMessage
+    WaitCry
+    ReleaseObject LOCALID_DISGUISED_MEW
+    FlickerObject LOCALID_DISGUISED_MEW, 6, 4
+    RemoveObject LOCALID_DISGUISED_MEW
+    SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_MEW
+    ClearFlag FLAG_HIDE_ROUTE_209_MEW
+    AddObject LOCALID_DISGUISED_MEW
+    LockObject LOCALID_DISGUISED_MEW
+    PlayCry SPECIES_MEW
+    Message Route209_Text_BunearyWasMew
+    CloseMessage
+    WaitCry
+    ReleaseObject LOCALID_DISGUISED_MEW
+    FlickerObject LOCALID_DISGUISED_MEW, 6, 4
+    RemoveObject LOCALID_DISGUISED_MEW
+    SetFlag FLAG_FOUND_ROUTE_209_MEW
+    Message Route209_Text_MewFlewAway
+    WaitButton
+    CloseMessage
+    ReleaseAll
     End
 
     .balign 4, 0

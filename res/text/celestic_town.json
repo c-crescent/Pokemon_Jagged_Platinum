@@ -193,6 +193,20 @@
         "Space is ever-expanding dimensions...\n",
         "Our spirits, too, are as space..."
       ]
+    },
+    {
+      "id": "CelesticTown_Text_SomethingInShrine",
+      "en_US": [
+        "There is something inside\n",
+        "the shrine...\r"
+      ]
+    },
+    {
+      "id": "CelesticTown_Text_ShrineIsOld",
+      "en_US": [
+        "It’s an old shrine.\n",
+        "It has been here since ancient times."
+      ]
     }
   ]
 }

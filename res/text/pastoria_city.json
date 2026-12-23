@@ -401,6 +401,24 @@
         "Try the Safari Game in\n",
         "Pastoria’s Great Marsh!"
       ]
+    },
+    {
+      "id": "PastoriaCity_Text_TorchicIsStaring",
+      "en_US": "The Torchic is staring at you...\r"
+    },
+    {
+      "id": "PastoriaCity_Text_TorchicWasMew",
+      "en_US": [
+        "What?\n",
+        "The Torchic was Mew in disguise!\r"
+      ]
+    },
+    {
+      "id": "PastoriaCity_Text_MewFlewAway",
+      "en_US": [
+        "Mew flew away to the west,\n",
+        "toward Twinleaf Town..."
+      ]
     }
   ]
 }

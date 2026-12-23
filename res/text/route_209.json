@@ -167,6 +167,24 @@
         "Simply press the Y Button to use the\n",
         "registered item instantly."
       ]
+    },
+    {
+      "id": "Route209_Text_BunearyIsStaring",
+      "en_US": "The Buneary is staring at you...\r"
+    },
+    {
+      "id": "Route209_Text_BunearyWasMew",
+      "en_US": [
+        "What?\n",
+        "The Buneary was Mew in disguise!\r"
+      ]
+    },
+    {
+      "id": "Route209_Text_MewFlewAway",
+      "en_US": [
+        "Mew flew away to the south,\n",
+        "toward Pastoria City..."
+      ]
     }
   ]
 }

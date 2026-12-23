@@ -20,7 +20,8 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 ### Kanto
 
 - [ ] **Mewtwo**. RP: Lv70 in the Oreburgh Gate basement after the credits, with an invitation from the Battleground nurse.
-- [ ] **Mew**. RP: Lv40 on Route 201, after finding it disguised as three other Pokémon and giving each one an item.
+- [x] **Mew** (Route 201). After the credits, find it disguised as Shroomish (northwest corner of Route 203), then Buneary
+  (above the muddy slope on Route 209), then Torchic (across the water in Pastoria City).
 
 ### Johto
 
@@ -32,7 +33,7 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
 - [ ] **Lugia**. RP: Lv70 on Route 220 after the credits. Show Prof. Oak the three legendary birds for the Silver Wing.
 - [ ] **Ho-Oh**. RP: Lv70 at the top of the Lost Tower after the credits. Get the Silver Wing, then show Prof. Oak Raikou, Entei
   and Suicune for the Rainbow Wing.
-- [ ] **Celebi**. RP: Lv40 in Eterna Forest. Take the GS Ball from the Celestic Town shrine, then win eight small battles at portals.
+- [x] **Celebi** (Eterna Forest). After the credits, take the GS Ball from the shrine in Celestic Town, then touch the Moss Rock.
 
 ### Hoenn
 
@@ -42,7 +43,7 @@ The ticked ones now can. "RP" is how Renegade Platinum does it, from the `Specia
   for the Blue Orb.
 - [ ] **Groudon**. RP: Lv70 in Stark Mountain. Same steps as Kyogre, for the Red Orb.
 - [ ] **Rayquaza**. RP: Lv70 outside the Pokémon League. Same steps as Kyogre, for the Jade Orb.
-- [ ] **Jirachi**. RP: Lv40 in Solaceon Ruins. Three people each ask to see something, then a Jigglypuff in the party sings to it.
+- [x] **Jirachi** (Solaceon Ruins). After the credits, it waits in the last room.
 - [ ] **Deoxys**. RP: Lv70 in Veilstone City after the credits, by touching the meteorites. Ours already change its form.
 
 ### Sinnoh

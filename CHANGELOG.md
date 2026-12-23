@@ -32,6 +32,10 @@ are listed here.
 - Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
 - Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
 - Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
+- Mew (level 60) can be caught on Route 201 after the credits. First find it disguised as a Shroomish on Route 203, a Buneary on Route 209 and a Torchic in Pastoria City, in that order.
+- Celebi (level 60) appears when you touch the Moss Rock in Eterna Forest with the GS Ball, a new key item from the shrine in Celestic Town. The shrine only gives it after the credits.
+- Jirachi (level 60) waits in the last room of the Solaceon Ruins after the credits.
+- Mew, Celebi and Jirachi have new overworld sprites and can be battled again until you catch them.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

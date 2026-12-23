@@ -14,14 +14,26 @@
     ScriptEntry EternaForest_MossRock
     ScriptEntry EternaForest_OnTransition
     ScriptEntry EternaForest_OnFrame_CherylOldChateauCutscene
+    ScriptEntry EternaForest_OnLoad
     ScriptEntryEnd
 
 EternaForest_OnTransition:
+    SetFlag FLAG_HIDE_ETERNA_FOREST_CELEBI
     GoToIfUnset FLAG_TRAVELED_WITH_CHERYL, EternaForest_ResetFollowerCherylState
     End
 
 EternaForest_ResetFollowerCherylState:
     SetVar VAR_ETERNA_FOREST_FOLLOWER_CHERYL_STATE, 0
+    End
+
+EternaForest_OnLoad:
+    GoToIfSet FLAG_MAP_LOCAL_REMOVE_OBJECT, EternaForest_RemoveCelebi
+    End
+
+EternaForest_RemoveCelebi:
+    SetFlag FLAG_HIDE_ETERNA_FOREST_CELEBI
+    RemoveObject LOCALID_CELEBI
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     End
 
 EternaForest_CoordEvent_CherylStartFollowing:
@@ -412,8 +424,59 @@ EternaForest_TrainerTipsSignpost:
     End
 
 EternaForest_MossRock:
-    EventMessage EternaForest_Text_RockIsCoveredInMoss
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    Message EternaForest_Text_RockIsCoveredInMoss
+    WaitButton
+    CloseMessage
+    GoToIfSet FLAG_CAUGHT_CELEBI, EternaForest_MossRockEnd
+    CheckItem ITEM_GS_BALL, 1, VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, EternaForest_Celebi
+EternaForest_MossRockEnd:
+    ReleaseAll
     End
+
+EternaForest_Celebi:
+    Message EternaForest_Text_GSBallIsShaking
+    CloseMessage
+    // Celebi appears behind the rock, or in front of it if the player is behind it.
+    SetObjectEventPos LOCALID_CELEBI, 17, 65
+    GetPlayerDir VAR_RESULT
+    CallIfEq VAR_RESULT, DIR_SOUTH, EternaForest_MoveCelebiInFrontOfRock
+    ClearFlag FLAG_HIDE_ETERNA_FOREST_CELEBI
+    AddObject LOCALID_CELEBI
+    FlickerObject LOCALID_CELEBI, 6, 4
+    LockObject LOCALID_CELEBI
+    PlayCry SPECIES_CELEBI
+    Message EternaForest_Text_CelebiCry
+    CloseMessage
+    WaitCry
+    SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    StartLegendaryBattle SPECIES_CELEBI, 60
+    ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, EternaForest_BlackOutCelebi
+    CheckDidNotCapture VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, EternaForest_CelebiFlewOff
+    SetFlag FLAG_CAUGHT_CELEBI
+    ReleaseAll
+    End
+
+EternaForest_CelebiFlewOff:
+    Message EternaForest_Text_CelebiFlewOff
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+EternaForest_BlackOutCelebi:
+    BlackOutFromBattle
+    ReleaseAll
+    End
+
+EternaForest_MoveCelebiInFrontOfRock:
+    SetObjectEventPos LOCALID_CELEBI, 17, 67
+    Return
 
 EternaForest_OnFrame_CherylOldChateauCutscene:
     LockAll
