@@ -38,6 +38,7 @@ are listed here.
 - Celebi (level 60) appears when you touch the Moss Rock in Eterna Forest with the GS Ball, a new key item from the shrine in Celestic Town. The shrine only gives it after the credits.
 - Jirachi (level 60) waits in the last room of the Solaceon Ruins after the credits.
 - Mew, Celebi and Jirachi have new overworld sprites and can be battled again until you catch them.
+- Lugia (Route 220) and Ho-Oh (top floor of the Lost Tower) can be caught at level 70 after the credits. Prof. Oak in Eterna City mentions Lugia once you have caught the three legendary birds, and Ho-Oh once you have caught Raikou, Entei and Suicune. Both have new overworld sprites and come back until you catch them.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
 

@@ -426,6 +426,8 @@ field_sprites_textures_two_frame_pokemon = [
     { 'file': 'pokemon/jirachi.png' ,'basename': 'jirachi' },
     { 'file': 'pokemon/mewtwo.png' ,'basename': 'mewtwo' },
     { 'file': 'pokemon/deoxys.png' ,'basename': 'deoxys' },
+    { 'file': 'pokemon/lugia.png' ,'basename': 'lugia' },
+    { 'file': 'pokemon/ho_oh.png' ,'basename': 'ho_oh' },
 ]
 
 field_sprites_nsbtxs += custom_target(

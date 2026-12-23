@@ -37,6 +37,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Mewtwo can be caught. After the credits, it is in the far western room of Oreburgh Gate B1F, across the water and past the boulder, and it comes back until you catch it.
 - Deoxys can be caught. After the credits, touch either meteorite in the southeastern pit of Veilstone City, and it comes back until you catch it.
 - Suicune can be caught. After you tell Prof. Rowan about the Distortion World, it is on the Rock Climb ledge in the middle of Route 213, and it comes back until you catch it.
+- Lugia and Ho-Oh can be caught after the credits. Tell Prof. Oak in Eterna City once you have caught Articuno, Zapdos and Moltres, and Lugia appears on the southern island of Route 220. Do the same with Raikou, Entei and Suicune, and Ho-Oh appears on the top floor of the Lost Tower. Both come back until you catch them.
 - Darkrai can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, wake the sick boy in Canalave City with the Lunar Wing, then visit the Harbor Inn.
 - Shaymin can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, meet Prof. Oak at the stone tablet on Route 224, then follow Seabreak Path to Flower Paradise.
 - Arceus can be caught without an event. After the credits and Prof. Oak's Pokédex upgrade, bring all 16 Plates to the elder in Celestic Town for the Azure Flute, then play it as you enter the Spear Pillar. One of each Plate is also hidden in Stark Mountain, in case you missed or sold any.

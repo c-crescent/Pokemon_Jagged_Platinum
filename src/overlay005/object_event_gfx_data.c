@@ -680,6 +680,8 @@ const ObjectEventGfxRendererEntry gObjectEventGfxRenderersTable[] = {
     OBJ_EVENT_RENDERER(JIRACHI,                               &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(MEWTWO,                                &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(DEOXYS,                                &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(LUGIA,                                 &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(HO_OH,                                 &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(SENTINEL_ID,                           NULL)
 };
 
@@ -1135,6 +1137,8 @@ const ObjectEventGfxFileEntry gObjectEventGfxTexturesTable[] = {
     OBJ_EVENT_TEXTURE(JIRACHI,                              jirachi_nsbtx),
     OBJ_EVENT_TEXTURE(MEWTWO,                               mewtwo_nsbtx),
     OBJ_EVENT_TEXTURE(DEOXYS,                               deoxys_nsbtx),
+    OBJ_EVENT_TEXTURE(LUGIA,                                lugia_nsbtx),
+    OBJ_EVENT_TEXTURE(HO_OH,                                ho_oh_nsbtx),
     OBJ_EVENT_TEXTURE(SENTINEL_ID,                          0)
 };
 
@@ -1807,6 +1811,8 @@ const ObjectEventGfxModelAnimEntry gObjectEventGfxModelAnimsTable[] = {
     OBJ_EVENT_MODEL_ANIM(JIRACHI,                              GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(MEWTWO,                               GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(DEOXYS,                               GENERIC_32x32,              CRESSELIA,          sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(LUGIA,                                GENERIC_64x64,              GIRATINA_ALTERED,   sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(HO_OH,                                GENERIC_64x64,              GIRATINA_ALTERED,   sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(SENTINEL_ID,                          SENTINEL_ID,                SENTINEL_ID,        NULL)
 };
 
@@ -2086,6 +2092,8 @@ const ObjectEventGfxRenderDetailsEntry gObjectEventGfxRenderDetailsTable[] = {
     OBJ_EVENT_DETAILS(JIRACHI,                              BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(MEWTWO,                               BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(DEOXYS,                               BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(LUGIA,                                BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(HO_OH,                                BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(SENTINEL_ID,                          NONE,       .hasShadow = FALSE, .trackType = TRACK_TYPE_NONE,      .hasReflection = FALSE )
 };
 
