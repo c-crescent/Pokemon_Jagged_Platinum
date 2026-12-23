@@ -751,8 +751,9 @@ Buck, and the five partners at the Battleground (cap 90).
   Volkner and Flint are 76, one above the rival who fights beside the player. The Battleground is 90, like the Gym Leader rematches.
 - Rosters start from Renegade Platinum's and keep each trainer's own Pokemon where it fits. Sets start from Smogon's Gen 4 sets, adapted to
   this hack's moves, abilities and stats.
-- Four Pokemon each, or five where the fifth is an unevolved Pokemon that would otherwise have no trainer (Slowpoke, Drowzee, Dratini, Taillow, Spheal
-  and Poliwhirl). In Victory Road East and inside Stark Mountain it is three each, because trainers there stand in pairs and fight together.
+- Four Pokemon each, or five where the fifth is an unevolved Pokemon that would otherwise have no trainer (Slowpoke, Drowzee, Dratini, Taillow, Spheal,
+  Poliwhirl and Gible). In Victory Road East and inside Stark Mountain it is three each, because trainers there stand in pairs and fight together.
+  Ace Trainer Saul also has three, led by the Tauros he calls his partner.
 - IVs are 20 for ordinary trainers. Ace Trainers, veterans, Marley and Buck have 18-25 with chosen natures. Volkner, Flint and the Battleground
   have 27-31.
 - Trainers who fight in pairs have no moves that hit their partner (Earthquake, Surf, Explosion, Discharge). Marley and Buck have none either,
@@ -795,7 +796,7 @@ Buck, and the five partners at the Battleground (cap 90).
   | Fight Area | `elite_four_flint_fight_area` | 76 | Ninetales, Arcanine, Flareon, Houndoom, Rapidash, Magmortar |
   | Route 225 | `ranger_dwayne` | 77 | Skarmory, Ambipom, Golduck, Donphan |
   | Route 225 | `bird_keeper_audrey` | 77 | Taillow, Pelipper, Farfetchd, Swellow, Pidgeot |
-  | Route 225 | `dragon_tamer_geoffrey` | 77 | Altaria, Flygon, Charizard, Garchomp |
+  | Route 225 | `dragon_tamer_geoffrey` | 77 | Gible, Altaria, Flygon, Charizard, Garchomp |
   | Route 225 | `ranger_ashlee` | 77 | Butterfree, Linoone, Breloom, Arbok |
   | Route 225 | `ace_trainer_deanna` | 77 | Miltank, Tropius, Lapras, Ampharos |
   | Route 225 | `ace_trainer_quinn` | 77 | Golem, Lanturn, Exploud, Pinsir |

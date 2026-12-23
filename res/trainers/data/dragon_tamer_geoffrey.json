@@ -10,6 +10,20 @@
     "double_battle": false,
     "party": [
         {
+            "species": "SPECIES_GIBLE",
+            "form": 0,
+            "level": 77,
+            "item": "ITEM_FOCUS_SASH",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_OUTRAGE",
+                "MOVE_EARTHQUAKE",
+                "MOVE_ROCK_SLIDE"
+            ],
+            "iv_scale": 165,
+            "ball_seal": 0
+        },
+        {
             "species": "SPECIES_ALTARIA",
             "form": 0,
             "level": 77,
