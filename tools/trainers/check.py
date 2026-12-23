@@ -201,6 +201,8 @@ def machine_moves():
 
 # The move each Rotom form learns when it changes form (rotomFormMoves in src/pokemon.c), by form number.
 ROTOM_FORM_MOVES = (None, 'MOVE_OVERHEAT', 'MOVE_HYDRO_PUMP', 'MOVE_BLIZZARD', 'MOVE_AIR_SLASH', 'MOVE_LEAF_STORM')
+# Wormadam's Sandy and Trash cloaks have their own learnsets, by form number.
+WORMADAM_FORMS = (None, 'sandy', 'trash')
 
 
 @functools.lru_cache(None)
@@ -211,6 +213,8 @@ def all_moves(const, form=0):
         out[ROTOM_FORM_MOVES[form]] = 1
     for s in line(const):
         learnset = c.species(s)['learnset']
+        if s == 'SPECIES_WORMADAM' and form:
+            learnset = c.load('res/pokemon/wormadam/forms', WORMADAM_FORMS[form], 'data.json')['learnset']
         for level, move in learnset['by_level']:
             out[move] = min(level, out.get(move, 101))
         for tm in learnset.get('by_tm', []):

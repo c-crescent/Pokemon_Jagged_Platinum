@@ -5,22 +5,37 @@
         "ITEM_FULL_RESTORE"
     ],
     "ai_flags": [
-        "AI_FLAG_BASIC"
+        "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK"
     ],
     "double_battle": false,
     "party": [
         {
             "species": "SPECIES_CHATOT",
             "form": 0,
-            "level": 27,
-            "item": null,
+            "level": 39,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_MIMIC",
-                "MOVE_SING",
-                "MOVE_FURY_ATTACK",
-                "MOVE_ROOST"
+                "MOVE_CHATTER",
+                "MOVE_HEAT_WAVE",
+                "MOVE_TAUNT",
+                "MOVE_ENCORE"
             ],
-            "iv_scale": 0,
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_SLOWKING",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_PSYCHIC",
+                "MOVE_ICE_BEAM",
+                "MOVE_FLAMETHROWER",
+                "MOVE_SLACK_OFF"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

@@ -6,34 +6,51 @@
     ],
     "ai_flags": [
         "AI_FLAG_BASIC",
+        "AI_FLAG_EVAL_ATTACK",
         "AI_FLAG_EXPERT"
     ],
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_MAGNEMITE",
+            "species": "SPECIES_MAGNETON",
             "form": 0,
-            "level": 30,
-            "item": null,
+            "level": 40,
+            "item": "ITEM_LEFTOVERS",
             "moves": [
-                "MOVE_SPARK",
-                "MOVE_MAGNET_BOMB"
+                "MOVE_THUNDERBOLT",
+                "MOVE_FLASH_CANNON",
+                "MOVE_SIGNAL_BEAM",
+                "MOVE_THUNDER_WAVE"
             ],
-            "iv_scale": 0,
+            "iv_scale": 116,
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_KADABRA",
+            "species": "SPECIES_OMASTAR",
             "form": 0,
-            "level": 26,
-            "item": null,
+            "level": 40,
+            "item": "ITEM_FOCUS_SASH",
             "moves": [
-                "MOVE_PSYBEAM",
-                "MOVE_DISABLE",
-                "MOVE_KINESIS",
-                "MOVE_THUNDER_PUNCH"
+                "MOVE_STEALTH_ROCK",
+                "MOVE_SURF",
+                "MOVE_ICE_BEAM",
+                "MOVE_EARTH_POWER"
             ],
-            "iv_scale": 0,
+            "iv_scale": 116,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_PORYGON2",
+            "form": 0,
+            "level": 40,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_THUNDERBOLT",
+                "MOVE_ICE_BEAM",
+                "MOVE_RECOVER",
+                "MOVE_TRICK_ROOM"
+            ],
+            "iv_scale": 116,
             "ball_seal": 0
         }
     ],

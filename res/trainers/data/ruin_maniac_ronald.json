@@ -10,12 +10,31 @@
     "double_battle": false,
     "party": [
         {
-            "species": "SPECIES_SHIELDON",
+            "species": "SPECIES_BASTIODON",
             "form": 0,
-            "level": 27,
-            "item": null,
-            "moves": null,
-            "iv_scale": 0,
+            "level": 39,
+            "item": "ITEM_LEFTOVERS",
+            "moves": [
+                "MOVE_STEALTH_ROCK",
+                "MOVE_METAL_BURST",
+                "MOVE_IRON_HEAD",
+                "MOVE_ROAR"
+            ],
+            "iv_scale": 99,
+            "ball_seal": 0
+        },
+        {
+            "species": "SPECIES_RELICANTH",
+            "form": 0,
+            "level": 39,
+            "item": "ITEM_SITRUS_BERRY",
+            "moves": [
+                "MOVE_DOUBLE_EDGE",
+                "MOVE_AQUA_TAIL",
+                "MOVE_STONE_EDGE",
+                "MOVE_EARTHQUAKE"
+            ],
+            "iv_scale": 99,
             "ball_seal": 0
         }
     ],
