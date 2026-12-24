@@ -354,6 +354,13 @@ u8 Pokemon_GetNatureOf(u32 monPersonality);
  */
 s8 Pokemon_GetStatAffinityOf(u8 monNature, u8 statType);
 
+/**
+ * @brief Multiply a friendship gain by 1.5. Half points are rounded up or down at random, so the average is exact.
+ *
+ * @param gain  The gain to scale. Losses and 0 are returned unchanged.
+ * @return      The scaled gain
+ */
+int Pokemon_ScaleFriendshipGain(int gain);
 void Pokemon_UpdateFriendship(Pokemon *mon, u8 friendshipEvent, u16 mapID);
 
 /**

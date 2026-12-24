@@ -1147,7 +1147,7 @@ static void Egg_CreateHatchedMonInternal(Pokemon *egg, enum HeapID heapID)
     Pokemon_SetValue(mon, MON_DATA_MET_GAME, &metGame);
     Pokemon_SetValue(mon, MON_DATA_MARKINGS, &marks);
 
-    friendship = 120;
+    friendship = BASE_FRIENDSHIP_VALUE;
 
     Pokemon_SetValue(mon, MON_DATA_FRIENDSHIP, &friendship);
     Pokemon_SetValue(mon, MON_DATA_POKERUS, &pokerus);

@@ -2632,6 +2632,15 @@ static const s8 sFriendshipChangeTable[FRIENDSHIP_EVENT_MAX][3] = {
     [FRIENDSHIP_EVENT_CONTEST_WIN] = { 3, 2, 1 }
 };
 
+int Pokemon_ScaleFriendshipGain(int gain)
+{
+    if (gain <= 0) {
+        return gain;
+    }
+
+    return (gain * 3 + (LCRNG_Next() & 1)) / 2;
+}
+
 void Pokemon_UpdateFriendship(Pokemon *mon, u8 friendshipEvent, u16 mapID)
 {
     if (friendshipEvent == FRIENDSHIP_EVENT_WALK_CYCLE) {
@@ -2675,7 +2684,7 @@ void Pokemon_UpdateFriendship(Pokemon *mon, u8 friendshipEvent, u16 mapID)
         }
     }
 
-    monFriendship += friendshipChange;
+    monFriendship += Pokemon_ScaleFriendshipGain(friendshipChange);
 
     if (monFriendship < 0) {
         monFriendship = 0;
