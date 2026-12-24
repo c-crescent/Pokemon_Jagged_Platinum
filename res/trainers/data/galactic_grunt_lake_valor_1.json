@@ -14,7 +14,7 @@
             "level": 49,
             "item": "ITEM_BLACK_SLUDGE",
             "moves": [
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_CRUNCH",
                 "MOVE_FIRE_FANG",
                 "MOVE_GLARE"

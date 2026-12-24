@@ -58,7 +58,7 @@
             "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_THUNDERBOLT",
-                "MOVE_FLAMETHROWER",
+                "MOVE_OVERHEAT",
                 "MOVE_SIGNAL_BEAM",
                 "MOVE_THUNDER_WAVE"
             ],

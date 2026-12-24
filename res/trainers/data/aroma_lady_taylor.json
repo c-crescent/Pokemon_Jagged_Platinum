@@ -26,7 +26,7 @@
         {
             "species": "SPECIES_SHROOMISH",
             "form": 0,
-            "level": 16,
+            "level": 19,
             "item": "ITEM_NONE",
             "moves": [
                 "MOVE_STUN_SPORE",

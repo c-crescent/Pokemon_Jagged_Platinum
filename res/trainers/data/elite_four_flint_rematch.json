@@ -20,7 +20,7 @@
             "moves": [
                 "MOVE_HYPNOSIS",
                 "MOVE_NASTY_PLOT",
-                "MOVE_FLAMETHROWER",
+                "MOVE_FIRE_BLAST",
                 "MOVE_SOLAR_BEAM"
             ],
             "iv_scale": 244,

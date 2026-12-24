@@ -57,7 +57,7 @@
             "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_BRAVE_BIRD",
-                "MOVE_DOUBLE_HIT",
+                "MOVE_HI_JUMP_KICK",
                 "MOVE_KNOCK_OFF",
                 "MOVE_QUICK_ATTACK"
             ],

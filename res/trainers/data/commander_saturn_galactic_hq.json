@@ -73,7 +73,7 @@
             "moves": [
                 "MOVE_SLUDGE_BOMB",
                 "MOVE_DRAGON_PULSE",
-                "MOVE_GIGA_DRAIN",
+                "MOVE_DRACO_METEOR",
                 "MOVE_GLARE"
             ],
             "iv_scale": 255,
@@ -87,7 +87,7 @@
             "moves": [
                 "MOVE_SWORDS_DANCE",
                 "MOVE_CROSS_CHOP",
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_SUCKER_PUNCH"
             ],
             "iv_scale": 224,

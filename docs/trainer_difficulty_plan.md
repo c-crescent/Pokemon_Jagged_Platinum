@@ -75,6 +75,12 @@ Set natures last, because a later level or species change rerolls them.
 13. **Check Smogon for each Pokémon (decided).** Take set ideas from downloaded Gen 4 sets and usage data (`pkmn/smogon`), not by
     browsing the web, before proposing a team. Then test the ideas with this hack's data, since stats, types, abilities and moves differ.
     A Pokémon with a boosting move such as Swords Dance usually wants a Speed nature like Jolly, not more Attack.
+14. **Spread strong attacks around (decided)**, especially after the sixth badge, bosses first.
+    - Make room with a weaker attack, never with a status move, Earthquake, Ice Beam, Thunderbolt or Surf. If all four moves are
+      good, leave the Pokémon alone.
+    - Don't add attacks that take two turns, need a recharge or hit a random target. Outrage and Draco Meteor are for bosses,
+      sparingly, but trainers who already have Outrage keep it.
+    - Any Dragon type can have Draco Meteor (Grandma Wilma on Route 210 teaches it).
 
 ### Teammates and partners
 

@@ -16,7 +16,7 @@
             "moves": [
                 "MOVE_HYPNOSIS",
                 "MOVE_PSYCHIC",
-                "MOVE_AIR_SLASH",
+                "MOVE_AEROBLAST",
                 "MOVE_HEAT_WAVE"
             ],
             "iv_scale": 179,

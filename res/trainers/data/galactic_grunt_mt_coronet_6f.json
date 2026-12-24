@@ -43,7 +43,7 @@
             "item": "ITEM_BLACK_SLUDGE",
             "moves": [
                 "MOVE_CROSS_CHOP",
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_TAUNT"
             ],

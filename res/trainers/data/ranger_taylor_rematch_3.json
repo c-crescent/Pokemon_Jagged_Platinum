@@ -16,7 +16,7 @@
             "item": "ITEM_LEFTOVERS",
             "moves": [
                 "MOVE_FAKE_OUT",
-                "MOVE_STRENGTH",
+                "MOVE_RETURN",
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_RECOVER"
             ],

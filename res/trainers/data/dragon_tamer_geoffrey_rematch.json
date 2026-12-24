@@ -29,7 +29,7 @@
             "level": 85,
             "item": "ITEM_CHARTI_BERRY",
             "moves": [
-                "MOVE_FLAMETHROWER",
+                "MOVE_OVERHEAT",
                 "MOVE_AIR_SLASH",
                 "MOVE_FOCUS_BLAST",
                 "MOVE_ROOST"

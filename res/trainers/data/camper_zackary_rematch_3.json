@@ -32,7 +32,7 @@
                 "MOVE_BODY_SLAM",
                 "MOVE_EARTHQUAKE",
                 "MOVE_SHADOW_CLAW",
-                "MOVE_FIRE_PUNCH"
+                "MOVE_HAMMER_ARM"
             ],
             "iv_scale": 157,
             "ball_seal": 0

@@ -14,7 +14,7 @@
             "level": 78,
             "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_DRAIN_PUNCH",
+                "MOVE_HI_JUMP_KICK",
                 "MOVE_ICE_PUNCH",
                 "MOVE_THUNDER_PUNCH",
                 "MOVE_MACH_PUNCH"

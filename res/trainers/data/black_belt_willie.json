@@ -16,7 +16,7 @@
             "moves": [
                 "MOVE_FAKE_OUT",
                 "MOVE_CROSS_CHOP",
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_SUCKER_PUNCH"
             ],
             "iv_scale": 165,

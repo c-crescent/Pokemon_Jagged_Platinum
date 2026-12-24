@@ -43,7 +43,7 @@
             "level": 79,
             "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_ROCK_SLIDE",
+                "MOVE_HEAD_SMASH",
                 "MOVE_SUPERPOWER",
                 "MOVE_ZEN_HEADBUTT",
                 "MOVE_CRUNCH"

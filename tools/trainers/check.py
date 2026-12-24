@@ -221,6 +221,9 @@ def all_moves(const, form=0):
             out[machine_moves()[tm]] = 1
         for move in learnset.get('by_tutor', []) + learnset.get('egg_moves', []):
             out[move] = 1
+    # Grandma Wilma on Route 210 teaches it to any Dragon type; it isn't in the learnsets.
+    if 'TYPE_DRAGON' in c.species(const)['types']:
+        out['MOVE_DRACO_METEOR'] = 1
     return out
 
 

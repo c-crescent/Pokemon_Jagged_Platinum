@@ -61,7 +61,7 @@
             "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_NASTY_PLOT",
-                "MOVE_FLAMETHROWER",
+                "MOVE_FIRE_BLAST",
                 "MOVE_DARK_PULSE",
                 "MOVE_SUCKER_PUNCH"
             ],
@@ -88,7 +88,7 @@
             "level": 72,
             "item": "ITEM_EXPERT_BELT",
             "moves": [
-                "MOVE_FLAMETHROWER",
+                "MOVE_OVERHEAT",
                 "MOVE_THUNDERBOLT",
                 "MOVE_FOCUS_BLAST",
                 "MOVE_SOLAR_BEAM"

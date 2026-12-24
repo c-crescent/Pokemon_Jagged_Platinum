@@ -31,7 +31,7 @@
                 "MOVE_FAKE_OUT",
                 "MOVE_TEETER_DANCE",
                 "MOVE_DIZZY_PUNCH",
-                "MOVE_DRAIN_PUNCH"
+                "MOVE_PSYCHO_BOOST"
             ],
             "iv_scale": 165,
             "ball_seal": 0

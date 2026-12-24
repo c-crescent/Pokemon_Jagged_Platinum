@@ -89,7 +89,7 @@
             "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_ROCK_POLISH",
-                "MOVE_STONE_EDGE",
+                "MOVE_HEAD_SMASH",
                 "MOVE_EARTHQUAKE",
                 "MOVE_ZEN_HEADBUTT"
             ],

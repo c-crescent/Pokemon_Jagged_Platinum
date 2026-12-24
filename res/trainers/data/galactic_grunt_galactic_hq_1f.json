@@ -14,7 +14,7 @@
             "level": 53,
             "item": "ITEM_SILK_SCARF",
             "moves": [
-                "MOVE_HYPER_FANG",
+                "MOVE_DOUBLE_EDGE",
                 "MOVE_CRUNCH",
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_U_TURN"
