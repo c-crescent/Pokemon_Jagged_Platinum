@@ -8025,7 +8025,7 @@ int BattleAI_PostKOSwitchIn(BattleSystem *battleSys, int battler)
     u16 move;
     int moveType;
     u8 battlersDisregarded;
-    u8 score, maxScore; // BUG: Post-KO Switch-In AI Scoring Overflow (see docs/bugs_and_glitches.md)
+    s32 score, maxScore;
     u8 picked = 6;
     u8 slot1, slot2;
     u32 moveStatusFlags;
@@ -8144,6 +8144,7 @@ int BattleAI_PostKOSwitchIn(BattleSystem *battleSys, int battler)
             for (j = 0; j < LEARNED_MOVES_MAX; j++) {
                 move = Pokemon_GetValue(mon, MON_DATA_MOVE1 + j, NULL);
                 moveType = Move_CalcVariableType(battleSys, battleCtx, mon, move);
+                score = 0;
 
                 // The damage below is estimated with the fainted battler's ability, so
                 // account for the candidate's own Refrigerate here.

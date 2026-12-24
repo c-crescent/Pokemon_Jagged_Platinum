@@ -1543,6 +1543,13 @@ static void AICmd_IfCurrentMoveKills(BattleSystem *battleSys, BattleContext *bat
         }
     }
 
+    // The script has its own bonuses for a kill with Focus Punch or Sucker Punch, so estimate their
+    // damage here even though they are left out of the highest-damage comparisons.
+    int effect = MOVE_DATA(AI_CONTEXT.move).effect;
+    BOOL canCalcDamage = sNoDamageCalcMoveEffects[noCalcIdx] == 0xFFFF
+        || effect == BATTLE_EFFECT_HIT_LAST_WHIFF_IF_HIT
+        || effect == BATTLE_EFFECT_HIT_FIRST_IF_TARGET_ATTACKING;
+
     int altPowerIdx;
     for (altPowerIdx = 0; sAltPowerMoveEffects[altPowerIdx] != 0xFFFF; altPowerIdx++) {
         if (MOVE_DATA(AI_CONTEXT.move).effect == sAltPowerMoveEffects[altPowerIdx]) {
@@ -1551,7 +1558,7 @@ static void AICmd_IfCurrentMoveKills(BattleSystem *battleSys, BattleContext *bat
     }
 
     if (sAltPowerMoveEffects[altPowerIdx] != 0xFFFF
-        || (MOVE_DATA(AI_CONTEXT.move).power > 1 && sNoDamageCalcMoveEffects[noCalcIdx] == 0xFFFF)) {
+        || (MOVE_DATA(AI_CONTEXT.move).power > 1 && canCalcDamage)) {
         u8 ivs[STAT_MAX];
         for (int stat = STAT_HP; stat < STAT_MAX; stat++) {
             ivs[stat] = BattleMon_Get(battleCtx, AI_CONTEXT.attacker, BATTLEMON_HP_IV + stat, NULL);
@@ -3246,9 +3253,8 @@ static int TrainerAI_MoveType(BattleSystem *battleSys, BattleContext *battleCtx,
  * faint at the end of the turn. If so, treat the next switch as post-KO switch
  * AI.
  *
- * This routine is bugged; it functionally does nothing. The Perish Song turn
- * count decrements at the end of the turn, so the AI never sees that it WILL
- * die to Perish Song.
+ * The turn count starts at 3 and decrements at the end of each turn; a battler
+ * whose count is 0 while it is choosing its action will faint this turn.
  *
  * @param battleCtx
  * @param battler   The AI's battler.
@@ -3898,15 +3904,7 @@ static BOOL TrainerAI_ShouldSwitch(BattleSystem *battleSys, BattleContext *battl
     Pokemon *mon;
 
     // Don't try to make illegal switches
-    // This definition is naive: the AI does not consider itself immune to Magnet Pull from an ally,
-    // Shadow Tag if it also has Shadow Tag, Arena Trap if it is a Flying-type, or always able to switch
-    // if it is holding a Shed Shell.
-    if ((battleCtx->battleMons[battler].statusVolatile & VOLATILE_CONDITION_TRAPPED)
-        || (battleCtx->battleMons[battler].moveEffectsMask & MOVE_EFFECT_INGRAIN)
-        || BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALL_BATTLERS_THEIR_SIDE, battler, ABILITY_SHADOW_TAG)
-        || BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALL_BATTLERS_THEIR_SIDE, battler, ABILITY_ARENA_TRAP)
-        || (BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALL_BATTLERS_EXCEPT_ME, battler, ABILITY_MAGNET_PULL)
-            && MON_HAS_TYPE(battler, TYPE_STEEL))) {
+    if (Battler_IsTrapped(battleSys, battleCtx, battler)) {
         return FALSE;
     }
 
