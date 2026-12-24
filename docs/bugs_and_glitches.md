@@ -18,9 +18,7 @@ this is some code
 - [Battle Engine](#battle-engine)
   - [Acid Rain](#acid-rain)
   - [Fire Fang Always Bypasses Wonder Guard](#fire-fang-always-bypasses-wonder-guard)
-  - [Post-KO Switch-In AI Scoring Overflow](#post-ko-switch-in-ai-scoring-overflow)
   - [Using a non-Rage Move After Rage Clears Every Volatile Status Except Rage](#using-a-non-rage-move-after-rage-clears-every-volatile-status-except-rage)
-  - [Trainers Do Not Use The Correct Stats of Pokémon Forms](#trainers-do-not-use-the-correct-stats-of-pokémon-forms)
 - [Battle Animations](#battle-animations)
   - [Using Facade Moves the Attacker's Sprite One Pixel Up](#using-facade-moves-the-attackers-sprite-one-pixel-up)
   - [Using DynamicPunch Moves the Target's Sprite One Pixel Left](#using-dynamicpunch-moves-the-targets-sprite-one-pixel-left)
@@ -133,25 +131,6 @@ static BOOL MoveIsOnDamagingTurn(BattleContext *battleCtx, int move)
 }
 ```
 
-### Post-KO Switch-In AI Scoring Overflow
-
-During score-evaluation for party members to replace a fainted Pokémon, the
-trainer AI can generate scores sufficiently high that will exceed the upper
-bound of its scoring memory. This results in incorrect party members being
-chosen as replacement battlers.
-
-This bug can apply in each stage of score-evaluation; it is most notable in
-its evaluation of stage 1, where the AI will treat a quad-effective match-up --
-for example, a Machamp (Fighting+Fighting) vs. a Bastiodon (Rock+Steel) --
-as having a score equivalent to 65 rather than 320.
-
-**Fix:** Edit the routine `BattleAI_PostKOSwitchIn` in [`src/battle/battle_lib.c`](https://github.com/pret/pokeplatinum/blob/05aee2e69edd4774823920cec395e29320036f26/src/battle/battle_lib.c#L7925):
-
-```diff
--    u8 score, maxScore;
-+    u32 score, maxScore;
-```
-
 ### Using a non-Rage Move After Rage Clears Every Volatile Status Except Rage
 
 **Fix:** Edit the routine `BattleController_CheckPreMoveActions` in [`src/battle/battle_controller_player.c`](https://github.com/pret/pokeplatinum/blob/e7c9da4c9ff9e9c70c82fd03714cf9a9674d71cc/src/battle/battle_controller_player.c#L845):
@@ -160,22 +139,6 @@ as having a score equivalent to 65 rather than 320.
 -    battleCtx->battleMons[battler].statusVolatile &= VOLATILE_CONDITION_RAGE;
 +    battleCtx->battleMons[battler].statusVolatile &= ~VOLATILE_CONDITION_RAGE;
 ```
-
-### Trainers Do Not Use The Correct Stats of Pokémon Forms
-
-Some Pokémon forms, such as those of Wormadam and Rotom, have different stats. 
-However, Trainers do not use those different stats and instead use the stats
-of the base form (e.g., Sandy Cloak Wormadam would use Plant Cloak's stats).
-
-**Fix:** Edit the routine ``TrainerData_BuildParty`` in [`src/trainer_data.c`](https://github.com/pret/pokeplatinum/blob/cee98713fc2059bc15aab2bbd99e892ffd0a8ca5/src/trainer_data.c#L218):
-
-```diff
-      Pokemon_SetValue(mon, MON_DATA_FORM, &form);
-+     Pokemon_CalcStats(mon);
-```
-
-There are multiple Trainer Pokémon data types, so there are multiple instances of the form being set.
-Repeat this process for every instance of ``Pokemon_SetValue(mon, MON_DATA_FORM, &form);``.
 
 ## Battle Animations
 
