@@ -559,7 +559,7 @@ static void BattleControllerPlayer_CommandSelectionInput(BattleSystem *battleSys
         case COMMAND_SELECTION_TARGET_SELECT_INIT:
             int target;
             if (BattleControllerPlayer_MustSelectTarget(battleSys, battleCtx, i, battleType, &target, battleCtx->moveSlot[i], &battleCtx->battlerActions[i][1])) {
-                BattleCommand_EmitShowTargetSelectMenu(battleSys, battleCtx, target, i);
+                BattleController_EmitShowTargetSelectMenu(battleSys, battleCtx, target, i);
                 battleCtx->curCommandState[i] = COMMAND_SELECTION_TARGET_SELECT;
             } else {
                 battleCtx->curCommandState[i] = COMMAND_SELECTION_WAIT;
@@ -626,7 +626,7 @@ static void BattleControllerPlayer_CommandSelectionInput(BattleSystem *battleSys
         case COMMAND_SELECTION_RUN_SELECT_INIT:
             if (battleType & BATTLE_TYPE_FRONTIER) {
                 // "Would you like to forfeit the match and quit now?"
-                BattleController_EmitShowYesNoMenu(battleSys, battleCtx, i, 955, 0, NULL, NULL);
+                BattleController_EmitShowYesNoMenu(battleSys, battleCtx, i, 955, 0, MOVE_NONE, 0);
                 battleCtx->curCommandState[i] = COMMAND_SELECTION_RUN_SELECT;
             } else if ((battleType & BATTLE_TYPE_TRAINER) && (battleType & BATTLE_TYPE_LINK) == FALSE) {
                 if (BattleSystem_GetBattleStatusMask(battleSys) & BATTLE_STATUS_RECORDING) {
@@ -1922,7 +1922,7 @@ static void BattleControllerPlayer_FightCommand(BattleSystem *battleSys, BattleC
 
     battleCtx->moveCur = battleCtx->moveTemp;
     battleCtx->command = BATTLE_CONTROL_BEFORE_MOVE;
-    battleCtx->defender = BattleSystem_Defender(battleSys, battleCtx, battleCtx->attacker, battleCtx->moveTemp, randomizeTarget, 0);
+    battleCtx->defender = BattleSystem_Defender(battleSys, battleCtx, battleCtx->attacker, battleCtx->moveTemp, randomizeTarget, RANGE_SINGLE_TARGET);
 
     BattleController_EmitClearMessageBox(battleSys);
 }
@@ -2209,7 +2209,7 @@ static int BattleControllerPlayer_CheckObedience(BattleSystem *battleSys, Battle
         ATTACKER_MOVE_SLOT = rand2;
         battleCtx->moveTemp = ATTACKING_MON.moves[ATTACKER_MOVE_SLOT];
         battleCtx->moveCur = battleCtx->moveTemp;
-        battleCtx->defender = BattleSystem_Defender(battleSys, battleCtx, battleCtx->attacker, battleCtx->moveTemp, TRUE, 0);
+        battleCtx->defender = BattleSystem_Defender(battleSys, battleCtx, battleCtx->attacker, battleCtx->moveTemp, TRUE, RANGE_SINGLE_TARGET);
 
         if (battleCtx->defender == BATTLER_NONE) {
             ATTACKER_ACTION[BATTLE_ACTION_CHOOSE_TARGET] = BattleSystem_RandomOpponent(battleSys, battleCtx, battleCtx->attacker);
