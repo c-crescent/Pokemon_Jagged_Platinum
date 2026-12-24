@@ -318,9 +318,9 @@ static u32 SaveData_SaveOffset(int sectorID, const SaveBlockInfo *blockInfo)
     return offset;
 }
 
-static SaveBlockFooter *SaveBlockFooter_Ptr(SaveData *saveData, u32 bodyAddress, int blockID)
+static SaveBlockFooter *SaveBlockFooter_Ptr(SaveData *saveData, uPtr bodyAddress, int blockID)
 {
-    u32 footerAddress;
+    uPtr footerAddress;
     const SaveBlockInfo *blockInfo = &saveData->blockInfo[blockID];
 
     footerAddress = bodyAddress + blockInfo->offset;
@@ -332,11 +332,11 @@ static SaveBlockFooter *SaveBlockFooter_Ptr(SaveData *saveData, u32 bodyAddress,
     return (SaveBlockFooter *)footerAddress;
 }
 
-static BOOL SaveBlockFooter_Validate(SaveData *saveData, u32 bodyAddress, int blockID)
+static BOOL SaveBlockFooter_Validate(SaveData *saveData, uPtr bodyAddress, int blockID)
 {
     const SaveBlockInfo *blockInfo = &saveData->blockInfo[blockID];
     SaveBlockFooter *footer = SaveBlockFooter_Ptr(saveData, bodyAddress, blockID);
-    u32 startAddress = bodyAddress + blockInfo->offset;
+    uPtr startAddress = bodyAddress + blockInfo->offset;
 
     if (footer->size != blockInfo->size) {
         return FALSE;
@@ -350,14 +350,14 @@ static BOOL SaveBlockFooter_Validate(SaveData *saveData, u32 bodyAddress, int bl
         return FALSE;
     }
 
-    if (footer->checksum != SaveData_CalculateFooterChecksum(saveData, startAddress, blockInfo->size)) {
+    if (footer->checksum != SaveData_CalculateFooterChecksum(saveData, (void *)startAddress, blockInfo->size)) {
         return FALSE;
     }
 
     return TRUE;
 }
 
-static void SaveBlockFooter_CheckInfo(SaveCheckInfo *checkInfo, SaveData *saveData, u32 bodyAddress, int blockID)
+static void SaveBlockFooter_CheckInfo(SaveCheckInfo *checkInfo, SaveData *saveData, uPtr bodyAddress, int blockID)
 {
     SaveBlockFooter *footer = SaveBlockFooter_Ptr(saveData, bodyAddress, blockID);
 
@@ -366,18 +366,18 @@ static void SaveBlockFooter_CheckInfo(SaveCheckInfo *checkInfo, SaveData *saveDa
     checkInfo->blockCounter = footer->blockCounter;
 }
 
-static void SaveBlockFooter_Set(SaveData *saveData, u32 bodyAddress, int blockID)
+static void SaveBlockFooter_Set(SaveData *saveData, uPtr bodyAddress, int blockID)
 {
     const SaveBlockInfo *blockInfo = &saveData->blockInfo[blockID];
     SaveBlockFooter *footer = SaveBlockFooter_Ptr(saveData, bodyAddress, blockID);
-    u32 startAddress = bodyAddress + blockInfo->offset;
+    uPtr startAddress = bodyAddress + blockInfo->offset;
 
     footer->saveCounter = saveData->globalCounter;
     footer->blockCounter = saveData->blockCounters[blockID];
     footer->size = blockInfo->size;
     footer->signature = SECTOR_SIGNATURE;
     footer->saveBlockID = blockID;
-    footer->checksum = SaveData_CalculateFooterChecksum(saveData, startAddress, blockInfo->size);
+    footer->checksum = SaveData_CalculateFooterChecksum(saveData, (void *)startAddress, blockInfo->size);
 }
 
 static int SaveCheckInfo_CompareCounters(u32 counter1, u32 counter2)
@@ -455,16 +455,16 @@ static int SaveData_LoadCheck(SaveData *saveData)
     SaveCheckInfo boxInfo[SECTOR_ID_MAX];
 
     if (SaveData_CardLoad(PRIMARY_SECTOR_START * SAVE_SECTOR_SIZE, primaryBuffer, SAVE_SECTOR_SIZE * SAVE_PAGE_MAX)) {
-        SaveBlockFooter_CheckInfo(&normalInfo[SECTOR_ID_PRIMARY], saveData, (u32)primaryBuffer, SAVE_BLOCK_ID_NORMAL);
-        SaveBlockFooter_CheckInfo(&boxInfo[SECTOR_ID_PRIMARY], saveData, (u32)primaryBuffer, SAVE_BLOCK_ID_BOXES);
+        SaveBlockFooter_CheckInfo(&normalInfo[SECTOR_ID_PRIMARY], saveData, (uPtr)primaryBuffer, SAVE_BLOCK_ID_NORMAL);
+        SaveBlockFooter_CheckInfo(&boxInfo[SECTOR_ID_PRIMARY], saveData, (uPtr)primaryBuffer, SAVE_BLOCK_ID_BOXES);
     } else {
         SaveData_CheckInfoInit(&normalInfo[SECTOR_ID_PRIMARY]);
         SaveData_CheckInfoInit(&boxInfo[SECTOR_ID_PRIMARY]);
     }
 
     if (SaveData_CardLoad(BACKUP_SECTOR_START * SAVE_SECTOR_SIZE, backupBuffer, SAVE_SECTOR_SIZE * SAVE_PAGE_MAX)) {
-        SaveBlockFooter_CheckInfo(&normalInfo[SECTOR_ID_BACKUP], saveData, (u32)backupBuffer, SAVE_BLOCK_ID_NORMAL);
-        SaveBlockFooter_CheckInfo(&boxInfo[SECTOR_ID_BACKUP], saveData, (u32)backupBuffer, SAVE_BLOCK_ID_BOXES);
+        SaveBlockFooter_CheckInfo(&normalInfo[SECTOR_ID_BACKUP], saveData, (uPtr)backupBuffer, SAVE_BLOCK_ID_NORMAL);
+        SaveBlockFooter_CheckInfo(&boxInfo[SECTOR_ID_BACKUP], saveData, (uPtr)backupBuffer, SAVE_BLOCK_ID_BOXES);
     } else {
         SaveData_CheckInfoInit(&normalInfo[SECTOR_ID_BACKUP]);
         SaveData_CheckInfoInit(&boxInfo[SECTOR_ID_BACKUP]);
@@ -595,7 +595,7 @@ static BOOL SaveDataState_Load(SaveData *saveData)
             return FALSE;
         }
 
-        if (SaveBlockFooter_Validate(saveData, (u32)saveData->body.data, i) == FALSE) {
+        if (SaveBlockFooter_Validate(saveData, (uPtr)saveData->body.data, i) == FALSE) {
             return FALSE;
         }
     }
@@ -750,7 +750,7 @@ static int SaveDataState_Main(SaveData *saveData, SaveDataState *state)
         u32 runStart, runSize;
 
         if (state->bodyScanPos == 0) {
-            SaveBlockFooter_Set(saveData, (u32)saveData->body.data, state->currentBlock);
+            SaveBlockFooter_Set(saveData, (uPtr)saveData->body.data, state->currentBlock);
         }
 
         switch (SaveDataState_FindDirtyRun(saveData, state, &runStart, &runSize)) {

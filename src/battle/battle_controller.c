@@ -1,8 +1,8 @@
-#include "constants/battle/battle_controller.h"
+#include "battle/battle_controller.h"
 
 #include <nitro.h>
-#include <string.h>
 
+#include "constants/battle/battle_controller.h"
 #include "constants/heap.h"
 #include "constants/items.h"
 #include "constants/pokemon.h"
@@ -15,7 +15,6 @@
 #include "struct_defs/move_animation.h"
 
 #include "battle/battle_context.h"
-#include "battle/battle_controller.h"
 #include "battle/battle_controller_player.h"
 #include "battle/battle_lib.h"
 #include "battle/battle_system.h"
@@ -794,7 +793,7 @@ void BattleController_EmitSelectedMove(BattleSystem *battleSys, int battler, int
  * @param range
  * @param battler
  */
-void BattleCommand_EmitShowTargetSelectMenu(BattleSystem *battleSys, BattleContext *battleCtx, int range, int battler)
+void BattleController_EmitShowTargetSelectMenu(BattleSystem *battleSys, BattleContext *battleCtx, int range, int battler)
 {
     TargetSelectMenuMessage message;
     int i;
@@ -1086,7 +1085,7 @@ void BattleController_EmitPlayMoveAnimation(BattleSystem *battleSys, BattleConte
 {
     MoveAnimation animation;
 
-    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 0, NULL, battleCtx->attacker, battleCtx->defender, move);
+    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 0, 0, battleCtx->attacker, battleCtx->defender, move);
     SendMessage(battleSys, COMM_RECIPIENT_CLIENT, battleCtx->attacker, &animation, sizeof(MoveAnimation));
 }
 
@@ -1103,7 +1102,7 @@ void BattleController_EmitPlayMoveAnimationA2D(BattleSystem *battleSys, BattleCo
 {
     MoveAnimation animation;
 
-    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 0, NULL, attacker, defender, move);
+    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 0, 0, attacker, defender, move);
     SendMessage(battleSys, COMM_RECIPIENT_CLIENT, attacker, &animation, sizeof(MoveAnimation));
 }
 
@@ -1329,7 +1328,7 @@ void BattleController_EmitPlayStatusEffect(BattleSystem *battleSys, BattleContex
 {
     MoveAnimation animation;
 
-    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 1, secondaryAnimID, battler, battler, NULL);
+    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 1, secondaryAnimID, battler, battler, MOVE_NONE);
     SendMessage(battleSys, COMM_RECIPIENT_CLIENT, battler, &animation, sizeof(MoveAnimation));
 }
 
@@ -1346,7 +1345,7 @@ void BattleController_EmitPlayStatusEffectAToD(BattleSystem *battleSys, BattleCo
 {
     MoveAnimation animation;
 
-    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 1, secondaryAnimID, attacker, defender, NULL);
+    BattleController_SetMoveAnimation(battleSys, battleCtx, &animation, 1, secondaryAnimID, attacker, defender, MOVE_NONE);
     SendMessage(battleSys, COMM_RECIPIENT_CLIENT, attacker, &animation, sizeof(MoveAnimation));
 }
 
@@ -1745,7 +1744,7 @@ void BattleController_EmitHidePartyGauge(BattleSystem *battleSys, int battler)
 void BattleController_EmitLoadPartyGaugeGraphics(BattleSystem *battleSys)
 {
     int command = BATTLE_COMMAND_LOAD_PARTY_GAUGE_GRAPHICS;
-    SendMessage(battleSys, COMM_RECIPIENT_CLIENT, NULL, &command, sizeof(int));
+    SendMessage(battleSys, COMM_RECIPIENT_CLIENT, 0, &command, sizeof(int));
 }
 
 /**
@@ -1756,7 +1755,7 @@ void BattleController_EmitLoadPartyGaugeGraphics(BattleSystem *battleSys)
 void BattleController_EmitFreePartyGaugeGraphics(BattleSystem *battleSys)
 {
     int command = BATTLE_COMMAND_FREE_PARTY_GAUGE_GRAPHICS;
-    SendMessage(battleSys, COMM_RECIPIENT_CLIENT, NULL, &command, sizeof(int));
+    SendMessage(battleSys, COMM_RECIPIENT_CLIENT, 0, &command, sizeof(int));
 }
 
 /**

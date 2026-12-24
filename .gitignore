@@ -128,3 +128,6 @@ compile_commands.json
 
 # Third-party reference docs (tools/balance/fetch_references.sh)
 docs/reference/
+
+# CMake
+build-cmake-*/
