@@ -151,19 +151,19 @@
     },
     {
       "id": "pl_msg_00000427_00037",
-      "en_US": "Piper"
+      "en_US": "Blair"
     },
     {
       "id": "pl_msg_00000427_00038",
-      "en_US": "Tessa"
+      "en_US": "Skye"
     },
     {
       "id": "pl_msg_00000427_00039",
-      "en_US": "Nora"
+      "en_US": "Juno"
     },
     {
       "id": "pl_msg_00000427_00040",
-      "en_US": "Wren"
+      "en_US": "Darcy"
     },
     {
       "id": "pl_msg_00000427_00041",
@@ -355,11 +355,11 @@
     },
     {
       "id": "GenericNames_Rival_First",
-      "en_US": "Pearl"
+      "en_US": "Blair"
     },
     {
       "id": "GenericNames_Rival_Last",
-      "en_US": "Diamond"
+      "en_US": "Blair"
     }
   ]
 }
