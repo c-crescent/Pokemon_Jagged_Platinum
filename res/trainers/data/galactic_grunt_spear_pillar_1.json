@@ -15,7 +15,7 @@
             "item": "ITEM_BLACK_BELT",
             "moves": [
                 "MOVE_CROSS_CHOP",
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_ICE_PUNCH"
             ],

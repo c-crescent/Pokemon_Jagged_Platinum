@@ -29,7 +29,7 @@
             "level": 75,
             "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_FLAMETHROWER",
+                "MOVE_OVERHEAT",
                 "MOVE_THUNDERBOLT",
                 "MOVE_FOCUS_BLAST",
                 "MOVE_PSYCHIC"

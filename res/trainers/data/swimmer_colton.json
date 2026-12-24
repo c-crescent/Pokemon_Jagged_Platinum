@@ -15,7 +15,7 @@
             "item": "ITEM_LEFTOVERS",
             "moves": [
                 "MOVE_HYDRO_PUMP",
-                "MOVE_AIR_SLASH",
+                "MOVE_AEROBLAST",
                 "MOVE_U_TURN",
                 "MOVE_ROOST"
             ],

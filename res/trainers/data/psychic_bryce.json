@@ -44,7 +44,7 @@
             "item": "ITEM_LEFTOVERS",
             "moves": [
                 "MOVE_SLEEP_POWDER",
-                "MOVE_ENERGY_BALL",
+                "MOVE_LEAF_STORM",
                 "MOVE_PSYCHIC",
                 "MOVE_SLUDGE_BOMB"
             ],

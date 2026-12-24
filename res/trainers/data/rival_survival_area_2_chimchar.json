@@ -63,7 +63,7 @@
             "item": "ITEM_CHOICE_SCARF",
             "moves": [
                 "MOVE_ERUPTION",
-                "MOVE_FLAMETHROWER",
+                "MOVE_FIRE_BLAST",
                 "MOVE_FOCUS_BLAST",
                 "MOVE_EARTHQUAKE"
             ],

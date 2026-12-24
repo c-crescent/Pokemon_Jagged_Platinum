@@ -42,7 +42,7 @@
             "level": 53,
             "item": "ITEM_BLACK_SLUDGE",
             "moves": [
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_CRUNCH",
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_FLAMETHROWER"

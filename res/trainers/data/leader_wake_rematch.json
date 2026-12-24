@@ -77,7 +77,7 @@
                 "MOVE_HYDRO_PUMP",
                 "MOVE_DRAGON_PULSE",
                 "MOVE_ICE_BEAM",
-                "MOVE_SIGNAL_BEAM"
+                "MOVE_DRACO_METEOR"
             ],
             "iv_scale": 245,
             "ball_seal": 0

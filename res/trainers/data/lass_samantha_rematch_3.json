@@ -30,7 +30,7 @@
             "moves": [
                 "MOVE_SPIKES",
                 "MOVE_SLEEP_POWDER",
-                "MOVE_ENERGY_BALL",
+                "MOVE_LEAF_STORM",
                 "MOVE_SLUDGE_BOMB"
             ],
             "iv_scale": 157,

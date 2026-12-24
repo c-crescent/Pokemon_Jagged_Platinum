@@ -14,7 +14,7 @@
             "level": 53,
             "item": "ITEM_POISON_BARB",
             "moves": [
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_CRUNCH",
                 "MOVE_AQUA_TAIL",
                 "MOVE_GLARE"

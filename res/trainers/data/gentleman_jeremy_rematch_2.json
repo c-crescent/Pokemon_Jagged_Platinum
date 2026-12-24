@@ -16,7 +16,7 @@
             "level": 57,
             "item": "ITEM_LIFE_ORB",
             "moves": [
-                "MOVE_TAKE_DOWN",
+                "MOVE_DOUBLE_EDGE",
                 "MOVE_ZEN_HEADBUTT",
                 "MOVE_EARTHQUAKE",
                 "MOVE_SUCKER_PUNCH"

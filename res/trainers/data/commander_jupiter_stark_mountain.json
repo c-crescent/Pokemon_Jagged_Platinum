@@ -73,7 +73,7 @@
             "item": "ITEM_BLACK_SLUDGE",
             "moves": [
                 "MOVE_CURSE",
-                "MOVE_POISON_JAB",
+                "MOVE_GUNK_SHOT",
                 "MOVE_BRICK_BREAK",
                 "MOVE_SHADOW_SNEAK"
             ],
@@ -89,7 +89,7 @@
                 "MOVE_CRUNCH",
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_POISON_JAB",
-                "MOVE_FLAMETHROWER"
+                "MOVE_FIRE_BLAST"
             ],
             "iv_scale": 250,
             "ball_seal": 0

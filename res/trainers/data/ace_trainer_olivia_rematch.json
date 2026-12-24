@@ -16,7 +16,7 @@
             "item": "ITEM_SILK_SCARF",
             "moves": [
                 "MOVE_FAKE_OUT",
-                "MOVE_STRENGTH",
+                "MOVE_RETURN",
                 "MOVE_JUMP_KICK",
                 "MOVE_ICE_PUNCH"
             ],

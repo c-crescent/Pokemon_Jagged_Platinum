@@ -29,7 +29,7 @@
             "item": "ITEM_MAGNET",
             "moves": [
                 "MOVE_THUNDERBOLT",
-                "MOVE_FLAMETHROWER",
+                "MOVE_OVERHEAT",
                 "MOVE_SIGNAL_BEAM",
                 "MOVE_THUNDER_WAVE"
             ],
