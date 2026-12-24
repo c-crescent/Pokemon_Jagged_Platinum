@@ -33,6 +33,7 @@
 #include "graphics.h"
 #include "gx_layers.h"
 #include "heap.h"
+#include "image_clips.h"
 #include "message.h"
 #include "palette.h"
 #include "pokedex.h"
@@ -46,7 +47,6 @@
 #include "touch_screen_actions.h"
 #include "unk_02012744.h"
 #include "unk_0202419C.h"
-#include "unk_020298BC.h"
 #include "unk_02030A80.h"
 #include "unk_0208B284.h"
 #include "vram_transfer.h"
@@ -1285,8 +1285,8 @@ static void ov62_022394D8(void *param0)
 static void ov62_02239518(void)
 {
     GX_SetVisibleWnd(GX_WNDMASK_W0);
-    G2_SetWnd0InsidePlane(GX_WND_PLANEMASK_BG0 | GX_WND_PLANEMASK_BG1 | GX_WND_PLANEMASK_BG2 | GX_WND_PLANEMASK_BG3 | GX_WND_PLANEMASK_OBJ, 1);
-    G2_SetWndOutsidePlane(GX_WND_PLANEMASK_BG1 | GX_WND_PLANEMASK_BG2 | GX_WND_PLANEMASK_BG3 | GX_WND_PLANEMASK_OBJ, 1);
+    G2_SetWnd0InsidePlane(GX_WND_PLANEMASK_ALL, TRUE);
+    G2_SetWndOutsidePlane(GX_WND_PLANEMASK_ALL ^ GX_WND_PLANEMASK_BG0, TRUE);
     G2_SetWnd0Position(9 * 8, 2 * 8, 9 * 8 + 14 * 8, 2 * 8 + 16 * 8);
 }
 
@@ -1464,7 +1464,7 @@ static BOOL ov62_02239984(UnkStruct_0208C06C *param0, int param1)
     v4 = Unk_ov62_022497D4[param1 + 1];
     v3 = Unk_ov62_022497D4[param1];
     v2 = v4 - v3;
-    v1 = ov62_Pokedex_Alphabetical(102, 0, &pokedexLength);
+    v1 = ov62_Pokedex_Alphabetical(HEAP_ID_102, 0, &pokedexLength);
 
     {
         int v7;
@@ -1507,8 +1507,8 @@ static void ov62_02239A0C(UnkStruct_0208C06C *param0, int param1)
     v2 = Unk_ov62_022497D4[param1];
     v1 = v3 - v2;
 
-    v4->unk_1D4.unk_08 = ov62_Pokedex_Alphabetical(102, 0, &v4->unk_1D4.unk_04);
-    v0 = ov62_Pokedex_Alphabetical(102, 0, &v4->unk_1D4.unk_04);
+    v4->unk_1D4.unk_08 = ov62_Pokedex_Alphabetical(HEAP_ID_102, 0, &v4->unk_1D4.unk_04);
+    v0 = ov62_Pokedex_Alphabetical(HEAP_ID_102, 0, &v4->unk_1D4.unk_04);
 
     {
         int v5;

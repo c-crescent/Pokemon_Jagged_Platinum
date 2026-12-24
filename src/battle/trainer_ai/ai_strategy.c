@@ -58,12 +58,12 @@ typedef struct ScoredAttack {
 static int MoveCost(u16 effect)
 {
     switch (effect) {
-    case BATTLE_EFFECT_HALVE_DEFENSE:
+    case BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE:
         return MOVE_COST_FAINTS;
 
     case BATTLE_EFFECT_USER_SP_ATK_DOWN_2:
     case BATTLE_EFFECT_LOWER_OWN_ATK_AND_DEF:
-    case BATTLE_EFFECT_DEF_SPD_DOWN_HIT:
+    case BATTLE_EFFECT_DEF_SP_DEF_DOWN_HIT:
     case BATTLE_EFFECT_SPEED_DOWN_HIT:
     case BATTLE_EFFECT_RECHARGE_AFTER:
     case BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF:
@@ -233,7 +233,7 @@ static s32 BestFollowUp(BattleSystem *battleSys, BattleContext *battleCtx, const
     BOOL locked = HasChoiceItem(battleCtx, attacker) || firstEffect == BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF;
     s32 best = 0;
 
-    if (firstEffect == BATTLE_EFFECT_RECHARGE_AFTER || firstEffect == BATTLE_EFFECT_HALVE_DEFENSE) {
+    if (firstEffect == BATTLE_EFFECT_RECHARGE_AFTER || firstEffect == BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE) {
         return 0;
     }
 
@@ -246,7 +246,7 @@ static s32 BestFollowUp(BattleSystem *battleSys, BattleContext *battleCtx, const
             || !attacks[i].usable
             || (locked && i != firstSlot)
             || (i == firstSlot && mon->ppCur[i] < 2)
-            || effect == BATTLE_EFFECT_HALVE_DEFENSE
+            || effect == BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE
             || effect == BATTLE_EFFECT_ALWAYS_FLINCH_FIRST_TURN_ONLY) {
             continue;
         }
@@ -309,7 +309,7 @@ static s32 ExpertValue(BattleSystem *battleSys, BattleContext *battleCtx, const 
     value = (dealt * 85 + damage * 15) / target->curHP;
 
     switch (effect) {
-    case BATTLE_EFFECT_HALVE_DEFENSE:
+    case BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE:
         value -= 20 + mon->curHP * 100 / mon->maxHP;
         break;
 
@@ -332,7 +332,7 @@ static s32 ExpertValue(BattleSystem *battleSys, BattleContext *battleCtx, const 
         value -= 3;
         break;
 
-    case BATTLE_EFFECT_DEF_SPD_DOWN_HIT:
+    case BATTLE_EFFECT_DEF_SP_DEF_DOWN_HIT:
     case BATTLE_EFFECT_CONTINUE_AND_CONFUSE_SELF:
         value -= 6;
         break;
@@ -520,7 +520,7 @@ void AIStrategy_ScoreAttacks(BattleSystem *battleSys, BattleContext *battleCtx)
                     attack->value += SpreadValue(battleSys, battleCtx, mon->moves[i], attacker, target);
                 }
 
-                if (last && MOVE_DATA(mon->moves[i]).effect == BATTLE_EFFECT_HALVE_DEFENSE) {
+                if (last && MOVE_DATA(mon->moves[i]).effect == BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE) {
                     attack->value = NO_ATTACK;
                 }
             } else {
@@ -530,7 +530,7 @@ void AIStrategy_ScoreAttacks(BattleSystem *battleSys, BattleContext *battleCtx)
                     damage = battleCtx->battleMons[target].curHP;
                 }
 
-                if (MOVE_DATA(mon->moves[i]).effect == BATTLE_EFFECT_HALVE_DEFENSE
+                if (MOVE_DATA(mon->moves[i]).effect == BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE
                     && mon->curHP > mon->maxHP / 4) {
                     damage /= 3;
                 } else if (HasTwoTurns(battleSys, battleCtx, MOVE_DATA(mon->moves[i]).effect)
@@ -674,9 +674,9 @@ static BOOL NeedsUserToSurvive(int effect)
     case BATTLE_EFFECT_EVA_UP_2_MINIMIZE:
     case BATTLE_EFFECT_CRIT_UP_2:
     case BATTLE_EFFECT_ATK_DEF_UP:
-    case BATTLE_EFFECT_DEF_SPD_UP:
+    case BATTLE_EFFECT_DEF_SP_DEF_UP:
     case BATTLE_EFFECT_SP_ATK_SP_DEF_UP:
-    case BATTLE_EFFECT_ATK_SPD_UP:
+    case BATTLE_EFFECT_ATK_SPEED_UP:
     case BATTLE_EFFECT_RANDOM_STAT_UP_2:
     case BATTLE_EFFECT_MAX_ATK_LOSE_HALF_MAX_HP:
     case BATTLE_EFFECT_COPY_STAT_CHANGES:

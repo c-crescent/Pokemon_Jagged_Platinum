@@ -383,9 +383,9 @@ void ReadKeypadAndTouchpad(void)
         member &= ((swapA | swapB) ^ 0xFFFF); \
         member |= tmp;                        \
     }
-#define CLEAR_KEY(member, key)    \
-    {                             \
-        member &= (key ^ 0xFFFF); \
+#define CLEAR_KEY(member, key)      \
+    {                               \
+        member &= ((key) ^ 0xFFFF); \
     }
 
 static void ApplyButtonModeToInput(void)

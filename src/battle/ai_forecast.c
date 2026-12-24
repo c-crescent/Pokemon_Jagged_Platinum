@@ -372,7 +372,7 @@ static BOOL GetMoveParams(BattleSystem *battleSys, BattleContext *battleCtx, u16
         }
         break;
 
-    case BATTLE_EFFECT_PSYWAVE: // Magnitude, by its average power
+    case BATTLE_EFFECT_MAGNITUDE: // Magnitude, by its average power
         params->power = 71;
         break;
 
@@ -395,7 +395,7 @@ static BOOL GetMoveParams(BattleSystem *battleSys, BattleContext *battleCtx, u16
         params->type = BattleSystem_GetItemData(battleCtx, mon->heldItem, ITEM_PARAM_NATURAL_GIFT_TYPE);
         break;
 
-    case BATTLE_EFFECT_JUDGEMENT:
+    case BATTLE_EFFECT_JUDGMENT:
         params->type = PlateType(Battler_HeldItemEffect(battleCtx, attacker));
         break;
 
@@ -514,7 +514,7 @@ static BOOL AbilityBlocksAttack(BattleContext *battleCtx, u16 move, int moveType
             && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_FLASH_FIRE);
 
     case ABILITY_DAMP:
-        return MOVE_DATA(move).effect == BATTLE_EFFECT_HALVE_DEFENSE
+        return MOVE_DATA(move).effect == BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE
             && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_DAMP);
 
     default:
@@ -621,7 +621,7 @@ static int CalcAccuracy(BattleSystem *battleSys, BattleContext *battleCtx, u16 m
         odds = SUCKER_PUNCH_ODDS;
         break;
 
-    case BATTLE_EFFECT_HIT_LAST_WHIFF_IF_HIT:
+    case BATTLE_EFFECT_HIT_LAST_FAIL_IF_HIT:
         if ((target->status & MON_CONDITION_SLEEP) == FALSE
             && (mon->statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) == FALSE) {
             odds = FOCUS_PUNCH_ODDS;
@@ -757,7 +757,7 @@ BOOL AIForecast_Move(BattleSystem *battleSys, BattleContext *battleCtx, u16 move
         // These may roll lower than the averages used above
         if (MOVE_DATA(move).effect == BATTLE_EFFECT_MULTI_HIT && params.hits == 3) {
             forecast->minDamage = forecast->minDamage * 2 / 3;
-        } else if (MOVE_DATA(move).effect == BATTLE_EFFECT_PSYWAVE || MOVE_DATA(move).effect == BATTLE_EFFECT_RANDOM_DAMAGE_1_TO_150_LEVEL) {
+        } else if (MOVE_DATA(move).effect == BATTLE_EFFECT_MAGNITUDE || MOVE_DATA(move).effect == BATTLE_EFFECT_RANDOM_DAMAGE_1_TO_150_LEVEL) {
             forecast->minDamage /= 2;
         }
 
@@ -892,7 +892,7 @@ static int TurnsToDeal(s32 hp, s32 damagePerTurn)
 static int RepeatedUseRate(BattleSystem *battleSys, BattleContext *battleCtx, u16 move, int attacker)
 {
     switch (MOVE_DATA(move).effect) {
-    case BATTLE_EFFECT_HALVE_DEFENSE:
+    case BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE:
     case BATTLE_EFFECT_ALWAYS_FLINCH_FIRST_TURN_ONLY:
         return 0;
 

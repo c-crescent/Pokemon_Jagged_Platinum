@@ -31,7 +31,7 @@
 
 // Moves with an effect ID in either of these tables do not use the standard damage-calculation during scoring.
 static const u16 sNoDamageCalcMoveEffects[] = {
-    BATTLE_EFFECT_HALVE_DEFENSE,
+    BATTLE_EFFECT_FAINT_SELF_HALVE_TARGET_DEFENSE,
     BATTLE_EFFECT_RECOVER_DAMAGE_SLEEP,
     BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT,
     BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT_FLINCH,
@@ -39,7 +39,7 @@ static const u16 sNoDamageCalcMoveEffects[] = {
     BATTLE_EFFECT_CHARGE_TURN_DEF_UP,
     BATTLE_EFFECT_SKIP_CHARGE_TURN_IN_SUN,
     BATTLE_EFFECT_SPIT_UP,
-    BATTLE_EFFECT_HIT_LAST_WHIFF_IF_HIT,
+    BATTLE_EFFECT_HIT_LAST_FAIL_IF_HIT,
     BATTLE_EFFECT_LOWER_OWN_ATK_AND_DEF,
     BATTLE_EFFECT_DECREASE_POWER_WITH_LESS_USER_HP,
     BATTLE_EFFECT_HIT_FIRST_IF_TARGET_ATTACKING,
@@ -51,7 +51,7 @@ static const u16 sAltPowerMoveEffects[] = {
     BATTLE_EFFECT_RANDOM_POWER_BASED_ON_IVS,
     BATTLE_EFFECT_POWER_BASED_ON_LOW_SPEED,
     BATTLE_EFFECT_NATURAL_GIFT,
-    BATTLE_EFFECT_JUDGEMENT,
+    BATTLE_EFFECT_JUDGMENT,
     BATTLE_EFFECT_40_DAMAGE_FLAT,
     BATTLE_EFFECT_LEVEL_DAMAGE_FLAT,
     BATTLE_EFFECT_RANDOM_DAMAGE_1_TO_150_LEVEL,
@@ -1570,7 +1570,7 @@ static void AICmd_IfCurrentMoveKills(BattleSystem *battleSys, BattleContext *bat
     // damage here even though they are left out of the highest-damage comparisons.
     int effect = MOVE_DATA(AI_CONTEXT.move).effect;
     BOOL canCalcDamage = sNoDamageCalcMoveEffects[noCalcIdx] == 0xFFFF
-        || effect == BATTLE_EFFECT_HIT_LAST_WHIFF_IF_HIT
+        || effect == BATTLE_EFFECT_HIT_LAST_FAIL_IF_HIT
         || effect == BATTLE_EFFECT_HIT_FIRST_IF_TARGET_ATTACKING;
 
     int altPowerIdx;
