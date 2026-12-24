@@ -297,6 +297,8 @@ BOOL ScrCmd_IncreasePartyMonFriendship(ScriptContext *ctx)
         if (Pokemon_GetValue(mon, MON_DATA_EGG_LOCATION, NULL) == location) {
             value++;
         }
+
+        value = Pokemon_ScaleFriendshipGain(value);
     }
 
     friendship += value;

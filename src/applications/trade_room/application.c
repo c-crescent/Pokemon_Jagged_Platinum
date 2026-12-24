@@ -149,7 +149,7 @@ enum TradeRoomConnectStep {
 };
 
 #define TRADE_SLOT_QUIT              (MAX_PARTY_SIZE * 2)
-#define TRADE_FRIENDSHIP_RESET_VALUE 70
+#define TRADE_FRIENDSHIP_RESET_VALUE BASE_FRIENDSHIP_VALUE
 
 static void TradeRoom_LoadPartyIconGraphics(NNSG2dCharacterData *charData, int species, int form, int isEgg, int slotIdx, Sprite *sprite);
 static void TradeRoom_PrintHeaderLabels(TradeRoom *tradeRoom);

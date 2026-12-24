@@ -25,6 +25,7 @@ are listed here.
 
 ### Updated
 
+- Every Pokémon now starts at 100 friendship, hatched ones included, and all friendship gains are 1.5 times as large on average. Losses are unchanged. Pokémon you already have keep their current friendship.
 - Choosing New Game when a save exists now asks Yes/No whether to replace it, instead of telling you to erase it with Up + SELECT + B. The old save is only erased the first time you save in the new game. The button combo still works.
 - Entering a building is about 25% faster and leaving one into a city about a third faster. Doors open faster, the screen fades out while you step in instead of after the door closes, and the old music fades out sooner on every map change.
 - New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.

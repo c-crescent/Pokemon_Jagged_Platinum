@@ -746,6 +746,8 @@ BOOL BattleSystem_UseBagItem(BattleSystem *battleSys, int battler, int partySlot
             if (Item_LoadParam(item, ITEM_PARAM_HOLD_EFFECT, HEAP_ID_BATTLE) == HOLD_EFFECT_FRIENDSHIP_UP) {
                 friendship = friendship * 150 / 100;
             }
+
+            friendship = Pokemon_ScaleFriendshipGain(friendship);
         }
 
         Pokemon_IncreaseValue(mon, MON_DATA_FRIENDSHIP, friendship);
