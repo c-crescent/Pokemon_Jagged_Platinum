@@ -5,6 +5,7 @@
 
 #include "constants/battle.h"
 #include "constants/battle/battle_script.h"
+#include "constants/battle/trainer_ai.h"
 #include "constants/communication/comm_error.h"
 #include "constants/flavor.h"
 #include "constants/heap.h"
@@ -20,6 +21,7 @@
 #include "struct_defs/battler_data.h"
 #include "struct_defs/fraction.h"
 
+#include "battle/ai_forecast.h"
 #include "battle/battle_context.h"
 #include "battle/battle_controller.h"
 #include "battle/battle_controller_player.h"
@@ -8032,6 +8034,16 @@ int BattleAI_PostKOSwitchIn(BattleSystem *battleSys, int battler)
     int partySize;
     Pokemon *mon;
     BattleContext *battleCtx = BattleSystem_GetBattleContext(battleSys);
+
+    // Expert trainers look for a Pokemon that wins against the current opponent first, and only
+    // resort to the type matchups below if there is none.
+    if (AIForecast_TrainerHasFlag(battleSys, battler, AI_FLAG_EXPERT)) {
+        picked = AIForecast_PickReplacement(battleSys, battleCtx, battler);
+
+        if (picked != MAX_PARTY_SIZE) {
+            return picked;
+        }
+    }
 
     slot1 = battler;
     if ((BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_TAG)

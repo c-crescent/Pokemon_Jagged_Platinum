@@ -12,6 +12,8 @@
 #include "struct_defs/battle_system.h"
 
 #include "battle/ai_context.h"
+#include "battle/ai_forecast.h"
+#include "battle/ai_strategy.h"
 #include "battle/battle_context.h"
 #include "battle/battle_controller_player.h"
 #include "battle/battle_lib.h"
@@ -258,7 +260,11 @@ void TrainerAI_Init(BattleSystem *battleSys, BattleContext *battleCtx, u8 battle
 u8 TrainerAI_Main(BattleSystem *battleSys, u8 battler)
 {
     u8 result;
+    AIHiddenInfo hidden;
     BattleContext *battleCtx = battleSys->battleCtx;
+
+    AIForecast_UpdateKnowledge(battleSys, battleCtx, battler);
+    AIForecast_HideUnknowns(battleSys, battleCtx, battler, &hidden);
 
     if ((AI_CONTEXT.stateFlags & AI_STATUS_FLAG_CONTINUE) == FALSE) {
         AI_CONTEXT.attacker = battler;
@@ -273,6 +279,9 @@ u8 TrainerAI_Main(BattleSystem *battleSys, u8 battler)
         result = TrainerAI_MainDoubles(battleSys, battleCtx);
     }
 
+    AIStrategy_RecordChoice(battleSys, battleCtx, battler, result);
+    AIForecast_RestoreUnknowns(battleSys, battleCtx, battler, &hidden);
+
     return result;
 }
 
@@ -286,7 +295,7 @@ u8 TrainerAI_Main(BattleSystem *battleSys, u8 battler)
 static u8 TrainerAI_MainSingles(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     int i;
-    u8 maxScoreMoves[4];
+    s16 maxScoreMoves[4];
     u8 maxScoreMoveSlots[4];
     u8 numMaxScoreMoves;
     u8 action = AI_ENEMY_ATTACK_1;
@@ -307,6 +316,8 @@ static u8 TrainerAI_MainSingles(BattleSystem *battleSys, BattleContext *battleCt
         AI_CONTEXT.thinkingBitShift++;
         AI_CONTEXT.moveSlot = 0;
     }
+
+    AIStrategy_ScoreSafety(battleSys, battleCtx);
 
     if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_ESCAPE) {
         action = AI_ENEMY_ESCAPE;
@@ -393,12 +404,14 @@ static u8 TrainerAI_MainDoubles(BattleSystem *battleSys, BattleContext *battleCt
             AI_CONTEXT.moveSlot = 0;
         }
 
+        AIStrategy_ScoreSafety(battleSys, battleCtx);
+
         if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_ESCAPE) {
             actionForBattler[battler] = AI_ENEMY_ESCAPE;
         } else if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_SAFARI) {
             actionForBattler[battler] = AI_ENEMY_SAFARI;
         } else {
-            u8 tmpMaxScores[4];
+            s16 tmpMaxScores[4];
             u8 tmpMaxScoreMoveSlots[4];
             int numMaxScoreMoves, i;
 
@@ -482,6 +495,12 @@ static u8 TrainerAI_MainDoubles(BattleSystem *battleSys, BattleContext *battleCt
  */
 static void TrainerAI_EvalMoves(BattleSystem *battleSys, BattleContext *battleCtx)
 {
+    // Attacks are scored by forecasting their outcome instead of by the script
+    if (FlagIndex(AI_CONTEXT.thinkingBitShift) == AI_FLAG_EVAL_ATTACK) {
+        AIStrategy_ScoreAttacks(battleSys, battleCtx);
+        return;
+    }
+
     while (AI_CONTEXT.evalStep != AI_EVAL_STEP_END) {
         switch (AI_CONTEXT.evalStep) {
         case AI_EVAL_STEP_INIT:
@@ -497,7 +516,11 @@ static void TrainerAI_EvalMoves(BattleSystem *battleSys, BattleContext *battleCt
             break;
 
         case AI_EVAL_STEP_EVAL:
-            if (AI_CONTEXT.move != MOVE_NONE) {
+            if (AI_CONTEXT.move != MOVE_NONE
+                && FlagIndex(AI_CONTEXT.thinkingBitShift) == AI_FLAG_EXPERT
+                && AIStrategy_ReplacesExpertScript(battleSys, battleCtx, AI_CONTEXT.move)) {
+                AI_CONTEXT.stateFlags |= AI_STATUS_FLAG_DONE;
+            } else if (AI_CONTEXT.move != MOVE_NONE) {
                 sAICommandTable[battleCtx->aiScriptTemp[battleCtx->aiScriptCursor]](battleSys, battleCtx);
             } else {
                 AI_CONTEXT.moveScore[AI_CONTEXT.moveSlot] = 0;
@@ -3938,6 +3961,11 @@ static BOOL TrainerAI_ShouldSwitch(BattleSystem *battleSys, BattleContext *battl
             return TRUE;
         }
 
+        if (AIForecast_TrainerHasFlag(battleSys, battler, AI_FLAG_EXPERT)) {
+            return AI_IsAsleepWithNaturalCure(battleSys, battleCtx, battler)
+                || AIStrategy_ShouldSwitch(battleSys, battleCtx, battler);
+        }
+
         if (AI_CannotDamageWonderGuard(battleSys, battleCtx, battler)) {
             return TRUE;
         }
@@ -3993,6 +4021,8 @@ int TrainerAI_PickCommand(BattleSystem *battleSys, int battler)
     BattleContext *battleCtx = battleSys->battleCtx;
     battleType = BattleSystem_GetBattleType(battleSys);
 
+    AIForecast_UpdateKnowledge(battleSys, battleCtx, battler);
+
     if ((battleType & BATTLE_TYPE_TRAINER) || BattleSystem_GetBattlerSide(battleSys, battler) == BATTLE_SIDE_PLAYER) {
         if (TrainerAI_ShouldSwitch(battleSys, battleCtx, battler)) {
             // If this is a switch which should use the post-KO switch logic, then do so.
@@ -4023,6 +4053,7 @@ int TrainerAI_PickCommand(BattleSystem *battleSys, int battler)
                 battleCtx->aiSwitchedPartySlot[battler] = i;
             }
 
+            AIStrategy_RecordSwitch(battleCtx, battler);
             return PLAYER_INPUT_PARTY;
         }
 
