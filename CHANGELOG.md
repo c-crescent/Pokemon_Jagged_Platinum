@@ -28,6 +28,7 @@ are listed here.
 ### Updated
 
 - Poison-type moves are now super effective against Water types, in battle and in the Pokétch's Move Tester.
+- Critical hits do 1.5x damage instead of 2x (2.25x instead of 3x with Sniper), and burn takes 1/16 of max HP per turn instead of 1/8 (1/32 instead of 1/16 with Heatproof).
 - 18 people around Sinnoh who used to make small talk now mention type changes: the 16 Pokémon with new types, Rotom's forms, and Poison beating Water.
 - Icicle Crash has its own animation: icicles fall on the target and shatter, in place of Avalanche's snow and rocks.
 - Snarl has its own animation: the user howls and dark, jagged sound waves hit both opponents, in place of Assurance's slapping hand.

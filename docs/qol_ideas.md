@@ -29,8 +29,7 @@ Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't su
 - [ ] Stat stage viewer for both sides.
 - **Won't do:** ~~Type effectiveness of each move in the fight menu.~~
 - [x] EXP for catching a Pokémon (Gen 6).
-- [ ] Modern battle numbers: critical hits do 1.5x damage (currently 2x), and burn takes 1/16 HP per turn (currently 1/8).
-  Changes the Gen 4 feel.
+- [x] Modern battle numbers: critical hits do 1.5x damage (was 2x), and burn takes 1/16 HP per turn (was 1/8).
 - **Won't do:** ~~Sleep clause: only one Pokémon per side can be put to sleep at a time.~~
 
 ## Overworld and living dex

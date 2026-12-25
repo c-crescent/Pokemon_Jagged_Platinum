@@ -7244,6 +7244,17 @@ int BattleSystem_CalcCriticalMulti(BattleSystem *battleSys, BattleContext *battl
     return criticalMul;
 }
 
+int BattleSystem_ApplyCriticalMulti(int damage, int criticalMul)
+{
+    if (criticalMul == 2) {
+        damage = damage * 3 / 2;
+    } else if (criticalMul == 3) {
+        damage = damage * 9 / 4;
+    }
+
+    return damage;
+}
+
 #define FORBIDDEN_BY_MIMIC_DELIM     0xFFFE
 #define FORBIDDEN_BY_METRONOME_DELIM 0xFFFF
 

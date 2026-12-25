@@ -1308,7 +1308,7 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
 int BattleSystem_CalcDamageVariance(BattleSystem *battleSys, BattleContext *battleCtx, int damage);
 
 /**
- * @brief Calculate the critical multiplier to be applied to a move's damage.
+ * @brief Roll for a critical hit.
  *
  * This also performs all of the calculations for if a critical hit should/can
  * occur.
@@ -1320,9 +1320,20 @@ int BattleSystem_CalcDamageVariance(BattleSystem *battleSys, BattleContext *batt
  * @param criticalStage     The existing critical hit stage for the attacker
  * @param sideConditions    State of the side conditions mask at the time of calculation
  * @return 1 if no critical occurs, 2 if a critical occurs, 3 if a critical
- * occurs and the attacker also has the ability Sniper
+ * occurs and the attacker also has the ability Sniper. This is not the damage
+ * multiplier itself; see BattleSystem_ApplyCriticalMulti.
  */
 int BattleSystem_CalcCriticalMulti(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender, int criticalStage, u32 sideConditions);
+
+/**
+ * @brief Apply the Gen 6 critical hit damage multiplier: 1.5x, or 2.25x with
+ * the ability Sniper.
+ *
+ * @param damage
+ * @param criticalMul       Result of BattleSystem_CalcCriticalMulti
+ * @return The damage after the critical hit, rounded down
+ */
+int BattleSystem_ApplyCriticalMulti(int damage, int criticalMul);
 
 /**
  * @brief Check if a move can be copied by Mimic.

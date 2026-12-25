@@ -73,6 +73,8 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Full paralysis chance is now 1 in 8 instead of 1 in 4, and now affects Magic Guard Pokemon
 - Hail now boosts Ice types' Defence by 50%.
 - Poison is now super effective against Water.
+- Critical hits now do 1.5x damage instead of 2x (2.25x instead of 3x with Sniper).
+- Burn now takes 1/16 of max HP per turn instead of 1/8. It still halves physical damage.
 ### Moves
 
 - Acid
