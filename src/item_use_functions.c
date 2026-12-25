@@ -6,6 +6,7 @@
 
 #include "constants/field/script_ranges.h"
 #include "constants/savedata/vars_flags.h"
+#include "constants/scrcmd.h"
 
 #include "struct_decls/map_object.h"
 
@@ -14,6 +15,7 @@
 #include "applications/party_menu/main.h"
 #include "applications/poffin_case/main.h"
 #include "field/field_system.h"
+#include "overlay005/field_menu.h"
 #include "overlay005/fieldmap.h"
 #include "overlay005/fishing.h"
 #include "overlay005/ov5_021DFB54.h"
@@ -43,18 +45,22 @@
 #include "map_object.h"
 #include "map_object_move.h"
 #include "map_tile_behavior.h"
+#include "menu.h"
 #include "party.h"
 #include "player_avatar.h"
 #include "player_move.h"
 #include "pokedex.h"
 #include "pokeradar.h"
+#include "registered_items.h"
 #include "render_window.h"
 #include "save_player.h"
 #include "screen_fade.h"
 #include "script_manager.h"
 #include "sound.h"
+#include "sound_playback.h"
 #include "start_menu.h"
 #include "string_gf.h"
+#include "string_template.h"
 #include "system.h"
 #include "system_flags.h"
 #include "system_vars.h"
@@ -65,6 +71,7 @@
 #include "vars_flags.h"
 
 #include "res/text/bank/location_names.h"
+#include "res/text/bank/menu_entries.h"
 
 typedef struct ItemUseFuncDat {
     ItemMenuUseFunc useItemFromMenuFunc;
@@ -72,7 +79,18 @@ typedef struct ItemUseFuncDat {
     ItemCheckUseFunc canUseItemFunc;
 } ItemUseFuncDat;
 
+typedef struct RegisteredItemsList {
+    FieldMenuManager *menuManager;
+    u16 items[MAX_REGISTERED_ITEMS];
+    u16 count;
+    u16 selection;
+} RegisteredItemsList;
+
+// The list starts on this item, so that pressing Y twice uses it again.
+static u16 sLastListedItemUsed = ITEM_NONE;
+
 void *FieldSystem_OpenTownMapItem(FieldSystem *fieldSystem);
+static void StartFieldUseTask(ItemFieldUseContext *usageContext, FieldTaskFunc taskFunc, void *taskEnv);
 static void ItemUseContext_InitForDistortionWorld(FieldSystem *fieldSystem, ItemUseContext *usageContext);
 static void UseHealingItemFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
 static void UseTownMapFromMenu(ItemMenuUseContext *usageContext, const ItemUseContext *additionalContext);
@@ -267,7 +285,7 @@ static void sub_02068540(ItemMenuUseContext *usageContext, const ItemUseContext 
 static void sub_02068584(ItemFieldUseContext *usageContext, u32 param1)
 {
     void *v0 = sub_0206851C(param1, usageContext->unk_28, 0, 0, 0);
-    FieldSystem_CreateTask(usageContext->fieldSystem, sub_020685AC, v0);
+    StartFieldUseTask(usageContext, sub_020685AC, v0);
 }
 
 static BOOL sub_020685AC(FieldTask *task)
@@ -361,7 +379,7 @@ static BOOL UseExplorerKitInField(ItemFieldUseContext *usageContext)
     MapChangeUndergroundContext *ctx = MapChangeUndergroundContext_New(usageContext->fieldSystem);
 
     MapObjectMan_PauseAllMovement(usageContext->fieldSystem->mapObjMan);
-    FieldSystem_CreateTask(usageContext->fieldSystem, FieldTask_MapChangeToUnderground, ctx);
+    StartFieldUseTask(usageContext, FieldTask_MapChangeToUnderground, ctx);
 
     usageContext->fieldSystem->menuCursorPos = 0;
     return FALSE;
@@ -423,7 +441,7 @@ static void UseBicycleFromMenu(ItemMenuUseContext *usageContext, const ItemUseCo
 
 static BOOL UseBicycleInField(ItemFieldUseContext *usageContext)
 {
-    FieldSystem_CreateTask(usageContext->fieldSystem, MountOrUnmountBicycle, NULL);
+    StartFieldUseTask(usageContext, MountOrUnmountBicycle, NULL);
     return FALSE;
 }
 
@@ -657,7 +675,7 @@ static BOOL UsePokeRadarInField(ItemFieldUseContext *usageContext)
     int *v0 = Heap_AllocAtEnd(HEAP_ID_FIELD2, sizeof(int));
 
     *v0 = 0;
-    FieldSystem_CreateTask(usageContext->fieldSystem, RefreshRadarChain, v0);
+    StartFieldUseTask(usageContext, RefreshRadarChain, v0);
 
     return FALSE;
 }
@@ -777,7 +795,7 @@ static BOOL UseOldRodInField(ItemFieldUseContext *usageContext)
 {
     void *fishingContext = FishingContext_Init(usageContext->fieldSystem, HEAP_ID_FIELD1, FISHING_TYPE_OLD_ROD);
 
-    FieldSystem_CreateTask(usageContext->fieldSystem, FieldTask_Fishing, fishingContext);
+    StartFieldUseTask(usageContext, FieldTask_Fishing, fishingContext);
     return FALSE;
 }
 
@@ -797,7 +815,7 @@ static BOOL UseGoodRodInField(ItemFieldUseContext *usageContext)
 {
     void *fishingContext = FishingContext_Init(usageContext->fieldSystem, HEAP_ID_FIELD1, FISHING_TYPE_GOOD_ROD);
 
-    FieldSystem_CreateTask(usageContext->fieldSystem, FieldTask_Fishing, fishingContext);
+    StartFieldUseTask(usageContext, FieldTask_Fishing, fishingContext);
     return FALSE;
 }
 
@@ -817,7 +835,7 @@ static BOOL UseSuperRodInField(ItemFieldUseContext *usageContext)
 {
     void *fishingContext = FishingContext_Init(usageContext->fieldSystem, HEAP_ID_FIELD1, FISHING_TYPE_SUPER_ROD);
 
-    FieldSystem_CreateTask(usageContext->fieldSystem, FieldTask_Fishing, fishingContext);
+    StartFieldUseTask(usageContext, FieldTask_Fishing, fishingContext);
     return FALSE;
 }
 
@@ -863,8 +881,8 @@ static BOOL UseBagMessageItem(ItemFieldUseContext *usageContext)
     v0->unk_16 = 0;
     v0->unk_10 = String_Init(128, HEAP_ID_FIELD2);
 
-    BagContext_FormatUsageMessage(usageContext->fieldSystem->saveData, v0->unk_10, Bag_GetRegisteredItem(SaveData_GetBag(usageContext->fieldSystem->saveData)), HEAP_ID_FIELD2);
-    FieldSystem_CreateTask(usageContext->fieldSystem, PrintRegisteredKeyItemUseMessage, v0);
+    BagContext_FormatUsageMessage(usageContext->fieldSystem->saveData, v0->unk_10, usageContext->unk_28, HEAP_ID_FIELD2);
+    StartFieldUseTask(usageContext, PrintRegisteredKeyItemUseMessage, v0);
 
     return FALSE;
 }
@@ -1063,24 +1081,26 @@ static void *OpenPartyMenuForGracidea(void *fieldSystem)
     return FieldSystem_OpenPartyMenu_SelectForItemUsage(fieldSystem, HEAP_ID_FIELD2, ITEM_GRACIDEA);
 }
 
-BOOL sub_02069238(FieldSystem *fieldSystem)
+// Items are used either directly from a button press or from the list of registered items, which is a task of its own.
+static void StartFieldUseTask(ItemFieldUseContext *usageContext, FieldTaskFunc taskFunc, void *taskEnv)
+{
+    FieldTask *listTask = usageContext->fieldSystem->task;
+
+    if (listTask != NULL) {
+        FieldTask_InitJump(listTask, taskFunc, taskEnv);
+    } else {
+        FieldSystem_CreateTask(usageContext->fieldSystem, taskFunc, taskEnv);
+    }
+}
+
+static BOOL UseRegisteredItem(FieldSystem *fieldSystem, u16 item)
 {
     ItemFieldUseContext *usageContext;
     ItemFieldUseFunc useInField;
     ItemCheckUseFunc checkUse;
-    u16 item;
     u16 itemUseFuncIdx;
     BOOL usageResult;
 
-    if (FieldSystem_IsInBattleTowerSalon(fieldSystem) == TRUE) {
-        return FALSE;
-    }
-
-    if (SystemFlag_CheckInPalPark(SaveData_GetVarsFlags(fieldSystem->saveData)) == TRUE) {
-        return FALSE;
-    }
-
-    item = (u16)Bag_GetRegisteredItem(SaveData_GetBag(fieldSystem->saveData));
     itemUseFuncIdx = (u16)Item_LoadParam(item, ITEM_PARAM_FIELD_USE_FUNC, HEAP_ID_FIELD2);
     checkUse = (ItemCheckUseFunc)ItemUseFunction_Get(ITEM_FUNC_CHECK_CAN_USE, itemUseFuncIdx);
     useInField = (ItemFieldUseFunc)ItemUseFunction_Get(ITEM_FUNC_USE_IN_FIELD, itemUseFuncIdx);
@@ -1118,6 +1138,88 @@ BOOL sub_02069238(FieldSystem *fieldSystem)
     return TRUE;
 }
 
+static BOOL FieldTask_RegisteredItemsList(FieldTask *task)
+{
+    FieldSystem *fieldSystem = FieldTask_GetFieldSystem(task);
+    RegisteredItemsList *list = FieldTask_GetEnv(task);
+
+    if (list->menuManager == NULL) {
+        StringTemplate *template = StringTemplate_Default(HEAP_ID_FIELD2);
+        u32 cursorPos = 0;
+
+        for (u32 i = 0; i < list->count; i++) {
+            if (list->items[i] == sLastListedItemUsed) {
+                cursorPos = i;
+            }
+        }
+
+        MapObjectMan_PauseAllMovement(fieldSystem->mapObjMan);
+        list->menuManager = FieldMenuManager_New(fieldSystem, 1, 1, cursorPos, TRUE, &list->selection, template, NULL, NULL);
+
+        for (u32 i = 0; i < list->count; i++) {
+            StringTemplate_SetItemName(template, 0, list->items[i]);
+            FieldMenuManager_AddMenuEntry(list->menuManager, MenuEntries_Text_RegisteredItem, i);
+        }
+
+        FieldMenuManager_ShowSingleColumnMenu(list->menuManager);
+        StringTemplate_Free(template);
+        Sound_PlayEffect(SEQ_SE_DP_WIN_OPEN_sseq);
+
+        return FALSE;
+    }
+
+    if (list->selection == LIST_MENU_NO_SELECTION_YET) {
+        if (!JOY_NEW(PAD_BUTTON_Y) || list->menuManager->sysTaskDelay != 0) {
+            return FALSE;
+        }
+
+        list->selection = Menu_GetCursorPos(list->menuManager->menu);
+        FieldMenuManager_DeleteWithMenu(list->menuManager);
+    }
+
+    u16 item = list->selection < list->count ? list->items[list->selection] : ITEM_NONE;
+
+    Heap_Free(list);
+    MapObjectMan_UnpauseAllMovement(fieldSystem->mapObjMan);
+
+    if (item == ITEM_NONE) {
+        return TRUE;
+    }
+
+    sLastListedItemUsed = item;
+
+    // On success, this task has become the one which uses the item.
+    return !UseRegisteredItem(fieldSystem, item);
+}
+
+BOOL FieldSystem_UseRegisteredItem(FieldSystem *fieldSystem)
+{
+    u16 items[MAX_REGISTERED_ITEMS];
+
+    if (FieldSystem_IsInBattleTowerSalon(fieldSystem) == TRUE) {
+        return FALSE;
+    }
+
+    if (SystemFlag_CheckInPalPark(SaveData_GetVarsFlags(fieldSystem->saveData)) == TRUE) {
+        return FALSE;
+    }
+
+    u32 count = RegisteredItems_GetAll(fieldSystem->saveData, items, HEAP_ID_FIELD2);
+
+    if (count <= 1) {
+        return UseRegisteredItem(fieldSystem, items[0]);
+    }
+
+    RegisteredItemsList *list = Heap_Alloc(HEAP_ID_FIELD2, sizeof(RegisteredItemsList));
+
+    list->menuManager = NULL;
+    list->count = count;
+    MI_CpuCopy8(items, list->items, sizeof(items));
+    FieldSystem_CreateTask(fieldSystem, FieldTask_RegisteredItemsList, list);
+
+    return TRUE;
+}
+
 static void PrintRegisteredKeyItemError(ItemFieldUseContext *usageContext, u32 error)
 {
     UnkStruct_02068EFC *v0 = Heap_Alloc(HEAP_ID_FIELD2, sizeof(UnkStruct_02068EFC));
@@ -1126,7 +1228,7 @@ static void PrintRegisteredKeyItemError(ItemFieldUseContext *usageContext, u32 e
     v0->unk_10 = String_Init(128, HEAP_ID_FIELD2);
 
     BagContext_FormatErrorMessage(SaveData_GetTrainerInfo(usageContext->fieldSystem->saveData), v0->unk_10, usageContext->unk_28, error, HEAP_ID_FIELD2);
-    FieldSystem_CreateTask(usageContext->fieldSystem, PrintRegisteredKeyItemUseMessage, v0);
+    StartFieldUseTask(usageContext, PrintRegisteredKeyItemUseMessage, v0);
 }
 
 static BOOL RegisteredItem_GoToApp(FieldTask *task)
@@ -1184,5 +1286,5 @@ static BOOL RegisteredItem_GoToApp(FieldTask *task)
 static void RegisteredItem_CreateGoToAppTask(ItemFieldUseContext *usageContext, void *param1)
 {
     usageContext->unk_20 = param1;
-    FieldSystem_CreateTask(usageContext->fieldSystem, RegisteredItem_GoToApp, usageContext);
+    StartFieldUseTask(usageContext, RegisteredItem_GoToApp, usageContext);
 }

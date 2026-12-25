@@ -332,7 +332,7 @@ BOOL FieldInput_Process(const FieldInput *input, FieldSystem *fieldSystem)
         }
     }
 
-    if (input->registeredItem && sub_02069238(fieldSystem) == TRUE) {
+    if (input->registeredItem && FieldSystem_UseRegisteredItem(fieldSystem) == TRUE) {
         return TRUE;
     }
 
@@ -535,7 +535,7 @@ int FieldInput_Process_BattleTower(const FieldInput *input, FieldSystem *fieldSy
         return TRUE;
     }
 
-    if (input->registeredItem && sub_02069238(fieldSystem) == TRUE) {
+    if (input->registeredItem && FieldSystem_UseRegisteredItem(fieldSystem) == TRUE) {
         return TRUE;
     }
 

@@ -1196,6 +1196,10 @@
     {
       "id": "MenuEntries_Text_Clock_Cancel",
       "en_US": "CANCEL"
+    },
+    {
+      "id": "MenuEntries_Text_RegisteredItem",
+      "en_US": "{STRVAR_1 8, 0, 0}"
     }
   ]
 }
