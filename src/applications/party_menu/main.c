@@ -3,6 +3,7 @@
 #include <nitro.h>
 #include <string.h>
 
+#include "constants/field/map_load.h"
 #include "constants/graphics.h"
 #include "constants/heap.h"
 #include "constants/menu.h"
@@ -42,12 +43,14 @@
 #include "journal.h"
 #include "menu.h"
 #include "message.h"
+#include "move_reminder_data.h"
 #include "narc.h"
 #include "network_icon.h"
 #include "overlay_manager.h"
 #include "party.h"
 #include "pokemon.h"
 #include "render_window.h"
+#include "savedata.h"
 #include "screen_fade.h"
 #include "sound.h"
 #include "sound_playback.h"
@@ -57,6 +60,7 @@
 #include "string_list.h"
 #include "string_template.h"
 #include "system.h"
+#include "system_flags.h"
 #include "text.h"
 #include "touch_pad.h"
 #include "touch_screen.h"
@@ -64,6 +68,7 @@
 #include "unk_02054884.h"
 #include "unk_0206B9D8.h"
 #include "unk_0208C098.h"
+#include "vars_flags.h"
 #include "vram_transfer.h"
 
 #include "res/graphics/party_menu/party_menu_graphics.naix"
@@ -1805,6 +1810,24 @@ static u8 GetFirstNonEggSlot(PartyMenuApplication *application)
     return PARTY_SLOT_NONE;
 }
 
+// Unlocked by meeting the player's mother in the Contest Hall.
+static BOOL CanRelearnMoves(PartyMenuApplication *application, Pokemon *mon)
+{
+    FieldSystem *fieldSystem = application->partyMenu->fieldSystem;
+
+    if (fieldSystem->mapLoadType == MAP_LOAD_TYPE_UNION
+        || fieldSystem->mapLoadType == MAP_LOAD_TYPE_COLOSSEUM
+        || !SystemFlag_CheckContestHallVisited(SaveData_GetVarsFlags(fieldSystem->saveData))) {
+        return FALSE;
+    }
+
+    u16 *moves = MoveReminderData_GetMoves(mon, HEAP_ID_PARTY_MENU);
+    BOOL hasMoves = MoveReminderData_HasMoves(moves);
+    Heap_Free(moves);
+
+    return hasMoves;
+}
+
 static u8 GetContextMenuEntriesForPartyMon(PartyMenuApplication *application, u8 *menuEntriesBuffer)
 {
     Pokemon *mon = Party_GetPokemonBySlotIndex(application->partyMenu->party, application->currPartySlot);
@@ -1859,6 +1882,11 @@ static u8 GetContextMenuEntriesForPartyMon(PartyMenuApplication *application, u8
             }
 
             count++;
+
+            if (CanRelearnMoves(application, mon)) {
+                menuEntriesBuffer[count] = PARTY_MENU_STR_RELEARN;
+                count++;
+            }
         } else {
             menuEntriesBuffer[count] = 0;
             count++;

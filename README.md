@@ -57,6 +57,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - In L=A Button Mode, L turboes A and R turboes B.
 - Rare Candies can now be used in multiples at once (respecting level caps).
 - Repels now have a reuse prompt.
+- The party menu has a **Relearn** option for free level-up moves, once you've met your mother in Hearthome City's Contest Hall. A move learned this way keeps the share of PP the old one had left.
 - Eggs hatch within 255 steps, whatever the species.
 - The Day Care has a new Egg ready on the next step for any compatible pair.
 - Press **Y** in the battle fight menu to see each move's category, base power and accuracy instead of its type and PP. Press it again to switch back.

@@ -55,6 +55,7 @@
 #include "map_object.h"
 #include "menu.h"
 #include "message.h"
+#include "move_reminder_data.h"
 #include "narc.h"
 #include "party.h"
 #include "player_avatar.h"
@@ -178,6 +179,7 @@ static BOOL StartMenu_SelectSave(FieldTask *fieldTask);
 static void StartMenu_SaveWait(FieldTask *fieldTask);
 static void StartMenu_Save(FieldTask *fieldTask);
 static BOOL StartMenu_ExitSummary(FieldTask *fieldTask);
+static BOOL StartMenu_ExitRelearnMove(FieldTask *fieldTask);
 static void StartMenu_ShowBerryTag(FieldTask *fieldTask, u16 berryItemID);
 static BOOL StartMenu_ExitBerryTag(FieldTask *fieldTask);
 static void StartMenu_EvolveInit(FieldTask *fieldTask);
@@ -1034,6 +1036,22 @@ BOOL StartMenu_ExitPartyMenu(FieldTask *fieldTask)
         menu->taskData = summary;
         StartMenu_SetCallback(menu, StartMenu_ExitSummary);
         break;
+    case PARTY_MENU_EXIT_CODE_RELEARN_MOVE:
+        MoveReminderData *reminderData = MoveReminderData_Alloc(HEAP_ID_FIELD2);
+
+        reminderData->mon = Party_GetPokemonBySlotIndex(SaveData_GetParty(fieldSystem->saveData), partyMenu->selectedMonSlot);
+        reminderData->trainerInfo = SaveData_GetTrainerInfo(fieldSystem->saveData);
+        reminderData->options = SaveData_GetOptions(fieldSystem->saveData);
+        reminderData->moves = MoveReminderData_GetMoves(reminderData->mon, HEAP_ID_FIELD2);
+        reminderData->isMoveTutor = TRUE;
+        reminderData->keepPPShare = TRUE;
+        reminderData->partySlot = partyMenu->selectedMonSlot;
+
+        FieldSystem_OpenMoveReminderMenu(fieldSystem, reminderData);
+
+        menu->taskData = reminderData;
+        StartMenu_SetCallback(menu, StartMenu_ExitRelearnMove);
+        break;
     case PARTY_MENU_EXIT_CODE_OVERWRITE_MOVE_TM_HM:
         summary = Heap_Alloc(HEAP_ID_FIELD2, sizeof(PokemonSummary));
 
@@ -1567,6 +1585,22 @@ static BOOL StartMenu_ExitSummary(FieldTask *fieldTask)
     }
 
     Heap_Free(summary);
+
+    return FALSE;
+}
+
+static BOOL StartMenu_ExitRelearnMove(FieldTask *fieldTask)
+{
+    FieldSystem *fieldSystem = FieldTask_GetFieldSystem(fieldTask);
+    StartMenu *menu = FieldTask_GetEnv(fieldTask);
+    MoveReminderData *reminderData = menu->taskData;
+    u8 partySlot = reminderData->partySlot;
+
+    Heap_Free(reminderData->moves);
+    MoveReminderData_Free(reminderData);
+
+    menu->taskData = FieldSystem_OpenPartyMenu(fieldSystem, &menu->fieldMoveContext, partySlot);
+    StartMenu_SetCallback(menu, StartMenu_ExitPartyMenu);
 
     return FALSE;
 }

@@ -6,7 +6,8 @@ README, changelog and source searches, not in game.
 ## Top picks
 
 - [ ] **Retry after losing a trainer battle** (difficulty hacks). Skips the walk back and rematch dialogue. Medium.
-- [ ] **Move relearner from the party menu** (Gen 9). Removes the trip to the Move Maniac. Small to medium.
+- [x] **Move relearner from the party menu** (Gen 9). Unlocks when you meet your
+  mother in Hearthome City's Contest Hall.
 - [x] **Move info in battle:** category, base power and accuracy, on Y in the fight menu. Descriptions are only in the
   party summary.
 - [x] **Show the current level cap:** in the start menu, and as CAP under "To Next Lv." in the summary.

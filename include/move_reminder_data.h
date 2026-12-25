@@ -16,6 +16,8 @@ typedef struct MoveReminderData {
     u8 isMoveTutor; // draco meteor or frenzy plant / blast burn / hydro cannon
     u8 keepOldMove;
     u8 moveSlot;
+    u8 keepPPShare; // a replacing move starts with the share of PP that the old one had left
+    u8 partySlot; // only set when opened from the party menu
 } MoveReminderData;
 
 MoveReminderData *MoveReminderData_Alloc(enum HeapID heapID);

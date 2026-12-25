@@ -1013,6 +1013,10 @@
         "Use how many?\n",
         "×{STRVAR_1 52, 0, 0}"
       ]
+    },
+    {
+      "id": "PartyMenu_Text_Relearn",
+      "en_US": "RELEARN"
     }
   ]
 }
