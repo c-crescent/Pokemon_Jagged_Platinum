@@ -72,6 +72,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 ### Mechanics
 - Full paralysis chance is now 1 in 8 instead of 1 in 4, and now affects Magic Guard Pokemon
 - Hail now boosts Ice types' Defence by 50%.
+- Poison is now super effective against Water.
 ### Moves
 
 - Acid
