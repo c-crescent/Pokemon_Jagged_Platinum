@@ -38,7 +38,10 @@
     },
     {
       "id": "FloaromaTown_Text_ISimplyLoveItHere",
-      "en_US": "The atmosphere here is so uplifting."
+      "en_US": [
+        "My BUNEARY will be part Fighting when\n",
+        "it’s a LOPUNNY!"
+      ]
     },
     {
       "id": "FloaromaTown_Text_WelcomeToFloaroma",
@@ -57,8 +60,8 @@
     {
       "id": "FloaromaTown_Text_DrawnHereByHoney",
       "en_US": [
-        "The sweet scent of Honey drew me here.\n",
-        "What am I? A Pokémon?"
+        "MOTHIM is drawn to flames.\n",
+        "It’s a Bug and Fire type!"
       ]
     },
     {

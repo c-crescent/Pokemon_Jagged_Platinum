@@ -27,6 +27,8 @@ are listed here.
 
 ### Updated
 
+- Poison-type moves are now super effective against Water types, in battle and in the Pokétch's Move Tester.
+- 18 people around Sinnoh who used to make small talk now mention type changes: the 16 Pokémon with new types, Rotom's forms, and Poison beating Water.
 - Icicle Crash has its own animation: icicles fall on the target and shatter, in place of Avalanche's snow and rocks.
 - Snarl has its own animation: the user howls and dark, jagged sound waves hit both opponents, in place of Assurance's slapping hand.
 - Every Pokémon now starts at 100 friendship, hatched ones included, and all friendship gains are 1.5 times as large on average. Losses are unchanged. Pokémon you already have keep their current friendship.
