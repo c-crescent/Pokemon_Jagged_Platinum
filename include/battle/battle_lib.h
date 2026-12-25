@@ -1308,6 +1308,18 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
 int BattleSystem_CalcDamageVariance(BattleSystem *battleSys, BattleContext *battleCtx, int damage);
 
 /**
+ * @brief Calculate the odds of a critical hit.
+ *
+ * @param battleCtx
+ * @param attacker
+ * @param defender
+ * @param criticalStage     Critical hit stages added by the move itself
+ * @param sideConditions    State of the side conditions mask of the defender
+ * @return N, for odds of 1 in N. 0 if a critical hit is impossible.
+ */
+int BattleSystem_CalcCriticalRate(BattleContext *battleCtx, int attacker, int defender, int criticalStage, u32 sideConditions);
+
+/**
  * @brief Roll for a critical hit.
  *
  * This also performs all of the calculations for if a critical hit should/can

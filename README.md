@@ -74,6 +74,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Hail now boosts Ice types' Defence by 50%.
 - Poison is now super effective against Water.
 - Critical hits now do 1.5x damage instead of 2x (2.25x instead of 3x with Sniper).
+- Critical hit chance now follows Gen 7 onwards: 1/24, then 1/8, 1/2 and always for each stage (was 1/16, 1/8, 1/4, 1/3 and 1/2).
 - Burn now takes 1/16 of max HP per turn instead of 1/8. It still halves physical damage.
 ### Moves
 
