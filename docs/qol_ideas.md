@@ -35,7 +35,7 @@ Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't su
 
 ## Overworld and living dex
 
-- [ ] "What's catchable here" list with caught markers, like a simple DexNav. Largest job.
+- [x] "What's catchable here" list with caught markers (Select in the field).
 - [ ] Pokémon that follow the player. Also a large job.
 - [x] Register several key items (up to four; Y opens a list).
 - [ ] No poison damage while walking (Gen 5). It currently drains to 1 HP. Small.

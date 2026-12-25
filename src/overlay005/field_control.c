@@ -27,6 +27,7 @@
 #include "overlay005/ov5_021EF4BC.h"
 #include "overlay005/villa_furniture.h"
 #include "overlay005/vs_seeker.h"
+#include "overlay006/catchable_list.h"
 #include "overlay006/repel_step_update.h"
 #include "overlay006/wild_encounters.h"
 #include "overlay008/gym_features.h"
@@ -107,6 +108,7 @@ static void FieldInput_Clear(FieldInput *input)
     input->endMovement = FALSE;
     input->menu = FALSE;
     input->registeredItem = FALSE;
+    input->catchableList = FALSE;
     input->sign = FALSE;
     input->mapTransition = FALSE;
     input->movement = FALSE;
@@ -137,6 +139,10 @@ void FieldInput_Update(FieldInput *input, FieldSystem *fieldSystem, u16 pressedK
 
         if (pressedKeys & PAD_BUTTON_Y) {
             input->registeredItem = TRUE;
+        }
+
+        if (pressedKeys & PAD_BUTTON_SELECT) {
+            input->catchableList = TRUE;
         }
 
         if (pressedKeys & PAD_BUTTON_A) {
@@ -333,6 +339,10 @@ BOOL FieldInput_Process(const FieldInput *input, FieldSystem *fieldSystem)
     }
 
     if (input->registeredItem && FieldSystem_UseRegisteredItem(fieldSystem) == TRUE) {
+        return TRUE;
+    }
+
+    if (input->catchableList && CatchableList_TryOpen(fieldSystem) == TRUE) {
         return TRUE;
     }
 

@@ -13,6 +13,7 @@ are listed here.
 
 ### Added
 
+- Press Select in the field, once you have the Pokédex, to list the wild Pokémon on the current map. Left and Right switch between grass or cave, Surf, each rod and honey trees. A Poké Ball marks the ones you have caught. Those not available now are gray, with M, D or N for the time of day they appear.
 - Catching a wild Pokémon now gives the same Exp. and EVs as knocking it out, up to the level cap. The Great Marsh, Pal Park and the catching tutorial give none.
 - Press Y in the battle fight menu to show each move's category, base power and accuracy in place of its type and PP. Values are not adjusted for Abilities, items, weather or stat changes.
 - Press Y on the battle action menu to throw the last Poké Ball you used at a wild Pokémon, without opening the Bag. It follows the same rules as the Bag (two wild Pokémon, a hidden or Substituted target and a full PC all block it) and shows the reason.

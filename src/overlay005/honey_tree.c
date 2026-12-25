@@ -340,6 +340,20 @@ static const BOOL SixHoursSinceSlathered(const int minutesLeft)
     }
 }
 
+BOOL HoneyTree_IsOnMap(enum MapHeaderID mapHeaderID)
+{
+    return GetTreeIDFromMapHeaderID(mapHeaderID) != NUM_HONEY_TREES;
+}
+
+int *HoneyTree_LoadGroupSpecies(u32 group, enum HeapID heapID)
+{
+    if ((GAME_VERSION == VERSION_DIAMOND) || (GAME_VERSION == VERSION_PLATINUM)) {
+        return NARC_AllocAtEndAndReadWholeMemberByIndexPair(NARC_INDEX_ARC__ENCDATA_EX, sEncounterTableIndexes_DPt[group], heapID);
+    }
+
+    return NARC_AllocAtEndAndReadWholeMemberByIndexPair(NARC_INDEX_ARC__ENCDATA_EX, sEncounterTableIndexes_P_Unused[group], heapID);
+}
+
 int HoneyTree_GetSpecies(FieldSystem *fieldSystem)
 {
     u8 treeId = GetTreeIDFromMapHeaderID(fieldSystem->location->mapHeaderID);
@@ -349,12 +363,7 @@ int HoneyTree_GetSpecies(FieldSystem *fieldSystem)
     PlayerHoneyTreeStates *treeDat = SpecialEncounter_GetPlayerHoneyTreeStates(SaveData_GetSpecialEncounters(fieldSystem->saveData));
     HoneyTree *tree = SpecialEncounter_GetHoneyTree(treeId, treeDat);
 
-    if ((GAME_VERSION == VERSION_DIAMOND) || (GAME_VERSION == VERSION_PLATINUM)) {
-        narcData = NARC_AllocAtEndAndReadWholeMemberByIndexPair(NARC_INDEX_ARC__ENCDATA_EX, sEncounterTableIndexes_DPt[tree->encounterTableIndex], HEAP_ID_FIELD1);
-    } else {
-        narcData = NARC_AllocAtEndAndReadWholeMemberByIndexPair(NARC_INDEX_ARC__ENCDATA_EX, sEncounterTableIndexes_P_Unused[tree->encounterTableIndex], HEAP_ID_FIELD1);
-    }
-
+    narcData = HoneyTree_LoadGroupSpecies(tree->encounterTableIndex, HEAP_ID_FIELD1);
     int species = narcData[tree->encounterSlot];
     Heap_Free(narcData);
 

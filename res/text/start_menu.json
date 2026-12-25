@@ -52,6 +52,46 @@
     {
       "id": "StartMenu_Text_LevelCap",
       "en_US": "LEVEL CAP {STRVAR_1 52, 0, 0}"
+    },
+    {
+      "id": "StartMenu_Text_CatchableGrass",
+      "en_US": "Grass"
+    },
+    {
+      "id": "StartMenu_Text_CatchableCave",
+      "en_US": "Cave"
+    },
+    {
+      "id": "StartMenu_Text_CatchableIndoors",
+      "en_US": "Indoors"
+    },
+    {
+      "id": "StartMenu_Text_CatchableSurf",
+      "en_US": "Surf"
+    },
+    {
+      "id": "StartMenu_Text_CatchableOldRod",
+      "en_US": "Old Rod"
+    },
+    {
+      "id": "StartMenu_Text_CatchableGoodRod",
+      "en_US": "Good Rod"
+    },
+    {
+      "id": "StartMenu_Text_CatchableSuperRod",
+      "en_US": "Super Rod"
+    },
+    {
+      "id": "StartMenu_Text_CatchableHoneyTree",
+      "en_US": "Honey"
+    },
+    {
+      "id": "StartMenu_Text_CatchableCount",
+      "en_US": "{STRVAR_1 51, 0, 0}/{STRVAR_1 51, 1, 0}"
+    },
+    {
+      "id": "StartMenu_Text_CatchableNone",
+      "en_US": "No wild Pokémon here."
     }
   ]
 }
