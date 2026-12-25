@@ -7191,57 +7191,61 @@ int BattleSystem_CalcDamageVariance(BattleSystem *battleSys, BattleContext *batt
     return damage;
 }
 
-// each value here is implicitly 1 / N
+// each value here is implicitly 1 / N; these are the odds from Gen 7 onwards
 static const u8 sCriticalStageRates[] = {
-    16, // neutral
+    24, // neutral
     8, // +1
-    4, // +2
-    3, // +3
-    2, // +4
+    2, // +2
+    1, // +3
 };
 
-int BattleSystem_CalcCriticalMulti(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender, int criticalStage, u32 sideConditions)
+int BattleSystem_CalcCriticalRate(BattleContext *battleCtx, int attacker, int defender, int criticalStage, u32 sideConditions)
 {
-    // have to declare vars C89-style to match
-    u16 effectiveCritStage;
-    u16 item;
-    int itemEffect;
-    u16 attackerSpecies;
-    u32 attackerVolStatus;
-    u32 defenderMoveEffects;
-    int criticalMul = 1;
-    int attackerAbility;
+    int itemEffect = BattleSystem_GetItemData(battleCtx, Battler_HeldItem(battleCtx, attacker), ITEM_PARAM_HOLD_EFFECT);
+    int attackerSpecies = battleCtx->battleMons[attacker].species;
 
-    item = Battler_HeldItem(battleCtx, attacker);
-    itemEffect = BattleSystem_GetItemData(battleCtx, item, ITEM_PARAM_HOLD_EFFECT);
-    attackerSpecies = battleCtx->battleMons[attacker].species;
-    attackerVolStatus = battleCtx->battleMons[attacker].statusVolatile;
-    defenderMoveEffects = battleCtx->battleMons[defender].moveEffectsMask;
-    attackerAbility = battleCtx->battleMons[attacker].ability;
-    effectiveCritStage = (((attackerVolStatus & VOLATILE_CONDITION_FOCUS_ENERGY) != FALSE) * 2)
+    if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_BATTLE_ARMOR)
+        || Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_SHELL_ARMOR)
+        || (sideConditions & SIDE_CONDITION_LUCKY_CHANT)
+        || (battleCtx->battleMons[defender].moveEffectsMask & MOVE_EFFECT_NO_CRITICAL)) {
+        return 0;
+    }
+
+    int effectiveCritStage = (((battleCtx->battleMons[attacker].statusVolatile & VOLATILE_CONDITION_FOCUS_ENERGY) != FALSE) * 2)
         + (itemEffect == HOLD_EFFECT_CRITRATE_UP)
         + criticalStage
-        + (attackerAbility == ABILITY_SUPER_LUCK)
+        + (battleCtx->battleMons[attacker].ability == ABILITY_SUPER_LUCK)
         + (2 * (itemEffect == HOLD_EFFECT_CHANSEY_CRITRATE_UP && attackerSpecies == SPECIES_CHANSEY))
         + (2 * (itemEffect == HOLD_EFFECT_FARFETCHD_CRITRATE_UP && attackerSpecies == SPECIES_FARFETCHD));
 
-    if (effectiveCritStage > 4) {
-        effectiveCritStage = 4;
+    if (effectiveCritStage >= NELEMS(sCriticalStageRates)) {
+        effectiveCritStage = NELEMS(sCriticalStageRates) - 1;
     }
 
-    if (BattleSystem_RandNext(battleSys) % sCriticalStageRates[effectiveCritStage] == 0
-        && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_BATTLE_ARMOR) == FALSE
-        && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_SHELL_ARMOR) == FALSE
-        && (sideConditions & SIDE_CONDITION_LUCKY_CHANT) == FALSE
-        && (defenderMoveEffects & MOVE_EFFECT_NO_CRITICAL) == FALSE) {
-        criticalMul = 2;
+    return sCriticalStageRates[effectiveCritStage];
+}
+
+int BattleSystem_CalcCriticalMulti(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender, int criticalStage, u32 sideConditions)
+{
+    int rate = BattleSystem_CalcCriticalRate(battleCtx, attacker, defender, criticalStage, sideConditions);
+    u16 roll = BattleSystem_RandNext(battleSys);
+
+    if (rate == 0 || roll % rate != 0) {
+        return 1;
     }
 
-    if (criticalMul == 2 && Battler_Ability(battleCtx, attacker) == ABILITY_SNIPER) {
-        criticalMul = 3;
+    return Battler_Ability(battleCtx, attacker) == ABILITY_SNIPER ? 3 : 2;
+}
+
+int BattleSystem_ApplyCriticalMulti(int damage, int criticalMul)
+{
+    if (criticalMul == 2) {
+        damage = damage * 3 / 2;
+    } else if (criticalMul == 3) {
+        damage = damage * 9 / 4;
     }
 
-    return criticalMul;
+    return damage;
 }
 
 #define FORBIDDEN_BY_MIMIC_DELIM     0xFFFE

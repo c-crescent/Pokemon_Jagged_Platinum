@@ -1346,7 +1346,7 @@ static void BattleScript_CalcMoveDamage(BattleSystem *battleSys, BattleContext *
         battleCtx->attacker,
         battleCtx->defender,
         battleCtx->criticalMul);
-    battleCtx->damage *= battleCtx->criticalMul;
+    battleCtx->damage = BattleSystem_ApplyCriticalMulti(battleCtx->damage, battleCtx->criticalMul);
 
     if (Battler_HeldItemEffect(battleCtx, battleCtx->attacker) == HOLD_EFFECT_HP_DRAIN_ON_ATK) {
         battleCtx->damage = battleCtx->damage * (100 + Battler_HeldItemPower(battleCtx, battleCtx->attacker, 0)) / 100;
@@ -2146,8 +2146,8 @@ static BOOL BtlCmd_GoToMoveScript(BattleSystem *battleSys, BattleContext *battle
  * then this will always flag no critical hits.
  *
  * Side effects:
- * - battleCtx->criticalMul is set to the multiplier to be applied to the total
- * move damage for a critical hit.
+ * - battleCtx->criticalMul is set to the kind of critical hit, which
+ * BattleSystem_ApplyCriticalMulti turns into damage.
  *
  * @param battleSys
  * @param battleCtx
@@ -6258,7 +6258,7 @@ static BOOL BtlCmd_BeatUp(BattleSystem *battleSys, BattleContext *battleCtx)
     battleCtx->damage /= SpeciesData_GetFormValue(DEFENDING_MON.species, DEFENDING_MON.formNum, SPECIES_DATA_BASE_DEF);
     battleCtx->damage /= 50;
     battleCtx->damage += 2;
-    battleCtx->damage *= battleCtx->criticalMul;
+    battleCtx->damage = BattleSystem_ApplyCriticalMulti(battleCtx->damage, battleCtx->criticalMul);
 
     if (battleCtx->turnFlags[battleCtx->attacker].helpingHand) {
         battleCtx->damage = battleCtx->damage * 15 / 10;

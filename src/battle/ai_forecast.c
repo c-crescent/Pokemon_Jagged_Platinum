@@ -523,7 +523,33 @@ static BOOL AbilityBlocksAttack(BattleContext *battleCtx, u16 move, int moveType
 }
 
 /**
- * @brief Compute the highest damage roll of an attack, for a single hit.
+ * @brief Get the critical hit type of an attack which always lands one, or 1 if it does not.
+ */
+static int CalcGuaranteedCritical(BattleSystem *battleSys, BattleContext *battleCtx, u16 move, int attacker, int defender)
+{
+    int criticalStage = 0;
+
+    switch (MOVE_DATA(move).effect) {
+    case BATTLE_EFFECT_HIGH_CRITICAL:
+    case BATTLE_EFFECT_HIGH_CRITICAL_BURN_HIT:
+    case BATTLE_EFFECT_HIGH_CRITICAL_POISON_HIT:
+    case BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT:
+    case BATTLE_EFFECT_CHARGE_TURN_HIGH_CRIT_FLINCH:
+        criticalStage = 1;
+        break;
+    }
+
+    u32 sideConditions = battleCtx->sideConditionsMask[BattleSystem_GetBattlerSide(battleSys, defender)];
+
+    if (BattleSystem_CalcCriticalRate(battleCtx, attacker, defender, criticalStage, sideConditions) != 1) {
+        return 1;
+    }
+
+    return Battler_Ability(battleCtx, attacker) == ABILITY_SNIPER ? 3 : 2;
+}
+
+/**
+ * @brief Compute the highest damage roll of an attack, for a single hit. Counts a critical hit only if it is certain.
  */
 static s32 CalcHitDamage(BattleSystem *battleSys, BattleContext *battleCtx, u16 move, const MoveParams *params, int attacker, int defender)
 {
@@ -552,6 +578,7 @@ static s32 CalcHitDamage(BattleSystem *battleSys, BattleContext *battleCtx, u16 
         battleCtx->battleStatusMask |= SYSCTL_IGNORE_TYPE_CHECKS;
     } else {
         int powerMul = battleCtx->powerMul;
+        int criticalMul = CalcGuaranteedCritical(battleSys, battleCtx, move, attacker, defender);
 
         battleCtx->powerMul = params->powerMul;
         damage = BattleSystem_CalcMoveDamage(battleSys,
@@ -563,7 +590,8 @@ static s32 CalcHitDamage(BattleSystem *battleSys, BattleContext *battleCtx, u16 
             params->type,
             attacker,
             defender,
-            1);
+            criticalMul);
+        damage = BattleSystem_ApplyCriticalMulti(damage, criticalMul);
         battleCtx->powerMul = powerMul;
 
         if (itemEffect == HOLD_EFFECT_HP_DRAIN_ON_ATK) {
