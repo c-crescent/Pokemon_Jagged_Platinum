@@ -1,7 +1,7 @@
 # Quality of life ideas
 
 Saved for later (2026-12-15, more added 2026-12-25). Nothing here is planned or approved yet. "Not present" was checked against the
-README, changelog and source searches, not in game.
+changelog and source searches, not in game.
 
 Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't suggest them again.
 
