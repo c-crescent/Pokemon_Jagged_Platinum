@@ -35,12 +35,12 @@ Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't su
 ## Overworld and living dex
 
 - [x] "What's catchable here" list with caught markers (Select in the field).
-- [ ] Pokémon that follow the player. Also a large job.
+- **Won't do:** ~~Pokémon that follow the player.~~
 - [x] Register several key items (up to four; Y opens a list).
-- [ ] No poison damage while walking (Gen 5). It currently drains to 1 HP. Small.
+- [x] No poison damage while walking (Gen 5).
 - [x] Faster egg hatching and production (Eggs hatch within 255 steps, and the Day Care has one ready on the next step).
 - [ ] Shiny Charm as a dex completion reward.
 
 ## Suggested first batch
 
-Level cap display, the overworld poison change and the party menu relearner.
+Level cap display, the overworld poison change and the party menu relearner. All done.
