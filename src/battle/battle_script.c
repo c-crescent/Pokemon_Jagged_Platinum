@@ -341,6 +341,8 @@ static void BattleScript_FreePartyLevelUpIcon(BattleSystem *battleSys, BattleScr
 static void BattleScript_UpdateFriendship(BattleSystem *battleSys, BattleContext *battleCtx, int faintingBattler);
 static void BattleAI_SetAbility(BattleContext *battleCtx, u8 battler, u8 ability);
 static void BattleAI_SetHeldItem(BattleContext *battleCtx, u8 battler, u16 item);
+static void BattleScript_CalcExpGain(BattleSystem *battleSys, BattleContext *battleCtx);
+static void BattleScript_StartGetExpTask(BattleSystem *battleSys, BattleContext *battleCtx, BattleScriptTaskData *parentTaskData);
 static void BattleScript_GetExpTask(SysTask *task, void *inData);
 static void BattleScript_CatchMonTask(SysTask *task, void *inData);
 
@@ -2198,54 +2200,70 @@ static BOOL BtlCmd_CalcExpGain(BattleSystem *battleSys, BattleContext *battleCtx
     jump = BattleScript_Read(battleCtx);
 
     if ((battlerData->battlerType & BATTLER_TYPE_SOLO_ENEMY) && (battleType & BATTLE_TYPE_NO_EXPERIENCE) == FALSE) {
-        int i;
-        int totalMonsGainingExp = 0;
-        int totalMonsWithExpShare = 0;
-
-        for (i = 0; i < Party_GetCurrentCount(BattleSystem_GetParty(battleSys, BATTLER_US)); i++) {
-            Pokemon *mon = BattleSystem_GetPartyPokemon(battleSys, BATTLER_US, i);
-
-            if (Pokemon_GetValue(mon, MON_DATA_SPECIES, NULL) && Pokemon_GetValue(mon, MON_DATA_HP, NULL)) {
-                if (battleCtx->sideGetExpMask[(battleCtx->faintedMon >> 1) & 1] & FlagIndex(i)) {
-                    totalMonsGainingExp++;
-                }
-
-                u16 item = Pokemon_GetValue(mon, MON_DATA_HELD_ITEM, NULL);
-                if (BattleSystem_GetItemData(battleCtx, item, ITEM_PARAM_HOLD_EFFECT) == HOLD_EFFECT_EXP_SHARE) {
-                    totalMonsWithExpShare++;
-                }
-            }
-        }
-
-        u16 exp = SpeciesData_GetSpeciesValue(battleCtx->battleMons[battleCtx->faintedMon].species, SPECIES_DATA_BASE_EXP_REWARD);
-        exp = (exp * battleCtx->battleMons[battleCtx->faintedMon].level) / 7;
-
-        if (totalMonsWithExpShare) {
-            battleCtx->gainedExp = (exp / 2) / totalMonsGainingExp;
-
-            if (battleCtx->gainedExp == 0) {
-                battleCtx->gainedExp = 1;
-            }
-
-            battleCtx->sharedExp = (exp / 2) / totalMonsWithExpShare;
-
-            if (battleCtx->sharedExp == 0) {
-                battleCtx->sharedExp = 1;
-            }
-        } else {
-            battleCtx->gainedExp = exp / totalMonsGainingExp;
-
-            if (battleCtx->gainedExp == 0) {
-                battleCtx->gainedExp = 1;
-            }
-
-            battleCtx->sharedExp = 0;
-        }
+        BattleScript_CalcExpGain(battleSys, battleCtx);
     } else {
         BattleScript_Iter(battleCtx, jump);
     }
 
     return FALSE;
+}
+
+/**
+ * @brief Compute the experience paid out for battleCtx->faintedMon, which is
+ * either a fainted enemy or a caught wild Pokemon.
+ *
+ * Side effects:
+ * - battleCtx->gainedExp and battleCtx->sharedExp will be updated; see
+ * BtlCmd_CalcExpGain.
+ *
+ * @param battleSys
+ * @param battleCtx
+ */
+static void BattleScript_CalcExpGain(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    int i;
+    int totalMonsGainingExp = 0;
+    int totalMonsWithExpShare = 0;
+
+    for (i = 0; i < Party_GetCurrentCount(BattleSystem_GetParty(battleSys, BATTLER_US)); i++) {
+        Pokemon *mon = BattleSystem_GetPartyPokemon(battleSys, BATTLER_US, i);
+
+        if (Pokemon_GetValue(mon, MON_DATA_SPECIES, NULL) && Pokemon_GetValue(mon, MON_DATA_HP, NULL)) {
+            if (battleCtx->sideGetExpMask[(battleCtx->faintedMon >> 1) & 1] & FlagIndex(i)) {
+                totalMonsGainingExp++;
+            }
+
+            u16 item = Pokemon_GetValue(mon, MON_DATA_HELD_ITEM, NULL);
+            if (BattleSystem_GetItemData(battleCtx, item, ITEM_PARAM_HOLD_EFFECT) == HOLD_EFFECT_EXP_SHARE) {
+                totalMonsWithExpShare++;
+            }
+        }
+    }
+
+    u16 exp = SpeciesData_GetSpeciesValue(battleCtx->battleMons[battleCtx->faintedMon].species, SPECIES_DATA_BASE_EXP_REWARD);
+    exp = (exp * battleCtx->battleMons[battleCtx->faintedMon].level) / 7;
+
+    if (totalMonsWithExpShare) {
+        battleCtx->gainedExp = (exp / 2) / totalMonsGainingExp;
+
+        if (battleCtx->gainedExp == 0) {
+            battleCtx->gainedExp = 1;
+        }
+
+        battleCtx->sharedExp = (exp / 2) / totalMonsWithExpShare;
+
+        if (battleCtx->sharedExp == 0) {
+            battleCtx->sharedExp = 1;
+        }
+    } else {
+        battleCtx->gainedExp = exp / totalMonsGainingExp;
+
+        if (battleCtx->gainedExp == 0) {
+            battleCtx->gainedExp = 1;
+        }
+
+        battleCtx->sharedExp = 0;
+    }
 }
 
 enum GetExpTaskState {
@@ -2304,6 +2322,10 @@ enum GetExpTaskDataIndex {
     GET_EXP_PARTY_SLOT
 };
 
+enum GetExpTaskPtrIndex {
+    GET_EXP_PARENT_TASK_DATA = 0,
+};
+
 /**
  * @brief Start the experience point allocation state machine.
  *
@@ -2319,16 +2341,32 @@ enum GetExpTaskDataIndex {
 static BOOL BtlCmd_StartGetExpTask(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     BattleScript_Iter(battleCtx, 1);
+    BattleScript_StartGetExpTask(battleSys, battleCtx, NULL);
 
+    return FALSE;
+}
+
+/**
+ * @brief Start the experience point allocation task.
+ *
+ * battleCtx->taskData points to the new task's data while it runs, and is set
+ * to parentTaskData once it has completed.
+ *
+ * @param battleSys
+ * @param battleCtx
+ * @param parentTaskData    The data of the task which is waiting for this one,
+ *                          or NULL if a script command is waiting.
+ */
+static void BattleScript_StartGetExpTask(BattleSystem *battleSys, BattleContext *battleCtx, BattleScriptTaskData *parentTaskData)
+{
     battleCtx->taskData = Heap_Alloc(HEAP_ID_BATTLE, sizeof(BattleScriptTaskData));
     battleCtx->taskData->battleSys = battleSys;
     battleCtx->taskData->battleCtx = battleCtx;
     battleCtx->taskData->seqNum = SEQ_GET_EXP_START;
     battleCtx->taskData->tmpData[GET_EXP_PARTY_SLOT] = 0;
+    battleCtx->taskData->tmpPtr[GET_EXP_PARENT_TASK_DATA] = parentTaskData;
 
     SysTask_Start(BattleScript_GetExpTask, battleCtx->taskData, 0);
-
-    return FALSE;
 }
 
 /**
@@ -10208,7 +10246,7 @@ static void BattleScript_GetExpTask(SysTask *task, void *inData)
         break;
 
     case SEQ_GET_EXP_DONE:
-        data->battleCtx->taskData = NULL;
+        data->battleCtx->taskData = data->tmpPtr[GET_EXP_PARENT_TASK_DATA];
         Heap_Free(inData);
         SysTask_Done(task);
         break;
@@ -10333,6 +10371,8 @@ enum CatchMonTaskState {
     SEQ_CATCH_MON_WAIT_SHAKES_FINISH,
     SEQ_CATCH_MON_PRINT_POKEMON_WAS_CAUGHT,
     SEQ_CATCH_MON_WAIT_PRINT_POKEMON_WAS_CAUGHT,
+    SEQ_CATCH_MON_GIVE_EXP,
+    SEQ_CATCH_MON_WAIT_GIVE_EXP,
     SEQ_CATCH_MON_SET_CAUGHT_SPECIES,
     SEQ_CATCH_MON_FADE_FOR_POKEDEX,
     SEQ_CATCH_MON_SET_POKEDEX_DATA,
@@ -10514,8 +10554,26 @@ static void BattleScript_CatchMonTask(SysTask *task, void *inData)
         break;
     case SEQ_CATCH_MON_WAIT_PRINT_POKEMON_WAS_CAUGHT:
         if (Text_IsPrinterActive(data->tmpData[CATCH_MON_MSG_INDEX]) == FALSE) {
-            data->seqNum = SEQ_CATCH_MON_SET_CAUGHT_SPECIES;
+            data->seqNum = SEQ_CATCH_MON_GIVE_EXP;
             ov12_022368C8(data->ballRotation, 7);
+        }
+        break;
+    case SEQ_CATCH_MON_GIVE_EXP:
+        if (ov12_022368D0(data->ballRotation, 7) == FALSE) {
+            // Pay the same EXP as for a knockout, before the caught mon joins the party
+            if (BattleSystem_GetBattleType(data->battleSys) & (BATTLE_TYPE_NO_EXPERIENCE | BATTLE_TYPE_CATCH_TUTORIAL)) {
+                data->seqNum = SEQ_CATCH_MON_SET_CAUGHT_SPECIES;
+            } else {
+                data->battleCtx->faintedMon = battler;
+                BattleScript_CalcExpGain(data->battleSys, data->battleCtx);
+                BattleScript_StartGetExpTask(data->battleSys, data->battleCtx, data);
+                data->seqNum = SEQ_CATCH_MON_WAIT_GIVE_EXP;
+            }
+        }
+        break;
+    case SEQ_CATCH_MON_WAIT_GIVE_EXP:
+        if (data->battleCtx->taskData == data) {
+            data->seqNum = SEQ_CATCH_MON_SET_CAUGHT_SPECIES;
         }
         break;
     case SEQ_CATCH_MON_SET_CAUGHT_SPECIES:

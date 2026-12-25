@@ -56,6 +56,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Fishing can no longer fail, but can still be cancelled.
 - In L=A Button Mode, L turboes A and R turboes B.
 - Rare Candies can now be used in multiples at once (respecting level caps).
+- Catching a wild Pokémon gives the same Exp. and EVs as knocking it out (respecting level caps).
 - Repels now have a reuse prompt.
 - The party menu has a **Relearn** option for free level-up moves, once you've met your mother in Hearthome City's Contest Hall. A move learned this way keeps the share of PP the old one had left.
 - Eggs hatch within 255 steps, whatever the species.
