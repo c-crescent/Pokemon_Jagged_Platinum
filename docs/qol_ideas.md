@@ -3,9 +3,11 @@
 Saved for later (2026-12-15, more added 2026-12-25). Nothing here is planned or approved yet. "Not present" was checked against the
 README, changelog and source searches, not in game.
 
+Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't suggest them again.
+
 ## Top picks
 
-- [ ] **Retry after losing a trainer battle** (difficulty hacks). Skips the walk back and rematch dialogue. Medium.
+- **Won't do:** ~~Retry after losing a trainer battle (difficulty hacks). Skips the walk back and rematch dialogue.~~
 - [ ] **Move relearner from the party menu** (Gen 9). Removes the trip to the Move Maniac. Small to medium.
 - [x] **Move info in battle:** category, base power and accuracy, on Y in the fight menu. Descriptions are only in the
   party summary.
@@ -13,10 +15,10 @@ README, changelog and source searches, not in game.
 
 ## Team building
 
-- [ ] Nature Mints.
-- [ ] Ability Capsule or Patch.
+- **Won't do:** ~~Nature Mints.~~
+- **Won't do:** ~~Ability Capsule or Patch.~~
 - [ ] Bottle Caps to max IVs. Also changes Hidden Power's type, so decide whether that is intended.
-- [ ] Nickname from the party menu.
+- **Won't do:** ~~Nickname from the party menu.~~
 - [ ] Better breeding items: Everstone always passes on the nature (currently half the time), and Destiny Knot passes on
   5 IVs (currently does nothing for breeding).
 
@@ -28,7 +30,7 @@ README, changelog and source searches, not in game.
 - [ ] EXP for catching a Pokémon (Gen 6).
 - [ ] Modern battle numbers: critical hits do 1.5x damage (currently 2x), and burn takes 1/16 HP per turn (currently 1/8).
   Changes the Gen 4 feel.
-- [ ] Sleep clause: only one Pokémon per side can be put to sleep at a time. Changes the Gen 4 feel.
+- **Won't do:** ~~Sleep clause: only one Pokémon per side can be put to sleep at a time.~~
 
 ## Overworld and living dex
 
