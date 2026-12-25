@@ -514,6 +514,13 @@
     {
       "id": "Bag_Text_SortedByType",
       "en_US": "Sorted by type."
+    },
+    {
+      "id": "Bag_Text_RegisteredItemsFull",
+      "en_US": [
+        "Only four items can be registered.\n",
+        "Deselect one first."
+      ]
     }
   ]
 }

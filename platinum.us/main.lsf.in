@@ -299,6 +299,7 @@ Static main
 	Object src/bag_context.c
 	Object src/item.c
 	Object src/bag.c
+	Object src/registered_items.c
 	Object src/unk_0207DA28.c
 	Object src/unk_0207DFAC.c
 	Object src/unk_0207E060.c

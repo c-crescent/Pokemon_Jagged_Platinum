@@ -33,6 +33,7 @@
 #include "narc.h"
 #include "network_icon.h"
 #include "overlay_manager.h"
+#include "registered_items.h"
 #include "render_text.h"
 #include "render_window.h"
 #include "save_player.h"
@@ -1148,7 +1149,7 @@ static void ItemListMenuPrintCB(ListMenu *menu, u32 index, u8 yOffset)
 
     if (pocket->pocketType == POCKET_KEY_ITEMS) {
         if (index != ITEM_LIST_EMPTY_ENTRY && index != MENU_CANCEL) {
-            if (Bag_GetRegisteredItem(controller->bag) == pocket->items[index].item) {
+            if (RegisteredItems_Contains(controller->bagCtx->saveData, pocket->items[index].item)) {
                 BagUI_DrawRegisteredIcon(controller, yOffset);
             }
         }
@@ -2132,7 +2133,7 @@ static void MakeItemActionsMenu(BagController *controller)
             }
         }
         if (Item_Get(itemData, ITEM_PARAM_CAN_REGISTER)) {
-            if (Bag_GetRegisteredItem(controller->bag) == controller->bagCtx->selectedItem) {
+            if (RegisteredItems_Contains(controller->bagCtx->saveData, controller->bagCtx->selectedItem)) {
                 itemActions[itemActionsIdx] = ITEM_ACTION_DESELECT;
             } else {
                 itemActions[itemActionsIdx] = ITEM_ACTION_REGISTER;
@@ -2636,7 +2637,16 @@ static int CheckPlayerDismissedTrashedMsg(BagController *controller)
 
 static int ItemActionFunc_Register(BagController *controller)
 {
-    Bag_RegisterItem(controller->bag, controller->bagCtx->selectedItem);
+    if (!RegisteredItems_Add(controller->bagCtx->saveData, controller->bagCtx->selectedItem, HEAP_ID_BAG)) {
+        BagUI_CloseItemActionsMenu(controller);
+        MessageLoader_GetString(controller->bagStringsLoader, Bag_Text_RegisteredItemsFull, controller->stringBuffer);
+        Window_FillTilemap(&controller->windows[BAG_UI_WINDOW_MSG_BOX_WIDE], 15);
+        Window_DrawMessageBoxWithScrollCursor(&controller->windows[BAG_UI_WINDOW_MSG_BOX_WIDE], FALSE, BASE_TILE_MSG_BOX_FRAME, 12);
+        controller->msgBoxPrinterID = BagUI_PrintStrBufferToWideMsgBox(controller);
+
+        return BAG_APP_STATE_SHOWING_ITEM_USE_MSG;
+    }
+
     ListMenu_Draw(controller->itemList);
     BagUI_CloseItemActionsMenu(controller);
     Window_ScheduleCopyToVRAM(&controller->windows[BAG_UI_WINDOW_ITEM_DESCRIPTION]);
@@ -2647,7 +2657,7 @@ static int ItemActionFunc_Register(BagController *controller)
 
 static int ItemActionFunc_Deselect(BagController *controller)
 {
-    Bag_RegisterItem(controller->bag, ITEM_NONE);
+    RegisteredItems_Remove(controller->bagCtx->saveData, controller->bagCtx->selectedItem, HEAP_ID_BAG);
     ListMenu_Draw(controller->itemList);
     BagUI_CloseItemActionsMenu(controller);
     Window_ScheduleCopyToVRAM(&controller->windows[BAG_UI_WINDOW_ITEM_DESCRIPTION]);
