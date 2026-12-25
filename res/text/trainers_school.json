@@ -135,8 +135,8 @@
     {
       "id": "TrainersSchool_Text_StatusPoisoned",
       "en_US": [
-        "A poisoned Pokémon steadily loses HP,\n",
-        "even outside battle.\r",
+        "A poisoned Pokémon loses HP each turn\n",
+        "in battle, but not while walking.\r",
         "Use an Antidote.\r"
       ]
     },
