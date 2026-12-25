@@ -23,6 +23,7 @@ are listed here.
 
 - Legendary Pokémon no longer roam Sinnoh. Mesprit, Cresselia, Articuno, Zapdos and Moltres now wait in one place each, and come back when you re-enter the area until you catch them.
 - Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
+- Poisoned Pokémon no longer lose HP while you walk. Poison still hurts them in battle, and still needs curing.
 - Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
 
 ### Updated
