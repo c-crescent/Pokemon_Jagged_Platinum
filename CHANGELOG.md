@@ -6,25 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 This project is based on the [pret/pokeplatinum](https://github.com/pret/pokeplatinum)
-decompilation (upstream commit `485c400f9`). Only changes made on top of upstream
+decompilation (last merged upstream commit `f3ce19970`). Only changes made on top of upstream
 are listed here.
 
 ## [Unreleased]
 
+## [0.9.0]
+
 ### Added
 
 - Press Select in the field, once you have the Pokédex, to list the wild Pokémon on the current map. Left and Right switch between grass or cave, Surf, each rod and honey trees. A Poké Ball marks the ones you have caught. Those not available now are gray, with M, D or N for the time of day they appear.
+- The party menu has a Relearn option that teaches a Pokémon level-up moves for free, once you've met your mother in Hearthome City's Contest Hall. A move learned this way keeps the share of PP the old one had left.
+- Up to four Key Items can be registered to Y. With one, Y uses it right away. With more, Y opens a list that starts on the last one you used from it.
 - Catching a wild Pokémon now gives the same Exp. and EVs as knocking it out, up to the level cap. The Great Marsh, Pal Park and the catching tutorial give none.
-- Press Y in the battle fight menu to show each move's category, base power and accuracy in place of its type and PP. Values are not adjusted for Abilities, items, weather or stat changes.
-- Press Y on the battle action menu to throw the last Poké Ball you used at a wild Pokémon, without opening the Bag. It follows the same rules as the Bag (two wild Pokémon, a hidden or Substituted target and a full PC all block it) and shows the reason.
-- The start menu shows the current level cap. On the summary screen, a Pokémon at the cap reads CAP in place of the Exp. to its next level.
 
 ### Removed
 
-- Legendary Pokémon no longer roam Sinnoh. Mesprit, Cresselia, Articuno, Zapdos and Moltres now wait in one place each, and come back when you re-enter the area until you catch them.
-- Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
 - Poisoned Pokémon no longer lose HP while you walk. Poison still hurts them in battle, and still needs curing.
-- Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
 
 ### Updated
 
@@ -32,17 +30,25 @@ are listed here.
 - Critical hits do 1.5x damage instead of 2x (2.25x instead of 3x with Sniper), and burn takes 1/16 of max HP per turn instead of 1/8 (1/32 instead of 1/16 with Heatproof).
 - Critical hit chance is 1/24, then 1/8, 1/2 and always for each stage (was 1/16, 1/8, 1/4, 1/3 and 1/2). Trainers count a critical hit in their damage estimates when it is certain.
 - 18 people around Sinnoh who used to make small talk now mention type changes: the 16 Pokémon with new types, Rotom's forms, and Poison beating Water.
+- Trainers choose attacks better: they weigh damage, accuracy and cost, and when several moves are sure to knock you out they pick the most accurate.
+- Expert trainers, including every boss, also look one turn ahead, switch out when stuck, pick better replacements for fainted Pokémon, and avoid hurting their partner in double battles.
+- Fixed several trainer AI bugs, such as sending in the wrong replacement after a knockout and using Water moves on a known Dry Skin.
+- Trainers after the sixth Badge use a wider range of strong attacks, such as Gunk Shot, Leaf Storm, Fire Blast and Overheat.
+- Every Pokémon now starts at 100 friendship, hatched ones included, and all friendship gains are 1.5 times as large on average. Losses are unchanged. Pokémon you already have keep their current friendship.
 - Icicle Crash has its own animation: icicles fall on the target and shatter, in place of Avalanche's snow and rocks.
 - Snarl has its own animation: the user howls and dark, jagged sound waves hit both opponents, in place of Assurance's slapping hand.
-- Every Pokémon now starts at 100 friendship, hatched ones included, and all friendship gains are 1.5 times as large on average. Losses are unchanged. Pokémon you already have keep their current friendship.
-- Choosing New Game when a save exists now asks Yes/No whether to replace it, instead of telling you to erase it with Up + SELECT + B. The old save is only erased the first time you save in the new game. The button combo still works.
-- Entering a building is about 25% faster and leaving one into a city about a third faster. Doors open faster, the screen fades out while you step in instead of after the door closes, and the old music fades out sooner on every map change.
-- New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.
-- The Day Care now has an Egg ready on the next step whenever the two Pokémon in it are compatible and no Egg is already waiting.
-- Fixed the descriptions of Double Slap, Fury Swipes, Rapid Spin, Knock Off and Extreme Speed to match what they do.
-- NeverMeltIce now works like an evolution stone: use it on Eevee at any time of day to get Glaceon, instead of leveling up Eevee while it holds it by day. It still boosts Ice-type moves when held.
-- Eevee now evolves into Umbreon with a Dusk Stone and Espeon with a Dawn Stone (they were the other way around).
-- Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
+- Merged the latest pret/pokeplatinum changes. Nothing in the game changes.
+
+## [0.8.0]
+
+### Removed
+
+- Legendary Pokémon no longer roam Sinnoh. Mesprit, Cresselia, Articuno, Zapdos and Moltres now wait in one place each, and come back when you re-enter the area until you catch them.
+- Fog no longer appears on any map (Route 210, Lost Tower, Mt. Coronet, Victory Road and Turnback Cave), so battles there no longer start with lowered accuracy. Wayward Cave is no longer dark.
+- Defog and Flash can no longer be used from the party menu. HM05 and TM70 still teach them, and both still work in battle.
+
+### Updated
+
 - Regirock, Regice and Registeel can be caught after the credits without an event Regigigas, and bringing all three to Snowpoint Temple opens Regigigas. They are now level 60 (was 30) and Regigigas is level 70 (was 1).
 - Darkrai can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Member Card event. Waking the sick boy in Canalave City with the Lunar Wing opens the Harbor Inn, which leads to Newmoon Island. Darkrai is now level 68 (was 50).
 - Shaymin can be caught after the credits and Prof. Oak's Pokédex upgrade, without the Oak's Letter event. Prof. Oak waits by the stone tablet on Route 224, and writing on it opens Seabreak Path to Flower Paradise.
@@ -54,16 +60,88 @@ are listed here.
 - Manaphy hatches from an Egg that Mr. Backlot offers in his office at the Pokémon Mansion, after Prof. Oak's Pokédex upgrade and the scene with his butler. Breeding Manaphy with Ditto gives Phione, as before.
 - Raikou (level 60) waits on the Rock Climb ledge at the west end of Route 208 once you've told Prof. Rowan about the Distortion World. It comes back when you re-enter the route until you catch it.
 - Entei (level 60) appears on the Rock Climb ledge at the top of Route 211 East once you have told Prof. Rowan about the Distortion World. It has a new overworld sprite and comes back until you catch it.
+- Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
 - Mewtwo can be caught at level 70 after the credits, in the far western room of Oreburgh Gate B1F. It comes back until you catch it, and has a new overworld sprite.
 - Deoxys can be caught at level 70 after the credits, by touching either meteorite in the southeastern pit of Veilstone City. It comes back until you catch it, and has a new overworld sprite.
-- Suicune can be caught at level 60 on Route 213, on the grassy ledge reached with Rock Climb, after you tell Prof. Rowan about the Distortion World. It comes back until you catch it, and has a new overworld sprite.
 - Mew (level 60) can be caught on Route 201 after the credits. First find it disguised as a Shroomish on Route 203, a Buneary on Route 209 and a Torchic in Pastoria City, in that order.
 - Celebi (level 60) appears when you touch the Moss Rock in Eterna Forest with the GS Ball, a new key item from the shrine in Celestic Town. The shrine only gives it after the credits.
 - Jirachi (level 60) waits in the last room of the Solaceon Ruins after the credits.
 - Mew, Celebi and Jirachi have new overworld sprites and can be battled again until you catch them.
 - Lugia (Route 220) and Ho-Oh (top floor of the Lost Tower) can be caught at level 70 after the credits. Prof. Oak in Eterna City mentions Lugia once you have caught the three legendary birds, and Ho-Oh once you have caught Raikou, Entei and Suicune. Both have new overworld sprites and come back until you catch them.
+- Rotom's Room in the Galactic Eterna Building is always open and its appliances always work, without the Secret Key event.
+- Shiny odds are 1 in 1024, up from 1 in 8192. Poké Radar patches are also 8 times likelier to be shiny. On an existing save, about 1 in 1000 Pokémon you already have turn shiny.
+- New Eggs of every species now hatch within 255 steps. Eggs you already have keep their old hatch time.
+- NeverMeltIce now works like an evolution stone: use it on Eevee at any time of day to get Glaceon, instead of leveling up Eevee while it holds it by day. It still boosts Ice-type moves when held.
+- Eevee now evolves into Umbreon with a Dusk Stone and Espeon with a Dawn Stone (they were the other way around).
+- Dialogue across the game is about half as long: story scenes, townspeople, Gyms, trainers, the Battle Frontier, Contests and TV. Directions, puzzle clues and hints were kept.
+- The rival is now a girl with a new look in battle, in the field and in the intro and credits. The suggested names are Blair, Skye, Juno and Darcy, and leaving the name blank gives Blair.
+- Entering a building is about 25% faster and leaving one into a city about a third faster. Doors open faster, the screen fades out while you step in instead of after the door closes, and the old music fades out sooner on every map change.
+- Choosing New Game when a save exists now asks Yes/No whether to replace it, instead of telling you to erase it with Up + SELECT + B. The old save is only erased the first time you save in the new game. The button combo still works.
 - The two old women at the top of the Lost Tower give their items right away, without Defog.
 - Dialogue and descriptions that mentioned using Defog or Flash outside of battle were reworded.
+
+## [0.7.0]
+
+### Added
+
+- Gym Leaders can be rematched in their own Gyms once Charon is arrested, as well as at the Battleground. Beating all eight unlocks the League rematch.
+
+### Updated
+
+- Every trainer has a new team, with better movesets and held items: Gym Leaders, the Elite Four, Cynthia, the rival, Team Galactic, all regular trainers and every rematch. Every non-legendary Pokémon is used by at least one trainer.
+- Level caps are higher to match: 17, 26, 33, 39, 44, 53, 56 and 62 for the eight Gyms, 72 for the League, 84 until Charon is arrested, 90 until all eight Gym Leader rematches are won and 95 for the League rematch. Beating Cynthia's rematch removes the cap.
+- All Team Galactic fights are now double battles. If you have only one healthy Pokémon, you fight a single battle instead.
+- You are healed between the fights with Mars and Jupiter at Stark Mountain.
+- The rival rotates between three teams in the Survival Area, moving to the next each time you win.
+- Trainers' Pokémon have full friendship, so Return has its full power. Those with Frustration have none.
+- Trainers' Pokémon in alternate forms now use that form's stats.
+- Growth now raises both Attack and Sp. Atk, by 2 stages each in sun.
+- Rotom's forms have new types: Heat is Electric/Fire, Wash Electric/Water, Frost Electric/Ice, Fan Electric/Flying and Mow Electric/Grass.
+- Many Pokémon have their two Abilities in a different order, so that trainers get the better one. The Swinub line can now have Thick Fat and Glaceon can have Ice Body.
+
+## [0.6.0]
+
+### Added
+
+- Press Y in the battle fight menu to show each move's category, base power and accuracy in place of its type and PP. Values are not adjusted for Abilities, items, weather or stat changes.
+- Press Y on the battle action menu to throw the last Poké Ball you used at a wild Pokémon, without opening the Bag. It follows the same rules as the Bag (two wild Pokémon, a hidden or Substituted target and a full PC all block it) and shows the reason.
+- The start menu shows the current level cap. On the summary screen, a Pokémon at the cap reads CAP in place of the Exp. to its next level.
+- Every PC has an option to move the clock ahead to a chosen day and time of day.
+- Marts in Oreburgh City, Solaceon Town, Pastoria City, Celestic Town, Snowpoint City and the Pokémon League now sell the 45 held items that no mart sold, such as the Lucky Egg, Amulet Coin, Everstone and Power items, for ₽1000 each.
+
+### Removed
+
+- Changing the DS clock no longer pauses daily events for a day.
+
+### Updated
+
+- The Day Care now has an Egg ready on the next step whenever the two Pokémon in it are compatible and no Egg is already waiting.
+- The rival can be battled in the Survival Area every day, instead of only at weekends.
+- Fixed the descriptions of Double Slap, Fury Swipes, Rapid Spin, Knock Off and Extreme Speed to match what they do.
+
+## [0.5.0]
+
+### Added
+
+- New Ability, Toxic Boost: doubles Attack while poisoned. Zangoose has it.
+- New Ability, Refrigerate: turns Normal-type moves into Ice and makes them stronger. Snorunt and Glalie can have it.
+
+### Updated
+
+- About 95 fully evolved, non-legendary Pokémon that were underpowered were buffed or reworked, with better stats, Abilities and level-up moves. See [docs/balance_design.md](docs/balance_design.md) for details.
+- 16 Pokémon have new types: Chimecho (Psychic/Steel), Delibird (Ice/Water), Farfetch'd (Fighting/Flying), Granbull (Normal/Fighting), Lopunny (Normal/Fighting), Marowak (Ground/Ghost), Masquerain (Bug/Water), Mawile (Steel/Dark), Mothim (Bug/Fire), Noctowl (Psychic/Flying), Persian (Normal/Dark), Primeape (Fighting/Ghost), Raichu (Electric/Psychic), Seviper (Poison/Dragon), Stantler (Normal/Psychic) and Venomoth (Bug/Psychic).
+- Ninetales and Torkoal can have Drought, Politoed and Pelipper can have Drizzle, and Froslass and Jynx can have Snow Warning.
+- Sturdy now also survives a knockout hit from full HP.
+- Normalize now also makes moves 1.5 times as strong.
+- Plus and Minus now double Sp. Atk instead of raising it by half.
+- Flower Gift now boosts Sp. Atk.
+- Stench may now make the target flinch.
+- Lightning Rod's Sp. Atk boost now works for Ground types too.
+- Attack Order has 110 power (was 90) and Octazooka 100 (was 65).
+- Defend Order raises Defense and Sp. Def by 2 stages, and Tail Glow raises Sp. Atk by 3.
+- Color Change now changes the user's type to match the move it uses, just before attacking.
+- Light Ball now also works for Raichu.
+- Extreme Speed now goes before other priority moves such as Quick Attack.
 
 ## [0.4.0]
 
