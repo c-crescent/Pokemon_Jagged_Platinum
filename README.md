@@ -58,6 +58,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - Rare Candies can now be used in multiples at once (respecting level caps).
 - Catching a wild Pokémon gives the same Exp. and EVs as knocking it out (respecting level caps).
 - Repels now have a reuse prompt.
+- Press Select in the field to see which wild Pokémon are on the current map and which of them you have caught.
 - Up to four Key Items can be registered. With more than one, **Y** opens a list that starts on the last one you used from it, so pressing **Y** twice uses it again.
 - The party menu has a **Relearn** option for free level-up moves, once you've met your mother in Hearthome City's Contest Hall. A move learned this way keeps the share of PP the old one had left.
 - Eggs hatch within 255 steps, whatever the species.

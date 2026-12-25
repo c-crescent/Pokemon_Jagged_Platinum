@@ -567,6 +567,7 @@ Overlay overlay6
 	Object src/overlay006/ov6_02243004.c
 	Object src/overlay006/radar_chain_records.c
 	Object src/overlay006/swarm.c
+	Object src/overlay006/catchable_list.c
 	Object src/overlay006/hm_cut_in.c
 	Object src/overlay006/npc_trade.c
 	Object src/overlay006/tv_episode.c

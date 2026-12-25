@@ -1,6 +1,8 @@
 #ifndef POKEPLATINUM_HONEY_TREE_H
 #define POKEPLATINUM_HONEY_TREE_H
 
+#include "constants/fieldmap.h"
+#include "constants/heap.h"
 #include "constants/honey_tree.h"
 
 #include "field/field_system.h"
@@ -16,5 +18,7 @@ void HoneyTree_StopShaking(FieldSystem *fieldSystem);
 int HoneyTree_GetSpecies(FieldSystem *fieldSystem);
 void ov5_021F0030(void *param0, const int param1, MapPropManager *const mapPropManager);
 void HoneyTree_Unslather(FieldSystem *fieldSystem);
+BOOL HoneyTree_IsOnMap(enum MapHeaderID mapHeaderID);
+int *HoneyTree_LoadGroupSpecies(u32 group, enum HeapID heapID);
 
 #endif // POKEPLATINUM_HONEY_TREE_H
