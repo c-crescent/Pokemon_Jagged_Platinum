@@ -38,6 +38,7 @@
 
 static void PartyMenu_SelectSwitch(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectSummary(PartyMenuApplication *application, int *partyMenuState);
+static void PartyMenu_SelectRelearn(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectFieldMove(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectCut(PartyMenuApplication *application, int *partyMenuState);
 static void PartyMenu_SelectRockSmash(PartyMenuApplication *application, int *partyMenuState);
@@ -100,6 +101,7 @@ enum {
     ACTION_CLEANUP,
     ACTION_SET_CAPSULE,
     ACTION_CLEANUP_2,
+    ACTION_RELEARN,
     ACTION_CUT,
     ACTION_FLY,
     ACTION_SURF,
@@ -138,6 +140,7 @@ static const union PartyMenuActionFunc sPartyMenuActions[ACTION_MAX] = {
     [ACTION_CLEANUP] =     PartyMenu_CleanupContextMenu,
     [ACTION_SET_CAPSULE] = PartyMenu_SetBallCapsuleAction,
     [ACTION_CLEANUP_2] =   PartyMenu_CleanupContextMenu2,
+    [ACTION_RELEARN] =     PartyMenu_SelectRelearn,
     [ACTION_CUT] =         PartyMenu_SelectCut,
     [ACTION_FLY] =         PartyMenu_SelectFly,
     [ACTION_SURF] =        PartyMenu_SelectSurf,
@@ -826,6 +829,16 @@ static void PartyMenu_CleanupContextMenu(PartyMenuApplication *application, int 
 static void PartyMenu_CleanupContextMenu2(PartyMenuApplication *application, int *partyMenuState)
 {
     application->partyMenu->menuSelectionResult = PARTY_MENU_EXIT_CODE_DONE;
+
+    Menu_Free(application->contextMenu, NULL);
+    StringList_Free(application->contextMenuChoices);
+
+    *partyMenuState = PARTY_MENU_STATE_FADE_OUT;
+}
+
+static void PartyMenu_SelectRelearn(PartyMenuApplication *application, int *partyMenuState)
+{
+    application->partyMenu->menuSelectionResult = PARTY_MENU_EXIT_CODE_RELEARN_MOVE;
 
     Menu_Free(application->contextMenu, NULL);
     StringList_Free(application->contextMenuChoices);

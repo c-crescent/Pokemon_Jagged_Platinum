@@ -927,6 +927,10 @@ static int MoveReminder_State_ProcessYesNoInput(MoveReminderController *controll
 
 static int MoveReminder_State_ReplaceOldMove(MoveReminderController *controller)
 {
+    u16 oldMove = MoveReminder_GetForgottenMove(controller);
+    u32 oldPP = Pokemon_GetValue(controller->data->mon, MON_DATA_MOVE1_PP + controller->data->moveSlot, NULL);
+    u32 oldPPUps = Pokemon_GetValue(controller->data->mon, MON_DATA_MOVE1_PP_UPS + controller->data->moveSlot, NULL);
+
     u32 value = MoveReminder_GetSelectedMove(controller);
     Pokemon_SetValue(controller->data->mon, MON_DATA_MOVE1 + controller->data->moveSlot, &value);
 
@@ -934,6 +938,11 @@ static int MoveReminder_State_ReplaceOldMove(MoveReminderController *controller)
     Pokemon_SetValue(controller->data->mon, MON_DATA_MOVE1_PP_UPS + controller->data->moveSlot, &value);
 
     value = MoveTable_CalcMaxPP(MoveReminder_GetSelectedMove(controller), 0);
+
+    if (controller->data->keepPPShare && oldMove != MOVE_NONE) {
+        value = value * oldPP / MoveTable_CalcMaxPP(oldMove, oldPPUps);
+    }
+
     Pokemon_SetValue(controller->data->mon, MON_DATA_MOVE1_PP + controller->data->moveSlot, &value);
 
     controller->data->keepOldMove = FALSE;
