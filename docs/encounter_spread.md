@@ -1,7 +1,7 @@
 # Wild Encounters Before the Post-Game: Rules and Spread by Line
 
 Two goals are met: every Regular evolution line can be obtained without relying on post-game areas (0.3.0), and every line with wild
-encounter slots has at least 5, except the special lines below (0.3.1). What moved where is in the CHANGELOG and in `res/field/maps/*/encounters.json`.
+encounter slots has at least 5, except the special lines below (0.3.1). What moved where is in the [0.3 changelog](changelog/0.3.md) and in `res/field/maps/*/encounters.json`.
 
 ## How things are counted
 

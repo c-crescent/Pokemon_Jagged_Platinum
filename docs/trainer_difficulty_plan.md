@@ -43,7 +43,7 @@ Set natures last, because a later level or species change rerolls them.
      type that still helps the set.
    - Use Superpower wherever it's the best legal Fighting move, despite its stat drops. Don't pick Focus Punch just for its
      power (decided). Gardenia's Breloom keeps it for the Spore combo.
-   - Icicle Crash is `MOVE_AVALANCHE` here. See the README for all changed moves.
+   - Icicle Crash is `MOVE_AVALANCHE` here. See [moves](features/moves.md) for all changed moves.
    - There is no Fairy type. Recheck coverage wherever RP relied on it, especially against Dragon and Dark.
    - RP retypes some Pokémon (such as Luxray, Electivire and Mismagius). Use **our** types, abilities,
      stats and move power (such as 1.5× Normalize and 110-power Attack Order).
