@@ -32,7 +32,12 @@ SurvivalArea_Youngster:
     End
 
 SurvivalArea_BattleGirl:
+    GoToIfSet FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA_REMATCH, SurvivalArea_BattleGirlHint
     NPCMessage SurvivalArea_Text_ComeHereToTrain
+    End
+
+SurvivalArea_BattleGirlHint:
+    NPCMessage SurvivalArea_Text_ChampionMovedIn
     End
 
 SurvivalArea_RuinManiac:

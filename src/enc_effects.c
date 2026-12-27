@@ -249,6 +249,7 @@ static u32 EncEffects_TrainerClassEffect(u32 trainerClass)
         result = ENCEFF_ELITE_FOUR_LUCIAN;
         break;
     case TRAINER_CLASS_CHAMPION_CYNTHIA:
+    case TRAINER_CLASS_CYNTHIA_BW2:
         result = ENCEFF_CHAMPION_CYNTHIA;
         break;
     case TRAINER_CLASS_RIVAL:
@@ -271,6 +272,7 @@ static u32 EncEffects_TrainerClassEffect(u32 trainerClass)
     case TRAINER_CLASS_FACTORY_HEAD:
     case TRAINER_CLASS_ARCADE_STAR:
     case TRAINER_CLASS_CASTLE_VALET:
+    case TRAINER_CLASS_CAITLIN_BW2:
         result = ENCEFF_FRONTIER_BRAIN;
         break;
     default:

@@ -2,9 +2,25 @@
 #include "macros/scrcmd.inc"
 #include "res/text/bank/canalave_city_east_house.h"
 
+#define LOCAL_FLAG_HIDE_MOVE_DELETER FLAG_MAP_LOCAL_0x02
+#define LOCAL_FLAG_HIDE_CAITLIN FLAG_MAP_LOCAL_0x03
+#define LOCAL_FLAG_BEAT_CAITLIN FLAG_MAP_LOCAL_0x04
 
     ScriptEntry CanalaveCityEastHouse_MoveDeleter
+    ScriptEntry CanalaveCityEastHouse_OnTransition
+    ScriptEntry CanalaveCityEastHouse_Caitlin
     ScriptEntryEnd
+
+// Once Cynthia's rematch is beaten, the secret boss is here instead of the old resident. Both hide flags and the
+// "beaten" flag reset on leaving the house, so the boss can be fought again on every visit.
+CanalaveCityEastHouse_OnTransition:
+    GoToIfSet FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA_REMATCH, CanalaveCityEastHouse_HideMoveDeleter
+    SetFlag LOCAL_FLAG_HIDE_CAITLIN
+    End
+
+CanalaveCityEastHouse_HideMoveDeleter:
+    SetFlag LOCAL_FLAG_HIDE_MOVE_DELETER
+    End
 
 CanalaveCityEastHouse_MoveDeleter:
     PlaySE SE_CONFIRM_sseq_3
@@ -80,6 +96,51 @@ CanalaveCityEastHouse_RememberMe:
     Message CanalaveCityEastHouse_Text_RememberMe
     WaitButton
     CloseMessage
+    ReleaseAll
+    End
+
+CanalaveCityEastHouse_Caitlin:
+    PlaySE SE_CONFIRM_sseq_3
+    LockAll
+    FacePlayer
+    GoToIfSet LOCAL_FLAG_BEAT_CAITLIN, CanalaveCityEastHouse_CaitlinAfterBattle
+    GoToIfDefeated TRAINER_CAITLIN_SECRET_BOSS, CanalaveCityEastHouse_CaitlinAgain
+    Message CanalaveCityEastHouse_Text_CaitlinIntro
+    GoTo CanalaveCityEastHouse_AskCaitlinBattle
+
+CanalaveCityEastHouse_CaitlinAgain:
+    Message CanalaveCityEastHouse_Text_CaitlinAgain
+    GoTo CanalaveCityEastHouse_AskCaitlinBattle
+
+CanalaveCityEastHouse_AskCaitlinBattle:
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, CanalaveCityEastHouse_CaitlinDeclined
+    PlayTrainerEncounterBGM TRAINER_CAITLIN_SECRET_BOSS
+    Message CanalaveCityEastHouse_Text_CaitlinStart
+    CloseMessage
+    StartTrainerBattle TRAINER_CAITLIN_SECRET_BOSS
+    CheckWonBattle VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, CanalaveCityEastHouse_BlackOut
+    SetTrainerFlag TRAINER_CAITLIN_SECRET_BOSS
+    SetFlag LOCAL_FLAG_BEAT_CAITLIN
+    GoTo CanalaveCityEastHouse_CaitlinAfterBattle
+
+CanalaveCityEastHouse_CaitlinAfterBattle:
+    Message CanalaveCityEastHouse_Text_CaitlinAfterBattle
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+CanalaveCityEastHouse_CaitlinDeclined:
+    Message CanalaveCityEastHouse_Text_CaitlinDeclined
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+CanalaveCityEastHouse_BlackOut:
+    BlackOutFromBattle
     ReleaseAll
     End
 

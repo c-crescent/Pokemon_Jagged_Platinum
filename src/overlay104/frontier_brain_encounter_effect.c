@@ -210,7 +210,7 @@ static const FrontierBrainEncounterParams sFrontierBrainsEncounterParams[] = {
         0,
     },
     [FACILITY_ARCADE - 1] = {
-        .name = NPCTrainerNames_Text_arcade_star_dahlia_dummy,
+        .name = NPCTrainerNames_Text_dahlia_secret_boss,
         .mugshotPalette = arcade_star_mugshot_NCLR,
         .mugshotTiles = arcade_star_mugshot_NCGR,
         .mugshotCells = arcade_star_mugshot_cell_NCER,

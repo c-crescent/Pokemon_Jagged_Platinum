@@ -294,6 +294,13 @@
         "The door is tightly shut.\n",
         "It appears impossible to open."
       ]
+    },
+    {
+      "id": "CanalaveCity_Text_LadyInEastHouse",
+      "en_US": [
+        "A lady with very long hair moved into\n",
+        "the Move Deleter’s house."
+      ]
     }
   ]
 }

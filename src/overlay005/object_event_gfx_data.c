@@ -687,6 +687,8 @@ const ObjectEventGfxRendererEntry gObjectEventGfxRenderersTable[] = {
     OBJ_EVENT_RENDERER(KYOGRE,                                &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(GROUDON,                               &Unk_ov5_021FB03C),
     OBJ_EVENT_RENDERER(RAYQUAZA,                              &Unk_ov5_021FB03C),
+    OBJ_EVENT_RENDERER(CYNTHIA_BW2,                           &Unk_ov5_021FAFD8),
+    OBJ_EVENT_RENDERER(CAITLIN_BW2,                           &Unk_ov5_021FAFD8),
     OBJ_EVENT_RENDERER(SENTINEL_ID,                           NULL)
 };
 
@@ -1149,6 +1151,8 @@ const ObjectEventGfxFileEntry gObjectEventGfxTexturesTable[] = {
     OBJ_EVENT_TEXTURE(KYOGRE,                               kyogre_nsbtx),
     OBJ_EVENT_TEXTURE(GROUDON,                              groudon_nsbtx),
     OBJ_EVENT_TEXTURE(RAYQUAZA,                             rayquaza_nsbtx),
+    OBJ_EVENT_TEXTURE(CYNTHIA_BW2,                          cynthia_bw2_nsbtx),
+    OBJ_EVENT_TEXTURE(CAITLIN_BW2,                          caitlin_bw2_nsbtx),
     OBJ_EVENT_TEXTURE(SENTINEL_ID,                          0)
 };
 
@@ -1828,6 +1832,8 @@ const ObjectEventGfxModelAnimEntry gObjectEventGfxModelAnimsTable[] = {
     OBJ_EVENT_MODEL_ANIM(KYOGRE,                               GENERIC_64x64,              GIRATINA_ALTERED,   sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(GROUDON,                              GENERIC_64x64,              GIRATINA_ALTERED,   sSlowAlternatingBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(RAYQUAZA,                             GENERIC_64x64,              GIRATINA_ALTERED,   sSlowAlternatingBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(CYNTHIA_BW2,                          GENERIC_32x32,              GENERIC_WALK,       sWalkBillboardAnims),
+    OBJ_EVENT_MODEL_ANIM(CAITLIN_BW2,                          GENERIC_32x32,              GENERIC_WALK,       sWalkBillboardAnims),
     OBJ_EVENT_MODEL_ANIM(SENTINEL_ID,                          SENTINEL_ID,                SENTINEL_ID,        NULL)
 };
 
@@ -2114,6 +2120,8 @@ const ObjectEventGfxRenderDetailsEntry gObjectEventGfxRenderDetailsTable[] = {
     OBJ_EVENT_DETAILS(KYOGRE,                               BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(GROUDON,                              BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(RAYQUAZA,                             BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(CYNTHIA_BW2,                          BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
+    OBJ_EVENT_DETAILS(CAITLIN_BW2,                          BILLBOARD,  .hasShadow = TRUE,  .trackType = TRACK_TYPE_FOOTSTEPS, .hasReflection = TRUE  ),
     OBJ_EVENT_DETAILS(SENTINEL_ID,                          NONE,       .hasShadow = FALSE, .trackType = TRACK_TYPE_NONE,      .hasReflection = FALSE )
 };
 

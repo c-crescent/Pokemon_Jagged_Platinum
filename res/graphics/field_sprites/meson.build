@@ -112,6 +112,8 @@ field_sprites_textures_32_px_single_palette = [
     { 'file': 'npc/maid.png', 'basename': 'maid' },
     { 'file': 'npc/kid_with_nds.png', 'basename': 'dsboy' },
     { 'file': 'npc/mystery_gift_deliveryman.png', 'basename': 'delivery' },
+    { 'file': 'npc/caitlin_bw2.png', 'basename': 'catbw2' },
+    { 'file': 'npc/cynthia_bw2.png', 'basename': 'cynbw2' },
     { 'file': 'npc/looker.png', 'basename': 'icpo' },
     { 'file': 'npc/charon.png', 'basename': 'gkanbu4' },
     { 'file': 'npc/thorton.png', 'basename': 'brains1' },

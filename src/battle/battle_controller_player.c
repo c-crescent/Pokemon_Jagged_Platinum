@@ -4335,10 +4335,12 @@ static BOOL BattleControllerPlayer_CheckBattleOver(BattleSystem *battleSys, Batt
         case TRAINER_CLASS_FACTORY_HEAD:
         case TRAINER_CLASS_ARCADE_STAR:
         case TRAINER_CLASS_CASTLE_VALET:
+        case TRAINER_CLASS_CAITLIN_BW2:
             Sound_PlayBGM(VICTORY_FRONTIER_BRAIN_sseq);
             break;
 
         case TRAINER_CLASS_CHAMPION_CYNTHIA:
+        case TRAINER_CLASS_CYNTHIA_BW2:
             Sound_PlayBGM(VICTORY_CHAMPION_sseq);
             break;
 

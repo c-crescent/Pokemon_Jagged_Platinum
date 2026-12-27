@@ -6,7 +6,7 @@
             "graphics_id": "OBJ_EVENT_GFX_COLLECTOR",
             "movement_type": "MOVEMENT_TYPE_NONE",
             "trainer_type": "TRAINER_TYPE_NONE",
-            "hidden_flag": "0",
+            "hidden_flag": "FLAG_MAP_LOCAL_0x02",
             "script": "PastoriaCityEastHouse_MoveManiac",
             "initial_dir": "DIR_SOUTH",
             "data": [],
@@ -28,6 +28,21 @@
             "movement_range_x": 0,
             "movement_range_z": 0,
             "x": 2,
+            "z": 4,
+            "y": 0
+        },
+        {
+            "id": "LOCALID_DAHLIA",
+            "graphics_id": "OBJ_EVENT_GFX_DAHLIA",
+            "movement_type": "MOVEMENT_TYPE_NONE",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_MAP_LOCAL_0x03",
+            "script": "PastoriaCityEastHouse_Dahlia",
+            "initial_dir": "DIR_SOUTH",
+            "data": [],
+            "movement_range_x": 3,
+            "movement_range_z": 0,
+            "x": 8,
             "z": 4,
             "y": 0
         }
