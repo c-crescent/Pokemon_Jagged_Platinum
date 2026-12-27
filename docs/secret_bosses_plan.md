@@ -1,6 +1,7 @@
 # Secret bosses plan
 
-**Status:** the line-up is decided. The user is drafting the teams. Nothing has been built.
+**Status:** built, with **placeholder teams** until the user's own are in. Tested in an emulator from a start in each house, not yet in a
+normal playthrough.
 
 Three optional fights at Lv100, for players who have beaten everything else.
 
@@ -35,26 +36,20 @@ Before the unlock, each house stays as it is. After it, the old NPC is gone and 
 - Held items work, but trainers never use items from a bag.
 - Nothing that makes the player miss.
 
-## What it takes
+## How it's built
 
-- **Battle sprites:** the Black 2 and White 2 pictures are 80×80 with 16 colours, like ours. Their animations can't be used, so they would be still
-  pictures. The bottom 16 rows of each `single.png` are stored out of order and must be rearranged first.
-- **Map sprites:** Dahlia's is already in the game. Cynthia can keep her Platinum one or use the newer one. Caitlin has a younger one, and needs the newer one added.
-- **Trainer classes:** new ones for Cynthia's second look and for Caitlin, each with a name, gender, prize money, intro and music. Dahlia's exists,
-  but her prize money needs checking.
-- **Trainer slots:** three. Dahlia has an unused one (`TRAINER_ARCADE_STAR_DAHLIA_DUMMY`) and the others can use `TRAINER_DUMMY_*` slots.
-  Each has its own defeat flag already.
-- **Refights:** a beaten boss is back when the player re-enters the house.
-- **Hints:** one line from an NPC in each town after the unlock.
-- **Credits:** name both decompilation projects in the README.
+| Boss | Trainer file (`res/trainers/data/`) | Class | Intro and music |
+|---|---|---|---|
+| Cynthia | `cynthia_secret_boss.json` | `TRAINER_CLASS_CYNTHIA_BW2`, shown as "Champion" | Champion "VS" intro, with her Platinum portrait |
+| Dahlia | `dahlia_secret_boss.json` | `TRAINER_CLASS_ARCADE_STAR` | Frontier Brain |
+| Caitlin | `caitlin_secret_boss.json` | `TRAINER_CLASS_CAITLIN_BW2`, shown as "Lady" | Frontier Brain |
 
-## Order of work
-
-1. Dahlia: no new art, so she proves the unlock, the swap of NPCs and the refights.
-2. Cynthia, with the first imported battle sprite.
-3. Caitlin.
-
-For each: get the team from the user, build it, run `check.py`, then the user plays it. Cynthia's rematch should be played first, as the measure.
+- **Adding a team:** edit the trainer file and run `python3 tools/trainers/check.py <file name without .json>`. Nothing else needs to change.
+- **Battle sprites:** still pictures from Black 2 and White 2, in `res/trainers/classes/`. Dahlia keeps her animated Platinum one.
+- **Map sprites:** Cynthia and Caitlin use their Black 2 and White 2 ones.
+- **Refights:** a beaten boss can be fought again once the player has left the house and come back.
+- **Hints:** after the unlock, one NPC outside in each of the three towns, and the housemates in the Survival Area and Pastoria City.
+- **Prize money:** 20,000 each before any bonus, the same rate as Cynthia. Dahlia's class used to pay nothing.
 
 ## Still open
 
