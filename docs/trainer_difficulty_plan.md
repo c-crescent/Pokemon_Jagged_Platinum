@@ -128,7 +128,7 @@ follow RP's boss levels.
   below the cap so it evolves the moment the cap rises. The same goes for the rematches.
 - **Cynthia is the exception and sits above the cap (decided).** Her rematch is the ultimate battle at Lv100. Her first fight is at 76
   (RP uses 78).
-- **Secret bosses, planned for later, are all Lv100 (decided).** Beating Cynthia's rematch removes the cap, so any the
+- **Secret bosses, planned in [their own draft](secret_bosses_plan.md), are all Lv100 (decided).** Beating Cynthia's rematch removes the cap, so any the
   player can reach before that are fought at 95 or lower.
 - 84 and 90 are easy to change in `sLevelCapRules`.
 
