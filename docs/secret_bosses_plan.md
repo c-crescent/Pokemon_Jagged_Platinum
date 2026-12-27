@@ -1,80 +1,80 @@
 # Secret bosses plan
 
-**Status: draft, waiting for approval.** Nothing has been built.
+**Status: draft.** The line-up is decided except for the third boss. Nothing has been built.
 
-Goal: a last set of optional fights at Lv100, for players who have beaten everything else.
+Three optional fights at Lv100, for players who have beaten everything else.
 
-## Already decided
+## Decided
 
-From [the trainer plan](trainer_difficulty_plan.md):
+- **Three bosses, and all of them use Legendary Pokémon.** No other trainer does.
+- **They unlock when Cynthia's rematch is beaten** (`FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA_REMATCH`), which also removes the level cap.
+  Whole teams are Lv100.
+- **They appear in places whose old NPC is no longer needed.**
+- **Boss 1:** Cynthia again, with her Black 2 and White 2 sprite.
+- **Boss 2:** Dahlia, the Frontier Brain.
+- **Boss 3:** a woman with a sprite from Black 2 and White 2 or HeartGold and SoulSilver. Still to choose.
+- Teams are proposed **one at a time**, with full sets, and follow the rules in [the trainer plan](trainer_difficulty_plan.md).
 
-- Whole teams at Lv100. A boss the player can reach before beating Cynthia's rematch would have to be Lv95 or lower.
-- Bosses are proposed **one at a time**, with full sets, for approval.
-- Team Galactic fights are double battles.
-- No moves, abilities or items that make the player miss. Outrage and Draco Meteor are allowed, sparingly.
+## Third boss
 
-## Proposed rules
+**Recommended: Caitlin.** In Platinum she owns the Battle Castle but "cannot battle", so Darach fights for her. Here she finally does. She is from
+Sinnoh like the other two, her Black 2 and White 2 look matches Cynthia's, and Psychic types suit Legendaries.
 
-1. **All bosses unlock when Cynthia's rematch is beaten** (`FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA_REMATCH`). That also removes the level
-   cap, so every boss can be Lv100 with no exceptions.
-2. **Any order, except the last boss,** who appears once the others are beaten.
-3. **Hints:** Prof. Oak in Eterna City already reminds the player about legendary sightings. After the rematch, he also hints at one unbeaten
-   boss at a time. He only moves to Eterna City after the player meets him in the Pal Park lobby, so both his hints and his own fight
-   need that visit first.
-4. **Refights:** a beaten boss is back the next time the player enters the map. The first win is recorded for good.
-5. **No legendaries** on their teams. No trainer uses one now, and Renegade Platinum's were left out for Flint, Lucian and Cynthia.
-6. **Different kinds of fights.** Each boss tests something the others don't, so one team shouldn't beat them all.
-7. **Same settings as Cynthia's rematch:** six Pokémon, IVs near 31, all three boss AI flags and Full Restores.
+| Other options | Theme | Battle sprite | Map sprite |
+|---|---|---|---|
+| Iris | Dragons, a Champion like Cynthia | Black 2 and White 2 | Black 2 and White 2 |
+| Clair | Dragons | Black 2 and White 2 | HeartGold and SoulSilver |
+| Sabrina | Psychic | Black 2 and White 2 | HeartGold and SoulSilver |
+| Shauntal | Ghosts | Black 2 and White 2 | Black 2 and White 2 |
 
-## Bosses
+Elesa, Skyla, Misty, Erika and Whitney also have both sprites.
 
-Team ideas are starting points, not checked sets.
+## Where they appear
 
-| # | Boss | Where | What makes it different | Team idea | New art |
-|---|---|---|---|---|---|
-| 1 | Dawn or Lucas (whoever you didn't pick) | Sandgem Town lab | Balanced team with no obvious weakness. In the story they only fight beside you, so this is the first time you face them. | Clefable, Alakazam and the starter nobody else picked | None |
-| 2 | Jasmine | Sunyshore City, where she already stands | Defensive: Steel types that wear you down | Steelix as ace, with Ampharos | Battle sprite |
-| 3 | Cyrus | Spear Pillar | Double battle: fast, aggressive pairs | His six from the Distortion World, reworked for Lv100 | None |
-| 4 | Palmer | Fight Area | Raw power: strong all-rounders that set up | Dragonite, Milotic and Rhyperior | None |
-| 5 | Prof. Oak (last) | His house in Eterna City | The hardest: prepared for the most common answers | Kanto's three starters, Tauros and Gyarados | Battle sprite |
+Before the unlock, each house stays as it is. After it, the old NPC is gone and the boss is there instead.
 
-**Possible second group:** the other Frontier Brains, Thorton, Argenta, Dahlia and Darach. Their battle sprites, map sprites and victory
-music are already in the game. Do these only if five bosses feel too few.
+| Boss | House | Why it's free |
+|---|---|---|
+| Cynthia | Survival Area, north house | The tutor moved to Snowpoint City and only says so |
+| Dahlia | Pastoria City, east house | The Move Maniac's relearning is in the party menu now |
+| Caitlin | Canalave City, east house | The Move Deleter is rarely needed, since HM moves can be replaced normally |
 
-**Considered and left out:** Cheryl, Riley, Marley, Buck and Mira, who are already Lv90 fights at the Battleground; Cynthia, whose
-rematch is meant to be her ultimate battle; and Red, who has no sprites in the game at all.
+The Move Deleter is still the only way to forget a move without learning another. He could stay in the room beside Caitlin.
 
-## Rewards
+## Team ideas
 
-Master Balls and Rare Candies are worthless as rewards, because Dawn or Lucas's bedroom gives 999 of each.
+Starting points, not checked sets. Two Legendaries each, so the rest of the team still shows who they are.
 
-- **Each boss:** prize money on every win. Palmer's class pays nothing today, so it needs a value.
-- **Beating all five:** a **Shiny Charm**. It's on the [ideas list](qol_ideas.md) as a reward for completing the Pokédex, so this would move it.
-  It needs a new Key Item and a change to the shiny odds (now 1 in 1024).
+| Boss | Legendaries | Rest of the team | Kind of fight |
+|---|---|---|---|
+| Cynthia | Giratina, Dialga | Garchomp, Lucario, Milotic, Spiritomb | Strong all-rounders. The hardest of the three. |
+| Dahlia | Zapdos, Jirachi | Blaziken, Togekiss, Ludicolo, Medicham | Luck and chaos: flinches, paralysis and rain |
+| Caitlin | Mewtwo, Cresselia | Metagross, Gallade, Gardevoir, Bronzong | Trick Room and setup |
 
 ## What it takes
 
-- **Trainer slots:** 10 for the first group: six for Dawn and Lucas (two characters, three starters) and one each for the others. There are 180
-  unused `TRAINER_DUMMY_*` slots, each with its own defeat flag, so no save data changes. Palmer already has one of his own.
-- **Scripts:** one appearance, battle and defeat script per boss, plus Oak's hints. Dawn or Lucas, Cyrus and Palmer have to be made
-  to appear again, since the story hides them.
-- **Art:** battle sprites for Jasmine and Prof. Oak, and a trainer class for each, with its name, gender, prize money and music.
-- **Music:** Cyrus and Palmer have their own. The others would use Cynthia's champion theme or the normal trainer theme.
+- **Battle sprites:** the Black 2 and White 2 pictures are 80×80 with 16 colours, like ours. Their animations can't be used, so they would be still
+  pictures. The bottom 16 rows of each `single.png` are stored out of order and must be rearranged first.
+- **Map sprites:** Dahlia's is already in the game. Cynthia can keep her Platinum one or use the newer one. Caitlin needs hers added.
+- **Trainer classes:** new ones for Cynthia's second look and for Caitlin, each with a name, gender, prize money, intro and music. Dahlia's exists,
+  but her prize money needs checking.
+- **Trainer slots:** three. Dahlia has an unused one (`TRAINER_ARCADE_STAR_DAHLIA_DUMMY`) and the others can use `TRAINER_DUMMY_*` slots.
+  Each has its own defeat flag already.
+- **Refights:** a beaten boss is back when the player re-enters the house.
+- **Hints:** one line from an NPC in each town after the unlock.
+- **Credits:** name both decompilation projects in the README.
 
 ## Order of work
 
-1. **Palmer**, first: he needs no new art and one team, so he proves the unlock, refight and victory steps.
-2. Cyrus, then Dawn or Lucas.
-3. Jasmine, then Prof. Oak, once their sprites are approved.
-4. Oak's hints and the Shiny Charm.
+1. Dahlia: no new art, so she proves the unlock, the swap of NPCs and the refights.
+2. Cynthia, with the first imported battle sprite.
+3. The third boss.
 
-For each boss: propose the team, get approval, set natures last, run `check.py`, then the user plays the fight.
-Cynthia's rematch should be tested before the bosses are tuned, because they are meant to be harder than her.
+For each: approve the team, build it, run `check.py`, then the user plays it. Cynthia's rematch should be played first, as the measure.
 
 ## Decisions needed
 
-1. **Line-up:** these five, or different ones?
-2. **Legendaries:** none (recommended), or one each for some bosses?
-3. **Difficulty:** harder than Cynthia's rematch (recommended), or about equal?
-4. **Reward:** Shiny Charm for beating all five?
-5. **New battle sprites** for Jasmine and Prof. Oak: make them, or replace the two with Frontier Brains?
+1. **Third boss:** Caitlin, or another?
+2. **How many Legendaries each:** two (recommended), or more?
+3. **Houses:** the three above? And should the Move Deleter stay?
+4. **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.
