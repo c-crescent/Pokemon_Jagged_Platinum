@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 18,
+            "level": 23,
             "species": "SPECIES_SPOINK"
         },
         {
-            "level": 18,
+            "level": 23,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GIBLE"
         },
         {
-            "level": 19,
+            "level": 24,
             "species": "SPECIES_ZUBAT"
         },
         {
-            "level": 20,
+            "level": 25,
             "species": "SPECIES_DROWZEE"
         },
         {
-            "level": 20,
+            "level": 25,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 19,
+            "level": 24,
             "species": "SPECIES_GIBLE"
         },
         {
-            "level": 20,
+            "level": 25,
             "species": "SPECIES_LARVITAR"
         },
         {
-            "level": 20,
+            "level": 25,
             "species": "SPECIES_GIBLE"
         },
         {
-            "level": 18,
+            "level": 23,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 20,
+            "level": 25,
             "species": "SPECIES_GIBLE"
         },
         {
-            "level": 18,
+            "level": 23,
             "species": "SPECIES_SANDSHREW"
         }
     ],

@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 7,
+            "level": 10,
             "species": "SPECIES_MACHOP"
-        },
-        {
-            "level": 5,
-            "species": "SPECIES_BUNEARY"
-        },
-        {
-            "level": 6,
-            "species": "SPECIES_PONYTA"
-        },
-        {
-            "level": 5,
-            "species": "SPECIES_KRICKETOT"
-        },
-        {
-            "level": 5,
-            "species": "SPECIES_SLUGMA"
-        },
-        {
-            "level": 6,
-            "species": "SPECIES_TYROGUE"
         },
         {
             "level": 8,
-            "species": "SPECIES_MACHOP"
+            "species": "SPECIES_BUNEARY"
         },
         {
-            "level": 6,
-            "species": "SPECIES_CUBONE"
-        },
-        {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_PONYTA"
         },
         {
-            "level": 5,
+            "level": 8,
+            "species": "SPECIES_KRICKETOT"
+        },
+        {
+            "level": 8,
+            "species": "SPECIES_SLUGMA"
+        },
+        {
+            "level": 9,
+            "species": "SPECIES_TYROGUE"
+        },
+        {
+            "level": 11,
+            "species": "SPECIES_MACHOP"
+        },
+        {
+            "level": 9,
+            "species": "SPECIES_CUBONE"
+        },
+        {
+            "level": 10,
+            "species": "SPECIES_PONYTA"
+        },
+        {
+            "level": 8,
             "species": "SPECIES_BULBASAUR"
         },
         {
-            "level": 5,
+            "level": 8,
             "species": "SPECIES_CHIKORITA"
         },
         {
-            "level": 5,
+            "level": 8,
             "species": "SPECIES_TREECKO"
         }
     ],

@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 6,
+            "level": 8,
             "species": "SPECIES_DIGLETT"
         },
         {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_NINCADA"
-        },
-        {
-            "level": 6,
-            "species": "SPECIES_ZUBAT"
-        },
-        {
-            "level": 7,
-            "species": "SPECIES_ZUBAT"
-        },
-        {
-            "level": 5,
-            "species": "SPECIES_DIGLETT"
         },
         {
             "level": 8,
-            "species": "SPECIES_PHANPY"
+            "species": "SPECIES_ZUBAT"
+        },
+        {
+            "level": 9,
+            "species": "SPECIES_ZUBAT"
         },
         {
             "level": 7,
-            "species": "SPECIES_ONIX"
+            "species": "SPECIES_DIGLETT"
+        },
+        {
+            "level": 10,
+            "species": "SPECIES_PHANPY"
         },
         {
             "level": 9,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 9,
+            "level": 11,
+            "species": "SPECIES_ONIX"
+        },
+        {
+            "level": 11,
             "species": "SPECIES_NINCADA"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_CHARMANDER"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_TORCHIC"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_CYNDAQUIL"
         }
     ],

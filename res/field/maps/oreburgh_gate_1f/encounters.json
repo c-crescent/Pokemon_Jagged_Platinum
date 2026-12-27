@@ -2,14 +2,6 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 5,
-            "species": "SPECIES_ZUBAT"
-        },
-        {
-            "level": 5,
-            "species": "SPECIES_PSYDUCK"
-        },
-        {
             "level": 6,
             "species": "SPECIES_ZUBAT"
         },
@@ -18,35 +10,43 @@
             "species": "SPECIES_PSYDUCK"
         },
         {
-            "level": 5,
+            "level": 7,
+            "species": "SPECIES_ZUBAT"
+        },
+        {
+            "level": 7,
+            "species": "SPECIES_PSYDUCK"
+        },
+        {
+            "level": 6,
             "species": "SPECIES_PHANPY"
         },
         {
-            "level": 5,
+            "level": 6,
             "species": "SPECIES_DRIFLOON"
         },
         {
-            "level": 7,
+            "level": 8,
             "species": "SPECIES_PSYDUCK"
         },
         {
-            "level": 7,
+            "level": 8,
             "species": "SPECIES_DIGLETT"
         },
         {
-            "level": 7,
+            "level": 8,
             "species": "SPECIES_NIDORAN_M"
         },
         {
-            "level": 8,
-            "species": "SPECIES_ZUBAT"
-        },
-        {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_ZUBAT"
         },
         {
             "level": 8,
+            "species": "SPECIES_ZUBAT"
+        },
+        {
+            "level": 9,
             "species": "SPECIES_ZUBAT"
         }
     ],

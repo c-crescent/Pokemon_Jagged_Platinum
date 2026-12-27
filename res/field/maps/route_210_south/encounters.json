@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 19,
+            "level": 29,
             "species": "SPECIES_LICKITUNG"
         },
         {
-            "level": 18,
+            "level": 28,
             "species": "SPECIES_BELLSPROUT"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_SCYTHER"
         },
         {
-            "level": 20,
+            "level": 30,
             "species": "SPECIES_PONYTA"
         },
         {
-            "level": 20,
+            "level": 30,
             "species": "SPECIES_VENONAT"
         },
         {
-            "level": 19,
+            "level": 29,
             "species": "SPECIES_VULPIX"
         },
         {
-            "level": 19,
+            "level": 29,
             "species": "SPECIES_SCYTHER"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_ROSELIA"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_PONYTA"
         },
         {
-            "level": 19,
+            "level": 29,
             "species": "SPECIES_CHANSEY"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_MILTANK"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_TAUROS"
         }
     ],

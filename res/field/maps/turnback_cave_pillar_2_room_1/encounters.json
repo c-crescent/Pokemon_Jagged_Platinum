@@ -2,51 +2,51 @@
     "land_rate": 15,
     "land_encounters": [
         {
-            "level": 25,
+            "level": 53,
             "species": "SPECIES_HAUNTER"
         },
         {
-            "level": 25,
+            "level": 53,
             "species": "SPECIES_BRONZOR"
         },
         {
-            "level": 26,
+            "level": 54,
             "species": "SPECIES_HAUNTER"
         },
         {
-            "level": 27,
+            "level": 55,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 27,
+            "level": 55,
             "species": "SPECIES_GRIMER"
         },
         {
-            "level": 27,
+            "level": 55,
             "species": "SPECIES_SEVIPER"
         },
         {
-            "level": 25,
+            "level": 53,
             "species": "SPECIES_SMOOCHUM"
         },
         {
-            "level": 26,
+            "level": 54,
             "species": "SPECIES_CHINGLING"
         },
         {
-            "level": 28,
+            "level": 56,
             "species": "SPECIES_DUSKULL"
         },
         {
-            "level": 28,
+            "level": 56,
             "species": "SPECIES_LUNATONE"
         },
         {
-            "level": 28,
+            "level": 56,
             "species": "SPECIES_DUSCLOPS"
         },
         {
-            "level": 28,
+            "level": 56,
             "species": "SPECIES_CHIMECHO"
         }
     ],

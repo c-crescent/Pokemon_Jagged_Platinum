@@ -2,22 +2,6 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 20,
-            "species": "SPECIES_UNOWN"
-        },
-        {
-            "level": 21,
-            "species": "SPECIES_UNOWN"
-        },
-        {
-            "level": 22,
-            "species": "SPECIES_UNOWN"
-        },
-        {
-            "level": 23,
-            "species": "SPECIES_UNOWN"
-        },
-        {
             "level": 24,
             "species": "SPECIES_UNOWN"
         },
@@ -46,7 +30,23 @@
             "species": "SPECIES_UNOWN"
         },
         {
-            "level": 30,
+            "level": 31,
+            "species": "SPECIES_UNOWN"
+        },
+        {
+            "level": 32,
+            "species": "SPECIES_UNOWN"
+        },
+        {
+            "level": 33,
+            "species": "SPECIES_UNOWN"
+        },
+        {
+            "level": 34,
+            "species": "SPECIES_UNOWN"
+        },
+        {
+            "level": 34,
             "species": "SPECIES_UNOWN"
         }
     ],

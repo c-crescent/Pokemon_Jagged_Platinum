@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 20,
+            "level": 29,
             "species": "SPECIES_MURKROW"
         },
         {
-            "level": 19,
+            "level": 28,
             "species": "SPECIES_MISDREAVUS"
         },
         {
-            "level": 21,
+            "level": 30,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 19,
+            "level": 28,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 20,
+            "level": 29,
             "species": "SPECIES_NATU"
         },
         {
-            "level": 19,
+            "level": 28,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 21,
+            "level": 30,
             "species": "SPECIES_EXEGGCUTE"
         },
         {
-            "level": 22,
+            "level": 31,
             "species": "SPECIES_SKORUPI"
         },
         {
-            "level": 22,
+            "level": 31,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 22,
+            "level": 31,
             "species": "SPECIES_NATU"
         },
         {
-            "level": 22,
+            "level": 31,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 22,
+            "level": 31,
             "species": "SPECIES_GOLBAT"
         }
     ],

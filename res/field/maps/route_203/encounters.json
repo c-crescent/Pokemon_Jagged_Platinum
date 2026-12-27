@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 4,
+            "level": 6,
             "species": "SPECIES_RATTATA"
         },
         {
-            "level": 4,
+            "level": 6,
             "species": "SPECIES_SHINX"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_STARLY"
         },
         {
-            "level": 4,
+            "level": 6,
             "species": "SPECIES_KRICKETOT"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_ZIGZAGOON"
         },
         {
-            "level": 4,
+            "level": 6,
             "species": "SPECIES_ABRA"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_ABRA"
         },
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_STANTLER"
         },
         {
-            "level": 6,
+            "level": 8,
             "species": "SPECIES_CUBONE"
         },
         {
-            "level": 6,
+            "level": 8,
             "species": "SPECIES_SEEDOT"
         },
         {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_LOTAD"
         },
         {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_PINECO"
         }
     ],
@@ -97,28 +97,28 @@
     "surf_rate": 10,
     "surf_encounters": [
         {
-            "level_max": 30,
-            "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
-        },
-        {
-            "level_max": 30,
-            "level_min": 20,
+            "level_max": 40,
+            "level_min": 37,
             "species": "SPECIES_PSYDUCK"
         },
         {
             "level_max": 40,
-            "level_min": 20,
+            "level_min": 37,
+            "species": "SPECIES_PSYDUCK"
+        },
+        {
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_GOLDUCK"
         },
         {
-            "level_max": 40,
-            "level_min": 20,
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_GOLDUCK"
         },
         {
-            "level_max": 40,
-            "level_min": 20,
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_GOLDUCK"
         }
     ],
@@ -153,28 +153,28 @@
     "good_rod_rate": 50,
     "good_rod_encounters": [
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_SURSKIT"
         },
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_GOLDEEN"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_GOLDEEN"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_GOLDEEN"
         }
     ],

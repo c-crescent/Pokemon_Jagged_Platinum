@@ -2,51 +2,51 @@
     "land_rate": 5,
     "land_encounters": [
         {
-            "level": 47,
+            "level": 70,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 48,
+            "level": 71,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 49,
+            "level": 72,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 50,
+            "level": 73,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 48,
+            "level": 71,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 51,
+            "level": 74,
             "species": "SPECIES_SNEASEL"
         },
         {
-            "level": 49,
+            "level": 72,
             "species": "SPECIES_JYNX"
         },
         {
-            "level": 49,
+            "level": 72,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 51,
+            "level": 74,
             "species": "SPECIES_JYNX"
         },
         {
-            "level": 47,
+            "level": 70,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 51,
+            "level": 74,
             "species": "SPECIES_JYNX"
         },
         {
-            "level": 47,
+            "level": 70,
             "species": "SPECIES_GOLBAT"
         }
     ],

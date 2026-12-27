@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 32,
+            "level": 44,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 30,
+            "level": 42,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 32,
+            "level": 44,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 32,
+            "level": 44,
             "species": "SPECIES_LAIRON"
         },
         {
-            "level": 33,
+            "level": 45,
             "species": "SPECIES_SUDOWOODO"
         },
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 33,
+            "level": 45,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 30,
+            "level": 42,
             "species": "SPECIES_HOUNDOOM"
         },
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_SEVIPER"
         },
         {
-            "level": 30,
+            "level": 42,
             "species": "SPECIES_MAWILE"
         },
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_SABLEYE"
         }
     ],

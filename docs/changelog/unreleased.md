@@ -4,4 +4,9 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
 
 ## Updated
 
+- Wild Pokémon are now about 4 levels below the trainers on the same route, so new catches need less training. They used to fall further behind as the game went on. The same Pokémon appear in the same places.
+  - Surfing levels now rise with each area, from Lv37–43 to Lv69–75. The Good Rod finds Lv25–32 Pokémon.
+  - Honey tree Pokémon are 6 to 12 levels below your current level cap (was always Lv5–15).
+  - Lake Verity's Pokémon are Lv45–48 once Team Galactic arrives there. Before that, they are still Lv2–5.
+- Giratina is now Lv60 (was 47), and Heatran is Lv75 (was 50).
 - Merged the latest pret/pokeplatinum changes (`fe02bc64b`). Nothing in the game changes.

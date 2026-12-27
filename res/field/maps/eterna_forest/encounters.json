@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 11,
+            "level": 14,
             "species": "SPECIES_BUNEARY"
         },
         {
-            "level": 10,
+            "level": 13,
             "species": "SPECIES_SLAKOTH"
         },
         {
-            "level": 10,
+            "level": 13,
             "species": "SPECIES_SEEDOT"
         },
         {
-            "level": 12,
+            "level": 15,
             "species": "SPECIES_PINECO"
         },
         {
-            "level": 11,
+            "level": 14,
             "species": "SPECIES_WEEDLE"
         },
         {
-            "level": 12,
+            "level": 15,
             "species": "SPECIES_SPEAROW"
         },
         {
-            "level": 12,
+            "level": 15,
             "species": "SPECIES_PACHIRISU"
         },
         {
-            "level": 12,
+            "level": 15,
             "species": "SPECIES_CASCOON"
         },
         {
-            "level": 13,
+            "level": 16,
             "species": "SPECIES_CATERPIE"
         },
         {
-            "level": 13,
+            "level": 16,
             "species": "SPECIES_NINCADA"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_DODUO"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_BELLSPROUT"
         }
     ],

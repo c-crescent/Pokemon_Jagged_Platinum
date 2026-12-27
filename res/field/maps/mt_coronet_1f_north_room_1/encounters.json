@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 14,
+            "level": 16,
             "species": "SPECIES_BRONZOR"
         },
         {
-            "level": 15,
+            "level": 17,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 14,
+            "level": 16,
             "species": "SPECIES_MEDITITE"
         },
         {
-            "level": 13,
+            "level": 15,
             "species": "SPECIES_CLEFFA"
         },
         {
-            "level": 16,
+            "level": 18,
             "species": "SPECIES_MAKUHITA"
         },
         {
-            "level": 16,
+            "level": 18,
             "species": "SPECIES_TYROGUE"
         },
         {
-            "level": 13,
+            "level": 15,
             "species": "SPECIES_CHINGLING"
         },
         {
-            "level": 14,
+            "level": 16,
             "species": "SPECIES_NOSEPASS"
         },
         {
-            "level": 15,
+            "level": 17,
             "species": "SPECIES_EKANS"
         },
         {
-            "level": 15,
+            "level": 17,
             "species": "SPECIES_CHINGLING"
         },
         {
-            "level": 15,
+            "level": 17,
             "species": "SPECIES_NIDORAN_M"
         },
         {
-            "level": 15,
+            "level": 17,
             "species": "SPECIES_CHINGLING"
         }
     ],

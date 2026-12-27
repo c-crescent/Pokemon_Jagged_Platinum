@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 32,
+            "level": 46,
             "species": "SPECIES_SNOVER"
         },
         {
-            "level": 33,
+            "level": 47,
             "species": "SPECIES_SWINUB"
         },
         {
-            "level": 33,
+            "level": 47,
             "species": "SPECIES_SNEASEL"
         },
         {
-            "level": 33,
+            "level": 47,
             "species": "SPECIES_SNOVER"
         },
         {
-            "level": 34,
+            "level": 48,
             "species": "SPECIES_SNEASEL"
         },
         {
-            "level": 34,
+            "level": 48,
             "species": "SPECIES_SWINUB"
         },
         {
-            "level": 34,
+            "level": 48,
             "species": "SPECIES_DEWGONG"
         },
         {
-            "level": 32,
+            "level": 46,
             "species": "SPECIES_SWINUB"
         },
         {
-            "level": 35,
+            "level": 49,
             "species": "SPECIES_SNEASEL"
         },
         {
-            "level": 35,
+            "level": 49,
             "species": "SPECIES_SNOVER"
         },
         {
-            "level": 35,
+            "level": 49,
             "species": "SPECIES_DELIBIRD"
         },
         {
-            "level": 35,
+            "level": 49,
             "species": "SPECIES_PILOSWINE"
         }
     ],

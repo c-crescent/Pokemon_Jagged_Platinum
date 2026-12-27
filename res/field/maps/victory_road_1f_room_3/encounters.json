@@ -2,51 +2,51 @@
     "land_rate": 15,
     "land_encounters": [
         {
-            "level": 47,
+            "level": 69,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 47,
+            "level": 69,
             "species": "SPECIES_FLOATZEL"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 48,
+            "level": 70,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 48,
+            "level": 70,
             "species": "SPECIES_FLOATZEL"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_FLOATZEL"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_STEELIX"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_GABITE"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_STEELIX"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_GABITE"
         }
     ],

@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 14,
+            "level": 19,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 15,
+            "level": 20,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 14,
+            "level": 19,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 15,
+            "level": 20,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 16,
+            "level": 21,
             "species": "SPECIES_SHUPPET"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 16,
+            "level": 21,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 22,
             "species": "SPECIES_GASTLY"
         }
     ],

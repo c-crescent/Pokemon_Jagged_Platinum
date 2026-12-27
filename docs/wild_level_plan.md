@@ -1,14 +1,16 @@
 # Wild level plan
 
-**Status: draft, waiting for approval.** No encounter has been changed.
+**Status:** levels are applied, **not tested in game**. The Super Rod is still to do (see "Super Rod").
+
+The targets are in `tools/encounters/levels.py`. Run it to check every map, or with `--apply --report` after changing a target.
 
 Goal: make wild Pokémon keep up with the new trainer levels, so a fresh catch is nearly ready to use and routes feel consistent.
 
 ## The problem
 
-Wild levels were left alone when the trainers were rebuilt, so the gap grows through the game.
+Wild levels were left alone when the trainers were rebuilt, so the gap grew through the game.
 
-| Part of the game | Wild Pokémon are below route trainers by about |
+| Part of the game | Wild Pokémon were below route trainers by about |
 |---|---|
 | Before Roark | 3–6 levels |
 | Roark to Gardenia | 7 |
@@ -33,7 +35,7 @@ Wild levels were left alone when the trainers were rebuilt, so the gap grows thr
 
 Averages are weighted by slot chance. Cap is the level cap on arrival.
 
-| Map | Cap | Trainer average | Wild average now | New average | New range |
+| Map | Cap | Trainer average | Old wild average | New average | New range |
 |---|---|---|---|---|---|
 | Route 201 | 17 | 5 | 2.5 | **2.5** | 2–3 |
 | Lake Verity (early map) | 17 | – | 3.3 | **3.3** | 2–5 |
@@ -71,7 +73,7 @@ Averages are weighted by slot chance. Cap is the level cap on arrival.
 | Route 218 | 53 | 44.9 | 29.6 | **40.5** | 39–42 |
 | Fuego Ironworks | 53 | 45.3 | 29.5 | **41** | 39–42 |
 | Route 221 | 53 | 47 | 29.5 | **42.5** | 41–44 |
-| Iron Island | 53 | 47.3 | 31.2–32.5 | **43** | 5–47 |
+| Iron Island | 53 | 47.3 | 31.2–32.5 | **43** | 5, 41–46 |
 | Route 216, Mt. Coronet B1F and 1F North Room 2 | 56 | 50.6 | 33.5 | **46.5** | 45–48 |
 | Route 217, Acuity Lakefront | 56 | 51.3 | 33.5 | **47.5** | 46–49 |
 | Lake Verity (late map) | 56 | 50.4 | 3.3 | **46.5** | 45–48 |
@@ -89,20 +91,17 @@ Averages are weighted by slot chance. Cap is the level cap on arrival.
 
 - **Route 207** stays low: its grass can be reached before Roark, but its trainers need the Bicycle.
 - **Lake Verity is two maps.** `lake_verity_low_water` is used until Saturn is beaten at Lake Valor, `lake_verity` after that. Only the
-  late one goes up. Its starters stay, but at their final stage.
+  late one goes up, starters included.
 - **Valor Lakefront** has one trainer, at 41, so it follows Routes 213 and 214 instead.
-- **Turnback Cave** goes from 17, 27 and 37 (by pillars passed) to one level throughout, since it opens after the Distortion World.
-- **Iron Island B3F** keeps its Lv5 Riolu, which is why the range starts at 5.
+- **Turnback Cave** went from 17, 27 and 37 (by pillars passed) to one level throughout, since it opens after the Distortion World.
+- **Iron Island B3F** keeps its Lv5 Riolu, which is why the range starts at 5. The other slots there average 43.
 
 ## Surfing and fishing
 
-Levels here are almost the same on every map today: Surf 20–40 (30–50 and 35–55 late), Old Rod 3–15, Good Rod 10–25 or 10–35, Super Rod
-mostly 20–55 or 30–55.
+**Decided:** Surf scales by area, and each rod by when the player gets it. A rod works on early and late maps alike, so its own level
+matters more than the map's.
 
-**Recommendation: scale Surf by area, and each rod by when the player gets it.** A rod works on early and late maps alike, so
-its own level matters more than the map's.
-
-| Method | Available from | Now | New range |
+| Method | Available from | Before | New range |
 |---|---|---|---|
 | Old Rod | Jubilife's Route 218 gate, before Roark | 3–15 | 3–15 (no change) |
 | Good Rod | Route 209, cap 39 | 10–35 | 25–32 |
@@ -111,10 +110,30 @@ its own level matters more than the map's.
 | Surf, Lake Acuity, Lake Valor, Mt. Coronet 4F, Sendoff Spring, Route 222, Sunyshore | cap 62 | 20–50 | 49–55 |
 | Surf, Route 223, Victory Road, Pokémon League | cap 72 | 30–50 | 58–64 |
 | Surf, post-game areas | cap 84 | 35–55 | 69–75 |
-| Super Rod | Fight Area, post-game, cap 84 | 15–55 | 65–75 |
+| Super Rod | See "Super Rod" | mostly 20–55 or 30–55 | Not changed yet |
 
-Early ponds, such as Route 204's, will have Lv37–43 Pokémon on Surf. They can't be reached before Wake's badge.
-Resort Area's Super Rod Magikarp (Lv1–100) stay as a joke.
+Early ponds, such as Route 204's, have Lv37–43 Pokémon on Surf. They can't be reached before Wake's badge.
+
+## Super Rod
+
+**Decided: give it earlier.** Where is still open. Today the Fight Area fisherman gives it, which is post-game.
+
+This also closes a gap. **Carvanha and Relicanth are only caught with the Super Rod**, so neither can be caught before the first
+Elite 4, which is one of the project's goals. `encounter_spread.md` counted Super Rod spots as available before the post-game.
+Carvanha is in the Great Marsh; Relicanth is at Route 222, Sunyshore, Lake Acuity and the Pokémon League, among others.
+
+| Option | Who gives it | Cap | Super Rod levels |
+|---|---|---|---|
+| **A (recommended)** | The Old Rod fisherman in Jubilife's Route 218 gate, once you have Wake's badge | 53 | 40–48 |
+| B | The fisherman on Route 213 | 44 | 32–39 |
+| C | The fisherman on Route 222 | 62 | 48–56 |
+
+- **Why A:** it arrives together with Surf, on the way to Canalave, from someone the player already knows. The three rods then come
+  at caps 17, 39 and 53.
+- **B** comes soon after the Good Rod, which would make the Good Rod nearly pointless.
+- **C** is safe for the goal, but leaves little time to use it.
+- With any option, the Fight Area fisherman still gives it to players who missed it. Both use `FLAG_RECEIVED_SUPER_ROD`.
+- Resort Area's Super Rod Magikarp (Lv1–100) stay as they are.
 
 ## Evolution stages
 
@@ -122,45 +141,24 @@ Higher levels put more Pokémon past the level where they evolve. Counting each 
 
 | | Land slots past their evolution level |
 |---|---|
-| Now | 250 of 1188 (21%) |
-| After the new levels, with no species changed | 493 of 1188 (41%) |
+| Before | 250 of 1188 (21%) |
+| With the new levels | 493 of 1188 (41%) |
 
-Evolving all of them would remove 51 species from the wild completely, such as Ralts, Aron, Mareep, Bagon and Beldum. They could then only be
-bred, which hurts the living dex goal. It would also lower the average catch rate from 147 to 117, because evolved Pokémon are harder to catch.
-
-**Recommendation:** evolve a slot when its Pokémon is past its evolution level, but **every species found in the wild now must stay in the
-wild somewhere**. Keep the unevolved one on its lowest-level map. Held-item, stone and baby evolutions:
-
-- Pokémon that evolve with an item or stone stay as they are.
-- Babies evolve at Lv10 here, so most would become their next stage. Keep each baby on one map.
-
-The same check covers the day, night and swarm Pokémon, which use the levels of the slots they replace.
+**Decided: leave the species alone.** Many wild Pokémon are therefore past the level where they would evolve, and evolve on their next level-up.
+Evolving them all would have removed 51 species from the wild, such as Ralts, Aron and Bagon.
 
 ## Other wild levels
 
-| What | Now | Proposal |
+| What | Before | Now |
 |---|---|---|
-| Honey trees | Lv5–15 everywhere, set in code | 6–12 below the current level cap. Needs a small change in `CreateWildMon_HoneyTree` |
+| Honey trees | Lv5–15 everywhere, set in code | 6–12 below the current level cap (`CreateWildMon_HoneyTree`) |
 | Giratina, Turnback Cave and Distortion World | 47 | 60, matching Cyrus |
 | Heatran, Stark Mountain | 50 | 75, matching the cave |
 | Uxie, Mesprit, Azelf | 50 | No change |
 | Rotom (20), Spiritomb (25), Drifloon (15) | | No change |
 | Other Legendary and Mythical Pokémon | 30–80 | No change; they were set recently |
 
-## Decisions needed
+## Left to do
 
-1. **Gap:** 4 levels below trainers? A bigger gap keeps wild Pokémon easier, but means more Rare Candies per catch.
-2. **Evolution stages:** evolve but keep every species somewhere (recommended), evolve everything, or change levels only?
-3. **Surf and rods:** scale as above (recommended), scale everything by area, or leave alone?
-4. **Honey trees:** follow the level cap (recommended), or stay at Lv5–15?
-5. **Giratina and Heatran:** raise them?
-6. **Riolu at Lv5 on Iron Island:** keep it (recommended), or raise it with the rest of the floor?
-
-## Steps after approval
-
-1. Add a script to `tools/` that applies the targets, evolves slots and reports any species that would vanish, any level over the cap and
-   any map outside its target.
-2. Change land levels one stretch at a time (before Roark, Roark to Gardenia, and so on), with a list of species changes to approve for each.
-3. Change Surf, rods, honey trees and the fixed encounters.
-4. Regenerate `encounters_by_level.md`, update `encounter_spread.md` and the changelog, and run `make`.
-5. You play each stretch. Check that new catches feel usable, and that wild battles aren't a chore.
+1. Choose where the Super Rod comes from, then change its levels, the script and the dialogue.
+2. Play each stretch. Check that new catches feel usable, and that wild battles aren't a chore.

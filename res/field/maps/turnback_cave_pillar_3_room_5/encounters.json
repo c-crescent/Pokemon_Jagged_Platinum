@@ -2,51 +2,51 @@
     "land_rate": 15,
     "land_encounters": [
         {
-            "level": 35,
+            "level": 52,
             "species": "SPECIES_HAUNTER"
         },
         {
-            "level": 35,
+            "level": 52,
             "species": "SPECIES_BRONZONG"
         },
         {
-            "level": 36,
+            "level": 53,
             "species": "SPECIES_HAUNTER"
         },
         {
-            "level": 37,
+            "level": 54,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 37,
+            "level": 54,
             "species": "SPECIES_HAUNTER"
         },
         {
-            "level": 37,
+            "level": 54,
             "species": "SPECIES_SKARMORY"
         },
         {
-            "level": 38,
+            "level": 55,
             "species": "SPECIES_METANG"
         },
         {
-            "level": 36,
+            "level": 53,
             "species": "SPECIES_CHIMECHO"
         },
         {
-            "level": 38,
+            "level": 55,
             "species": "SPECIES_DUSCLOPS"
         },
         {
-            "level": 38,
+            "level": 55,
             "species": "SPECIES_CHIMECHO"
         },
         {
-            "level": 38,
+            "level": 55,
             "species": "SPECIES_SOLROCK"
         },
         {
-            "level": 38,
+            "level": 55,
             "species": "SPECIES_LUNATONE"
         }
     ],

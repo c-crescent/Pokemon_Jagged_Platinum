@@ -34,6 +34,7 @@
 #include "field_task.h"
 #include "heap.h"
 #include "inlines.h"
+#include "level_cap.h"
 #include "map_header.h"
 #include "map_header_data.h"
 #include "map_tile_behavior.h"
@@ -55,6 +56,10 @@
 #include "unk_02054884.h"
 #include "unk_020559DC.h"
 #include "vars_flags.h"
+
+// The lowest cap is 17, so honey tree Pokemon are never below Lv5.
+#define HONEY_TREE_MAX_LEVELS_BELOW_CAP 12
+#define HONEY_TREE_MIN_LEVELS_BELOW_CAP 6
 
 typedef struct RadarEncounterData {
     int shakeType;
@@ -1130,15 +1135,19 @@ void CreateWildMon_HoneyTree(FieldSystem *fieldSystem, FieldBattleDTO *battlePar
     WildEncounters_FieldParams encounterFieldParams;
     InitEncounterFieldParams(fieldSystem, firstPartyMon, NULL, &encounterFieldParams);
 
-    u8 levelVariance = 15 - 5 + 1;
+    // Honey tree levels follow the level cap, so these Pokemon are useful whenever they are caught.
+    u8 levelCap = LevelCap_Get(fieldSystem->saveData);
+    u8 minLevel = levelCap - HONEY_TREE_MAX_LEVELS_BELOW_CAP;
+    u8 maxLevel = levelCap - HONEY_TREE_MIN_LEVELS_BELOW_CAP;
+    u8 levelVariance = maxLevel - minLevel + 1;
 
-    u8 level = 5 + LCRNG_RandMod(levelVariance);
+    u8 level = minLevel + LCRNG_RandMod(levelVariance);
 
     if (!encounterFieldParams.isFirstMonEgg && (encounterFieldParams.firstMonAbility == ABILITY_HUSTLE || encounterFieldParams.firstMonAbility == ABILITY_VITAL_SPIRIT || encounterFieldParams.firstMonAbility == ABILITY_PRESSURE)) {
         if (LCRNG_RandMod(2) == 0) {
             (void)0;
         } else {
-            level = 15;
+            level = maxLevel;
         }
     }
 
