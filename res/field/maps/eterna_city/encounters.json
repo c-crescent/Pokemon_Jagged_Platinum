@@ -97,28 +97,28 @@
     "surf_rate": 10,
     "surf_encounters": [
         {
-            "level_max": 30,
-            "level_min": 20,
-            "species": "SPECIES_PSYDUCK"
-        },
-        {
-            "level_max": 30,
-            "level_min": 20,
+            "level_max": 40,
+            "level_min": 37,
             "species": "SPECIES_PSYDUCK"
         },
         {
             "level_max": 40,
-            "level_min": 20,
+            "level_min": 37,
+            "species": "SPECIES_PSYDUCK"
+        },
+        {
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_POLIWHIRL"
         },
         {
-            "level_max": 40,
-            "level_min": 20,
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_GOLDUCK"
         },
         {
-            "level_max": 40,
-            "level_min": 20,
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_GOLDUCK"
         }
     ],
@@ -153,56 +153,56 @@
     "good_rod_rate": 50,
     "good_rod_encounters": [
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_CHINCHOU"
         },
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_BARBOACH"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_BARBOACH"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_BARBOACH"
         }
     ],
     "super_rod_rate": 75,
     "super_rod_encounters": [
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 43,
+            "level_min": 40,
             "species": "SPECIES_SEADRA"
         },
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 43,
+            "level_min": 40,
             "species": "SPECIES_LAPRAS"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_WHISCASH"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_WHISCASH"
         }
     ],

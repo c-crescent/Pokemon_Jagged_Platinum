@@ -2,51 +2,51 @@
     "land_rate": 15,
     "land_encounters": [
         {
-            "level": 15,
+            "level": 52,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 15,
+            "level": 52,
             "species": "SPECIES_BRONZOR"
         },
         {
-            "level": 16,
+            "level": 53,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 54,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 17,
+            "level": 54,
             "species": "SPECIES_GASTLY"
         },
         {
-            "level": 17,
+            "level": 54,
             "species": "SPECIES_EKANS"
         },
         {
-            "level": 18,
+            "level": 55,
             "species": "SPECIES_NIDORINA"
         },
         {
-            "level": 16,
+            "level": 53,
             "species": "SPECIES_KADABRA"
         },
         {
-            "level": 18,
+            "level": 55,
             "species": "SPECIES_DUSKULL"
         },
         {
-            "level": 18,
+            "level": 55,
             "species": "SPECIES_CHINGLING"
         },
         {
-            "level": 18,
+            "level": 55,
             "species": "SPECIES_SOLROCK"
         },
         {
-            "level": 18,
+            "level": 55,
             "species": "SPECIES_DROWZEE"
         }
     ],

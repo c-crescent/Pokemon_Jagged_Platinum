@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 13,
+            "level": 16,
             "species": "SPECIES_MEDITITE"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_SMEARGLE"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_MEDITITE"
         },
         {
-            "level": 15,
+            "level": 18,
             "species": "SPECIES_MEDITITE"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_SPOINK"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_MAKUHITA"
         },
         {
-            "level": 16,
+            "level": 19,
             "species": "SPECIES_CHINGLING"
         },
         {
-            "level": 14,
+            "level": 17,
             "species": "SPECIES_BRONZOR"
         },
         {
-            "level": 15,
+            "level": 18,
             "species": "SPECIES_MANKEY"
         },
         {
-            "level": 16,
+            "level": 19,
             "species": "SPECIES_BRONZOR"
         },
         {
-            "level": 15,
+            "level": 18,
             "species": "SPECIES_MACHOP"
         },
         {
-            "level": 16,
+            "level": 19,
             "species": "SPECIES_TYROGUE"
         }
     ],

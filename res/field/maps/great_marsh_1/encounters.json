@@ -2,51 +2,51 @@
     "land_rate": 35,
     "land_encounters": [
         {
-            "level": 28,
+            "level": 35,
             "species": "SPECIES_PARASECT"
         },
         {
-            "level": 28,
+            "level": 35,
             "species": "SPECIES_FARFETCHD"
         },
         {
-            "level": 28,
+            "level": 35,
             "species": "SPECIES_TROPIUS"
         },
         {
-            "level": 30,
+            "level": 37,
             "species": "SPECIES_TROPIUS"
         },
         {
-            "level": 29,
+            "level": 36,
             "species": "SPECIES_FARFETCHD"
         },
         {
-            "level": 30,
+            "level": 37,
             "species": "SPECIES_ELECTRODE"
         },
         {
-            "level": 28,
+            "level": 35,
             "species": "SPECIES_WOOPER"
         },
         {
-            "level": 30,
+            "level": 37,
             "species": "SPECIES_WOOPER"
         },
         {
-            "level": 30,
+            "level": 37,
             "species": "SPECIES_YANMA"
         },
         {
-            "level": 30,
+            "level": 37,
             "species": "SPECIES_TANGELA"
         },
         {
-            "level": 31,
+            "level": 38,
             "species": "SPECIES_KECLEON"
         },
         {
-            "level": 31,
+            "level": 38,
             "species": "SPECIES_CARNIVINE"
         }
     ],
@@ -97,28 +97,28 @@
     "surf_rate": 10,
     "surf_encounters": [
         {
-            "level_max": 30,
-            "level_min": 20,
-            "species": "SPECIES_WOOPER"
-        },
-        {
-            "level_max": 30,
-            "level_min": 20,
+            "level_max": 40,
+            "level_min": 37,
             "species": "SPECIES_WOOPER"
         },
         {
             "level_max": 40,
-            "level_min": 20,
+            "level_min": 37,
+            "species": "SPECIES_WOOPER"
+        },
+        {
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_QUAGSIRE"
         },
         {
-            "level_max": 40,
-            "level_min": 20,
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_QUAGSIRE"
         },
         {
-            "level_max": 40,
-            "level_min": 20,
+            "level_max": 43,
+            "level_min": 37,
             "species": "SPECIES_QUAGSIRE"
         }
     ],
@@ -153,56 +153,56 @@
     "good_rod_rate": 50,
     "good_rod_encounters": [
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_CLAMPERL"
         },
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_BARBOACH"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_BARBOACH"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_BARBOACH"
         }
     ],
     "super_rod_rate": 75,
     "super_rod_encounters": [
         {
-            "level_max": 55,
-            "level_min": 30,
+            "level_max": 48,
+            "level_min": 42,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 45,
+            "level_min": 42,
             "species": "SPECIES_CARVANHA"
         },
         {
-            "level_max": 50,
-            "level_min": 20,
+            "level_max": 47,
+            "level_min": 40,
             "species": "SPECIES_WHISCASH"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 45,
             "species": "SPECIES_CARVANHA"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 45,
             "species": "SPECIES_CARVANHA"
         }
     ],

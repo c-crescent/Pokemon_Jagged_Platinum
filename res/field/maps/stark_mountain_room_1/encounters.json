@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 54,
+            "level": 77,
             "species": "SPECIES_MAGCARGO"
         },
         {
-            "level": 54,
+            "level": 77,
             "species": "SPECIES_RHYDON"
         },
         {
-            "level": 52,
+            "level": 75,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 51,
+            "level": 74,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 52,
+            "level": 75,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 53,
+            "level": 76,
             "species": "SPECIES_WEEZING"
         },
         {
-            "level": 51,
+            "level": 74,
             "species": "SPECIES_WEEZING"
         },
         {
-            "level": 53,
+            "level": 76,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 52,
+            "level": 75,
             "species": "SPECIES_SLUGMA"
         },
         {
-            "level": 52,
+            "level": 75,
             "species": "SPECIES_RHYHORN"
         },
         {
-            "level": 52,
+            "level": 75,
             "species": "SPECIES_SLUGMA"
         },
         {
-            "level": 52,
+            "level": 75,
             "species": "SPECIES_RHYHORN"
         }
     ],

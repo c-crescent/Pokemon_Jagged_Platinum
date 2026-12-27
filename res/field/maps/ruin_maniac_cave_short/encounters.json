@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 22,
+            "level": 33,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 21,
+            "level": 32,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_LARVITAR"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_NUMEL"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_MIGHTYENA"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_GLIGAR"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_MISDREAVUS"
         },
         {
-            "level": 22,
+            "level": 33,
             "species": "SPECIES_HIPPOPOTAS"
         },
         {
-            "level": 23,
+            "level": 34,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 24,
+            "level": 35,
             "species": "SPECIES_HIPPOPOTAS"
         }
     ],

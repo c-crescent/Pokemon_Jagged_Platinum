@@ -3,7 +3,7 @@
 Goal: raise enemy trainers to roughly Renegade Platinum's (RP) difficulty, within this hack's level caps, moves and types.
 
 **Status:** every trainer is done, first fights and rematches, on `main`. **Nothing has been tested in game.** Wild levels
-are next (see "Wild levels").
+now follow them (see "Wild levels").
 
 The teams themselves are only in `res/trainers/data/*.json`, so they are not listed here. `tools/trainers/compare.py` prints them
 area by area in story order, next to RP's.
@@ -258,9 +258,7 @@ has one of these abilities can switch to the other when it evolves.
 
 ## Wild levels
 
-Not started. Do this once the trainer curve is final. Set each map's average to about 3–5 below its route trainers,
-keep each map's level spread, and recheck evolution stages. Regenerate `docs/encounters_by_level.md`.
-Rod and surf levels are the same everywhere today, so decide whether they should scale by area.
+Applied, not tested in game. Maps average about 4 levels below their route trainers. See [the plan](wild_level_plan.md).
 
 ## Testing
 

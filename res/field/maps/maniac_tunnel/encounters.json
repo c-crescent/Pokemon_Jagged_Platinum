@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 24,
+            "level": 33,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 23,
+            "level": 32,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_GEODUDE"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_TRAPINCH"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_HIPPOPOTAS"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_BALTOY"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_HIPPOPOTAS"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_HOUNDOOM"
         },
         {
-            "level": 24,
+            "level": 33,
             "species": "SPECIES_HIPPOPOTAS"
         },
         {
-            "level": 25,
+            "level": 34,
             "species": "SPECIES_MANKEY"
         },
         {
-            "level": 26,
+            "level": 35,
             "species": "SPECIES_HIPPOPOTAS"
         }
     ],

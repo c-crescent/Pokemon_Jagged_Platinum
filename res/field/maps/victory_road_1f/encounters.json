@@ -2,51 +2,51 @@
     "land_rate": 15,
     "land_encounters": [
         {
-            "level": 40,
+            "level": 62,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 41,
+            "level": 63,
             "species": "SPECIES_RHYHORN"
         },
         {
-            "level": 42,
+            "level": 64,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 41,
+            "level": 63,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 42,
+            "level": 64,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 41,
+            "level": 63,
             "species": "SPECIES_RHYDON"
         },
         {
-            "level": 43,
+            "level": 65,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 43,
+            "level": 65,
             "species": "SPECIES_RHYDON"
         },
         {
-            "level": 42,
+            "level": 64,
             "species": "SPECIES_SKARMORY"
         },
         {
-            "level": 41,
+            "level": 63,
             "species": "SPECIES_GABITE"
         },
         {
-            "level": 42,
+            "level": 64,
             "species": "SPECIES_STEELIX"
         },
         {
-            "level": 41,
+            "level": 63,
             "species": "SPECIES_GABITE"
         }
     ],

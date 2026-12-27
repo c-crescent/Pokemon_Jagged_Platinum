@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 19,
+            "level": 29,
             "species": "SPECIES_CHANSEY"
         },
         {
-            "level": 20,
+            "level": 30,
             "species": "SPECIES_PIDGEOTTO"
         },
         {
-            "level": 22,
+            "level": 32,
             "species": "SPECIES_SCYTHER"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_STARAVIA"
         },
         {
-            "level": 20,
+            "level": 30,
             "species": "SPECIES_LICKITUNG"
         },
         {
-            "level": 19,
+            "level": 29,
             "species": "SPECIES_ABRA"
         },
         {
-            "level": 20,
+            "level": 30,
             "species": "SPECIES_SCYTHER"
         },
         {
-            "level": 21,
+            "level": 31,
             "species": "SPECIES_EXEGGCUTE"
         },
         {
-            "level": 22,
+            "level": 32,
             "species": "SPECIES_MARILL"
         },
         {
-            "level": 22,
+            "level": 32,
             "species": "SPECIES_KADABRA"
         },
         {
-            "level": 22,
+            "level": 32,
             "species": "SPECIES_MARILL"
         },
         {
-            "level": 22,
+            "level": 32,
             "species": "SPECIES_DROWZEE"
         }
     ],

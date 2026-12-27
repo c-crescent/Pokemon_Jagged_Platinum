@@ -66,7 +66,7 @@ DistortionWorldGiratinaRoom_Giratina:
     WaitCry
     CloseMessage
     SetFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
-    StartGiratinaOriginBattle SPECIES_GIRATINA, 47
+    StartGiratinaOriginBattle SPECIES_GIRATINA, 60
     ClearFlag FLAG_MAP_LOCAL_REMOVE_OBJECT
     CheckWonBattle VAR_RESULT
     GetBattleResult VAR_RESULT

@@ -49,6 +49,13 @@
         "Hooking a Pokémon and battling it\n",
         "makes fishing twice the fun!"
       ]
+    },
+    {
+      "id": "Route218GateToJubilifeCity_Text_ReadyForSuperRod",
+      "en_US": [
+        "That’s the Fen Badge! You’re ready\n",
+        "for a {STRVAR_1 8, 0, 0}. Want mine?"
+      ]
     }
   ]
 }

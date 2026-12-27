@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 5,
+            "level": 7,
             "species": "SPECIES_CUBONE"
         },
         {
-            "level": 6,
+            "level": 8,
             "species": "SPECIES_PHANPY"
         },
         {
-            "level": 5,
+            "level": 7,
+            "species": "SPECIES_ZUBAT"
+        },
+        {
+            "level": 8,
             "species": "SPECIES_ZUBAT"
         },
         {
             "level": 6,
-            "species": "SPECIES_ZUBAT"
-        },
-        {
-            "level": 4,
             "species": "SPECIES_DIGLETT"
         },
         {
-            "level": 7,
-            "species": "SPECIES_SLUGMA"
-        },
-        {
-            "level": 6,
+            "level": 9,
             "species": "SPECIES_SLUGMA"
         },
         {
             "level": 8,
+            "species": "SPECIES_SLUGMA"
+        },
+        {
+            "level": 10,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 8,
+            "level": 10,
             "species": "SPECIES_MAKUHITA"
         },
         {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_DRIFLOON"
         },
         {
-            "level": 8,
+            "level": 10,
             "species": "SPECIES_PHANPY"
         },
         {
-            "level": 7,
+            "level": 9,
             "species": "SPECIES_NINCADA"
         }
     ],

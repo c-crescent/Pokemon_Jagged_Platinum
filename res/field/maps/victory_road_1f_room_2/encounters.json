@@ -2,51 +2,51 @@
     "land_rate": 15,
     "land_encounters": [
         {
-            "level": 48,
+            "level": 70,
             "species": "SPECIES_FLOATZEL"
         },
         {
-            "level": 47,
+            "level": 69,
             "species": "SPECIES_AZUMARILL"
         },
         {
-            "level": 47,
+            "level": 69,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_AZUMARILL"
         },
         {
-            "level": 48,
+            "level": 70,
             "species": "SPECIES_DEWGONG"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_FLOATZEL"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_DEWGONG"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_GABITE"
         },
         {
-            "level": 50,
+            "level": 72,
             "species": "SPECIES_DEWGONG"
         },
         {
-            "level": 49,
+            "level": 71,
             "species": "SPECIES_SEEL"
         }
     ],
@@ -97,28 +97,28 @@
     "surf_rate": 15,
     "surf_encounters": [
         {
-            "level_max": 55,
-            "level_min": 35,
+            "level_max": 75,
+            "level_min": 69,
             "species": "SPECIES_FLOATZEL"
         },
         {
-            "level_max": 55,
-            "level_min": 35,
+            "level_max": 75,
+            "level_min": 69,
             "species": "SPECIES_DEWGONG"
         },
         {
-            "level_max": 55,
-            "level_min": 35,
+            "level_max": 75,
+            "level_min": 69,
             "species": "SPECIES_LAPRAS"
         },
         {
-            "level_max": 55,
-            "level_min": 35,
+            "level_max": 75,
+            "level_min": 69,
             "species": "SPECIES_LAPRAS"
         },
         {
-            "level_max": 55,
-            "level_min": 35,
+            "level_max": 75,
+            "level_min": 69,
             "species": "SPECIES_LAPRAS"
         }
     ],
@@ -153,56 +153,56 @@
     "good_rod_rate": 55,
     "good_rod_encounters": [
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 20,
-            "level_min": 15,
+            "level_max": 30,
+            "level_min": 27,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_MAGIKARP"
         },
         {
-            "level_max": 25,
-            "level_min": 10,
+            "level_max": 32,
+            "level_min": 25,
             "species": "SPECIES_MAGIKARP"
         }
     ],
     "super_rod_rate": 75,
     "super_rod_encounters": [
         {
-            "level_max": 40,
-            "level_min": 30,
-            "species": "SPECIES_GYARADOS"
-        },
-        {
-            "level_max": 40,
-            "level_min": 30,
-            "species": "SPECIES_GYARADOS"
-        },
-        {
-            "level_max": 55,
+            "level_max": 43,
             "level_min": 40,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 55,
+            "level_max": 43,
             "level_min": 40,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
+            "species": "SPECIES_GYARADOS"
+        },
+        {
+            "level_max": 48,
+            "level_min": 43,
+            "species": "SPECIES_GYARADOS"
+        },
+        {
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_GYARADOS"
         }
     ],

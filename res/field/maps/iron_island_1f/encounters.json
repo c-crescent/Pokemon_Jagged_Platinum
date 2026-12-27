@@ -2,51 +2,51 @@
     "land_rate": 10,
     "land_encounters": [
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_ARON"
         },
         {
-            "level": 32,
+            "level": 44,
             "species": "SPECIES_GRAVELER"
         },
         {
-            "level": 30,
+            "level": 42,
             "species": "SPECIES_ZUBAT"
         },
         {
-            "level": 32,
+            "level": 44,
             "species": "SPECIES_GOLBAT"
         },
         {
-            "level": 32,
+            "level": 44,
             "species": "SPECIES_TRAPINCH"
         },
         {
-            "level": 33,
+            "level": 45,
             "species": "SPECIES_SABLEYE"
         },
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 33,
+            "level": 45,
             "species": "SPECIES_ONIX"
         },
         {
-            "level": 30,
+            "level": 42,
             "species": "SPECIES_SWALOT"
         },
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_NUMEL"
         },
         {
-            "level": 30,
+            "level": 42,
             "species": "SPECIES_STUNKY"
         },
         {
-            "level": 31,
+            "level": 43,
             "species": "SPECIES_GRAVELER"
         }
     ],

@@ -2,51 +2,51 @@
     "land_rate": 30,
     "land_encounters": [
         {
-            "level": 16,
+            "level": 20,
             "species": "SPECIES_PONYTA"
         },
         {
-            "level": 16,
+            "level": 20,
             "species": "SPECIES_STUNKY"
         },
         {
-            "level": 18,
+            "level": 22,
             "species": "SPECIES_GLIGAR"
         },
         {
-            "level": 17,
+            "level": 21,
             "species": "SPECIES_KRICKETUNE"
         },
         {
-            "level": 16,
+            "level": 20,
             "species": "SPECIES_GLIGAR"
         },
         {
-            "level": 17,
+            "level": 21,
             "species": "SPECIES_MANKEY"
         },
         {
-            "level": 18,
+            "level": 22,
             "species": "SPECIES_TYROGUE"
         },
         {
-            "level": 18,
+            "level": 22,
             "species": "SPECIES_VULPIX"
         },
         {
-            "level": 19,
+            "level": 23,
             "species": "SPECIES_MAKUHITA"
         },
         {
-            "level": 18,
+            "level": 22,
             "species": "SPECIES_LICKITUNG"
         },
         {
-            "level": 19,
+            "level": 23,
             "species": "SPECIES_LARVITAR"
         },
         {
-            "level": 18,
+            "level": 22,
             "species": "SPECIES_BALTOY"
         }
     ],
