@@ -19,8 +19,8 @@ From [the trainer plan](trainer_difficulty_plan.md):
    cap, so every boss can be Lv100 with no exceptions.
 2. **Any order, except the last boss,** who appears once the others are beaten.
 3. **Hints:** Prof. Oak in Eterna City already reminds the player about legendary sightings. After the rematch, he also hints at one unbeaten
-   boss at a time. He only moves to Eterna City after upgrading the Pokédex, which needs all 210 Sinnoh Pokémon seen, so both his hints and
-   his own fight need that too.
+   boss at a time. He only moves to Eterna City after the player meets him in the Pal Park lobby, so both his hints and his own fight
+   need that visit first.
 4. **Refights:** a beaten boss is back the next time the player enters the map. The first win is recorded for good.
 5. **No legendaries** on their teams. No trainer uses one now, and Renegade Platinum's were left out for Flint, Lucian and Cynthia.
 6. **Different kinds of fights.** Each boss tests something the others don't, so one team shouldn't beat them all.
