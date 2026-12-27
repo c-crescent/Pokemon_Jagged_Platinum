@@ -258,7 +258,7 @@ has one of these abilities can switch to the other when it evolves.
 
 ## Wild levels
 
-Not started. Do this once the trainer curve is final. Set each map's average to about 3–5 below its route trainers,
+Not started. A [draft plan](wild_level_plan.md) is waiting for approval. Do this once the trainer curve is final. Set each map's average to about 3–5 below its route trainers,
 keep each map's level spread, and recheck evolution stages. Regenerate `docs/encounters_by_level.md`.
 Rod and surf levels are the same everywhere today, so decide whether they should scale by area.
 
