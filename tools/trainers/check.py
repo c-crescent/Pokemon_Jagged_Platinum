@@ -201,8 +201,15 @@ def machine_moves():
 
 # The move each Rotom form learns when it changes form (rotomFormMoves in src/pokemon.c), by form number.
 ROTOM_FORM_MOVES = (None, 'MOVE_OVERHEAT', 'MOVE_HYDRO_PUMP', 'MOVE_BLIZZARD', 'MOVE_AIR_SLASH', 'MOVE_LEAF_STORM')
-# Wormadam's Sandy and Trash cloaks have their own learnsets, by form number.
-WORMADAM_FORMS = (None, 'sandy', 'trash')
+# Forms with their own learnsets, by form number.
+FORM_LEARNSETS = {
+    'SPECIES_WORMADAM': (None, 'sandy', 'trash'),
+}
+# Forms the player can change at will. Moves carry over, so these add to the base form's.
+CHANGEABLE_FORMS = {
+    'SPECIES_SHAYMIN': (None, 'sky'),
+    'SPECIES_GIRATINA': (None, 'origin'),
+}
 
 
 @functools.lru_cache(None)
@@ -211,10 +218,15 @@ def all_moves(const, form=0):
     out = {}
     if const == 'SPECIES_ROTOM' and form:
         out[ROTOM_FORM_MOVES[form]] = 1
+    learnsets = []
     for s in line(const):
         learnset = c.species(s)['learnset']
-        if s == 'SPECIES_WORMADAM' and form:
-            learnset = c.load('res/pokemon/wormadam/forms', WORMADAM_FORMS[form], 'data.json')['learnset']
+        if s in FORM_LEARNSETS and form:
+            learnset = c.load('res/pokemon', s[len('SPECIES_'):].lower(), 'forms', FORM_LEARNSETS[s][form], 'data.json')['learnset']
+        learnsets.append(learnset)
+    if const in CHANGEABLE_FORMS and form:
+        learnsets.append(c.load('res/pokemon', const[len('SPECIES_'):].lower(), 'forms', CHANGEABLE_FORMS[const][form], 'data.json')['learnset'])
+    for learnset in learnsets:
         for level, move in learnset['by_level']:
             out[move] = min(level, out.get(move, 101))
         for tm in learnset.get('by_tm', []):

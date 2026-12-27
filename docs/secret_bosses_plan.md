@@ -1,6 +1,6 @@
 # Secret bosses plan
 
-**Status:** built, with **placeholder teams** until the user's own are in. Tested in an emulator from a start in each house, not yet in a
+**Status:** built. Cynthia has the user's team; Dahlia and Caitlin have **placeholder teams** until theirs are in. Tested in an emulator from a start in each house, not yet in a
 normal playthrough.
 
 Three optional fights at Lv100, for players who have beaten everything else.
@@ -47,10 +47,26 @@ Each boss has one effect that starts with the battle and always comes back.
 - **Any trainer can have one:** set `"permanent_effect"` in the trainer file to a name from `generated/permanent_effects.txt` (rain,
   sandstorm, sun, hail, Trick Room or Gravity). Leave it out for none.
 
+## Cynthia's team
+
+Drafted by the user, in this order. Darkrai leads, and the AI picks who comes next. Natures weren't part of the draft, so they are a
+suggestion.
+
+| Pokémon | Item | Moves | Nature | IVs |
+|---|---|---|---|---|
+| Darkrai | Focus Sash | Dark Void, Dark Pulse, Focus Blast, Thunder | Timid | 27 |
+| Milotic | Leftovers | Recover, Toxic, Surf, Ice Beam | Bold | 29 |
+| Shaymin (Sky) | Life Orb | Air Slash, Seed Flare, Earth Power, Leech Seed | Timid | 26 |
+| Garchomp | Choice Scarf | Outrage, Earthquake, Fire Fang, Stone Edge | Adamant | 30 |
+| Giratina (Origin) | Griseous Orb | Calm Mind, Dragon Pulse, Shadow Ball, Aura Sphere | Modest | 30 |
+| Arceus | Lum Berry | Swords Dance, Extreme Speed, Shadow Claw, Earthquake | Adamant | 30 |
+
+Her Gravity helps Dark Void, Focus Blast, Thunder, Toxic and Stone Edge land.
+
 ## What a team can have
 
 - Six Pokémon at Lv100, each with a species, form, held item and four moves.
-- **Ability:** always the species' first one.
+- **Ability:** always the first one of the species, or of the form if it has its own (Serene Grace for Sky Shaymin, Levitate for Origin Giratina).
 - **Nature:** give the one you want. It comes from the IV value, so a few may not be possible with high IVs.
 - **IVs:** one value for all six stats. **EVs:** always 0.
 - Held items work, but trainers never use items from a bag.
@@ -74,5 +90,5 @@ Each boss has one effect that starts with the battle and always comes back.
 
 ## Still open
 
-- **The three teams.**
+- **Dahlia's and Caitlin's teams.**
 - **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.
