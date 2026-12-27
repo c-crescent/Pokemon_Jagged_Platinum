@@ -1475,6 +1475,8 @@ Basic_CheckDefog_Terminate:
     PopOrEnd 
 
 Basic_CheckTrickRoom:
+    // Never turn off the trainer's own permanent Trick Room.
+    IfFieldConditionsMask FIELD_CONDITION_TRICK_ROOM_PERM, ScoreMinus10
     // If the attacker is faster than the target, score -10.
     // Treat speed ties as being faster than the target.
     IfSpeedCompareEqualTo COMPARE_SPEED_FASTER, ScoreMinus10

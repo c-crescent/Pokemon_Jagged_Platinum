@@ -8,6 +8,7 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
   - Cynthia, with her Black 2 and White 2 look and battle music, in the north house of the Survival Area.
   - Dahlia, in the east house of Pastoria City. She replaces the Move Maniac. Relearning moves is still in the party menu.
   - Caitlin, with her Black 2 and White 2 look and battle music, in the east house of Canalave City. She replaces the Move Deleter.
+  - Each fight has an effect that always comes back: Gravity for Cynthia, rain for Dahlia and Trick Room for Caitlin. You can replace it or turn it off for a few turns.
 
 ## Updated
 

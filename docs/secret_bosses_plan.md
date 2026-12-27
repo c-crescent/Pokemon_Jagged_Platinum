@@ -27,6 +27,26 @@ Before the unlock, each house stays as it is. After it, the old NPC is gone and 
 | Dahlia | Pastoria City, east house | The Move Maniac's relearning is in the party menu now |
 | Caitlin | Canalave City, east house | The Move Deleter isn't needed (decided), so he goes too |
 
+## Permanent effects
+
+Each boss has one effect that starts with the battle and always comes back.
+
+| Boss | Effect |
+|---|---|
+| Cynthia | Gravity |
+| Dahlia | Rain |
+| Caitlin | Trick Room |
+
+- **The player can hold it off (decided).** After that it returns at the end of a turn:
+  - **Rain:** another weather move replaces it for its usual 5 turns, or longer with the matching rock. Weather from an ability also lasts 5
+    turns here, instead of the whole battle.
+  - **Trick Room and Gravity:** using the same move turns it off for the rest of that turn and the next four. Using it again brings it
+    back early.
+- A line at the start says that the effect never stops for long.
+- Bosses never turn off their own Trick Room, and use the move to bring it back early if they know it.
+- **Any trainer can have one:** set `"permanent_effect"` in the trainer file to a name from `generated/permanent_effects.txt` (rain,
+  sandstorm, sun, hail, Trick Room or Gravity). Leave it out for none.
+
 ## What a team can have
 
 - Six Pokémon at Lv100, each with a species, form, held item and four moves.

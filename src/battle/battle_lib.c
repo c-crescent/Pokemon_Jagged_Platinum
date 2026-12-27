@@ -16,6 +16,7 @@
 #include "generated/abilities.h"
 #include "generated/game_records.h"
 #include "generated/genders.h"
+#include "generated/permanent_effects.h"
 
 #include "struct_decls/battle_system.h"
 #include "struct_defs/battler_data.h"
@@ -3745,6 +3746,87 @@ enum SwitchInCheckResult {
     SWITCH_IN_CHECK_RESULT_DONE,
 };
 
+u32 BattleContext_PermanentWeather(BattleContext *battleCtx)
+{
+    switch (battleCtx->permanentEffect) {
+    case PERMANENT_EFFECT_RAIN:
+        return FIELD_CONDITION_RAINING_PERM;
+    case PERMANENT_EFFECT_SANDSTORM:
+        return FIELD_CONDITION_SANDSTORM_PERM;
+    case PERMANENT_EFFECT_SUN:
+        return FIELD_CONDITION_SUNNY_PERM;
+    case PERMANENT_EFFECT_HAIL:
+        return FIELD_CONDITION_HAILING_PERM;
+    }
+
+    return 0;
+}
+
+int BattleContext_StartPermanentEffect(BattleContext *battleCtx)
+{
+    battleCtx->permanentEffectTurns = 0;
+    battleCtx->msgBattlerTemp = BATTLER_ENEMY_1;
+
+    switch (battleCtx->permanentEffect) {
+    case PERMANENT_EFFECT_RAIN:
+        return subscript_overworld_rain;
+    case PERMANENT_EFFECT_SANDSTORM:
+        return subscript_overworld_sand;
+    case PERMANENT_EFFECT_SUN:
+        return subscript_overworld_sun;
+    case PERMANENT_EFFECT_HAIL:
+        return subscript_overworld_hail;
+    case PERMANENT_EFFECT_TRICK_ROOM:
+        battleCtx->fieldConditionsMask |= FIELD_CONDITION_TRICK_ROOM_PERM;
+        return subscript_overworld_trick_room;
+    case PERMANENT_EFFECT_GRAVITY:
+        battleCtx->fieldConditionsMask |= FIELD_CONDITION_GRAVITY_PERM;
+        return subscript_overworld_gravity;
+    }
+
+    return 0;
+}
+
+// Starts the enemy trainer's permanent effect at the beginning of the battle, then prints a line that says it keeps
+// coming back. Returns 0 if there is nothing left to do.
+static int AnnouncePermanentEffect(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    static const u16 messages[] = {
+        [PERMANENT_EFFECT_NONE] = 0,
+        [PERMANENT_EFFECT_RAIN] = BattleStrings_Text_RainNeverStopsForLong,
+        [PERMANENT_EFFECT_SANDSTORM] = BattleStrings_Text_SandstormNeverStopsForLong,
+        [PERMANENT_EFFECT_SUN] = BattleStrings_Text_SunlightNeverFadesForLong,
+        [PERMANENT_EFFECT_HAIL] = BattleStrings_Text_HailNeverStopsForLong,
+        [PERMANENT_EFFECT_TRICK_ROOM] = BattleStrings_Text_DimensionsNeverStayStraightForLong,
+        [PERMANENT_EFFECT_GRAVITY] = BattleStrings_Text_GravityNeverStaysNormalForLong,
+    };
+    u32 battleType = BattleSystem_GetBattleType(battleSys);
+
+    switch (battleCtx->permanentEffectAnnounced) {
+    case 0:
+        if ((battleType & BATTLE_TYPE_TRAINER) && (battleType & (BATTLE_TYPE_LINK | BATTLE_TYPE_FRONTIER)) == FALSE) {
+            battleCtx->permanentEffect = BattleSystem_GetTrainer(battleSys, BATTLER_ENEMY_1)->header.permanentEffect;
+        }
+
+        if (battleCtx->permanentEffect == PERMANENT_EFFECT_NONE) {
+            battleCtx->permanentEffectAnnounced = 2;
+            return 0;
+        }
+
+        // Takes the place of the map's weather
+        battleCtx->fieldWeatherChecked = TRUE;
+        battleCtx->permanentEffectAnnounced = 1;
+        return BattleContext_StartPermanentEffect(battleCtx);
+    case 1:
+        battleCtx->permanentEffectAnnounced = 2;
+        battleCtx->msgBuffer.id = messages[battleCtx->permanentEffect];
+        battleCtx->msgBuffer.tags = TAG_NONE;
+        return subscript_weather_start;
+    }
+
+    return 0;
+}
+
 int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     // must declare C89-style to match
@@ -3759,6 +3841,12 @@ int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *b
     do {
         switch (battleCtx->switchInCheckState) {
         case SWITCH_IN_CHECK_STATE_FIELD_WEATHER:
+            subscript = AnnouncePermanentEffect(battleSys, battleCtx);
+            if (subscript) {
+                result = SWITCH_IN_CHECK_RESULT_BREAK;
+                break;
+            }
+
             if (battleCtx->fieldWeatherChecked == FALSE) {
                 switch (BattleSystem_GetFieldWeather(battleSys)) {
                 case OVERWORLD_WEATHER_RAINING:

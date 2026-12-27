@@ -15,6 +15,7 @@ defined in `include/struct_defs/trainer_data.h`.
 | `items`         | `enum Item[]`                 | Items usable by the trainer in battle (up to 4). May be empty.   |
 | `ai_flags`      | `enum AIFlag[]`               | AI behavior flags for battle scripts. May be empty.              |
 | `double_battle` | `bool`                        | Whether this is a double battle.                                 |
+| `permanent_effect` | `enum PermanentEffect`     | Optional. Weather, Trick Room or Gravity that starts with the battle and always comes back. |
 | `party`         | `object[]`                    | The trainer's party of Pokémon. See below for the member schema. |
 | `messages`      | `object[]`                    | Dialogue messages. See the Messages section below.               |
 

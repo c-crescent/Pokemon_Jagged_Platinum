@@ -300,4 +300,5 @@ subscript_files = files(
     'subscript_giratina_form_change.s',
     'subscript_absorb_and_sp_attack_up_1_stage.s',
     'subscript_user_atk_and_spatk_up_more_in_sun.s',
+    'subscript_overworld_gravity.s',
 )

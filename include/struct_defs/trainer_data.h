@@ -28,7 +28,8 @@ typedef struct TrainerHeader {
     u8 partySize;
     u16 items[MAX_TRAINER_ITEMS];
     u32 aiMask;
-    u32 battleType;
+    u16 battleType;
+    u16 permanentEffect; // enum PermanentEffect
 } TrainerHeader;
 
 typedef struct TrainerMonBase {
