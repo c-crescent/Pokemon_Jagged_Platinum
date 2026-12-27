@@ -181,28 +181,28 @@
     "super_rod_rate": 75,
     "super_rod_encounters": [
         {
-            "level_max": 55,
-            "level_min": 30,
+            "level_max": 48,
+            "level_min": 42,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 45,
+            "level_min": 42,
             "species": "SPECIES_AZUMARILL"
         },
         {
-            "level_max": 55,
-            "level_min": 20,
+            "level_max": 48,
+            "level_min": 40,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 45,
             "species": "SPECIES_WHISCASH"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 45,
             "species": "SPECIES_WHISCASH"
         }
     ],

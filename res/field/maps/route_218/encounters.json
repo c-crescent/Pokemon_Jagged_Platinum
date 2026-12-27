@@ -181,28 +181,28 @@
     "super_rod_rate": 75,
     "super_rod_encounters": [
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 43,
+            "level_min": 40,
             "species": "SPECIES_SEALEO"
         },
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 43,
+            "level_min": 40,
             "species": "SPECIES_LUMINEON"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_GYARADOS"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_LUMINEON"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 43,
             "species": "SPECIES_LUMINEON"
         }
     ],

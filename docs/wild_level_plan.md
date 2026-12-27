@@ -1,6 +1,6 @@
 # Wild level plan
 
-**Status:** levels are applied, **not tested in game**. The Super Rod is still to do (see "Super Rod").
+**Status:** levels are applied, **not tested in game**.
 
 The targets are in `tools/encounters/levels.py`. Run it to check every map, or with `--apply --report` after changing a target.
 
@@ -110,29 +110,17 @@ matters more than the map's.
 | Surf, Lake Acuity, Lake Valor, Mt. Coronet 4F, Sendoff Spring, Route 222, Sunyshore | cap 62 | 20–50 | 49–55 |
 | Surf, Route 223, Victory Road, Pokémon League | cap 72 | 30–50 | 58–64 |
 | Surf, post-game areas | cap 84 | 35–55 | 69–75 |
-| Super Rod | See "Super Rod" | mostly 20–55 or 30–55 | Not changed yet |
+| Super Rod | Jubilife's Route 218 gate after Wake's badge, cap 53 | mostly 20–55 or 30–55 | 40–48 |
 
 Early ponds, such as Route 204's, have Lv37–43 Pokémon on Surf. They can't be reached before Wake's badge.
 
 ## Super Rod
 
-**Decided: give it earlier.** Where is still open. Today the Fight Area fisherman gives it, which is post-game.
+**Decided:** the Old Rod fisherman in Jubilife's Route 218 gate gives it once the player has Wake's badge, so it arrives together with Surf.
+It used to be post-game.
 
-This also closes a gap. **Carvanha and Relicanth are only caught with the Super Rod**, so neither can be caught before the first
-Elite 4, which is one of the project's goals. `encounter_spread.md` counted Super Rod spots as available before the post-game.
-Carvanha is in the Great Marsh; Relicanth is at Route 222, Sunyshore, Lake Acuity and the Pokémon League, among others.
-
-| Option | Who gives it | Cap | Super Rod levels |
-|---|---|---|---|
-| **A (recommended)** | The Old Rod fisherman in Jubilife's Route 218 gate, once you have Wake's badge | 53 | 40–48 |
-| B | The fisherman on Route 213 | 44 | 32–39 |
-| C | The fisherman on Route 222 | 62 | 48–56 |
-
-- **Why A:** it arrives together with Surf, on the way to Canalave, from someone the player already knows. The three rods then come
-  at caps 17, 39 and 53.
-- **B** comes soon after the Good Rod, which would make the Good Rod nearly pointless.
-- **C** is safe for the goal, but leaves little time to use it.
-- With any option, the Fight Area fisherman still gives it to players who missed it. Both use `FLAG_RECEIVED_SUPER_ROD`.
+- **Carvanha and Relicanth are only caught with the Super Rod**, so this makes them available before the first Elite 4.
+- The Fight Area fisherman still gives it to players who missed it. Both use `FLAG_RECEIVED_SUPER_ROD`.
 - Resort Area's Super Rod Magikarp (Lv1–100) stay as they are.
 
 ## Evolution stages
@@ -160,5 +148,4 @@ Evolving them all would have removed 51 species from the wild, such as Ralts, Ar
 
 ## Left to do
 
-1. Choose where the Super Rod comes from, then change its levels, the script and the dialogue.
-2. Play each stretch. Check that new catches feel usable, and that wild battles aren't a chore.
+Play each stretch. Check that new catches feel usable, and that wild battles aren't a chore.

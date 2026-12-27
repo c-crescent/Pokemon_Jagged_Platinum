@@ -16,11 +16,31 @@ Route218GateToJubilifeCity_Fisherman:
     FacePlayer
     SetVar VAR_0x8004, ITEM_OLD_ROD
     BufferItemName 0, VAR_0x8004
-    GoToIfSet FLAG_RECEIVED_OLD_ROD, Route218GateToJubilifeCity_DidYouNeedTips
+    GoToIfSet FLAG_RECEIVED_OLD_ROD, Route218GateToJubilifeCity_CheckSuperRod
     Message Route218GateToJubilifeCity_Text_OldRodGoodRight
     ShowYesNoMenu VAR_RESULT
     GoToIfEq VAR_RESULT, MENU_YES, Route218GateToJubilifeCity_AcceptOldRod
     GoToIfEq VAR_RESULT, MENU_NO, Route218GateToJubilifeCity_RefuseOldRod
+    End
+
+Route218GateToJubilifeCity_CheckSuperRod:
+    GoToIfSet FLAG_RECEIVED_SUPER_ROD, Route218GateToJubilifeCity_DidYouNeedTips
+    GoToIfBadgeAcquired BADGE_ID_FEN, Route218GateToJubilifeCity_OfferSuperRod
+    GoTo Route218GateToJubilifeCity_DidYouNeedTips
+    End
+
+Route218GateToJubilifeCity_OfferSuperRod:
+    SetVar VAR_0x8004, ITEM_SUPER_ROD
+    BufferItemName 0, VAR_0x8004
+    Message Route218GateToJubilifeCity_Text_ReadyForSuperRod
+    ShowYesNoMenu VAR_RESULT
+    GoToIfEq VAR_RESULT, MENU_NO, Route218GateToJubilifeCity_RefuseOldRod
+    BufferItemName 0, VAR_0x8004
+    Message Route218GateToJubilifeCity_Text_HereYouGo
+    SetVar VAR_0x8005, 1
+    CallCommonScript CommonScript_AddItemQuantity
+    SetFlag FLAG_RECEIVED_SUPER_ROD
+    GoTo Route218GateToJubilifeCity_DidYouNeedTips
     End
 
 Route218GateToJubilifeCity_DidYouNeedTips:

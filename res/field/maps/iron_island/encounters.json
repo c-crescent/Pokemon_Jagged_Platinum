@@ -181,28 +181,28 @@
     "super_rod_rate": 75,
     "super_rod_encounters": [
         {
-            "level_max": 55,
-            "level_min": 30,
+            "level_max": 48,
+            "level_min": 42,
             "species": "SPECIES_STARYU"
         },
         {
-            "level_max": 40,
-            "level_min": 30,
+            "level_max": 45,
+            "level_min": 42,
             "species": "SPECIES_SEALEO"
         },
         {
-            "level_max": 50,
-            "level_min": 20,
+            "level_max": 47,
+            "level_min": 40,
             "species": "SPECIES_QWILFISH"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 45,
             "species": "SPECIES_LUMINEON"
         },
         {
-            "level_max": 55,
-            "level_min": 40,
+            "level_max": 48,
+            "level_min": 45,
             "species": "SPECIES_LUMINEON"
         }
     ],

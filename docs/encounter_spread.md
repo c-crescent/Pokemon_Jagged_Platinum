@@ -10,8 +10,7 @@ encounter slots has at least 5, except the special lines below (0.3.1). What mov
   (e.g. the 9 Old Chateau rooms, each Turnback Cave pillar) count as one. A line counts there if any member appears.
 - **Counted:** land, day/night, surf and all rods, if the method's rate is above 0. Swarms are not counted. Honey trees are flagged
   separately (🍯) since they are not tied to one route.
-- **Known gap:** Carvanha and Relicanth are only caught with the Super Rod, which is post-game for now.
-  [The wild level plan](wild_level_plan.md) covers moving it earlier.
+- **Super Rod only:** Carvanha and Relicanth. Keep the Super Rod available before the post-game (Route 218 gate, after Wake's badge).
 - **No encounter slots:** the 7 fossil lines (fossils sold at Canalave Mart), Togepi (Cynthia's egg), Spiritomb (Odd Keystone), Rotom
   (special encounter, repeatable after the first Hall of Fame entry) and the lines found only on honey trees.
 - **Special lines, left out of the 5-slot goal:** the starters, the Trophy Garden-only lines (Pikachu, Jigglypuff, Meowth, Ditto, Eevee,

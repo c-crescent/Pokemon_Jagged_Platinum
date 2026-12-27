@@ -88,7 +88,11 @@ SURF = [
     (5, 37, 43, '*'),
 ]
 GOOD_ROD = [(3, 25, 32, '*')]
-WATER = {'surf': SURF, 'good_rod': GOOD_ROD}
+SUPER_ROD = [(5, 40, 48, '*')]
+WATER = {'surf': SURF, 'good_rod': GOOD_ROD, 'super_rod': SUPER_ROD}
+
+# Water lists that keep their levels: Resort Area's Super Rod Magikarp are Lv1-100, as in Platinum.
+FIXED_WATER = {('resort_area', 'super_rod')}
 
 
 def match(name, table):
@@ -157,7 +161,7 @@ def apply():
             text = replace_levels(text, 'land_encounters', new_land(name, data))
         for kind, table in WATER.items():
             slots = data[kind + '_encounters']
-            if data[kind + '_rate']:
+            if data[kind + '_rate'] and (name, kind) not in FIXED_WATER:
                 assert list(slots[0])[:2] == ['level_max', 'level_min']
                 _, low, high, _ = match(name, table)
                 text = replace_levels(text, kind + '_encounters', [v for pair in new_water(slots, low, high) for v in pair])
@@ -184,7 +188,7 @@ def check():
             if highest > c.caps()[stage]:
                 errors.append(f'{name}: level {highest} is over the cap of {c.caps()[stage]}')
         for kind, table in WATER.items():
-            if data[kind + '_rate']:
+            if data[kind + '_rate'] and (name, kind) not in FIXED_WATER:
                 stage, low, high, _ = match(name, table)
                 if water_range(data[kind + '_encounters']) != (low, high):
                     errors.append(f'{name}: {kind} {water_range(data[kind + "_encounters"])}, target {(low, high)}')
