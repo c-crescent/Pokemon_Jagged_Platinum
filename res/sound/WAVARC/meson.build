@@ -5,6 +5,10 @@ swar_gen = generator(nitrosfx_exe,
 
 subdir('WAVE_ARC_BASIC')
 subdir('WAVE_ARC_BGM_BATTLE')
+subdir('WAVE_ARC_BGM_VICTORY_ELITE_FOUR_BW2')
+subdir('WAVE_ARC_BGM_VICTORY_TRAINER_BW2')
+subdir('WAVE_ARC_BGM_ELITE_FOUR_BW2')
+subdir('WAVE_ARC_BGM_CYNTHIA_BW2')
 subdir('WAVE_ARC_BGM_DEMO01')
 subdir('WAVE_ARC_BGM_DUNGEON')
 subdir('WAVE_ARC_BGM_FIELD')

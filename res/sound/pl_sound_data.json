@@ -3834,13 +3834,37 @@
 			"playerPriority":	0,
 			"player":	"PLAYER_PV"
 		}, {
-			"name":	""
+			"name":	"SEQ_BW2_BA_CYNTHIA",
+			"fileName":	"BATTLE_CYNTHIA_BW2.sseq",
+			"bank":	"BANK_BGM_CYNTHIA_BW2",
+			"volume":	68,
+			"channelPriority":	30,
+			"playerPriority":	64,
+			"player":	"PLAYER_BGM"
 		}, {
-			"name":	""
+			"name":	"SEQ_BW2_BA_SITENNO",
+			"fileName":	"BATTLE_ELITE_FOUR_BW2.sseq",
+			"bank":	"BANK_BGM_ELITE_FOUR_BW2",
+			"volume":	100,
+			"channelPriority":	30,
+			"playerPriority":	64,
+			"player":	"PLAYER_BGM"
 		}, {
-			"name":	""
+			"name":	"SEQ_BW2_WIN_TRAINER",
+			"fileName":	"VICTORY_TRAINER_BW2.sseq",
+			"bank":	"BANK_BGM_VICTORY_TRAINER_BW2",
+			"volume":	95,
+			"channelPriority":	30,
+			"playerPriority":	64,
+			"player":	"PLAYER_BGM"
 		}, {
-			"name":	""
+			"name":	"SEQ_BW2_WIN_SITENNO",
+			"fileName":	"VICTORY_ELITE_FOUR_BW2.sseq",
+			"bank":	"BANK_BGM_VICTORY_ELITE_FOUR_BW2",
+			"volume":	96,
+			"channelPriority":	30,
+			"playerPriority":	64,
+			"player":	"PLAYER_BGM"
 		}, {
 			"name":	""
 		}, {
@@ -12758,13 +12782,21 @@
 			"fileName":	"BANK_BGM_DEMO01.sbnk",
 			"waves":	["WAVE_ARC_BASIC", "WAVE_ARC_BGM_DEMO01", "", ""]
 		}, {
-			"name":	""
+			"name":	"BANK_BGM_CYNTHIA_BW2",
+			"fileName":	"BANK_BGM_CYNTHIA_BW2.sbnk",
+			"waves":	["WAVE_ARC_BGM_CYNTHIA_BW2", "", "", ""]
 		}, {
-			"name":	""
+			"name":	"BANK_BGM_ELITE_FOUR_BW2",
+			"fileName":	"BANK_BGM_ELITE_FOUR_BW2.sbnk",
+			"waves":	["WAVE_ARC_BGM_ELITE_FOUR_BW2", "", "", ""]
 		}, {
-			"name":	""
+			"name":	"BANK_BGM_VICTORY_TRAINER_BW2",
+			"fileName":	"BANK_BGM_VICTORY_TRAINER_BW2.sbnk",
+			"waves":	["WAVE_ARC_BGM_VICTORY_TRAINER_BW2", "", "", ""]
 		}, {
-			"name":	""
+			"name":	"BANK_BGM_VICTORY_ELITE_FOUR_BW2",
+			"fileName":	"BANK_BGM_VICTORY_ELITE_FOUR_BW2.sbnk",
+			"waves":	["WAVE_ARC_BGM_VICTORY_ELITE_FOUR_BW2", "", "", ""]
 		}, {
 			"name":	""
 		}, {
@@ -14843,13 +14875,17 @@
 			"name":	"WAVE_ARC_BGM_DEMO01",
 			"fileName":	"WAVE_ARC_BGM_DEMO01.swar"
 		}, {
-			"name":	""
+			"name":	"WAVE_ARC_BGM_CYNTHIA_BW2",
+			"fileName":	"WAVE_ARC_BGM_CYNTHIA_BW2.swar"
 		}, {
-			"name":	""
+			"name":	"WAVE_ARC_BGM_ELITE_FOUR_BW2",
+			"fileName":	"WAVE_ARC_BGM_ELITE_FOUR_BW2.swar"
 		}, {
-			"name":	""
+			"name":	"WAVE_ARC_BGM_VICTORY_TRAINER_BW2",
+			"fileName":	"WAVE_ARC_BGM_VICTORY_TRAINER_BW2.swar"
 		}, {
-			"name":	""
+			"name":	"WAVE_ARC_BGM_VICTORY_ELITE_FOUR_BW2",
+			"fileName":	"WAVE_ARC_BGM_VICTORY_ELITE_FOUR_BW2.swar"
 		}, {
 			"name":	""
 		}, {

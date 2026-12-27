@@ -64,6 +64,8 @@ enum EncEffectsPairID {
     ENCEFF_DOUBLE_WILD,
     ENCEFF_FRONTIER_BRAIN,
     ENCEFF_DOUBLE_LEADER,
+    ENCEFF_CYNTHIA_BW2,
+    ENCEFF_CAITLIN_BW2,
 
     ENCEFF_NORMAL_TRAINER,
     ENCEFF_NORMAL_WILD,
@@ -71,7 +73,7 @@ enum EncEffectsPairID {
     ENCEFF_MAX,
 };
 
-static const EncEffectsPair sEncEffectsTable[35] = {
+static const EncEffectsPair sEncEffectsTable[ENCEFF_MAX] = {
     [ENCEFF_LEADER_ROARK] = { ENCEFF_CUTIN_LEADER_ROARK, BATTLE_GYM_LEADER_sseq },
     [ENCEFF_LEADER_GARDENIA] = { ENCEFF_CUTIN_LEADER_GARDENIA, BATTLE_GYM_LEADER_sseq },
     [ENCEFF_LEADER_WAKE] = { ENCEFF_CUTIN_LEADER_WAKE, BATTLE_GYM_LEADER_sseq },
@@ -105,6 +107,8 @@ static const EncEffectsPair sEncEffectsTable[35] = {
     [ENCEFF_DOUBLE_WILD] = { ENCEFF_CUTIN_DOUBLE, BATTLE_WILD_POKEMON_sseq },
     [ENCEFF_FRONTIER_BRAIN] = { ENCEFF_CUTIN_FRONTIER, BATTLE_FRONTIER_BRAIN_sseq },
     [ENCEFF_DOUBLE_LEADER] = { ENCEFF_CUTIN_DOUBLE, BATTLE_GYM_LEADER_sseq },
+    [ENCEFF_CYNTHIA_BW2] = { ENCEFF_CUTIN_CHAMPION_CYNTHIA, BATTLE_CYNTHIA_BW2_sseq },
+    [ENCEFF_CAITLIN_BW2] = { ENCEFF_CUTIN_FRONTIER, BATTLE_ELITE_FOUR_BW2_sseq },
     [ENCEFF_NORMAL_TRAINER] = { ENCEFF_CUTIN_USE_LOCAL, BATTLE_TRAINER_sseq },
     [ENCEFF_NORMAL_WILD] = { ENCEFF_CUTIN_USE_LOCAL, BATTLE_WILD_POKEMON_sseq }
 };
@@ -249,8 +253,10 @@ static u32 EncEffects_TrainerClassEffect(u32 trainerClass)
         result = ENCEFF_ELITE_FOUR_LUCIAN;
         break;
     case TRAINER_CLASS_CHAMPION_CYNTHIA:
-    case TRAINER_CLASS_CYNTHIA_BW2:
         result = ENCEFF_CHAMPION_CYNTHIA;
+        break;
+    case TRAINER_CLASS_CYNTHIA_BW2:
+        result = ENCEFF_CYNTHIA_BW2;
         break;
     case TRAINER_CLASS_RIVAL:
         result = ENCEFF_RIVAL;
@@ -272,8 +278,10 @@ static u32 EncEffects_TrainerClassEffect(u32 trainerClass)
     case TRAINER_CLASS_FACTORY_HEAD:
     case TRAINER_CLASS_ARCADE_STAR:
     case TRAINER_CLASS_CASTLE_VALET:
-    case TRAINER_CLASS_CAITLIN_BW2:
         result = ENCEFF_FRONTIER_BRAIN;
+        break;
+    case TRAINER_CLASS_CAITLIN_BW2:
+        result = ENCEFF_CAITLIN_BW2;
         break;
     default:
         break;

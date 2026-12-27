@@ -8,7 +8,7 @@
 #include "game_options.h"
 #include "sys_task.h"
 
-#define SOUND_SYSTEM_HEAP_SIZE           0xBBC00 // ~750kB
+#define SOUND_SYSTEM_HEAP_SIZE           0xE3C00 // ~910kB; 0x28000 more than Platinum, for the songs from Black 2 and White 2. Only ~15kB of main memory is left
 #define SOUND_SYSTEM_CAPTURE_BUFFER_SIZE 0x1000
 #define SOUND_HEAP_STATE_INVALID         -1
 #define SOUND_FILTER_MAX_SIZE            8

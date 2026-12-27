@@ -33,7 +33,7 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 ## Credits
 
 - [pret/pokeplatinum](https://github.com/pret/pokeplatinum): the decompilation this hack is built on.
-- [fuddlesworth/pokebw2](https://github.com/fuddlesworth/pokebw2): the Black 2 and White 2 sprites of Cynthia and Caitlin come from this decompilation.
+- [fuddlesworth/pokebw2](https://github.com/fuddlesworth/pokebw2): the Black 2 and White 2 sprites and battle music of Cynthia and Caitlin come from this decompilation.
 
 ## Changelog
 

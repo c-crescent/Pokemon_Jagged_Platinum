@@ -4,6 +4,8 @@ sseq_gen = generator(nitrosfx_exe,
 )
 
 sound_sequence_files = files([
+    'BATTLE_CYNTHIA_BW2.mid',
+    'BATTLE_ELITE_FOUR_BW2.mid',
     'SEQ_ACCE.mid',
     'SEQ_AIF_FIELD.mid',
     'SEQ_ASA.mid',
@@ -156,6 +158,7 @@ sound_sequence_files = files([
     'SEQ_PL_WIFIPARADE.mid',
     'SEQ_PL_WIFITOWER.mid',
     'SEQ_PL_WIFIUNION.mid',
+    'VICTORY_ELITE_FOUR_BW2.mid',
     'VICTORY_FRONTIER_BRAIN.mid',
     'SEQ_PL_WINMINI2.mid',
     'SEQ_POCKETCH.mid',
@@ -967,6 +970,7 @@ sound_sequence_files = files([
     'VICTORY_CYRUS.mid',
     'VICTORY_CHAMPION.mid',
     'VICTORY_GALACTIC_GRUNT.mid',
+    'VICTORY_TRAINER_BW2.mid',
     'VICTORY_WILD_POKEMON.mid',
     'VICTORY_ELITE_FOUR.mid',
     'VICTORY_GYM_LEADER.mid',

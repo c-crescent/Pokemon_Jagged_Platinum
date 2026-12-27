@@ -40,13 +40,14 @@ Before the unlock, each house stays as it is. After it, the old NPC is gone and 
 
 | Boss | Trainer file (`res/trainers/data/`) | Class | Intro and music |
 |---|---|---|---|
-| Cynthia | `cynthia_secret_boss.json` | `TRAINER_CLASS_CYNTHIA_BW2`, shown as "Champion" | Champion "VS" intro, with her Platinum portrait |
+| Cynthia | `cynthia_secret_boss.json` | `TRAINER_CLASS_CYNTHIA_BW2`, shown as "Champion" | Champion "VS" intro, with her Platinum portrait. Cynthia's battle theme and the trainer victory theme from Black 2 and White 2 |
 | Dahlia | `dahlia_secret_boss.json` | `TRAINER_CLASS_ARCADE_STAR` | Frontier Brain |
-| Caitlin | `caitlin_secret_boss.json` | `TRAINER_CLASS_CAITLIN_BW2`, shown as "Lady" | Frontier Brain |
+| Caitlin | `caitlin_secret_boss.json` | `TRAINER_CLASS_CAITLIN_BW2`, shown as "Lady" | Frontier Brain intro. Elite Four battle and victory themes from Black 2 and White 2 |
 
 - **Adding a team:** edit the trainer file and run `python3 tools/trainers/check.py <file name without .json>`. Nothing else needs to change.
 - **Battle sprites:** still pictures from Black 2 and White 2, in `res/trainers/classes/`. Dahlia keeps her animated Platinum one.
 - **Map sprites:** Cynthia and Caitlin use their Black 2 and White 2 ones.
+- **Music:** the songs, instruments and samples are in `res/sound/` with `BW2` in their names. They bring their own samples, so the game's sound memory is 160 kB bigger than in Platinum (`SOUND_SYSTEM_HEAP_SIZE`). About 15 kB of main memory is left, and Cynthia's theme fits with 3 kB to spare, so a bigger song won't load without trimming. Samples that a song never plays are silent stubs.
 - **Refights:** a beaten boss can be fought again once the player has left the house and come back.
 - **Hints:** after the unlock, one NPC outside in each of the three towns, and the housemates in the Survival Area and Pastoria City.
 - **Prize money:** 20,000 each before any bonus, the same rate as Cynthia. Dahlia's class used to pay nothing.
