@@ -73,7 +73,7 @@ Averages are weighted by slot chance. Cap is the level cap on arrival.
 | Route 218 | 53 | 44.9 | 29.6 | **40.5** | 39–42 |
 | Fuego Ironworks | 53 | 45.3 | 29.5 | **41** | 39–42 |
 | Route 221 | 53 | 47 | 29.5 | **42.5** | 41–44 |
-| Iron Island | 53 | 47.3 | 31.2–32.5 | **43** | 5, 41–46 |
+| Iron Island | 53 | 47.3 | 31.2–32.5 | **43** | 5, 41–45 |
 | Route 216, Mt. Coronet B1F and 1F North Room 2 | 56 | 50.6 | 33.5 | **46.5** | 45–48 |
 | Route 217, Acuity Lakefront | 56 | 51.3 | 33.5 | **47.5** | 46–49 |
 | Lake Verity (late map) | 56 | 50.4 | 3.3 | **46.5** | 45–48 |
