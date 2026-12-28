@@ -88,7 +88,7 @@ Each of a Pokémon's two Abilities is on half of the wild ones. Pokémon already
 |---|---|---|---|
 | Alakazam | Inner Focus | Magic Guard | Only attacks hurt it |
 | Breloom | Effect Spore | Technician | Stronger Mach Punch and Bullet Seed |
-| Roserade | Poison Point | Technician | Stronger Giga Drain and Magical Leaf |
+| Roserade | Poison Point | Technician | Stronger Magical Leaf and Weather Ball (not Giga Drain, now 75 power) |
 | Gliscor | Sand Veil | Poison Heal | Heals every turn with a Toxic Orb |
 | Luxray | Rivalry | Guts | Stronger with a status problem, instead of depending on gender |
 | Pelipper | Keen Eye | Rain Dish | Heals in the rain; wild ones with it don't bring their own |
