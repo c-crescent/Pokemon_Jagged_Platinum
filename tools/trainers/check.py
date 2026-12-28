@@ -209,6 +209,7 @@ FORM_LEARNSETS = {
 CHANGEABLE_FORMS = {
     'SPECIES_SHAYMIN': (None, 'sky'),
     'SPECIES_GIRATINA': (None, 'origin'),
+    'SPECIES_DEOXYS': (None, 'attack', 'defense', 'speed'),
 }
 
 

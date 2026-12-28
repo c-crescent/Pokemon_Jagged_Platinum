@@ -1,6 +1,6 @@
 # Secret bosses plan
 
-**Status:** built. Cynthia and Dahlia have the user's teams; Caitlin has a **placeholder team** until hers is in. Tested in an emulator from a start in each house, not yet in a
+**Status:** built. All three have the user's teams. Tested in an emulator from a start in each house, not yet in a
 normal playthrough.
 
 Three optional fights at Lv100, for players who have beaten everything else.
@@ -80,6 +80,20 @@ Drafted by the user, in this order. Tentacruel leads. Natures are a suggestion a
 - Tentacruel opens with Toxic Spikes, and Ludicolo with Leech Seed and then Substitute. See [how the AI uses them](ai_setup_plan.md).
 - Kyogre's Drizzle brings the rain back at once if the player has replaced it.
 
+## Caitlin's team
+
+Drafted by the user, in this order. Deoxys leads. The natures are a suggestion, and all lower Speed, so that her Pokémon move first in
+Trick Room.
+
+| Pokémon | Ability | Item | Moves | Nature | IVs |
+|---|---|---|---|---|---|
+| Deoxys (Defense) | Pressure | Leftovers | Spikes, Recover, Toxic, Taunt | Relaxed | 27 |
+| Bronzong | Levitate | Occa Berry | Stealth Rock, Gyro Ball, Explosion, Earthquake | Brave | 29 |
+| Groudon | Drought | Leftovers | Swords Dance, Fire Punch, Earthquake, Stone Edge | Brave | 30 |
+| Cresselia | Levitate | Leftovers | Ice Beam, Moonlight, Thunder Wave, Lunar Dance | Relaxed | 29 |
+| Wobbuffet | Shadow Tag | Custap Berry | Encore, Counter, Mirror Coat, Destiny Bond | Sassy | 29 |
+| Mawile | Huge Power | Life Orb | Swords Dance, Iron Head, Sucker Punch, Brick Break | Brave | 28 |
+
 ## What a team can have
 
 - Six Pokémon at Lv100, each with a species, form, held item and four moves.
@@ -107,5 +121,6 @@ Drafted by the user, in this order. Tentacruel leads. Natures are a suggestion a
 
 ## Still open
 
-- **Caitlin's team.**
+- **Cresselia's Lunar Dance and Thunder Wave:** the AI scores Lunar Dance so low that it never uses it. Thunder Wave lowers Speed, which helps
+  the player move first in Trick Room.
 - **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.
