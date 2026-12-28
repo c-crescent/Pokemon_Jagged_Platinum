@@ -3,9 +3,9 @@
   "plural": "Everstones",
   "article": "an",
   "description": [
-    "An item to be held by a Pokémon.\n",
-    "The Pokémon holding this peculiar stone\n",
-    "is prevented from evolving."
+    "If held, it stops a Pokémon evolving.\n",
+    "At the Day Care, it passes the\n",
+    "holder’s nature on to the Egg."
   ],
   "icon": {
     "sprite": "everstone_NCGR",

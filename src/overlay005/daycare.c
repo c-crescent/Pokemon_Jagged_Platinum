@@ -303,45 +303,23 @@ static void Daycare_CopyDaycareMonToBoxMonArray(Daycare *daycare, BoxPokemon *bo
     boxMon[1] = Daycare_GetBoxMon(daycare, 1);
 }
 
+// An Everstone on either parent always passes on that parent's nature.
 static int Daycare_GetParentToInheritNature(Daycare *daycare)
 {
-    int i;
-    int species[NUM_DAYCARE_MONS], slot = -1, dittoCount;
+    int i, slot = -1, numEverstones = 0;
     BoxPokemon *boxMon[NUM_DAYCARE_MONS];
 
     Daycare_CopyDaycareMonToBoxMonArray(daycare, boxMon);
 
-    // search for female gender
     for (i = 0; i < NUM_DAYCARE_MONS; i++) {
-        if (BoxPokemon_GetGender(boxMon[i]) == GENDER_FEMALE) {
+        if (BoxPokemon_GetValue(boxMon[i], MON_DATA_HELD_ITEM, NULL) == ITEM_EVERSTONE) {
+            numEverstones++;
             slot = i;
         }
     }
 
-    // search for ditto
-    for (dittoCount = 0, i = 0; i < NUM_DAYCARE_MONS; i++) {
-        if ((species[i] = BoxPokemon_GetValue(boxMon[i], MON_DATA_SPECIES, NULL)) == SPECIES_DITTO) {
-            dittoCount++;
-            slot = i;
-        }
-    }
-
-    // coin flip on ...two Dittos
-    if (dittoCount == NUM_DAYCARE_MONS) {
-        if (LCRNG_Next() >= (0xffff / 2)) {
-            slot = 0;
-        } else {
-            slot = 1;
-        }
-    }
-
-    // Don't inherit nature if not holding Everstone
-    if (BoxPokemon_GetValue(boxMon[slot], MON_DATA_HELD_ITEM, NULL) == ITEM_EVERSTONE) {
-        if (LCRNG_Next() >= (0xffff / 2)) {
-            return -1;
-        }
-    } else {
-        return -1;
+    if (numEverstones == NUM_DAYCARE_MONS) {
+        slot = LCRNG_Next() % NUM_DAYCARE_MONS;
     }
 
     return slot;
@@ -397,24 +375,38 @@ static void RemoveIVIndexFromList(u8 *ivs, u8 selectedIV)
     }
 }
 
+static int Daycare_GetNumInheritedIVs(Daycare *daycare)
+{
+    for (int i = 0; i < NUM_DAYCARE_MONS; i++) {
+        if (BoxPokemon_GetValue(Daycare_GetBoxMon(daycare, i), MON_DATA_HELD_ITEM, NULL) == ITEM_DESTINY_KNOT) {
+            return NUM_INHERITED_IVS_DESTINY_KNOT;
+        }
+    }
+
+    return NUM_INHERITED_IVS;
+}
+
 static void Egg_InheritIVs(Pokemon *egg, Daycare *daycare)
 {
-    u8 selectedIVs[NUM_INHERITED_IVS], i, availableIVs[STAT_MAX], slots[NUM_INHERITED_IVS], value;
+    u8 selectedIVs[NUM_INHERITED_IVS_DESTINY_KNOT], i, availableIVs[STAT_MAX], slots[NUM_INHERITED_IVS_DESTINY_KNOT], value;
+    int numInheritedIVs = Daycare_GetNumInheritedIVs(daycare);
 
     for (i = 0; i < STAT_MAX; i++) {
         availableIVs[i] = i;
     }
 
-    for (i = 0; i < NUM_INHERITED_IVS; i++) {
-        selectedIVs[i] = availableIVs[LCRNG_Next() % (STAT_MAX - i)];
-        RemoveIVIndexFromList(availableIVs, i);
+    for (i = 0; i < numInheritedIVs; i++) {
+        // The original game removed entry i here instead, so it could pick a stat twice.
+        u8 selected = LCRNG_Next() % (STAT_MAX - i);
+        selectedIVs[i] = availableIVs[selected];
+        RemoveIVIndexFromList(availableIVs, selected);
     }
 
-    for (i = 0; i < NUM_INHERITED_IVS; i++) {
+    for (i = 0; i < numInheritedIVs; i++) {
         slots[i] = LCRNG_Next() % NUM_DAYCARE_MONS;
     }
 
-    for (i = 0; i < NUM_INHERITED_IVS; i++) {
+    for (i = 0; i < numInheritedIVs; i++) {
         BoxPokemon *daycareBoxMon = Daycare_GetBoxMon(daycare, slots[i]);
 
         switch (selectedIVs[i]) {
