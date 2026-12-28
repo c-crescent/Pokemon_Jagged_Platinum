@@ -2,7 +2,7 @@
 
 **Status:** Part 1 is built. Part 2 is curated and waiting for your OK. Each part gets its own plan and your OK before it is built.
 
-**Goal:** match Generation 5 (Black and White, Black 2 and White 2), plus Competitive from Gen 6. That covers which Pokémon have which Ability, the
+**Goal:** bring Abilities up to Generation 5, plus Competitive from Gen 6, and use later games to decide who gets them. That covers which Pokémon have which Ability, the
 new Abilities, and the old ones that changed.
 
 The comparison uses Pokémon Showdown's Gen 5 data. In Gen 5 most Pokémon gained a third, "hidden" Ability, and nearly all of the gap is there.
@@ -10,7 +10,8 @@ The comparison uses Pokémon Showdown's Gen 5 data. In Gen 5 most Pokémon gaine
 ## Decided
 
 - All three parts are done, one at a time.
-- Gen 5 only, with one exception: **Competitive** (Gen 6). Sharpness (Gen 9) and the made-up changes to weak Abilities are out.
+- **The Abilities themselves** come from Gen 5 or earlier, plus **Competitive** (Gen 6). **Which Pokémon get them** can come from any generation,
+  including Mega and regional forms. Sharpness (Gen 9) and the made-up changes to weak Abilities are out.
 - **Two Abilities per Pokémon, no third slot.** Where Gen 5 has a third, pick the two that matter most in battle.
 - Legendary Pokémon are included.
 - No item that switches Abilities, and no Bottle Caps.
@@ -149,25 +150,51 @@ Ledian, Quagsire and Clefable had been left alone in the balance pass, and Techn
 | Wailord | Water Veil, Oblivious | Pressure |
 | Yanmega | Speed Boost, Tinted Lens | Frisk |
 
+### Changes after looking at later generations (proposal)
+
+Gen 6 to 9 gave some Pokémon a better Ability that is in our pool, either on the Pokémon itself or on its Mega or regional form. These nine need
+no new code. The ones that need a new Ability are in Part 2.
+
+| Pokémon | Now | Would become | From |
+|---|---|---|---|
+| Swampert | Torrent, Damp | Torrent, **Swift Swim** | Mega Swampert |
+| Ampharos | Static, Plus | Static, **Mold Breaker** | Mega Ampharos |
+| Beedrill | Technician, Swarm | Technician, **Adaptability** | Mega Beedrill |
+| Lucario | Steadfast, Inner Focus | Inner Focus, **Adaptability** | Mega Lucario |
+| Houndoom | Flash Fire, Early Bird | Flash Fire, **Solar Power** | Mega Houndoom |
+| Plusle | Plus | Plus, **Lightning Rod** | Gen 6 |
+| Minun | Minus | Minus, **Volt Absorb** | Gen 6 |
+| Mewtwo | Pressure | Pressure, **Insomnia** | Mega Mewtwo Y |
+| Gallade | Steadfast | Steadfast, **Inner Focus** | Mega Gallade |
+
+**Looked at and left alone:**
+
+- Gengar (Cursed Body), Weezing (Stench) and Dusknoir (Frisk): half of them would lose a better Ability.
+- Raikou, Entei and Suicune (Inner Focus) and Zapdos (Static): what they got in Part 1 is better.
+- Banette (Prankster) and Manectric (Intimidate): you turned these down in the balance pass.
+- Charizard (Drought), Venusaur (Thick Fat), Starmie (Huge Power), Clefable (Magic Bounce), Aggron (Filter), Garchomp (Sand Force), Staraptor
+  (Contrary), Sceptile (Lightning Rod), Alakazam (Trace), Raichu (No Guard), Heracross (Skill Link) and Gyarados (Mold Breaker): they are already
+  strong with what they have, or their planned Ability fits better.
+- Forms with a different type, such as Alolan Ninetales, mostly don't fit our version.
+
 ## Part 2: new Abilities
 
-**Proposal, not confirmed.** Curated the same way as Part 1: build 24 of the 32 Abilities, for 20 Pokémon with a free slot and 42 swaps.
+**Proposal, not confirmed.** Curated the same way as Part 1, also looking at Gen 6 to 9: build 22 of the 32 Abilities, for 18 Pokémon with a free slot and 43 swaps.
 Earlier stages follow wherever Gen 5 gives them the same Ability.
 
-### Abilities to build (24)
+### Abilities to build (22)
 
 | Ability | Effect | Fills a free slot | Swap |
 |---|---|---|---|
 | Analytic | 30% stronger when moving last |  | Starmie |
-| Competitive | Sp. Atk rises by 2 when a foe lowers a stat | Milotic | Wigglytuff |
+| Competitive | Sp. Atk rises by 2 when a foe lowers a stat | Empoleon, Milotic | Wigglytuff, Articuno |
 | Contrary | Stat rises and drops are swapped |  | Spinda |
 | Cursed Body | 30% chance to disable a move that hits it |  | Banette, Froslass |
-| Defiant | Attack rises by 2 when a foe lowers a stat | Empoleon | Primeape, Purugly, Farfetch'd |
+| Defiant | Attack rises by 2 when a foe lowers a stat |  | Primeape, Purugly, Farfetch'd |
 | Harvest | 50% chance each turn to regrow its Berry, always in sun | Exeggutor | Tropius |
 | Imposter | Transforms into the foe on entering |  | Ditto |
 | Infiltrator | Ignores Reflect, Light Screen and Safeguard | Crobat, Spiritomb, Seviper | Jumpluff |
-| Justified | Attack rises when hit by a Dark move | Gallade | Lucario, Absol |
-| Magic Bounce | Sends status moves back | Espeon | Xatu |
+| Magic Bounce | Sends status moves back | Espeon | Xatu, Absol |
 | Moxie | Attack rises after a knockout | Gyarados, Salamence | Pinsir, Heracross, Honchkrow, Mightyena |
 | Multiscale | Half damage at full HP | Dragonite, Lugia |  |
 | Overcoat | No damage from sandstorm or hail |  | Wormadam |
@@ -175,15 +202,14 @@ Earlier stages follow wherever Gen 5 gives them the same Ability.
 | Poison Touch | 30% chance to poison on contact |  | Muk, Toxicroak |
 | Prankster | Status moves go first |  | Sableye, Volbeat, Illumise |
 | Regenerator | Heals a third of its HP when switching out | Ho-Oh | Slowbro, Slowking, Tangrowth, Corsola |
-| Sand Force | Ground, Rock and Steel moves 30% stronger in sand |  | Gastrodon, Dugtrio |
+| Sand Force | Ground, Rock and Steel moves 30% stronger in sand |  | Gastrodon, Dugtrio, Steelix |
 | Sand Rush | Double Speed in sand |  | Sandslash |
 | Sap Sipper | Immune to Grass, which raises its Attack |  | Stantler, Girafarig |
-| Sheer Force | Moves with an added effect lose it and hit 30% harder | Feraligatr, Rampardos | Nidoking, Nidoqueen, Tauros, Kingler |
+| Sheer Force | Moves with an added effect lose it and hit 30% harder | Feraligatr, Rampardos | Nidoking, Nidoqueen, Tauros, Kingler, Camerupt |
 | Telepathy | Not hurt by its partner's moves | Dialga, Palkia, Giratina | Gardevoir |
-| Unnerve | Foes can't eat Berries | Mewtwo | Houndoom |
 | Weak Armor | Physical hits lower Defense and raise Speed |  | Omastar, Kabutops |
 
-### Swaps (42)
+### Swaps (43)
 
 | Pokémon | Loses | Gains | Why |
 |---|---|---|---|
@@ -200,13 +226,13 @@ Earlier stages follow wherever Gen 5 gives them the same Ability.
 | Tauros | Anger Point | Sheer Force | Stronger Zen Headbutt and Rock Slide |
 | Kingler | Shell Armor | Sheer Force | A small gain, on moves such as Stomp |
 | Xatu | Early Bird | Magic Bounce | Bounces entry hazards, Toxic and Leech Seed |
-| Sableye | Stall | Prankster | Recover and Will-O-Wisp go first. Settles the balance pass question |
+| Sableye | Stall | Prankster | Recover and Will-O-Wisp go first. It also swaps Keen Eye for Magic Bounce (Mega Sableye) |
 | Volbeat | Illuminate | Prankster | Thunder Wave, Encore and Tail Glow go first |
 | Illumise | Oblivious | Prankster | Wish and Thunder Wave go first |
 | Primeape | Anger Point | Defiant | Punishes Intimidate |
 | Purugly | Own Tempo | Defiant | Punishes Intimidate |
 | Farfetch'd | Inner Focus | Defiant | Punishes Intimidate |
-| Wigglytuff | Cute Charm | Competitive | Punishes stat drops with its better attacking stat |
+| Wigglytuff | Cute Charm | Competitive | Punishes stat drops (Gen 6) |
 | Stantler | Frisk | Sap Sipper | A Grass immunity that raises Attack |
 | Girafarig | Inner Focus | Sap Sipper | A Grass immunity |
 | Jumpluff | Leaf Guard | Infiltrator | Gets past screens and Safeguard |
@@ -216,9 +242,10 @@ Earlier stages follow wherever Gen 5 gives them the same Ability.
 | Sandslash | Sand Veil | Sand Rush | For sand teams |
 | Omastar | Shell Armor | Weak Armor | Faster after a physical hit |
 | Kabutops | Battle Armor | Weak Armor | Faster after a physical hit |
-| Houndoom | Early Bird | Unnerve | Stops the foe's Berries |
-| Lucario | Steadfast | Justified | A Dark move, which it resists, raises Attack |
-| Absol | Pressure | Justified | A Dark move, which it resists, raises Attack |
+| Absol | Pressure | Magic Bounce | Bounces entry hazards, Toxic and Leech Seed (Mega Absol) |
+| Steelix | Rock Head | Sand Force | For sand teams, and it learns Sandstorm (Mega Steelix) |
+| Camerupt | Magma Armor | Sheer Force | Stronger Fire Blast and Earth Power (Mega Camerupt) |
+| Articuno | Snow Cloak | Competitive | Punishes stat drops (Galarian Articuno). Replaces its Part 1 pick |
 | Muk | Sticky Hold | Poison Touch | Poisons with its own contact moves |
 | Toxicroak | Anticipation | Poison Touch | Poisons with its own contact moves |
 | Shiftry | Early Bird | Pickpocket | Steals an item after using its own |
@@ -230,8 +257,8 @@ Earlier stages follow wherever Gen 5 gives them the same Ability.
 | Ditto | Limber | Imposter | Transforms at once, without spending a turn |
 | Wormadam | Anticipation | Overcoat | No sandstorm or hail damage |
 
-**Slots:** new Abilities go in slot 2, so trainers don't get them. Slowbro, Slowking and Lucario move their other Ability to slot 1. Ditto's
-Imposter goes in slot 1, so the few trainers' Ditto would get it.
+**Slots:** new Abilities go in slot 2, so trainers don't get them. Slowbro and Slowking move their other Ability to slot 1. Ditto's
+Imposter and Sableye's Magic Bounce go in slot 1, so the few trainers with them would get those.
 
 ### Free slot, but left out (10)
 
@@ -239,7 +266,7 @@ Imposter goes in slot 1, so the few trainers' Ditto would get it.
   and Forretress Sturdy.
 - Bellossom, Metagross and Registeel: their Ability isn't being built.
 
-### No change (34)
+### No change (33)
 
 | Pokémon | Keeps | Doesn't get |
 |---|---|---|
@@ -265,7 +292,6 @@ Imposter goes in slot 1, so the few trainers' Ditto would get it.
 | Probopass | Sturdy, Magnet Pull | Sand Force |
 | Azumarill | Huge Power, Thick Fat | Sap Sipper |
 | Miltank | Thick Fat, Scrappy | Sap Sipper |
-| Steelix | Sturdy, Rock Head | Sheer Force |
 | Hariyama | Thick Fat, Guts | Sheer Force |
 | Mawile | Huge Power, Intimidate | Sheer Force |
 | Arbok | Intimidate, Shed Skin | Unnerve |
@@ -278,15 +304,17 @@ Imposter goes in slot 1, so the few trainers' Ditto would get it.
 | Venomoth | Tinted Lens, Shield Dust | Wonder Skin |
 | Delcatty | Normalize, Cute Charm | Wonder Skin |
 
-### Abilities not to build (8)
+### Abilities not to build (10)
 
 - **Big Pecks:** almost never matters.
 - **Flare Boost:** only Drifblim, whose Unburden and Aftermath are better.
 - **Healer:** random, and only Bellossom could take it.
 - **Heavy Metal:** weight rarely matters.
+- **Justified:** Lucario, Absol and Gallade each have a better one from later games.
 - **Light Metal:** weight rarely matters.
 - **Moody:** random stat rises, widely seen as unfair.
 - **Rattled:** only useful on slow Pokémon that would lose a better one.
+- **Unnerve:** only Mewtwo would use it, and Insomnia suits it better.
 - **Wonder Skin:** random, and no better than what Venomoth and Delcatty have.
 
 Eight more belong only to newer Pokémon (Mummy, Teravolt, Turboblaze, Iron Barbs, Zen Mode, Defeatist, Illusion, Victory Star). Friend Guard is
@@ -297,9 +325,9 @@ only on Pokémon that still evolve, such as Clefairy.
 Each group is built, given its descriptions and trainer AI checks, and tested in the emulator before the next one.
 
 1. **Damage, Speed and immunity:** Sheer Force, Multiscale, Analytic, Sand Force, Sand Rush, Telepathy, Overcoat, Infiltrator.
-2. **After a hit:** Moxie, Justified, Weak Armor, Sap Sipper, Poison Touch, Cursed Body, Pickpocket.
+2. **After a hit:** Moxie, Weak Armor, Sap Sipper, Poison Touch, Cursed Body, Pickpocket.
 3. **Stats and status moves:** Defiant, Competitive, Contrary, Prankster, Magic Bounce.
-4. **Switching, items and turns:** Regenerator, Harvest, Unnerve, Imposter.
+4. **Switching, items and turns:** Regenerator, Harvest, Imposter.
 
 ## Part 3: old Abilities that changed in Gen 5
 
