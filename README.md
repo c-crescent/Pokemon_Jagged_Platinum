@@ -41,7 +41,8 @@ Only changes made on top of [pret/pokeplatinum](https://github.com/pret/pokeplat
 
 | Version | Summary |
 |---|---|
-| [Unreleased](docs/changelog/unreleased.md) | Changes since 0.9.0 |
+| [Unreleased](docs/changelog/unreleased.md) | Changes since 0.10.0 |
+| [0.10](docs/changelog/0.10.md) | Three secret bosses, Shiny Charm, higher wild levels, earlier Super Rod, hazards and Leech Seed used early |
 | [0.9](docs/changelog/0.9.md) | Smarter trainer AI, modern battle numbers, move relearner, list of wild Pokémon on the map |
 | [0.8](docs/changelog/0.8.md) | All Legendary and Mythical Pokémon, shorter dialogue, the new rival, no fog |
 | [0.7](docs/changelog/0.7.md) | New teams for every trainer, higher level caps, Gym rematches |
