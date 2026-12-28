@@ -338,7 +338,7 @@ static BOOL GetMoveParams(BattleSystem *battleSys, BattleContext *battleCtx, u16
         params->power = 120;
 
         for (i = 0; sWeightToPower[i][0] != 0xFFFF; i++) {
-            if (sWeightToPower[i][0] >= target->weight) {
+            if (sWeightToPower[i][0] >= Battler_Weight(battleCtx, attacker, defender)) {
                 params->power = sWeightToPower[i][1];
                 break;
             }
@@ -490,12 +490,38 @@ static BOOL GetMoveParams(BattleSystem *battleSys, BattleContext *battleCtx, u16
 }
 
 /**
+ * @brief Check if a battler with Analytic should expect to move after everyone else.
+ */
+static BOOL AnalyticBoostsAttack(BattleSystem *battleSys, BattleContext *battleCtx, u16 move, int attacker)
+{
+    if (Battler_Ability(battleCtx, attacker) != ABILITY_ANALYTIC || MOVE_DATA(move).priority > 0) {
+        return FALSE;
+    }
+
+    for (int i = 0; i < BattleSystem_GetMaxBattlers(battleSys); i++) {
+        if (i != attacker
+            && battleCtx->battleMons[i].curHP
+            && MOVE_DATA(move).priority == 0
+            && AIForecast_IsFaster(battleSys, battleCtx, attacker, i)) {
+            return FALSE;
+        }
+    }
+
+    return TRUE;
+}
+
+/**
  * @brief Check if a target's ability makes it immune to an attack, aside from those which the type
  * chart already covers.
  */
 static BOOL AbilityBlocksAttack(BattleContext *battleCtx, u16 move, int moveType, int attacker, int defender)
 {
     switch (Battler_Ability(battleCtx, defender)) {
+    case ABILITY_TELEPATHY:
+        return attacker != defender
+            && (attacker & 1) == (defender & 1)
+            && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_TELEPATHY);
+
     case ABILITY_VOLT_ABSORB:
     case ABILITY_MOTOR_DRIVE:
     case ABILITY_LIGHTNING_ROD:
@@ -593,6 +619,10 @@ static s32 CalcHitDamage(BattleSystem *battleSys, BattleContext *battleCtx, u16 
             criticalMul);
         damage = BattleSystem_ApplyCriticalMulti(damage, criticalMul);
         battleCtx->powerMul = powerMul;
+
+        if (AnalyticBoostsAttack(battleSys, battleCtx, move, attacker)) {
+            damage = damage * 13 / 10;
+        }
 
         if (itemEffect == HOLD_EFFECT_HP_DRAIN_ON_ATK) {
             damage = damage * (100 + Battler_HeldItemPower(battleCtx, attacker, ITEM_POWER_CHECK_ALL)) / 100;
@@ -776,6 +806,15 @@ BOOL AIForecast_Move(BattleSystem *battleSys, BattleContext *battleCtx, u16 move
 
     forecast->maxDamage = hit * params.hits;
     forecast->minDamage = params.flatDamage ? hit : hit * MIN_DAMAGE_ROLL / 100 * params.hits;
+
+    // Multiscale only softens the first of several hits
+    if (params.hits > 1
+        && params.flatDamage == 0
+        && battleCtx->battleMons[defender].curHP == battleCtx->battleMons[defender].maxHP
+        && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_MULTISCALE) == TRUE) {
+        forecast->maxDamage += hit * (params.hits - 1);
+        forecast->minDamage += hit * MIN_DAMAGE_ROLL / 100 * (params.hits - 1);
+    }
 
     if (hit) {
         if (forecast->minDamage == 0) {

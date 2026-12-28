@@ -1288,12 +1288,14 @@ u8 BattleSystem_CompareBattlerSpeed(BattleSystem *battleSys, BattleContext *batt
 
     if (NO_CLOUD_NINE) {
         if ((battler1Ability == ABILITY_SWIFT_SWIM && WEATHER_IS_RAIN)
-            || (battler1Ability == ABILITY_CHLOROPHYLL && WEATHER_IS_SUN)) {
+            || (battler1Ability == ABILITY_CHLOROPHYLL && WEATHER_IS_SUN)
+            || (battler1Ability == ABILITY_SAND_RUSH && WEATHER_IS_SAND)) {
             battler1Speed *= 2;
         }
 
         if ((battler2Ability == ABILITY_SWIFT_SWIM && WEATHER_IS_RAIN)
-            || (battler2Ability == ABILITY_CHLOROPHYLL && WEATHER_IS_SUN)) {
+            || (battler2Ability == ABILITY_CHLOROPHYLL && WEATHER_IS_SUN)
+            || (battler2Ability == ABILITY_SAND_RUSH && WEATHER_IS_SAND)) {
             battler2Speed *= 2;
         }
     }
@@ -1581,6 +1583,13 @@ BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext 
 {
     BOOL result = FALSE;
     u16 effectChance;
+    BOOL sheerForce = Move_IsBoostedBySheerForce(battleCtx, Battler_Ability(battleCtx, battleCtx->attacker), battleCtx->moveCur);
+
+    // Sheer Force trades the added effect for power. Probabilistic effects still
+    // have to run, as they are attached to recoil.
+    if (sheerForce && (battleCtx->sideEffectIndirectFlags & MOVE_SIDE_EFFECT_PROBABILISTIC) == FALSE) {
+        battleCtx->sideEffectIndirectFlags = 0;
+    }
 
     if (battleCtx->sideEffectIndirectFlags & MOVE_SIDE_EFFECT_ON_HIT) {
         SetupSideEffect(battleCtx, effect, SIDE_EFFECT_TYPE_INDIRECT);
@@ -1618,7 +1627,7 @@ BOOL BattleSystem_TriggerSecondaryEffect(BattleSystem *battleSys, BattleContext 
 
         GF_ASSERT(effectChance != 0);
 
-        if (BattleSystem_RandNext(battleSys) % 100 < effectChance) {
+        if (sheerForce == FALSE && BattleSystem_RandNext(battleSys) % 100 < effectChance) {
             battleCtx->battleStatusMask |= SYSCTL_APPLY_SECONDARY_EFFECT;
         }
 
@@ -3169,6 +3178,45 @@ BOOL Move_IsRefrigerated(BattleContext *battleCtx, int ability, int move)
     return TRUE;
 }
 
+BOOL Move_IsBoostedBySheerForce(BattleContext *battleCtx, int ability, int move)
+{
+    if (ability != ABILITY_SHEER_FORCE
+        || MOVE_DATA(move).class == CLASS_STATUS) {
+        return FALSE;
+    }
+
+    // Chatter's chance comes from its script instead of its data.
+    if (MOVE_DATA(move).effectChance == 0) {
+        return MOVE_DATA(move).effect == BATTLE_EFFECT_CHATTER;
+    }
+
+    // These list a chance for something which is a cost or a part of the move itself.
+    switch (MOVE_DATA(move).effect) {
+    case BATTLE_EFFECT_USER_SP_ATK_DOWN_2:
+    case BATTLE_EFFECT_CHARGE_TURN_DEF_UP:
+        return FALSE;
+    }
+
+    return TRUE;
+}
+
+BOOL Battler_IgnoresSideProtection(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender)
+{
+    return Battler_Ability(battleCtx, attacker) == ABILITY_INFILTRATOR
+        && BattleSystem_GetBattlerSide(battleSys, attacker) != BattleSystem_GetBattlerSide(battleSys, defender);
+}
+
+int Battler_Weight(BattleContext *battleCtx, int attacker, int defender)
+{
+    int weight = battleCtx->battleMons[defender].weight;
+
+    if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_LIGHT_METAL) == TRUE) {
+        weight /= 2;
+    }
+
+    return weight;
+}
+
 u8 Battler_Ability(BattleContext *battleCtx, int battler)
 {
     if ((battleCtx->battleMons[battler].moveEffectsMask & MOVE_EFFECT_ABILITY_SUPPRESSED)
@@ -3613,6 +3661,16 @@ int BattleSystem_TriggerImmunityAbility(BattleContext *battleCtx, int attacker, 
                 break;
             }
         }
+    }
+
+    // Allies' attacks never hit a Pokemon with Telepathy.
+    if (attacker != defender
+        && (attacker & 1) == (defender & 1)
+        && CURRENT_MOVE_DATA.class != CLASS_STATUS
+        && (battleCtx->battleStatusMask & SYSCTL_FIRST_OF_MULTI_TURN) == FALSE
+        && (battleCtx->moveStatusFlags & MOVE_STATUS_DID_NOT_HIT) == FALSE
+        && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_TELEPATHY) == TRUE) {
+        subscript = subscript_blocked_by_soundproof;
     }
 
     if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_MOTOR_DRIVE) == TRUE
@@ -6877,6 +6935,14 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         movePower = movePower * 13 / 10;
     }
 
+    if (Move_IsBoostedBySheerForce(battleCtx, attackerParams.ability, move)) {
+        movePower = movePower * 13 / 10;
+    }
+
+    if (Battler_IgnoresSideProtection(battleSys, battleCtx, attacker, defender)) {
+        sideConditions &= ~(SIDE_CONDITION_REFLECT | SIDE_CONDITION_LIGHT_SCREEN);
+    }
+
     moveClass = MOVE_DATA(move).class;
 
     if (attackerParams.ability == ABILITY_HUGE_POWER || attackerParams.ability == ABILITY_PURE_POWER) {
@@ -7103,6 +7169,12 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         }
 
         if ((fieldConditions & FIELD_CONDITION_SANDSTORM)
+            && attackerParams.ability == ABILITY_SAND_FORCE
+            && (moveType == TYPE_ROCK || moveType == TYPE_GROUND || moveType == TYPE_STEEL)) {
+            movePower = movePower * 13 / 10;
+        }
+
+        if ((fieldConditions & FIELD_CONDITION_SANDSTORM)
             && (defenderParams.type1 == TYPE_ROCK || defenderParams.type2 == TYPE_ROCK)) {
             spDefenseStat = spDefenseStat * 15 / 10;
         }
@@ -7259,6 +7331,14 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
 
     if (BattleMon_Get(battleCtx, attacker, BATTLEMON_FLASH_FIRE, NULL) && moveType == TYPE_FIRE) {
         damage = damage * 15 / 10;
+    }
+
+    // Future Sight's damage is worked out turns before it lands, so its target's HP does not count here.
+    if (defenderParams.curHP == defenderParams.maxHP
+        && attacker != defender
+        && MOVE_DATA(move).effect != BATTLE_EFFECT_HIT_IN_3_TURNS
+        && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_MULTISCALE) == TRUE) {
+        damage /= 2;
     }
 
     return damage + 2;

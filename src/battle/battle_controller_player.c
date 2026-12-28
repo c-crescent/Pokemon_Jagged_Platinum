@@ -4896,6 +4896,7 @@ static BOOL BattleControllerPlayer_TriggerAfterMoveHitEffects(BattleSystem *batt
         case AFTER_MOVE_HIT_STATE_SHELL_BELL:
             if (battleCtx->defender != BATTLER_NONE
                 && itemEffect == HOLD_EFFECT_HP_RESTORE_ON_DMG
+                && Move_IsBoostedBySheerForce(battleCtx, Battler_Ability(battleCtx, battleCtx->attacker), battleCtx->moveCur) == FALSE
                 && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE
                 && (battleCtx->battleStatusMask & SYSCTL_MOVE_HIT)
                 && ATTACKER_SELF_TURN_FLAGS.shellBellDamageDealt
@@ -4918,6 +4919,7 @@ static BOOL BattleControllerPlayer_TriggerAfterMoveHitEffects(BattleSystem *batt
         case AFTER_MOVE_HIT_STATE_LIFE_ORB:
             if (itemEffect == HOLD_EFFECT_HP_DRAIN_ON_ATK
                 && Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_MAGIC_GUARD
+                && Move_IsBoostedBySheerForce(battleCtx, Battler_Ability(battleCtx, battleCtx->attacker), battleCtx->moveCur) == FALSE
                 && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE
                 && (battleCtx->battleStatusMask & SYSCTL_MOVE_HIT)
                 && CURRENT_MOVE_DATA.class != CLASS_STATUS

@@ -764,6 +764,10 @@ static void AICmd_IfSideCondition(BattleSystem *battleSys, BattleContext *battle
     u8 battler = AIScript_Battler(battleCtx, inBattler);
     u8 side = BattleSystem_GetBattlerSide(battleSys, battler);
 
+    if (Battler_IgnoresSideProtection(battleSys, battleCtx, AI_CONTEXT.attacker, battler)) {
+        mask &= ~SIDE_CONDITION_SAFEGUARD;
+    }
+
     if (battleCtx->sideConditionsMask[side] & mask) {
         AIScript_Iter(battleCtx, jump);
     }
@@ -778,6 +782,10 @@ static void AICmd_IfNotSideCondition(BattleSystem *battleSys, BattleContext *bat
     int jump = AIScript_Read(battleCtx);
     u8 battler = AIScript_Battler(battleCtx, inBattler);
     u8 side = BattleSystem_GetBattlerSide(battleSys, battler);
+
+    if (Battler_IgnoresSideProtection(battleSys, battleCtx, AI_CONTEXT.attacker, battler)) {
+        mask &= ~SIDE_CONDITION_SAFEGUARD;
+    }
 
     if ((battleCtx->sideConditionsMask[side] & mask) == FALSE) {
         AIScript_Iter(battleCtx, jump);
@@ -3083,7 +3091,7 @@ static s32 TrainerAI_CalcDamage(BattleSystem *battleSys, BattleContext *battleCt
         int i;
 
         for (i = 0; sWeightToPower[i][0] != 0xFFFF; i++) {
-            if (sWeightToPower[i][0] >= battleCtx->battleMons[AI_CONTEXT.defender].weight) {
+            if (sWeightToPower[i][0] >= Battler_Weight(battleCtx, attacker, AI_CONTEXT.defender)) {
                 break;
             }
         }

@@ -504,6 +504,42 @@
     {
       "id": "pl_msg_00000610_00125",
       "en_US": "Refrigerate"
+    },
+    {
+      "id": "pl_msg_00000610_00126",
+      "en_US": "Sheer Force"
+    },
+    {
+      "id": "pl_msg_00000610_00127",
+      "en_US": "Multiscale"
+    },
+    {
+      "id": "pl_msg_00000610_00128",
+      "en_US": "Analytic"
+    },
+    {
+      "id": "pl_msg_00000610_00129",
+      "en_US": "Sand Force"
+    },
+    {
+      "id": "pl_msg_00000610_00130",
+      "en_US": "Sand Rush"
+    },
+    {
+      "id": "pl_msg_00000610_00131",
+      "en_US": "Telepathy"
+    },
+    {
+      "id": "pl_msg_00000610_00132",
+      "en_US": "Overcoat"
+    },
+    {
+      "id": "pl_msg_00000610_00133",
+      "en_US": "Infiltrator"
+    },
+    {
+      "id": "pl_msg_00000610_00134",
+      "en_US": "Light Metal"
     }
   ]
 }

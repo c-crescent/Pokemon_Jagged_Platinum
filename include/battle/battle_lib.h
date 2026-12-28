@@ -675,6 +675,27 @@ u8 Battler_Ability(BattleContext *battleCtx, int battler);
 BOOL Move_IsRefrigerated(BattleContext *battleCtx, int ability, int move);
 
 /**
+ * @brief Check if Sheer Force powers up the given move and removes its added effect.
+ *
+ * @param battleCtx
+ * @param ability The attacker's ability
+ * @param move
+ * @return TRUE if the move is boosted
+ */
+BOOL Move_IsBoostedBySheerForce(BattleContext *battleCtx, int ability, int move);
+
+/**
+ * @brief Check if the attacker's Infiltrator ignores Reflect, Light Screen, Safeguard and Mist
+ * on the defender's side.
+ */
+BOOL Battler_IgnoresSideProtection(BattleSystem *battleSys, BattleContext *battleCtx, int attacker, int defender);
+
+/**
+ * @brief Get the defender's weight as the attacker's weight-based moves see it, including Light Metal.
+ */
+int Battler_Weight(BattleContext *battleCtx, int attacker, int defender);
+
+/**
  * @brief Check if the given defender has the specified ability, treating it as
  * ignorable.
  *

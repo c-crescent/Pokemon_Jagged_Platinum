@@ -879,6 +879,69 @@
         "Normal moves turn\n",
         "into Ice and grow."
       ]
+    },
+    {
+      "id": "pl_msg_00000612_00126",
+      "en_US": [
+        "Stronger moves, but no\n",
+        "added effects."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00127",
+      "en_US": [
+        "Halves damage taken when\n",
+        "HP is full."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00128",
+      "en_US": [
+        "Moves are stronger if the\n",
+        "Pokémon moves last."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00129",
+      "en_US": [
+        "Boosts Rock, Ground and\n",
+        "Steel in a sandstorm."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00130",
+      "en_US": [
+        "Boosts Speed in a\n",
+        "sandstorm."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00131",
+      "en_US": [
+        "Can’t be hurt by its\n",
+        "allies’ attacks."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00132",
+      "en_US": [
+        "Protects the Pokémon\n",
+        "from weather damage."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00133",
+      "en_US": [
+        "Passes through the foe’s\n",
+        "barriers and Safeguard."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00134",
+      "en_US": [
+        "Halves the Pokémon’s\n",
+        "weight."
+      ]
     }
   ]
 }

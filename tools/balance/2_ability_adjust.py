@@ -8,12 +8,16 @@ MULT={'Huge Power':[('atk',2)],'Pure Power':[('atk',2)],'Truant':[('atk',.5),('s
 'Technician':[('atk',1.15),('spa',1.15)],'Solar Power':[('spa',1.35)],'Flower Gift':[('atk',1.35),('spa',1.35)],'Drought':[('atk',1.5),('spa',1.5)],'Drizzle':[('atk',1.5),('spa',1.5)],'Speed Boost':[('spe',1.25)],
 'Swift Swim':[('spe',1.5)],'Chlorophyll':[('spe',1.5)],'Unburden':[('spe',1.15)],'Quick Feet':[('spe',1.1)],
 'Marvel Scale':[('def',1.2)],'Iron Fist':[('atk',1.1)],'Reckless':[('atk',1.1)],'Skill Link':[('atk',1.15)],
-'Normalize':[('atk',1.5),('spa',1.5)],'Tinted Lens':[('atk',1.1),('spa',1.1)]}
+'Normalize':[('atk',1.5),('spa',1.5)],'Tinted Lens':[('atk',1.1),('spa',1.1)],
+'Sheer Force':[('atk',1.2),('spa',1.2)],'Analytic':[('atk',1.1),('spa',1.1)],'Sand Force':[('atk',1.1)],'Sand Rush':[('spe',1.5)],
+'Moxie':[('atk',1.2)]}
 FLAT={'Rain Dish':10,'Hydration':10,'Forecast':15,'Leaf Guard':5,'Simple':20,'Poison Heal':20,'Shadow Tag':20,'Magic Guard':15,'Intimidate':15,'Arena Trap':15,
 'Levitate':10,'Serene Grace':10,'Thick Fat':10,'Filter':10,'Solid Rock':10,'Download':10,'Trace':10,
 'Sand Stream':10,'Snow Warning':10,'Unaware':10,'Sturdy':15,'Volt Absorb':5,'Water Absorb':5,'Flash Fire':5,
 'Motor Drive':5,'Storm Drain':5,'Lightning Rod':5,'Natural Cure':5,'Mold Breaker':5,'Scrappy':5,'Dry Skin':10,
-'Color Change':20,'Heatproof':5,'Shed Skin':5,'No Guard':5,'Super Luck':5,'Stench':5,'Refrigerate':10,'Sniper':5,'Stall':-10,'Klutz':-15}
+'Color Change':20,'Heatproof':5,'Shed Skin':5,'No Guard':5,'Super Luck':5,'Stench':5,'Refrigerate':10,'Sniper':5,
+'Multiscale':20,'Infiltrator':5,'Overcoat':2,'Magic Bounce':15,'Prankster':15,'Regenerator':15,'Contrary':15,'Imposter':20,'Defiant':10,'Competitive':10,'Harvest':10,
+'Sap Sipper':5,'Cursed Body':5,'Poison Touch':5,'Pickpocket':5,'Weak Armor':5,'Rattled':5,'Healer':2,'Unnerve':2,'Stall':-10,'Klutz':-15}
 SETTER=25  # team-wide value of permanent weather, on top of the setter's own 1.5x STAB
 PLANNED={}  # abilities decided but not yet in the data: {'Name':'Ability'}
 def val(a,r):

@@ -2,6 +2,19 @@
 
 Changes since the last release. Add new entries under Added, Updated or Removed. On release, this list moves to the new version's file.
 
+## Added
+
+- New Abilities from Gen 5, for Pokémon that had a free slot or a weaker second Ability:
+  - **Sheer Force** (Feraligatr, Rampardos, Nidoking, Nidoqueen, Tauros, Kingler, Camerupt, Bagon): moves with an added effect are 30% stronger but lose the effect. Those moves also take no Life Orb recoil.
+  - **Multiscale** (Dragonite, Lugia): half damage at full HP.
+  - **Analytic** (Starmie): moves are 30% stronger when it moves last.
+  - **Sand Force** (Garchomp, Hippowdon, Dugtrio, Steelix, Gastrodon): Rock, Ground and Steel moves are 30% stronger in a sandstorm.
+  - **Sand Rush** (Sandslash): double Speed in a sandstorm.
+  - **Telepathy** (Dialga, Palkia, Giratina, Gardevoir, Medicham, Wobbuffet): allies' attacks don't hurt it.
+  - **Overcoat** (Forretress, Wormadam, Shelgon, Burmy): no damage from weather.
+  - **Infiltrator** (Crobat, Spiritomb, Seviper, Ninjask, Jumpluff): ignores Reflect, Light Screen, Safeguard and Mist.
+  - **Light Metal** (Metagross, Registeel): half weight.
+
 ## Updated
 
 - Six moves missed in 0.4 now have their Gen 5 power: Giga Drain (60 → 75), Petal Dance and Thrash (90 → 120), Uproar (50 → 90), Covet (40 → 60) and Last Resort (130 → 140). Petal Dance and Thrash also drop from 20 PP to 10.

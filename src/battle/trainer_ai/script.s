@@ -4434,6 +4434,10 @@ Expert_ChangeUserAbility_DesirableAbilities:
     TableEntry ABILITY_FILTER
     TableEntry ABILITY_SOLID_ROCK
     TableEntry ABILITY_RECKLESS
+    TableEntry ABILITY_SHEER_FORCE
+    TableEntry ABILITY_MULTISCALE
+    TableEntry ABILITY_SAND_FORCE
+    TableEntry ABILITY_SAND_RUSH
     TableEntry TABLE_END
 
 Expert_Ingrain:
@@ -6824,10 +6828,12 @@ TagStrategy_Hail_End:
 TagStrategy_Sandstorm:
     // If the move is Sandstorm, apply modifiers for each of the attacker and partner which meet the
     // following conditions:
-    //  - The battler has Sand Veil -> score +2
+    //  - The battler has Sand Veil, Sand Rush, or Sand Force -> score +2
     //  - The battler has a Rock typing -> score +2
     LoadBattlerAbility AI_BATTLER_ATTACKER
     IfLoadedEqualTo ABILITY_SAND_VEIL, TagStrategy_Sandstorm_SelfScorePlus2
+    IfLoadedEqualTo ABILITY_SAND_RUSH, TagStrategy_Sandstorm_SelfScorePlus2
+    IfLoadedEqualTo ABILITY_SAND_FORCE, TagStrategy_Sandstorm_SelfScorePlus2
     LoadTypeFrom LOAD_ATTACKER_TYPE_1
     IfLoadedEqualTo TYPE_ROCK, TagStrategy_Sandstorm_SelfScorePlus2
     LoadTypeFrom LOAD_ATTACKER_TYPE_2
@@ -6840,6 +6846,10 @@ TagStrategy_Sandstorm_SelfScorePlus2:
 
 TagStrategy_Sandstorm_CheckPartner:
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_SAND_VEIL
+    IfLoadedEqualTo AI_HAVE, TagStrategy_Sandstorm_PartnerScorePlus2
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_SAND_RUSH
+    IfLoadedEqualTo AI_HAVE, TagStrategy_Sandstorm_PartnerScorePlus2
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_SAND_FORCE
     IfLoadedEqualTo AI_HAVE, TagStrategy_Sandstorm_PartnerScorePlus2
     LoadTypeFrom LOAD_ATTACKER_PARTNER_TYPE_1
     IfLoadedEqualTo TYPE_ROCK, TagStrategy_Sandstorm_PartnerScorePlus2
@@ -7064,12 +7074,14 @@ TagStrategy_Unused_2:
 
 TagStrategy_Earthquake:
     // If the move is Earthquake and our partner:
-    //  - Is immune to Earthquake (has Levitate, a Flying typing, or Magnet Rise), score +2
+    //  - Is immune to Earthquake (has Telepathy, Levitate, a Flying typing, or Magnet Rise), score +2
     //  - Is weak to Earthquake (has Fire, Electric, Poison, or Rock typing), score -10
     //  - Otherwise, score -3
     //  - Has fainted, apply no additional modifiers
     IfBattlerFainted AI_BATTLER_ATTACKER_PARTNER, Terminate
     IfMoveEffect AI_BATTLER_ATTACKER_PARTNER, MOVE_EFFECT_MAGNET_RISE, ScorePlus2
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_TELEPATHY
+    IfLoadedEqualTo AI_HAVE, ScorePlus2
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_LEVITATE
     IfLoadedEqualTo AI_HAVE, ScorePlus2
     FlagBattlerIsType AI_BATTLER_ATTACKER_PARTNER, TYPE_FLYING
@@ -7175,12 +7187,14 @@ TagStrategy_PartnerHasLightningRod:
 TagStrategy_SpreadElectricMove:
     // If our partner has fainted, apply no additional modifiers
     //
-    // If our partner has Volt Absorb, Motor Drive, Lightning Rod, or a Ground typing, score +3
+    // If our partner has Telepathy, Volt Absorb, Motor Drive, Lightning Rod, or a Ground typing, score +3
     //
     // If our partner otherwise has a Water or Flying typing, score -10
     //
     // Else, score -3
     IfBattlerFainted AI_BATTLER_ATTACKER_PARTNER, Terminate
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_TELEPATHY
+    IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_MOTOR_DRIVE
     IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_VOLT_ABSORB
@@ -7221,12 +7235,14 @@ TagStrategy_CheckPartnerStormDrain:
 TagStrategy_SpreadWaterMove:
     // If our partner has fainted, apply no additional modifiers
     //
-    // If our partner has Dry Skin, Water Absorb, or Storm Drain, score +3
+    // If our partner has Telepathy, Dry Skin, Water Absorb, or Storm Drain, score +3
     //
     // If our partner otherwise has a Ground, Rock, or Fire typing, score -10
     //
     // Else, score -3
     IfBattlerFainted AI_BATTLER_ATTACKER_PARTNER, Terminate
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_TELEPATHY
+    IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_DRY_SKIN
     IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_WATER_ABSORB
@@ -7250,7 +7266,7 @@ TagStrategy_CheckFireMove:
     //
     // If the move is Lava Plume, then:
     //  - If our partner has fainted, apply no additional modifiers
-    //  - If our partner has Flash Fire, score +3
+    //  - If our partner has Telepathy or Flash Fire, score +3
     //  - If our partner has a Grass, Steel, Ice, or Bug typing, score -10
     //  - Otherwise, score -3
     IfActivatedFlashFire AI_BATTLER_ATTACKER, TagStrategy_FlashFireScorePlus1
@@ -7265,6 +7281,8 @@ TagStrategy_CheckLavaPlume:
 
 TagStrategy_SpreadFireMove:
     IfBattlerFainted AI_BATTLER_ATTACKER_PARTNER, Terminate
+    CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_TELEPATHY
+    IfLoadedEqualTo AI_HAVE, ScorePlus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_DRY_SKIN
     IfLoadedEqualTo AI_HAVE, ScoreMinus3
     CheckBattlerAbility AI_BATTLER_ATTACKER_PARTNER, ABILITY_FLASH_FIRE

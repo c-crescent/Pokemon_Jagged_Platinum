@@ -1317,6 +1317,7 @@ static BOOL BtlCmd_Wait(BattleSystem *battleSys, BattleContext *battleCtx)
  * Aside from the standard damage calc, this is where the following effects
  * have their damage amplification properties applied:
  * - Life Orb
+ * - Analytic
  * - Metronome
  * - Me First
  *
@@ -1350,6 +1351,23 @@ static void BattleScript_CalcMoveDamage(BattleSystem *battleSys, BattleContext *
 
     if (Battler_HeldItemEffect(battleCtx, battleCtx->attacker) == HOLD_EFFECT_HP_DRAIN_ON_ATK) {
         battleCtx->damage = battleCtx->damage * (100 + Battler_HeldItemPower(battleCtx, battleCtx->attacker, 0)) / 100;
+    }
+
+    // Analytic powers up moves used after every other battler has acted.
+    if (Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_ANALYTIC) {
+        BOOL movesLast = TRUE;
+
+        for (int i = 0; i < BattleSystem_GetMaxBattlers(battleSys); i++) {
+            if (i != battleCtx->attacker
+                && battleCtx->battleMons[i].curHP
+                && Battler_MovedThisTurn(battleCtx, i) == FALSE) {
+                movesLast = FALSE;
+            }
+        }
+
+        if (movesLast) {
+            battleCtx->damage = battleCtx->damage * 13 / 10;
+        }
     }
 
     if (Battler_HeldItemEffect(battleCtx, battleCtx->attacker) == HOLD_EFFECT_BOOST_REPEATED) {
@@ -1902,6 +1920,14 @@ static BOOL BtlCmd_CompareVarToValue(BattleSystem *battleSys, BattleContext *bat
     int jump = BattleScript_Read(battleCtx);
 
     int *data = BattleScript_VarAddress(battleSys, battleCtx, srcVar);
+
+    // Infiltrator's effects get past Safeguard.
+    if (srcVar == BTLVAR_SIDE_CONDITIONS_EFFECT_MON
+        && op == OPCODE_FLAG_SET
+        && battleCtx->sideEffectType != SIDE_EFFECT_TYPE_ABILITY
+        && Battler_IgnoresSideProtection(battleSys, battleCtx, battleCtx->attacker, battleCtx->sideEffectMon)) {
+        compareTo &= ~SIDE_CONDITION_SAFEGUARD;
+    }
 
     switch (op) {
     case OPCODE_EQU:
@@ -2930,7 +2956,8 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
     } else {
         if ((battleCtx->sideEffectFlags & MOVE_SIDE_EFFECT_CANNOT_PREVENT) == FALSE) {
             if (battleCtx->attacker != battleCtx->sideEffectMon) {
-                if (battleCtx->sideConditions[BattleSystem_GetBattlerSide(battleSys, battleCtx->sideEffectMon)].mistTurns) {
+                if (battleCtx->sideConditions[BattleSystem_GetBattlerSide(battleSys, battleCtx->sideEffectMon)].mistTurns
+                    && Battler_IgnoresSideProtection(battleSys, battleCtx, battleCtx->attacker, battleCtx->sideEffectMon) == FALSE) {
                     battleCtx->msgBuffer.id = BattleStrings_Text_PokemonIsProtectedByMist_Ally; // "{0} is protected by Mist!"
                     battleCtx->msgBuffer.tags = TAG_NICKNAME;
                     battleCtx->msgBuffer.params[0] = BattleSystem_NicknameTag(battleCtx, battleCtx->sideEffectMon);
@@ -5634,6 +5661,9 @@ static BOOL BtlCmd_EndOfTurnWeatherEffect(BattleSystem *battleSys, BattleContext
             && type1 != TYPE_GROUND && type2 != TYPE_GROUND
             && battleCtx->battleMons[battler].curHP
             && Battler_Ability(battleCtx, battler) != ABILITY_SAND_VEIL
+            && Battler_Ability(battleCtx, battler) != ABILITY_SAND_RUSH
+            && Battler_Ability(battleCtx, battler) != ABILITY_SAND_FORCE
+            && Battler_Ability(battleCtx, battler) != ABILITY_OVERCOAT
             && (battleCtx->battleMons[battler].moveEffectsMask & MOVE_EFFECT_NO_WEATHER_DAMAGE) == FALSE) {
             battleCtx->msgMoveTemp = MOVE_SANDSTORM;
             battleCtx->hpCalcTemp = BattleSystem_Divide(battleCtx->battleMons[battler].maxHP * -1, 16);
@@ -5661,7 +5691,8 @@ static BOOL BtlCmd_EndOfTurnWeatherEffect(BattleSystem *battleSys, BattleContext
                 }
             } else if (type1 != TYPE_ICE
                 && type2 != TYPE_ICE
-                && Battler_Ability(battleCtx, battler) != ABILITY_SNOW_CLOAK) {
+                && Battler_Ability(battleCtx, battler) != ABILITY_SNOW_CLOAK
+                && Battler_Ability(battleCtx, battler) != ABILITY_OVERCOAT) {
                 battleCtx->msgMoveTemp = MOVE_HAIL;
                 battleCtx->hpCalcTemp = BattleSystem_Divide(battleCtx->battleMons[battler].maxHP * -1, 16);
             }
@@ -6859,7 +6890,7 @@ static BOOL BtlCmd_CalcWeightBasedPower(BattleSystem *battleSys, BattleContext *
     BattleScript_Iter(battleCtx, 1);
 
     int i = 0;
-    int monWeight = DEFENDING_MON.weight;
+    int monWeight = Battler_Weight(battleCtx, battleCtx->attacker, battleCtx->defender);
 
     for (; sWeightToPower[i][0] != 0xFFFF; i++) {
         if (sWeightToPower[i][0] >= monWeight) {
