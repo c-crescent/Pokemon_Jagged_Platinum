@@ -20,6 +20,7 @@
                 "MOVE_AIR_SLASH",
                 "MOVE_ROOST"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

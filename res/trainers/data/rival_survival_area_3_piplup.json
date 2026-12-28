@@ -16,13 +16,14 @@
             "species": "SPECIES_NIDOQUEEN",
             "form": 0,
             "level": 90,
-            "item": "ITEM_BLACK_SLUDGE",
+            "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_STEALTH_ROCK",
                 "MOVE_TOXIC_SPIKES",
                 "MOVE_EARTH_POWER",
                 "MOVE_ICE_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 207,
             "ball_seal": 0
         },
@@ -72,13 +73,14 @@
             "species": "SPECIES_FERALIGATR",
             "form": 0,
             "level": 90,
-            "item": "ITEM_YACHE_BERRY",
+            "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_DRAGON_DANCE",
-                "MOVE_AQUA_TAIL",
+                "MOVE_WATERFALL",
                 "MOVE_AVALANCHE",
-                "MOVE_SUPERPOWER"
+                "MOVE_CRUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 250,
             "ball_seal": 0
         },

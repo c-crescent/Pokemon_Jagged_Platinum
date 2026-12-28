@@ -48,6 +48,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_GIGA_DRAIN"
             ],
+            "second_ability": true,
             "iv_scale": 251,
             "ball_seal": 0
         },

@@ -19,6 +19,7 @@
                 "MOVE_ROCK_SLIDE",
                 "MOVE_KNOCK_OFF"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         },
@@ -33,6 +34,7 @@
                 "MOVE_HEAT_WAVE",
                 "MOVE_SUPERPOWER"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         },

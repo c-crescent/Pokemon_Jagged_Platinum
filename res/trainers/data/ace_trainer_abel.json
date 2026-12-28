@@ -34,6 +34,7 @@
                 "MOVE_U_TURN",
                 "MOVE_TAUNT"
             ],
+            "second_ability": true,
             "iv_scale": 210,
             "ball_seal": 0
         },

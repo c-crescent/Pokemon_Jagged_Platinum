@@ -47,6 +47,7 @@
                 "MOVE_SUPERPOWER",
                 "MOVE_SUCKER_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

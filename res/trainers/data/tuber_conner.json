@@ -19,6 +19,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_EARTH_POWER"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         },

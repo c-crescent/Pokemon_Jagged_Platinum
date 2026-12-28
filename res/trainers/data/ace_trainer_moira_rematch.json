@@ -34,6 +34,7 @@
                 "MOVE_STONE_EDGE",
                 "MOVE_KNOCK_OFF"
             ],
+            "second_ability": true,
             "iv_scale": 190,
             "ball_seal": 0
         },
@@ -48,6 +49,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 190,
             "ball_seal": 0
         },
@@ -62,6 +64,7 @@
                 "MOVE_IRON_TAIL",
                 "MOVE_STONE_EDGE"
             ],
+            "second_ability": true,
             "iv_scale": 190,
             "ball_seal": 0
         },

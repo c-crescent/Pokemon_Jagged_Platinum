@@ -34,6 +34,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 211,
             "ball_seal": 0
         },
@@ -62,6 +63,7 @@
                 "MOVE_EARTHQUAKE",
                 "MOVE_STONE_EDGE"
             ],
+            "second_ability": true,
             "iv_scale": 209,
             "ball_seal": 23
         }

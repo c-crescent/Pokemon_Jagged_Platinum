@@ -47,6 +47,7 @@
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_U_TURN"
             ],
+            "second_ability": true,
             "iv_scale": 99,
             "ball_seal": 0
         }

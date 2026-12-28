@@ -93,6 +93,7 @@
                 "MOVE_SHADOW_BALL",
                 "MOVE_ENERGY_BALL"
             ],
+            "second_ability": true,
             "iv_scale": 251,
             "ball_seal": 0
         }

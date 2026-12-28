@@ -15,7 +15,7 @@
             "item": "ITEM_SHUCA_BERRY",
             "moves": [
                 "MOVE_THUNDER_WAVE",
-                "MOVE_THUNDERBOLT",
+                "MOVE_DISCHARGE",
                 "MOVE_FLASH_CANNON",
                 "MOVE_TRI_ATTACK"
             ],
@@ -33,6 +33,7 @@
                 "MOVE_FOCUS_BLAST",
                 "MOVE_WILL_O_WISP"
             ],
+            "second_ability": true,
             "iv_scale": 157,
             "ball_seal": 0
         },
@@ -61,6 +62,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_SHADOW_BALL"
             ],
+            "second_ability": true,
             "iv_scale": 157,
             "ball_seal": 0
         }

@@ -90,6 +90,7 @@
                 "MOVE_GRASS_KNOT",
                 "MOVE_YAWN"
             ],
+            "second_ability": true,
             "iv_scale": 244,
             "ball_seal": 0
         }

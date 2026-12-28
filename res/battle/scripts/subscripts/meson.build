@@ -311,4 +311,6 @@ subscript_files = files(
     'subscript_unnerve.s',
     'subscript_imposter.s',
     'subscript_pickup.s',
+    'subscript_regenerator.s',
+    'subscript_multiscale.s',
 )

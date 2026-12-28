@@ -74,6 +74,8 @@ suggestion.
 | Giratina (Origin) | Griseous Orb | Calm Mind, Dragon Pulse, Shadow Ball, Aura Sphere | Modest | 30 |
 | Arceus | Lum Berry | Swords Dance, Extreme Speed, Shadow Claw, Earthquake | Adamant | 30 |
 
+Since 0.12, Garchomp has Rough Skin and Milotic has Competitive, set with `second_ability`.
+
 Her Gravity helps Dark Void, Focus Blast, Thunder, Toxic and Stone Edge land.
 
 ## Dahlia's team

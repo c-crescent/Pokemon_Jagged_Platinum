@@ -34,6 +34,7 @@
                 "MOVE_THUNDER_PUNCH",
                 "MOVE_IRON_HEAD"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -48,6 +49,7 @@
                 "MOVE_FIRE_FANG",
                 "MOVE_STONE_EDGE"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

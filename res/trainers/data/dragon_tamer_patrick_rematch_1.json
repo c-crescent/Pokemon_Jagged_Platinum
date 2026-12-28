@@ -48,6 +48,7 @@
                 "MOVE_EARTHQUAKE",
                 "MOVE_FIRE_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 157,
             "ball_seal": 0
         },
@@ -62,6 +63,7 @@
                 "MOVE_EARTHQUAKE",
                 "MOVE_FIRE_FANG"
             ],
+            "second_ability": true,
             "iv_scale": 157,
             "ball_seal": 0
         }

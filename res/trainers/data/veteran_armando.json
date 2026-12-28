@@ -34,6 +34,7 @@
                 "MOVE_BRICK_BREAK",
                 "MOVE_SHADOW_SNEAK"
             ],
+            "second_ability": true,
             "iv_scale": 197,
             "ball_seal": 0
         },

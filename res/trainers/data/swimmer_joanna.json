@@ -34,6 +34,7 @@
                 "MOVE_POWER_GEM",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

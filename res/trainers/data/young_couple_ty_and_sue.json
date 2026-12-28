@@ -19,6 +19,7 @@
                 "MOVE_THUNDERBOLT",
                 "MOVE_PROTECT"
             ],
+            "second_ability": true,
             "iv_scale": 83,
             "ball_seal": 0
         },
@@ -33,6 +34,7 @@
                 "MOVE_THUNDER_WAVE",
                 "MOVE_HELPING_HAND"
             ],
+            "second_ability": true,
             "iv_scale": 83,
             "ball_seal": 0
         }

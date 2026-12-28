@@ -62,6 +62,7 @@
                 "MOVE_AVALANCHE",
                 "MOVE_EARTHQUAKE"
             ],
+            "second_ability": true,
             "iv_scale": 208,
             "ball_seal": 0
         }

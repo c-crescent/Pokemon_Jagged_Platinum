@@ -21,6 +21,7 @@
                 "MOVE_KNOCK_OFF",
                 "MOVE_TAUNT"
             ],
+            "second_ability": true,
             "iv_scale": 248,
             "ball_seal": 0
         },

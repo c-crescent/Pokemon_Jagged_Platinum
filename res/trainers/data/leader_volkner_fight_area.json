@@ -65,6 +65,7 @@
                 "MOVE_FOCUS_BLAST",
                 "MOVE_SIGNAL_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 234,
             "ball_seal": 0
         },

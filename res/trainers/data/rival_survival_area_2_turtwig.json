@@ -39,6 +39,7 @@
                 "MOVE_EARTHQUAKE",
                 "MOVE_FIRE_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 253,
             "ball_seal": 0
         },
@@ -53,6 +54,7 @@
                 "MOVE_STONE_EDGE",
                 "MOVE_EARTHQUAKE"
             ],
+            "second_ability": true,
             "iv_scale": 249,
             "ball_seal": 0
         },
@@ -74,13 +76,14 @@
             "species": "SPECIES_FERALIGATR",
             "form": 0,
             "level": 90,
-            "item": "ITEM_YACHE_BERRY",
+            "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_DRAGON_DANCE",
-                "MOVE_AQUA_TAIL",
+                "MOVE_WATERFALL",
                 "MOVE_AVALANCHE",
-                "MOVE_SUPERPOWER"
+                "MOVE_CRUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 254,
             "ball_seal": 0
         },

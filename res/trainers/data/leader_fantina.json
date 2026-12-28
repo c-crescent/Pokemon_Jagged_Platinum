@@ -23,6 +23,7 @@
                 "MOVE_KNOCK_OFF",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 244,
             "ball_seal": 0
         },

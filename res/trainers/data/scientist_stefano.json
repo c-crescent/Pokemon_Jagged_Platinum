@@ -36,6 +36,7 @@
                 "MOVE_SIGNAL_BEAM",
                 "MOVE_ENERGY_BALL"
             ],
+            "second_ability": true,
             "iv_scale": 116,
             "ball_seal": 0
         },
@@ -50,6 +51,7 @@
                 "MOVE_SHADOW_SNEAK",
                 "MOVE_EXPLOSION"
             ],
+            "second_ability": true,
             "iv_scale": 116,
             "ball_seal": 0
         }

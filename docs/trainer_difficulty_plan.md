@@ -18,7 +18,7 @@ area by area in story order, next to RP's.
 | EVs | No | Always 0 |
 | Ability | Slot 1, or slot 2 with `"second_ability": true` | The personality value is always even, so slot 1 is the default |
 
-**Decision: no new engine support**, apart from `second_ability`, added for Dahlia's Ludicolo. Put the ability trainers should have in slot 1, and pick the `iv_scale` that produces the
+**Decision: no new engine support**, apart from `second_ability`. Pick the `iv_scale` that produces the
 nature you want. With IVs of 28 or more, a boss Pokémon can reach about 14 of the 25 natures on average, and never fewer than 9.
 Set natures last, because a later level or species change rerolls them.
 
@@ -56,7 +56,8 @@ Set natures last, because a later level or species change rerolls them.
 6. **Natures** are chosen for bosses, rivals, commanders and gym trainers, through `iv_scale`. Everyone
    else keeps whatever they get. Pick the nature first, then the highest IV that gives it. Naive, Hasty and Mild are only
    for sets that use both physical and special moves.
-7. **Abilities are per species.** A set uses the slot 1 ability, so adapt RP sets that rely on another. `second_ability` is for sets the user asks for.
+7. **Pick the Ability with the set.** Slot 1 is the default. Use `"second_ability": true` where the set gains from slot 2, but not everywhere, so players can't guess
+   every Ability. See the [0.12 rebalance](trainer_rebalance_plan.md). Adapt RP sets that rely on an Ability in neither slot.
 8. **IVs:** 0–10 for early routes, rising to 20 late; gym trainers 20; bosses 28–31. Go a little lower when
    that is the only way to get a clearly better nature.
 9. **AI flags:** all trainers get `BASIC` + `EVAL_ATTACK`. Gym trainers and bosses also get `EXPERT`.

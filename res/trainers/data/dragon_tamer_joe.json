@@ -48,6 +48,7 @@
                 "MOVE_FIRE_PUNCH",
                 "MOVE_IRON_HEAD"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

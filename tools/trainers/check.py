@@ -75,7 +75,7 @@ def punching_moves():
 
 
 def team_weather(party):
-    """Weather the team can set up itself: a subset of {'hail', 'rain'}"""
+    """Weather the team can set up itself: a subset of {'hail', 'rain', 'sandstorm', 'sun'}"""
     out = set()
     for mon in party:
         ability = c.species(mon['species'])['abilities'][bool(mon.get('second_ability'))]
@@ -84,16 +84,39 @@ def team_weather(party):
             out.add('hail')
         if ability == 'ABILITY_DRIZZLE' or 'MOVE_RAIN_DANCE' in moves:
             out.add('rain')
+        if ability == 'ABILITY_SAND_STREAM' or 'MOVE_SANDSTORM' in moves:
+            out.add('sandstorm')
+        if ability == 'ABILITY_DROUGHT' or 'MOVE_SUNNY_DAY' in moves:
+            out.add('sun')
     return out
 
 
-def expected_power(const, move, weather=frozenset(), item=None):
+COSTS = {'BATTLE_EFFECT_USER_SP_ATK_DOWN_2', 'BATTLE_EFFECT_CHARGE_TURN_DEF_UP'}
+
+
+# Second Abilities that need weather, and maps that always have it
+WEATHER_ABILITIES = {
+    'ABILITY_SWIFT_SWIM': 'rain', 'ABILITY_RAIN_DISH': 'rain', 'ABILITY_HYDRATION': 'rain',
+    'ABILITY_CHLOROPHYLL': 'sun', 'ABILITY_SOLAR_POWER': 'sun', 'ABILITY_HARVEST': 'sun',
+    'ABILITY_SAND_RUSH': 'sandstorm', 'ABILITY_SAND_FORCE': 'sandstorm', 'ABILITY_ICE_BODY': 'hail',
+}
+MAP_WEATHER = {'route_228': 'sandstorm', 'route_212_south': 'rain', 'route_216': 'hail', 'route_217': 'hail'}
+
+
+def map_weather(stem):
+    base = c.rematches().get(stem, (stem,))[0]
+    return {MAP_WEATHER[m] for m in c.placements().get(base, ()) if m in MAP_WEATHER}
+
+
+def expected_power(const, move, weather=frozenset(), item=None, slot=0):
     """(power x accuracy, accuracy) in this hack, or None for status and variable-power moves"""
     data = move_data(move)
     effect, power, accuracy = data['effect']['type'], data['power'] or 0, data['accuracy'] or 100
     if data['class'] == 'CLASS_STATUS' or power <= 1:
         return None
-    ability = c.species(const)['abilities'][0]  # trainers always have slot 1
+    ability = c.species(const)['abilities'][slot]
+    if ability == 'ABILITY_SHEER_FORCE' and data['effect']['chance'] and effect not in COSTS:
+        power *= 1.3
     if ability == 'ABILITY_TECHNICIAN' and power <= 60:
         power *= 1.5
     if ability == 'ABILITY_IRON_FIST' and move in punching_moves():
@@ -111,9 +134,9 @@ def expected_power(const, move, weather=frozenset(), item=None):
     return power * accuracy / 100, accuracy
 
 
-def stronger_move(const, level, moves, move, weather, form=0, item=None):
+def stronger_move(const, level, moves, move, weather, form=0, item=None, slot=0):
     """The strongest attack of the same type and class it could know instead, if better than this one"""
-    now, data = expected_power(const, move, weather, item), move_data(move)
+    now, data = expected_power(const, move, weather, item, slot), move_data(move)
     if now is None or data['priority'] > 0:
         return None
     best = None
@@ -122,7 +145,7 @@ def stronger_move(const, level, moves, move, weather, form=0, item=None):
         if (known > level or other in moves or new['type'] != data['type'] or new['class'] != data['class']
                 or new['priority'] < data['priority'] or new['effect']['type'] in COSTLY_EFFECTS or makes_player_miss(other)):
             continue
-        power = expected_power(const, other, weather, item)
+        power = expected_power(const, other, weather, item, slot)
         if power and power[0] > now[0] and power[1] >= min(90, now[1]) and (best is None or power[0] > best[1]):
             best = other, power[0]
     return best and best[0]
@@ -286,6 +309,10 @@ def check(stem):
             errors.append(f'{who}: above the level cap of {cap}')
         if mon.get('second_ability') and c.species(const)['abilities'][1] == 'ABILITY_NONE':
             errors.append(f'{who}: has no second ability')
+        slot = int(bool(mon.get('second_ability')))
+        needs = WEATHER_ABILITIES.get(c.species(const)['abilities'][slot])
+        if slot and needs and needs not in weather | map_weather(stem):
+            warnings.append(f'{who}: {c.pretty(c.species(const)["abilities"][slot])} without {needs}')
         need = min_level(const)
         if level < need and (stem, const) not in EARLY_EVOLUTIONS:
             errors.append(f'{who}: cannot be evolved before Lv{need}')
@@ -316,7 +343,7 @@ def check(stem):
                     errors.append(f'{who}: cannot learn {c.pretty(move)}')
                 elif known > level and (stem, const, move) not in EARLY_MOVES:
                     errors.append(f'{who}: learns {c.pretty(move)} at Lv{known}')
-                better = stronger_move(const, level, moves, move, weather, mon.get('form', 0), mon.get('item'))
+                better = stronger_move(const, level, moves, move, weather, mon.get('form', 0), mon.get('item'), slot)
                 if better:
                     warnings.append(f'{who}: {describe(move)} is weaker than {describe(better)}')
     return errors, warnings

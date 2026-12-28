@@ -16,10 +16,11 @@
             "item": "ITEM_LEFTOVERS",
             "moves": [
                 "MOVE_FAKE_OUT",
-                "MOVE_DIZZY_PUNCH",
+                "MOVE_SUPERPOWER",
                 "MOVE_PSYCHO_BOOST",
                 "MOVE_ICE_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

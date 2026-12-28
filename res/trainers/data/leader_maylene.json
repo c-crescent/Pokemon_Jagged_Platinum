@@ -76,6 +76,7 @@
                 "MOVE_THUNDER_PUNCH",
                 "MOVE_SHADOW_CLAW"
             ],
+            "second_ability": true,
             "iv_scale": 237,
             "ball_seal": 0
         },

@@ -48,6 +48,7 @@
                 "MOVE_DRAGON_PULSE",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         }

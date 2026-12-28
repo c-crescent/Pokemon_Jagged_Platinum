@@ -19,6 +19,7 @@
                 "MOVE_ROCK_SLIDE",
                 "MOVE_THUNDER_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 83,
             "ball_seal": 0
         },

@@ -79,6 +79,7 @@
                 "MOVE_SUPERPOWER",
                 "MOVE_HEAT_WAVE"
             ],
+            "second_ability": true,
             "iv_scale": 248,
             "ball_seal": 0
         },

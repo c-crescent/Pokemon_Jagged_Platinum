@@ -48,6 +48,7 @@
                 "MOVE_BULLET_PUNCH",
                 "MOVE_CRUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 150,
             "ball_seal": 0
         }

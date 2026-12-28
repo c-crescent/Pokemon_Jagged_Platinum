@@ -20,6 +20,7 @@
                 "MOVE_SLUDGE_BOMB",
                 "MOVE_EARTHQUAKE"
             ],
+            "second_ability": true,
             "iv_scale": 150,
             "ball_seal": 0
         },

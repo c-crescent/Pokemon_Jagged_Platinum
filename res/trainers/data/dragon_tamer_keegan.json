@@ -24,17 +24,17 @@
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_DRAGONITE",
+            "species": "SPECIES_GARCHOMP",
             "form": 0,
             "level": 79,
             "item": "ITEM_YACHE_BERRY",
             "moves": [
-                "MOVE_DRAGON_DANCE",
-                "MOVE_OUTRAGE",
+                "MOVE_SWORDS_DANCE",
                 "MOVE_EARTHQUAKE",
-                "MOVE_FIRE_PUNCH"
+                "MOVE_OUTRAGE",
+                "MOVE_STONE_EDGE"
             ],
-            "iv_scale": 165,
+            "iv_scale": 161,
             "ball_seal": 0
         },
         {

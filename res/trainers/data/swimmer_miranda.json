@@ -20,6 +20,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_U_TURN"
             ],
+            "second_ability": true,
             "iv_scale": 139,
             "ball_seal": 0
         },

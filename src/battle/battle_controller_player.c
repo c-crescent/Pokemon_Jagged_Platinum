@@ -120,6 +120,7 @@ static BOOL BattleControllerPlayer_AnyExpPayout(BattleContext *battleCtx, int ne
 static void BattleControllerPlayer_UpdateFlagsWhenHit(BattleSystem *battleSys, BattleContext *battleCtx);
 static BOOL BattleControllerPlayer_TriggerAfterMoveHitEffects(BattleSystem *battleSys, BattleContext *battleCtx);
 static BOOL BattleControllerPlayer_CriticalMessage(BattleSystem *battleSys, BattleContext *battleCtx);
+static BOOL BattleControllerPlayer_MultiscaleMessage(BattleContext *battleCtx);
 static BOOL BattleControllerPlayer_FollowupMessage(BattleSystem *battleSys, BattleContext *battleCtx);
 static BOOL BattleControllerPlayer_RageBuilding(BattleSystem *battleSys, BattleContext *battleCtx);
 static BOOL BattleControllerPlayer_CheckExtraFlinch(BattleSystem *battleSys, BattleContext *battleCtx);
@@ -3548,6 +3549,7 @@ static void BattleControllerPlayer_UpdateHP(BattleSystem *battleSys, BattleConte
             DEFENDER_SELF_TURN_FLAGS.statusFlags |= SELF_TURN_FLAG_SUBSTITUTE_HIT;
             battleCtx->msgBattlerTemp = battleCtx->defender;
 
+            battleCtx->multiscaleActivated = FALSE;
             LOAD_SUBSEQ(subscript_hit_substitute);
             battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
             battleCtx->commandNext = BATTLE_CONTROL_AFTER_MOVE_MESSAGE;
@@ -3611,6 +3613,7 @@ static void BattleControllerPlayer_UpdateHP(BattleSystem *battleSys, BattleConte
         }
 
         if (DEFENDING_MON.curHP + battleCtx->damage <= 0) {
+            battleCtx->multiscaleActivated = FALSE;
             ATTACKER_SELF_TURN_FLAGS.shellBellDamageDealt += DEFENDING_MON.curHP * -1;
         } else {
             ATTACKER_SELF_TURN_FLAGS.shellBellDamageDealt += battleCtx->damage;
@@ -3664,6 +3667,10 @@ static void BattleControllerPlayer_AfterMoveMessage(BattleSystem *battleSys, Bat
             }
 
         case ONE_HIT_STATUS:
+            if (BattleControllerPlayer_MultiscaleMessage(battleCtx) == TRUE) {
+                return;
+            }
+
             battleCtx->afterMoveMessageState++;
             if (BattleControllerPlayer_FollowupMessage(battleSys, battleCtx) == TRUE) {
                 return;
@@ -3791,6 +3798,10 @@ static void BattleControllerPlayer_AfterMoveMessage(BattleSystem *battleSys, Bat
             }
 
         case MULTI_HIT_STATUS:
+            if (BattleControllerPlayer_MultiscaleMessage(battleCtx) == TRUE) {
+                return;
+            }
+
             battleCtx->afterMoveMessageState++;
             if (BattleControllerPlayer_FollowupMessage(battleSys, battleCtx) == TRUE) {
                 return;
@@ -4804,6 +4815,31 @@ static void BattleControllerPlayer_UpdateFlagsWhenHit(BattleSystem *battleSys, B
 static BOOL BattleControllerPlayer_CriticalMessage(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     LOAD_SUBSEQ(subscript_critical_hit);
+    battleCtx->commandNext = battleCtx->command;
+    battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+
+    return TRUE;
+}
+
+/**
+ * @brief Load the message for Multiscale, if it halved the last hit.
+ *
+ * @param battleCtx
+ * @return TRUE if the subroutine should be executed; FALSE otherwise.
+ */
+static BOOL BattleControllerPlayer_MultiscaleMessage(BattleContext *battleCtx)
+{
+    if (battleCtx->multiscaleActivated == FALSE) {
+        return FALSE;
+    }
+
+    battleCtx->multiscaleActivated = FALSE;
+
+    if (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) {
+        return FALSE;
+    }
+
+    LOAD_SUBSEQ(subscript_multiscale);
     battleCtx->commandNext = battleCtx->command;
     battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
 

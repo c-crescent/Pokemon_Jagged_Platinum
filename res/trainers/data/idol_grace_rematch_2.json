@@ -33,6 +33,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_THUNDER_WAVE"
             ],
+            "second_ability": true,
             "iv_scale": 132,
             "ball_seal": 0
         },

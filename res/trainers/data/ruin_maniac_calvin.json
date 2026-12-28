@@ -48,6 +48,7 @@
                 "MOVE_ZEN_HEADBUTT",
                 "MOVE_FIRE_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 83,
             "ball_seal": 0
         }

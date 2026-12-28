@@ -20,6 +20,7 @@
                 "MOVE_EARTHQUAKE",
                 "MOVE_KNOCK_OFF"
             ],
+            "second_ability": true,
             "iv_scale": 157,
             "ball_seal": 0
         },

@@ -19,6 +19,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_RAIN_DANCE"
             ],
+            "second_ability": true,
             "iv_scale": 99,
             "ball_seal": 0
         },

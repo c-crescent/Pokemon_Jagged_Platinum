@@ -48,9 +48,10 @@
             "moves": [
                 "MOVE_SHADOW_CLAW",
                 "MOVE_KNOCK_OFF",
-                "MOVE_GUNK_SHOT",
-                "MOVE_SHADOW_SNEAK"
+                "MOVE_WILL_O_WISP",
+                "MOVE_DESTINY_BOND"
             ],
+            "second_ability": true,
             "iv_scale": 247,
             "ball_seal": 0
         },

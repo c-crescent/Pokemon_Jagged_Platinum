@@ -51,6 +51,7 @@
                 "MOVE_FOCUS_BLAST",
                 "MOVE_REFLECT"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         }

@@ -2064,6 +2064,7 @@ void BattleContext_Init(BattleContext *battleCtx)
     battleCtx->moveType = TYPE_NORMAL;
     battleCtx->moveEffectChance = 0;
     battleCtx->moveStatusFlags = 0;
+    battleCtx->multiscaleActivated = FALSE;
     battleCtx->faintedMon = BATTLER_NONE;
     battleCtx->sideEffectDirectFlags = MOVE_SUBSCRIPT_PTR_NONE;
     battleCtx->sideEffectIndirectFlags = MOVE_SUBSCRIPT_PTR_NONE;
@@ -3503,6 +3504,7 @@ BOOL BattleSystem_AnyBattlersWithMoveEffect(BattleSystem *battleSys, BattleConte
 void BattleSystem_SetupLoop(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     battleCtx->moveStatusFlags = 0;
+    battleCtx->multiscaleActivated = FALSE;
     battleCtx->criticalMul = 1;
     battleCtx->battleStatusMask &= ~SYSCTL_REUSE_LAST_MOVE;
 }
@@ -3855,6 +3857,16 @@ BOOL BattleSystem_TriggerPickup(BattleSystem *battleSys, BattleContext *battleCt
     return TRUE;
 }
 
+static u8 *RegeneratorHealedMask(BattleSystem *battleSys, BattleContext *battleCtx, int battler)
+{
+    // Unless each battler has its own party, both battlers of a side share the same one
+    if ((BattleSystem_GetBattleType(battleSys) & (BATTLE_TYPE_TAG | BATTLE_TYPE_2vs2)) == FALSE) {
+        battler &= 1;
+    }
+
+    return &battleCtx->regeneratorHealedMask[battler];
+}
+
 void BattleSystem_TriggerRegenerator(BattleSystem *battleSys, BattleContext *battleCtx, int battler)
 {
     if (battleCtx->battleMons[battler].curHP == 0
@@ -3866,6 +3878,10 @@ void BattleSystem_TriggerRegenerator(BattleSystem *battleSys, BattleContext *bat
     Pokemon *mon = BattleSystem_GetPartyPokemon(battleSys, battler, battleCtx->selectedPartySlot[battler]);
     u32 maxHP = Pokemon_GetValue(mon, MON_DATA_MAX_HP, NULL);
     u16 newHP = battleCtx->battleMons[battler].curHP + BattleSystem_Divide(maxHP, 3);
+
+    if (battleCtx->battleMons[battler].curHP < maxHP) {
+        *RegeneratorHealedMask(battleSys, battleCtx, battler) |= FlagIndex(battleCtx->selectedPartySlot[battler]);
+    }
 
     if (newHP > maxHP) {
         newHP = maxHP;
@@ -3917,6 +3933,13 @@ int BattleSystem_Divide(int dividend, int divisor)
     return dividend;
 }
 
+static BOOL AbilityAnnouncesItself(int ability)
+{
+    return ability == ABILITY_MOLD_BREAKER
+        || ability == ABILITY_SHEER_FORCE
+        || ability == ABILITY_SOLAR_POWER;
+}
+
 enum SwitchInCheckState {
     SWITCH_IN_CHECK_STATE_START = 0,
 
@@ -3930,6 +3953,7 @@ enum SwitchInCheckState {
     SWITCH_IN_CHECK_STATE_FOREWARN,
     SWITCH_IN_CHECK_STATE_FRISK,
     SWITCH_IN_CHECK_STATE_SLOW_START,
+    SWITCH_IN_CHECK_STATE_REGENERATOR,
     SWITCH_IN_CHECK_STATE_MOLD_BREAKER,
     SWITCH_IN_CHECK_STATE_PRESSURE,
     SWITCH_IN_CHECK_STATE_UNNERVE,
@@ -4493,13 +4517,37 @@ int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *b
             }
             break;
 
+        case SWITCH_IN_CHECK_STATE_REGENERATOR:
+            for (i = 0; i < maxBattlers; i++) {
+                battler = battleCtx->monSpeedOrder[i];
+                u8 *healedMask = RegeneratorHealedMask(battleSys, battleCtx, battler);
+                int slotFlag = FlagIndex(battleCtx->selectedPartySlot[battler]);
+
+                if ((*healedMask & slotFlag) && battleCtx->battleMons[battler].curHP) {
+                    *healedMask &= ~slotFlag;
+
+                    // It can be gone already if e.g. Skill Swap was used in between
+                    if (Battler_Ability(battleCtx, battler) == ABILITY_REGENERATOR) {
+                        battleCtx->msgBattlerTemp = battler;
+                        subscript = subscript_regenerator;
+                        result = SWITCH_IN_CHECK_RESULT_BREAK;
+                        break;
+                    }
+                }
+            }
+
+            if (i == maxBattlers) {
+                battleCtx->switchInCheckState++;
+            }
+            break;
+
         case SWITCH_IN_CHECK_STATE_MOLD_BREAKER:
             for (i = 0; i < maxBattlers; i++) {
                 battler = battleCtx->monSpeedOrder[i];
 
                 if (battleCtx->battleMons[battler].moldBreakerAnnounced == FALSE
                     && battleCtx->battleMons[battler].curHP
-                    && Battler_Ability(battleCtx, battler) == ABILITY_MOLD_BREAKER) {
+                    && AbilityAnnouncesItself(Battler_Ability(battleCtx, battler))) {
                     battleCtx->battleMons[battler].moldBreakerAnnounced = TRUE;
                     battleCtx->msgBattlerTemp = battler;
                     subscript = subscript_mold_breaker;

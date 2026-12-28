@@ -1337,6 +1337,10 @@ static void BattleScript_CalcMoveDamage(BattleSystem *battleSys, BattleContext *
         moveType = CURRENT_MOVE_DATA.type;
     }
 
+    battleCtx->multiscaleActivated = DEFENDING_MON.curHP == DEFENDING_MON.maxHP
+        && battleCtx->attacker != battleCtx->defender
+        && Battler_IgnorableAbility(battleCtx, battleCtx->attacker, battleCtx->defender, ABILITY_MULTISCALE) == TRUE;
+
     battleCtx->damage = BattleSystem_CalcMoveDamage(battleSys,
         battleCtx,
         battleCtx->moveCur,

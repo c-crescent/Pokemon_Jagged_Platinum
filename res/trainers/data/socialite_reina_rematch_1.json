@@ -49,6 +49,7 @@
                 "MOVE_HYPNOSIS",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 132,
             "ball_seal": 0
         }

@@ -20,6 +20,7 @@
                 "MOVE_CRUNCH",
                 "MOVE_ICE_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 150,
             "ball_seal": 0
         },

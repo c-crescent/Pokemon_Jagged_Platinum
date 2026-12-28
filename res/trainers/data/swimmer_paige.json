@@ -33,6 +33,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_THUNDER_WAVE"
             ],
+            "second_ability": true,
             "iv_scale": 135,
             "ball_seal": 0
         },

@@ -30,9 +30,10 @@
             "moves": [
                 "MOVE_FAKE_OUT",
                 "MOVE_TEETER_DANCE",
-                "MOVE_DIZZY_PUNCH",
+                "MOVE_SUPERPOWER",
                 "MOVE_PSYCHO_BOOST"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -75,6 +76,7 @@
                 "MOVE_SHADOW_BALL",
                 "MOVE_ENERGY_BALL"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

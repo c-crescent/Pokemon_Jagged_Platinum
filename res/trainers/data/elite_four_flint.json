@@ -65,6 +65,7 @@
                 "MOVE_DARK_PULSE",
                 "MOVE_SUCKER_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 239,
             "ball_seal": 0
         },

@@ -23,6 +23,7 @@
                 "MOVE_CLOSE_COMBAT",
                 "MOVE_U_TURN"
             ],
+            "second_ability": true,
             "iv_scale": 251,
             "ball_seal": 0
         },
@@ -93,6 +94,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_GRASS_KNOT"
             ],
+            "second_ability": true,
             "iv_scale": 233,
             "ball_seal": 0
         }

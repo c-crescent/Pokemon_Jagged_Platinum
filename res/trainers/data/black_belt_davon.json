@@ -33,6 +33,7 @@
                 "MOVE_ICE_PUNCH",
                 "MOVE_U_TURN"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

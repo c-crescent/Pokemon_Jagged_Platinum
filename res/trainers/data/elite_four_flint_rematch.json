@@ -44,13 +44,14 @@
             "species": "SPECIES_FLAREON",
             "form": 0,
             "level": 95,
-            "item": "ITEM_LEFTOVERS",
+            "item": "ITEM_TOXIC_ORB",
             "moves": [
                 "MOVE_FIRE_FANG",
                 "MOVE_SUPERPOWER",
-                "MOVE_TAKE_DOWN",
-                "MOVE_WILL_O_WISP"
+                "MOVE_FACADE",
+                "MOVE_QUICK_ATTACK"
             ],
+            "second_ability": true,
             "iv_scale": 237,
             "ball_seal": 0
         },
@@ -65,6 +66,7 @@
                 "MOVE_DARK_PULSE",
                 "MOVE_SOLAR_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 233,
             "ball_seal": 0
         },

@@ -67,6 +67,7 @@
                 "MOVE_FLASH_CANNON",
                 "MOVE_DARK_PULSE"
             ],
+            "second_ability": true,
             "iv_scale": 237,
             "ball_seal": 0
         },
@@ -81,6 +82,7 @@
                 "MOVE_HAZE",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 222,
             "ball_seal": 0
         },
@@ -95,6 +97,7 @@
                 "MOVE_OUTRAGE",
                 "MOVE_FIRE_FANG"
             ],
+            "second_ability": true,
             "iv_scale": 248,
             "ball_seal": 0
         }

@@ -24,6 +24,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_SIGNAL_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 238,
             "ball_seal": 0
         },
@@ -38,6 +39,7 @@
                 "MOVE_THUNDER_WAVE",
                 "MOVE_SLACK_OFF"
             ],
+            "second_ability": true,
             "iv_scale": 239,
             "ball_seal": 0
         },
@@ -52,6 +54,7 @@
                 "MOVE_SHADOW_BALL",
                 "MOVE_ENERGY_BALL"
             ],
+            "second_ability": true,
             "iv_scale": 239,
             "ball_seal": 0
         },

@@ -1108,7 +1108,16 @@ BOOL AIStrategy_ShouldSwitch(BattleSystem *battleSys, BattleContext *battleCtx, 
         currentMargin = 100;
     }
 
+    // Regenerator heals a third of the HP on the way out, so a hurt Pokemon sometimes leaves for a
+    // teammate that does at least as well, even when it is about to faint.
+    BOOL regenerating = !stuck
+        && currentMargin < 3
+        && Battler_Ability(battleCtx, battler) == ABILITY_REGENERATOR
+        && mon->curHP <= mon->maxHP * 2 / 3
+        && (BattleSystem_RandNext(battleSys) & 1);
+
     if (stuck
+        || regenerating
         || (currentMargin < 0
             && mon->curHP >= mon->maxHP * 2 / 5
             && (BattleSystem_RandNext(battleSys) & 1))) {
@@ -1117,7 +1126,9 @@ BOOL AIStrategy_ShouldSwitch(BattleSystem *battleSys, BattleContext *battleCtx, 
         int bestMargin = stuck ? currentMargin - 3 : currentMargin + 3;
         BattleMon saved = *mon;
 
-        if (!stuck && bestMargin < 0) {
+        if (regenerating) {
+            bestMargin = currentMargin;
+        } else if (!stuck && bestMargin < 0) {
             bestMargin = 0;
         }
 
@@ -1141,6 +1152,10 @@ BOOL AIStrategy_ShouldSwitch(BattleSystem *battleSys, BattleContext *battleCtx, 
             }
 
             int margin = AIForecast_MatchupMargin(&candidate);
+
+            if (regenerating && mon->curHP < mon->maxHP / 2) {
+                continue;
+            }
 
             // Do not send in a Pokemon that is just as helpless
             if (candidate.turnsToKO == AI_FORECAST_TURNS_NEVER) {

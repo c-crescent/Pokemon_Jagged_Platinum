@@ -62,6 +62,7 @@
                 "MOVE_KNOCK_OFF",
                 "MOVE_BULLET_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 132,
             "ball_seal": 0
         }

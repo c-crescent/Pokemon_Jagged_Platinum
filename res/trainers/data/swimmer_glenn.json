@@ -19,6 +19,7 @@
                 "MOVE_SURF",
                 "MOVE_ICE_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -75,6 +76,7 @@
                 "MOVE_STONE_EDGE",
                 "MOVE_SUPERPOWER"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

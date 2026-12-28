@@ -39,16 +39,17 @@
             "ball_seal": 0
         },
         {
-            "species": "SPECIES_JUMPLUFF",
+            "species": "SPECIES_EXEGGUTOR",
             "form": 0,
             "level": 85,
-            "item": "ITEM_LEFTOVERS",
+            "item": "ITEM_SITRUS_BERRY",
             "moves": [
-                "MOVE_SLEEP_POWDER",
+                "MOVE_SOLAR_BEAM",
+                "MOVE_PSYCHIC",
                 "MOVE_LEECH_SEED",
-                "MOVE_SEED_BOMB",
-                "MOVE_U_TURN"
+                "MOVE_PROTECT"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

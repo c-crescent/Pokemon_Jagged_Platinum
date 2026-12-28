@@ -20,6 +20,7 @@
                 "MOVE_BRICK_BREAK",
                 "MOVE_SHADOW_SNEAK"
             ],
+            "second_ability": true,
             "iv_scale": 190,
             "ball_seal": 0
         },
@@ -76,6 +77,7 @@
                 "MOVE_SUCKER_PUNCH",
                 "MOVE_SUPERPOWER"
             ],
+            "second_ability": true,
             "iv_scale": 190,
             "ball_seal": 0
         }

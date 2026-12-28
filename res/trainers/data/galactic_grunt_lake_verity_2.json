@@ -33,6 +33,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_HELPING_HAND"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         },

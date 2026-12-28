@@ -20,6 +20,7 @@
                 "MOVE_EARTHQUAKE",
                 "MOVE_ROCK_SLIDE"
             ],
+            "second_ability": true,
             "iv_scale": 166,
             "ball_seal": 0
         },
@@ -62,6 +63,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_GRASS_KNOT"
             ],
+            "second_ability": true,
             "iv_scale": 180,
             "ball_seal": 0
         }

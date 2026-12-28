@@ -62,6 +62,7 @@
                 "MOVE_CLOSE_COMBAT",
                 "MOVE_STONE_EDGE"
             ],
+            "second_ability": true,
             "iv_scale": 211,
             "ball_seal": 0
         }

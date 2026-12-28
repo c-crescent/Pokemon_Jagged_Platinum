@@ -1,14 +1,14 @@
 # 0.12: trainer rebalance plan
 
-**Status:** draft, waiting for the user's decisions. Nothing is built.
+**Status:** built and tested in an emulator, not played through yet. It changed 202 trainer files.
 
 Goal: trainers use the Abilities added in 0.11. Levels, level caps and most teams stay as they are.
 
 ## What we have to work with
 
-- Trainers' Pokémon use Ability slot 1 unless the trainer file says `"second_ability": true`. Only Dahlia's Ludicolo has it now.
+- Trainers' Pokémon use Ability slot 1 unless the trainer file says `"second_ability": true`. Before 0.12, only Dahlia's Ludicolo had it.
 - Turning it on doesn't change the Pokémon's nature or IVs, so a set stays the same apart from the Ability.
-- Most of the new Abilities are in slot 2, so trainers barely use them yet.
+- Most of the new Abilities are in slot 2, so trainers barely used them.
 - Garchomp got worse for trainers in 0.11. Its slot 1 is Sand Force, and none of the 8 trainers with a Garchomp bring a sandstorm.
 
 ## Rules
@@ -70,42 +70,52 @@ Goal: trainers use the Abilities added in 0.11. Levels, level caps and most team
 
 ## Step 2: regular trainers
 
-About 230 Pokémon on 200 teams have sets that suit their second Ability, counting only Lv30 and up. The main ones:
+Changed only from Lv30 up, and only where the set suits the second Ability. How many trainers' Pokémon have each one, bosses not counted:
 
-| Ability | Used when | About |
+| Ability | Used when | Pokémon |
 |---|---|---|
-| Competitive, Defiant | At least two attacks of the matching kind | 57 |
-| Moxie | Three physical attacks, and no Intimidate lost unless it has Dragon Dance | 32 |
-| Regenerator | Always | 22 |
-| Magic Guard | Alakazam and Kadabra | 20 |
-| Sheer Force | At least two moves it makes stronger | 20 |
-| Magic Bounce | Always | 19 |
-| Multiscale | Dragonite | 10 |
-| Swift Swim | Rain teams | 9 |
-| Adaptability | Lucario | 7 |
+| Competitive, Defiant | At least two attacks of the matching kind | 34 |
+| Moxie | Three physical attacks, and no Intimidate lost unless it has Dragon Dance | 21 |
+| Regenerator | Always | 17 |
+| Sheer Force | At least two moves it makes stronger | 15 |
+| Magic Guard | Alakazam and Kadabra | 12 |
+| Magic Bounce | Always | 10 |
+| Swift Swim | Rain teams | 7 |
+| Adaptability | Lucario | 6 |
+| Guts | Hariyama and others already holding a Flame Orb or Toxic Orb | 6 |
+| Multiscale | Dragonite | 5 |
 | Rough Skin | Garchomp | 5 |
+| Storm Drain | Cradily and Lileep | 5 |
 
-The rest are Speed Boost, Storm Drain, Poison Touch, Prankster, Unaware, Imposter, Contrary and Sand Force, with 2 to 6 each.
+The rest are Speed Boost, Poison Touch, Prankster, Unaware, Imposter, Sand Force and Unburden, with 1 to 4 each.
 
-**How many of them:** Gym trainers, Ace Trainers and Veterans would get all of theirs. Other route trainers would get about half, so the
-same species can still have either Ability.
+**How many of them:** Gym trainers, Ace Trainers and Veterans have all of theirs (52). Other trainers have 110 of 172, so the same species can still
+have either Ability. A trainer's rematches match the first fight.
 
 ## Step 3: a few teams built around the new Abilities
 
-Some new Abilities need a team or set made for them. A few existing trainers would be adjusted, with no new trainers:
+Some new Abilities need a team or set made for them, so these trainers changed. There are no new trainers.
 
-- **Sand Rush and Sand Force:** Route 228, which always has a sandstorm. Sandslash, Gastrodon and Steelix there switch, and Garchomp joins one team.
-- **Telepathy:** Gardevoir or Medicham next to a partner with Earthquake or Discharge, in one or two double battles.
-- **Harvest:** a sun team with Exeggutor or Tropius and a Sitrus Berry.
-- **Contrary:** a late Spinda with Superpower.
-- **Cursed Body, Infiltrator, Sap Sipper, Unnerve, Weak Armor and Analytic:** one or two trainers each.
+| Ability | Trainers |
+|---|---|
+| Sand Rush | Sandslash: Jose, Moira's rematch |
+| Sand Force | Keegan's Garchomp (replaces Dragonite), Moira's Gastrodon, Moira's Steelix in the rematch, Kyler's Steelix in the rematch |
+| Telepathy | Roxy & Oli, rematches 3 and 4: Gardevoir next to a Magnezone with Discharge |
+| Harvest | Lady Melissa, rematch 3: Exeggutor with a Sitrus Berry (replaces Jumpluff) |
+| Contrary | Spinda with Superpower: Lee's rematch 4, Deshawn |
+| Cursed Body | Froslass: Andrea's rematch 2, Anton |
+| Infiltrator | Crobat: Abel, Marley at the Battleground |
+| Sap Sipper | Stantler: Jeremy's rematch 3 |
+| Unnerve | Tyranitar: Stefan. Masquerain: Mallory |
+| Weak Armor | Kabutops: Glenn. Omastar: Conner |
+| Analytic | Starmie: Jasmin |
 
 Skipped, because they do almost nothing for a trainer: Light Metal, Overcoat, Rattled, Healer and Pickpocket (a trainer can't steal your item).
 
 ## Step 4: AI and tools
 
 - **AI:** it already leaves in some cases when it is asleep with Natural Cure. Add the same kind of rule for Regenerator: switch out when hurt, if a
-  teammate can come in safely. Bosses and other expert trainers only, and with a chance, so it can't be abused.
+  teammate can come in safely. Bosses and other expert trainers only. It needs 2/3 HP or less, and happens half the time, so it can't be abused.
 - **AI check:** test that it judges its own damage correctly with Sheer Force, Adaptability, Technician and Solar Power.
 - **`check.py`:** its move strength warnings always assume slot 1. Make them follow the Ability in use, and warn about a sand, sun or rain Ability on a team without
   that weather.
@@ -128,15 +138,23 @@ Ten of the new Abilities show nothing when they work. These get a short message,
 
 ## Testing
 
-- `check.py` with 0 errors, then every changed boss Pokémon's Ability read back from the built ROM.
-- Emulator checks for the new sets that depend on timing: Poison Heal with Protect, Guts with a Toxic Orb, Speed Boost, and the Regenerator switch.
-- Each new message viewed in the emulator, for both sides.
+All in an emulator, on test builds:
+
+- `check.py`: 729 trainers, 0 errors. Every trainer Pokémon in the built ROM (2,743) has the level, species and Ability its file says. 250 use their
+  second Ability.
+- **Messages:** viewed for Multiscale on both sides, Regenerator, Sheer Force and Solar Power for a foe, and Mold Breaker for the player's Pokémon.
+  Multiscale stays silent when hurt, against Mold Breaker, behind a Substitute and against Seismic Toss. Regenerator stays silent at full HP.
+- **New sets:** Poison Heal with a Toxic Orb and Protect, Guts with a Toxic Orb, Speed Boost, Solar Power in sun, and Magic Guard with a Life Orb.
+- **AI:** Sheer Force, Technician, Adaptability, Solar Power and Sand Force all change which move it picks.
+- **Regenerator switch:** a hurt Slowbro left when the chance roll allowed it, and stayed when healthy, when the roll failed, or without Regenerator.
+- The battle checks from 0.11 were run again.
+- Battle memory: about 10 KB is still free.
 - How hard the fights feel can only be judged by playing.
 
-## Decisions for the user
+## Decisions
 
-1. The boss table: any to change or drop?
-2. Regular trainers: all of the strong ones and half of the rest, or bosses and Gym trainers only?
-3. The Regenerator switching rule for the AI: yes or no?
-4. The secret bosses' teams were written by the user. Is it fine to switch Cynthia's Garchomp and Milotic there too?
-5. Any fights that already feel too easy or too hard? Those would be changed in the same pass.
+1. The boss table as written.
+2. Regular trainers broadly: all of the Gym trainers', Ace Trainers' and Veterans', about half of the rest.
+3. The Regenerator switching rule: yes.
+4. Cynthia's Garchomp and Milotic change in her secret boss fight too.
+5. Fights that feel too easy or too hard can still change in this pass. The user hasn't named any yet.

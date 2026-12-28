@@ -50,6 +50,7 @@
                 "MOVE_SUPERPOWER",
                 "MOVE_HEAT_WAVE"
             ],
+            "second_ability": true,
             "iv_scale": 255,
             "ball_seal": 0
         },

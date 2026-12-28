@@ -16,13 +16,14 @@
             "species": "SPECIES_NIDOQUEEN",
             "form": 0,
             "level": 90,
-            "item": "ITEM_BLACK_SLUDGE",
+            "item": "ITEM_LIFE_ORB",
             "moves": [
                 "MOVE_STEALTH_ROCK",
                 "MOVE_TOXIC_SPIKES",
                 "MOVE_EARTH_POWER",
                 "MOVE_ICE_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 206,
             "ball_seal": 0
         },

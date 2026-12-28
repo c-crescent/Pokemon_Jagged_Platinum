@@ -326,6 +326,8 @@ struct BattleContext {
 
     u8 recycleItemOwner[MAX_BATTLERS]; // party slot of the Pokemon that used up recycleItem
     u8 itemUsedThisTurnMask; // battlers that used up their item this turn, for Pickup
+    u8 multiscaleActivated; // the current hit was halved by Multiscale, and the message has not been shown
+    u8 regeneratorHealedMask[MAX_BATTLERS]; // party slots which Regenerator healed since they last battled
 };
 
 #endif // POKEPLATINUM_BATTLE_BATTLE_CONTEXT_H

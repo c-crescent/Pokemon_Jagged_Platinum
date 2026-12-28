@@ -48,6 +48,7 @@
                 "MOVE_SLUDGE_BOMB",
                 "MOVE_ICE_BEAM"
             ],
+            "second_ability": true,
             "iv_scale": 244,
             "ball_seal": 0
         },

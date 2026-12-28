@@ -23,6 +23,7 @@
                 "MOVE_CLOSE_COMBAT",
                 "MOVE_U_TURN"
             ],
+            "second_ability": true,
             "iv_scale": 253,
             "ball_seal": 0
         },

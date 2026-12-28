@@ -20,6 +20,7 @@
                 "MOVE_SHADOW_BALL",
                 "MOVE_THUNDERBOLT"
             ],
+            "second_ability": true,
             "iv_scale": 204,
             "ball_seal": 0
         },

@@ -19,6 +19,7 @@
                 "MOVE_SHADOW_CLAW",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 108,
             "ball_seal": 0
         },

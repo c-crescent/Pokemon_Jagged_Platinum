@@ -20,6 +20,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_SLACK_OFF"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -48,6 +49,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_SHADOW_BALL"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -62,6 +64,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_FIRE_BLAST"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

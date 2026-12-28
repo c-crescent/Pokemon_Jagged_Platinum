@@ -47,6 +47,7 @@
                 "MOVE_BRICK_BREAK",
                 "MOVE_ICE_PUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 124,
             "ball_seal": 0
         },

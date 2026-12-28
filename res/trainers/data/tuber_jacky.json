@@ -20,6 +20,7 @@
                 "MOVE_RETURN",
                 "MOVE_QUICK_ATTACK"
             ],
+            "second_ability": true,
             "iv_scale": 201,
             "ball_seal": 0
         },

@@ -47,6 +47,7 @@
                 "MOVE_KNOCK_OFF",
                 "MOVE_HYPNOSIS"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },

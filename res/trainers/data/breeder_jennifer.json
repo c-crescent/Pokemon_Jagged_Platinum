@@ -47,6 +47,7 @@
                 "MOVE_FLAMETHROWER",
                 "MOVE_PSYCHIC"
             ],
+            "second_ability": true,
             "iv_scale": 83,
             "ball_seal": 0
         },

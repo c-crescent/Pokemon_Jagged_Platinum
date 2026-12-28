@@ -61,6 +61,7 @@
                 "MOVE_EXTREME_SPEED",
                 "MOVE_CRUNCH"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

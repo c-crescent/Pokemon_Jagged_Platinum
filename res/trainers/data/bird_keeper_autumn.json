@@ -19,6 +19,7 @@
                 "MOVE_PSYCHIC",
                 "MOVE_AIR_SLASH"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -47,6 +48,7 @@
                 "MOVE_SUPERPOWER",
                 "MOVE_NIGHT_SLASH"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

@@ -19,6 +19,7 @@
                 "MOVE_EARTH_POWER",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 99,
             "ball_seal": 0
         },

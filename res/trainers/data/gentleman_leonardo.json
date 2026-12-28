@@ -35,6 +35,7 @@
                 "MOVE_FLAMETHROWER",
                 "MOVE_SLACK_OFF"
             ],
+            "second_ability": true,
             "iv_scale": 116,
             "ball_seal": 0
         }

@@ -75,6 +75,7 @@
                 "MOVE_STONE_EDGE",
                 "MOVE_EARTHQUAKE"
             ],
+            "second_ability": true,
             "iv_scale": 108,
             "ball_seal": 0
         }

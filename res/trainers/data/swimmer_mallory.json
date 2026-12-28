@@ -19,6 +19,7 @@
                 "MOVE_AEROBLAST",
                 "MOVE_SURF"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         },
@@ -61,6 +62,7 @@
                 "MOVE_DRAGON_PULSE",
                 "MOVE_RECOVER"
             ],
+            "second_ability": true,
             "iv_scale": 165,
             "ball_seal": 0
         }

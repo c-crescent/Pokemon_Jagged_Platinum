@@ -33,6 +33,7 @@
                 "MOVE_THUNDER_PUNCH",
                 "MOVE_STONE_EDGE"
             ],
+            "second_ability": true,
             "iv_scale": 108,
             "ball_seal": 0
         },

@@ -34,6 +34,7 @@
                 "MOVE_SIGNAL_BEAM",
                 "MOVE_REFLECT"
             ],
+            "second_ability": true,
             "iv_scale": 116,
             "ball_seal": 0
         },

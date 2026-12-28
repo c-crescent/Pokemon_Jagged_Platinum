@@ -20,6 +20,7 @@
                 "MOVE_EARTH_POWER",
                 "MOVE_FLASH_CANNON"
             ],
+            "second_ability": true,
             "iv_scale": 132,
             "ball_seal": 0
         },
@@ -34,6 +35,7 @@
                 "MOVE_IRON_TAIL",
                 "MOVE_STONE_EDGE"
             ],
+            "second_ability": true,
             "iv_scale": 132,
             "ball_seal": 0
         },

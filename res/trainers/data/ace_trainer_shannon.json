@@ -62,6 +62,7 @@
                 "MOVE_ICE_BEAM",
                 "MOVE_FLAMETHROWER"
             ],
+            "second_ability": true,
             "iv_scale": 150,
             "ball_seal": 0
         }
