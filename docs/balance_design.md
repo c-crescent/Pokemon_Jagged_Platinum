@@ -104,7 +104,7 @@ update its value in `2_ability_adjust.py`.
 ## Open items
 
 - **Thick Club:** sold at the Pastoria Mart for 1000. Marowak's stats assume it.
-- **Sableye:** Magic Bounce or Magic Guard was left open.
+- **Sableye:** Magic Bounce or Magic Guard was left open. The [ability patch](ability_patch_plan.md) proposes Prankster.
 
 ## Needs testing in battle
 

@@ -18,7 +18,7 @@ Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't su
 
 - **Won't do:** ~~Nature Mints.~~
 - **Won't do:** ~~Ability Capsule or Patch.~~
-- [ ] Bottle Caps to max IVs. Also changes Hidden Power's type, so decide whether that is intended.
+- **Won't do:** ~~Bottle Caps to max IVs.~~
 - **Won't do:** ~~Nickname from the party menu.~~
 - [ ] Better breeding items: Everstone always passes on the nature (currently half the time), and Destiny Knot passes on
   5 IVs (currently does nothing for breeding).
