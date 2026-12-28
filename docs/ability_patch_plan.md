@@ -1,6 +1,6 @@
 # Ability patch: plan for 0.11
 
-**Status:** scope agreed. Nothing is built. Each part gets its own plan and your OK before it is built. Part 1 is next.
+**Status:** Part 1 is built. Part 2 is next. Each part gets its own plan and your OK before it is built.
 
 **Goal:** match Generation 5 (Black and White, Black 2 and White 2), plus Competitive from Gen 6. That covers which Pokémon have which Ability, the
 new Abilities, and the old ones that changed.
@@ -38,7 +38,8 @@ of those is a swap or nothing.
 
 ## Part 1: Abilities we already have
 
-Every Pokémon keeps to **two Abilities**. Curated for what matters in battle: 34 additions and 22 swaps. Nothing here is confirmed yet.
+Every Pokémon keeps to **two Abilities**. Curated for what matters in battle: 34 additions and 24 swaps.
+48 earlier stages changed with them, wherever Gen 5 gives them the same Ability.
 
 Each of a Pokémon's two Abilities is on half of the wild ones. Pokémon already caught keep theirs, but it can change when they evolve.
 
@@ -82,7 +83,7 @@ Each of a Pokémon's two Abilities is on half of the wild ones. Pokémon already
 - Donphan and Bastiodon always have Sturdy, which beats Sand Veil and Soundproof.
 - Victreebel (Gluttony), Huntail and Floatzel (Water Veil) and Meganium (Leaf Guard) would gain almost nothing.
 
-### Would need a third slot: swap (22)
+### Would need a third slot: swap (24)
 
 | Pokémon | Loses | Gains | Why |
 |---|---|---|---|
@@ -102,17 +103,18 @@ Each of a Pokémon's two Abilities is on half of the wild ones. Pokémon already
 | Togekiss | Hustle | Super Luck | Hustle does nothing for a special attacker |
 | Rapidash | Run Away | Flame Body | Can burn on contact |
 | Hitmonchan | Keen Eye | Inner Focus | Can't flinch |
-| Kangaskhan | Early Bird | Inner Focus | Can't flinch |
 | Lickilicky | Oblivious | Cloud Nine | Turns off weather |
 | Ambipom | Pickup | Skill Link | Fury Swipes always hits five times |
 | Ledian | Early Bird | Iron Fist | Stronger Mach Punch and Comet Punch |
-| Camerupt | Magma Armor | Anger Point | A critical hit maxes its Attack |
-| Wailord | Oblivious | Pressure | Foes run out of PP faster |
+| Dewgong | Hydration | Ice Body | Heals in hail |
+| Lapras | Shell Armor | Hydration | Heals status problems in the rain |
+| Delibird | Hustle | Insomnia | Same effect as its Vital Spirit: it can't fall asleep |
+| Cacturne | Sand Veil | Water Absorb | Heals from Water moves. Goes in slot 1, so trainers' Cacturne get it |
+| Relicanth | Swift Swim | Sturdy | Survives a knockout hit at full HP |
 
-Ledian, Quagsire and Clefable were on the balance pass's "leave alone" list, and Technician for Breloom was dropped there. They are listed
-because this patch is a new decision.
+Ledian, Quagsire and Clefable had been left alone in the balance pass, and Technician for Breloom was dropped there. You approved all four here.
 
-### Would need a third slot: no change (32)
+### Would need a third slot: no change (30)
 
 | Pokémon | Keeps | Doesn't get |
 |---|---|---|
@@ -122,14 +124,11 @@ because this patch is a new decision.
 | Machamp | No Guard, Guts | Steadfast |
 | Golem | Sturdy, Rock Head | Sand Veil |
 | Dodrio | Reckless, Early Bird | Tangled Feet |
-| Dewgong | Thick Fat, Hydration | Ice Body |
 | Hypno | Insomnia, Bad Dreams | Inner Focus |
 | Marowak | Rock Head, Lightning Rod | Battle Armor |
-| Lapras | Water Absorb, Shell Armor | Hydration |
 | Snorlax | Thick Fat, Immunity | Gluttony |
 | Ariados | Intimidate, Insomnia | Sniper |
 | Sunflora | Chlorophyll, Solar Power | Early Bird |
-| Delibird | Vital Spirit, Hustle | Insomnia |
 | Mantine | Water Absorb, Swift Swim | Water Veil |
 | Kingdra | Swift Swim, Sniper | Damp |
 | Hitmontop | Intimidate, Technician | Steadfast |
@@ -140,13 +139,14 @@ because this patch is a new decision.
 | Swalot | Liquid Ooze, Sticky Hold | Gluttony |
 | Torkoal | Drought, White Smoke | Shell Armor |
 | Grumpig | Thick Fat, Own Tempo | Gluttony |
-| Cacturne | Sand Veil, Technician | Water Absorb |
 | Walrein | Thick Fat, Ice Body | Oblivious |
-| Relicanth | Rock Head, Swift Swim | Sturdy |
 | Skuntank | Aftermath, Stench | Keen Eye |
 | Drapion | Battle Armor, Sniper | Keen Eye |
 | Lumineon | Storm Drain, Swift Swim | Water Veil |
 | Rhyperior | Solid Rock, Lightning Rod | Reckless |
+| Kangaskhan | Scrappy, Early Bird | Inner Focus |
+| Camerupt | Solid Rock, Magma Armor | Anger Point |
+| Wailord | Water Veil, Oblivious | Pressure |
 | Yanmega | Speed Boost, Tinted Lens | Frisk |
 
 ## Part 2: new Abilities

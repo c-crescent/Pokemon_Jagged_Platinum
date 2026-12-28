@@ -564,3 +564,5 @@ Order, Defend Order, Growth, Toxic Boost, Extreme Speed, Sturdy and the retyped 
   player miss.
 - **Froslass:** Snow Cloak/Snow Cloak → **Snow Warning**/Snow Cloak, so trainers' Froslass bring hail instead of making the
   player miss.
+- **Gen 5 Abilities:** 58 final evolutions and 48 earlier stages got Gen 5 Abilities, which replaces the Abilities noted in some entries
+  above (such as Dewgong, Breloom and Cacturne). The list and the reasons are in the [ability patch plan](ability_patch_plan.md).
