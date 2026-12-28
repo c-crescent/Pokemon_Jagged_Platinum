@@ -2331,6 +2331,7 @@ void BattleSystem_SetupNextTurn(BattleSystem *battleSys, BattleContext *battleCt
         }
     }
 
+    battleCtx->itemUsedThisTurnMask = 0;
     battleCtx->sideConditions[BATTLER_US].followMe = FALSE;
     battleCtx->sideConditions[BATTLER_THEM].followMe = FALSE;
 }
@@ -3661,7 +3662,6 @@ int BattleSystem_TriggerImmunityAbility(BattleContext *battleCtx, int attacker, 
 
     if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_FLASH_FIRE) == TRUE
         && moveType == TYPE_FIRE
-        && (battleCtx->battleMons[defender].status & MON_CONDITION_FREEZE) == FALSE
         && (battleCtx->battleStatusMask & SYSCTL_FIRST_OF_MULTI_TURN) == FALSE
         && (CURRENT_MOVE_DATA.power || battleCtx->moveCur == MOVE_WILL_O_WISP)) {
         subscript = subscript_absorb_and_boost_fire_type_moves;
@@ -3809,6 +3809,45 @@ BOOL BattleSystem_TriggerHarvest(BattleSystem *battleSys, BattleContext *battleC
 
     battleCtx->battleMons[battler].heldItem = battleCtx->recycleItem[battler];
     battleCtx->recycleItem[battler] = ITEM_NONE;
+    battleCtx->msgBattlerTemp = battler;
+    battleCtx->msgItemTemp = battleCtx->battleMons[battler].heldItem;
+    BattleMon_CopyToParty(battleSys, battleCtx, battler);
+
+    return TRUE;
+}
+
+BOOL BattleSystem_TriggerPickup(BattleSystem *battleSys, BattleContext *battleCtx, int battler)
+{
+    int side = BattleSystem_GetBattlerSide(battleSys, battler);
+    int maxBattlers = BattleSystem_GetMaxBattlers(battleSys);
+    int users[MAX_BATTLERS];
+    int numUsers = 0;
+
+    if (Battler_Ability(battleCtx, battler) != ABILITY_PICKUP
+        || battleCtx->battleMons[battler].curHP == 0
+        || battleCtx->battleMons[battler].heldItem != ITEM_NONE
+        || (battleCtx->sideConditions[side].knockedOffItemsMask & FlagIndex(battleCtx->selectedPartySlot[battler]))) {
+        return FALSE;
+    }
+
+    for (int i = 0; i < maxBattlers; i++) {
+        if (i != battler
+            && battleCtx->battleMons[i].curHP
+            && (battleCtx->itemUsedThisTurnMask & FlagIndex(i))
+            && battleCtx->recycleItem[i] != ITEM_NONE
+            && battleCtx->recycleItemOwner[i] == battleCtx->selectedPartySlot[i]) {
+            users[numUsers++] = i;
+        }
+    }
+
+    if (numUsers == 0) {
+        return FALSE;
+    }
+
+    int user = users[BattleSystem_RandNext(battleSys) % numUsers];
+
+    battleCtx->battleMons[battler].heldItem = battleCtx->recycleItem[user];
+    battleCtx->recycleItem[user] = ITEM_NONE;
     battleCtx->msgBattlerTemp = battler;
     battleCtx->msgItemTemp = battleCtx->battleMons[battler].heldItem;
     BattleMon_CopyToParty(battleSys, battleCtx, battler);
@@ -5015,7 +5054,9 @@ BOOL BattleSystem_SynchronizeStatus(BattleSystem *battleSys, BattleContext *batt
     }
 
     if (result == TRUE) {
-        if (battleCtx->battleMons[battleCtx->msgBattlerTemp].status & MON_CONDITION_ANY_POISON) {
+        if (battleCtx->battleMons[battleCtx->msgBattlerTemp].status & MON_CONDITION_TOXIC) {
+            nextSeq = subscript_badly_poison;
+        } else if (battleCtx->battleMons[battleCtx->msgBattlerTemp].status & MON_CONDITION_POISON) {
             nextSeq = subscript_poison;
         } else if (battleCtx->battleMons[battleCtx->msgBattlerTemp].status & MON_CONDITION_BURN) {
             nextSeq = subscript_burn;
@@ -7341,13 +7382,14 @@ int BattleSystem_CalcMoveDamage(BattleSystem *battleSys,
         defenseStat = defenseStat * 150 / 100;
     }
 
-    if (attackerParams.ability == ABILITY_PLUS
-        && BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS_OUR_SIDE, attacker, ABILITY_MINUS)) {
-        spAttackStat = spAttackStat * 2;
-    }
-    if (attackerParams.ability == ABILITY_MINUS
-        && BattleSystem_CountAbility(battleSys, battleCtx, COUNT_ALIVE_BATTLERS_OUR_SIDE, attacker, ABILITY_PLUS)) {
-        spAttackStat = spAttackStat * 2;
+    if ((attackerParams.ability == ABILITY_PLUS || attackerParams.ability == ABILITY_MINUS)
+        && (BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_DOUBLES)) {
+        int partner = BattleSystem_GetPartner(battleSys, attacker);
+
+        if (battleCtx->battleMons[partner].curHP
+            && (Battler_Ability(battleCtx, partner) == ABILITY_PLUS || Battler_Ability(battleCtx, partner) == ABILITY_MINUS)) {
+            spAttackStat = spAttackStat * 2;
+        }
     }
 
     if (moveType == TYPE_ELECTRIC
@@ -8164,7 +8206,7 @@ static BOOL MoveIsOnDamagingTurn(BattleContext *battleCtx, int move)
     case BATTLE_EFFECT_DIVE:
     case BATTLE_EFFECT_DIG:
     case BATTLE_EFFECT_BOUNCE:
-    case BATTLE_EFFECT_FLINCH_BURN_HIT: // BUG: Fire Fang Always Bypasses Wonder Guard (see docs/bugs_and_glitches.md)
+    case BATTLE_EFFECT_SHADOW_FORCE:
         return battleCtx->battleStatusMask & SYSCTL_LAST_OF_MULTI_TURN;
         break;
     }

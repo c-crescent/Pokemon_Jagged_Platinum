@@ -5131,9 +5131,7 @@ static BOOL BtlCmd_TrySpite(BattleSystem *battleSys, BattleContext *battleCtx)
  * @brief Try to clear the status of each party Pokemon.
  *
  * This command does not fail in the traditional sense; failure always occurs
- * silently, and will only occur for individual party Pokemon. CompareVarToValue the move using
- * this effect is Heal Bell, then it will fail for any party Pokemon with the
- * ability Soundproof.
+ * silently. As in Gen 5, Heal Bell also cures Pokemon with Soundproof.
  *
  * @param battleSys
  * @param battleCtx
@@ -5145,45 +5143,18 @@ static BOOL BtlCmd_TryPartyStatusRefresh(BattleSystem *battleSys, BattleContext 
     BattleScript_Iter(battleCtx, 1);
 
     battleCtx->calcTemp = 0;
-    if (battleCtx->moveCur == MOVE_HEAL_BELL) {
-        battleCtx->msgMoveTemp = battleCtx->moveCur;
+    ATTACKING_MON.status = MON_CONDITION_NONE;
+    ATTACKING_MON.statusVolatile &= ~VOLATILE_CONDITION_NIGHTMARE;
 
-        if (Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_SOUNDPROOF) {
-            ATTACKING_MON.status = MON_CONDITION_NONE;
-            ATTACKING_MON.statusVolatile &= ~VOLATILE_CONDITION_NIGHTMARE;
-        } else {
-            battleCtx->calcTemp |= (SOUNDPROOF_SLOT_1 | NO_PARTNER_SLOT_1);
-        }
+    if (battleType & BATTLE_TYPE_DOUBLES) {
+        int partner = BattleScript_Battler(battleSys, battleCtx, BTLSCR_ATTACKER_PARTNER);
 
-        if (battleType & BATTLE_TYPE_DOUBLES) {
-            int partner = BattleScript_Battler(battleSys, battleCtx, BTLSCR_ATTACKER_PARTNER);
-
-            if ((battleCtx->battlersSwitchingMask & FlagIndex(partner)) == FALSE) {
-                if (Battler_IgnorableAbility(battleCtx, battleCtx->attacker, partner, ABILITY_SOUNDPROOF) == FALSE) {
-                    battleCtx->battleMons[partner].status = MON_CONDITION_NONE;
-                    battleCtx->battleMons[partner].statusVolatile &= ~VOLATILE_CONDITION_NIGHTMARE;
-                } else {
-                    battleCtx->msgBattlerTemp = partner;
-                    battleCtx->calcTemp |= (SOUNDPROOF_SLOT_2 | NO_PARTNER_SLOT_2);
-                }
-            }
-        } else {
-            battleCtx->calcTemp |= NO_PARTNER_SLOT_2;
+        if ((battleCtx->battlersSwitchingMask & FlagIndex(partner)) == FALSE) {
+            battleCtx->battleMons[partner].status = MON_CONDITION_NONE;
+            battleCtx->battleMons[partner].statusVolatile &= ~VOLATILE_CONDITION_NIGHTMARE;
         }
     } else {
-        ATTACKING_MON.status = MON_CONDITION_NONE;
-        ATTACKING_MON.statusVolatile &= ~VOLATILE_CONDITION_NIGHTMARE;
-
-        if (battleType & BATTLE_TYPE_DOUBLES) {
-            int partner = BattleScript_Battler(battleSys, battleCtx, BTLSCR_ATTACKER_PARTNER);
-
-            if ((battleCtx->battlersSwitchingMask & FlagIndex(partner)) == FALSE) {
-                battleCtx->battleMons[partner].status = MON_CONDITION_NONE;
-                battleCtx->battleMons[partner].statusVolatile &= ~VOLATILE_CONDITION_NIGHTMARE;
-            }
-        } else {
-            battleCtx->calcTemp |= NO_PARTNER_SLOT_2;
-        }
+        battleCtx->calcTemp |= NO_PARTNER_SLOT_2;
     }
 
     BattleController_EmitRefreshPartyStatus(battleSys, battleCtx, battleCtx->attacker, battleCtx->moveCur);
@@ -9085,6 +9056,12 @@ static BOOL BtlCmd_RemoveItem(BattleSystem *battleSys, BattleContext *battleCtx)
     int battler = BattleScript_Battler(battleSys, battleCtx, inBattler);
     battleCtx->recycleItem[battler] = battleCtx->battleMons[battler].heldItem;
     battleCtx->recycleItemOwner[battler] = battleCtx->selectedPartySlot[battler];
+
+    // A Berry eaten by a foe with Pluck or Bug Bite was not used by its holder.
+    if (inBattler != BTLSCR_DEFENDER || CURRENT_MOVE_DATA.effect != BATTLE_EFFECT_EAT_BERRY) {
+        battleCtx->itemUsedThisTurnMask |= FlagIndex(battler);
+    }
+
     battleCtx->battleMons[battler].heldItem = ITEM_NONE;
 
     BattleMon_CopyToParty(battleSys, battleCtx, battler);

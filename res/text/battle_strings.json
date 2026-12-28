@@ -8646,6 +8646,62 @@
         "Your team is too nervous\n",
         "to eat Berries!"
       ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_AllyAlly",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "badly poisoned\f",
+        "{STRVAR_1 1, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_AllyWild",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "badly poisoned\f",
+        "the wild {STRVAR_1 1, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_AllyFoe",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "badly poisoned\f",
+        "the foe’s {STRVAR_1 1, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_WildAlly",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 5, 1, 0} badly poisoned\f",
+        "{STRVAR_1 1, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_WildWild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 5, 1, 0} badly poisoned\f",
+        "the wild {STRVAR_1 1, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_FoeAlly",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 5, 1, 0} badly poisoned\f",
+        "{STRVAR_1 1, 2, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityBadlyPoisonedPokemon_FoeFoe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 5, 1, 0} badly poisoned\f",
+        "the foe’s {STRVAR_1 1, 2, 0}!"
+      ]
     }
   ]
 }

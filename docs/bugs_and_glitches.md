@@ -97,6 +97,8 @@ or Uproar is in effect.
 
 ### Fire Fang Always Bypasses Wonder Guard
 
+*Fixed in Pokémon Jagged Platinum.*
+
 The routine `MoveIsOnDamagingTurn` in `src/battle/battle_lib.c` is used only
 by checks related to the ability Wonder Guard. The purpose of this routine
 in isolation is to determine if a two-stage move is on its damaging turn;

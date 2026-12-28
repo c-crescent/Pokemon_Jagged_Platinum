@@ -310,4 +310,5 @@ subscript_files = files(
     'subscript_healer.s',
     'subscript_unnerve.s',
     'subscript_imposter.s',
+    'subscript_pickup.s',
 )

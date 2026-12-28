@@ -1790,6 +1790,9 @@ static void BattleControllerPlayer_CheckMonConditions(BattleSystem *battleSys, B
             if (BattleSystem_TriggerHarvest(battleSys, battleCtx, battler) == TRUE) {
                 PrepareSubroutineSequence(battleCtx, subscript_harvest);
                 state = STATE_BREAK_OUT;
+            } else if (BattleSystem_TriggerPickup(battleSys, battleCtx, battler) == TRUE) {
+                PrepareSubroutineSequence(battleCtx, subscript_pickup);
+                state = STATE_BREAK_OUT;
             }
 
             battleCtx->monConditionCheckState++;

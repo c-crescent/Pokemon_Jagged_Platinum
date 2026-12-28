@@ -569,5 +569,6 @@ Order, Defend Order, Growth, Toxic Boost, Extreme Speed, Sturdy and the retyped 
   above (such as Dewgong, Breloom and Cacturne). The list and the reasons are in the [ability patch plan](ability_patch_plan.md).
 - **New Abilities:** 26 were added, 25 from Gen 5 plus Competitive. They replace the Abilities noted in some entries above (such as Froslass,
   Garchomp and Ditto). Who gets them, and how they work here, is in the same plan.
+- **Older Abilities:** Plus, Minus, Synchronize, Pickup, Flash Fire, Soundproof and Wonder Guard now follow Gen 5.
 - **Memory:** the game has about 10 KB of main memory left before it no longer starts. Battle code counts towards it, so check this after
   adding much more.

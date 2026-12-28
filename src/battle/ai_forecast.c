@@ -540,7 +540,6 @@ static BOOL AbilityBlocksAttack(BattleContext *battleCtx, u16 move, int moveType
 
     case ABILITY_FLASH_FIRE:
         return moveType == TYPE_FIRE
-            && (battleCtx->battleMons[defender].status & MON_CONDITION_FREEZE) == FALSE
             && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_FLASH_FIRE);
 
     case ABILITY_DAMP:

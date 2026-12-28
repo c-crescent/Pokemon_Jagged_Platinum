@@ -400,15 +400,15 @@
     {
       "id": "pl_msg_00000612_00057",
       "en_US": [
-        "Doubles Sp. Atk if another\n",
-        "Pokémon has Minus."
+        "Doubles Sp. Atk if an ally\n",
+        "has Plus or Minus."
       ]
     },
     {
       "id": "pl_msg_00000612_00058",
       "en_US": [
-        "Doubles Sp. Atk if another\n",
-        "Pokémon has Plus."
+        "Doubles Sp. Atk if an ally\n",
+        "has Plus or Minus."
       ]
     },
     {

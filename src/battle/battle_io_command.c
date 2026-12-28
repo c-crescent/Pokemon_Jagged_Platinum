@@ -635,22 +635,14 @@ static void BtlIOCmd_RefreshPartyStatus(BattleSystem *battleSys, BattlerData *ba
 {
     RefreshPartyStatusMessage *message = (RefreshPartyStatusMessage *)&battlerData->data[0];
     Pokemon *mon;
-    int i, partyCount, ability;
+    int i, partyCount;
     u32 clearedStatus = 0;
     partyCount = BattleSystem_GetPartyCount(battleSys, battlerData->battler);
 
     for (i = 0; i < partyCount; i++) {
         mon = BattleSystem_GetPartyPokemon(battleSys, battlerData->battler, i);
 
-        if (message->ability == ABILITY_MOLD_BREAKER) {
-            ability = ABILITY_NONE;
-        } else {
-            ability = Pokemon_GetValue(mon, MON_DATA_ABILITY, NULL);
-        }
-
-        if (message->move != MOVE_HEAL_BELL || (message->move == MOVE_HEAL_BELL && ability != ABILITY_SOUNDPROOF)) {
-            Pokemon_SetValue(mon, MON_DATA_STATUS, (u8 *)&clearedStatus);
-        }
+        Pokemon_SetValue(mon, MON_DATA_STATUS, (u8 *)&clearedStatus);
     }
 
     BattleController_EmitClearCommand(battleSys, battlerData->battler, message->command);

@@ -43,3 +43,10 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
 - Eight Pokémon have an Ability from their Mega form: Swampert (Swift Swim), Ampharos (Mold Breaker), Beedrill and Lucario (Adaptability), Houndoom (Solar Power), Mewtwo (Insomnia), Gallade (Inner Focus) and Manectric (Intimidate).
 - Trainers' Garchomp (Sand Force), Banette and Shuppet (Cursed Body), Sableye (Magic Bounce), Slowpoke, Slowbro and Slowking (Own Tempo), and Lucario and Riolu (Inner Focus) changed too.
 - Magic Coat sends back 16 more moves, as in Gen 5: Spikes, Toxic Spikes, Stealth Rock, Roar, Whirlwind, Taunt, Torment, Disable, Encore, Embargo, Heal Block, Defog, Spite, Foresight, Odor Sleuth and Miracle Eye.
+- Six older Abilities work as in Gen 5:
+  - **Plus and Minus** also work with an ally that has the same one.
+  - **Synchronize** passes on bad poison as bad poison.
+  - **Pickup** also picks up an item another Pokémon used up that turn, if it holds none.
+  - **Flash Fire** works while frozen.
+  - **Soundproof** no longer blocks the team's Heal Bell.
+  - **Wonder Guard** blocks Fire Fang.

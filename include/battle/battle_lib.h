@@ -1573,6 +1573,13 @@ BOOL Battler_IsUnnerved(BattleContext *battleCtx, int battler);
 BOOL BattleSystem_TriggerHarvest(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
 
 /**
+ * @brief Let a battler with Pickup and no item take an item that another battler used up this turn.
+ *
+ * @return TRUE if an item was picked up and must be announced.
+ */
+BOOL BattleSystem_TriggerPickup(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
+
+/**
  * @brief Heal a battler with Regenerator that is about to leave the field by a third of its HP.
  */
 void BattleSystem_TriggerRegenerator(BattleSystem *battleSys, BattleContext *battleCtx, int battler);

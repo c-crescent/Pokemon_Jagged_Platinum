@@ -1,6 +1,6 @@
 # Ability patch: plan for 0.11
 
-**Status:** Parts 1 and 2 are built. Part 3 still needs its own plan and your OK.
+**Status:** All three parts are built.
 
 **Goal:** bring Abilities up to Generation 5, plus Competitive from Gen 6, and use later games to decide who gets them. That covers which Pokémon have which Ability, the
 new Abilities, and the old ones that changed.
@@ -348,18 +348,20 @@ Each group is built, given its descriptions and trainer AI checks, and tested in
 
 ## Part 3: old Abilities that changed in Gen 5
 
-Sturdy, Stench, Lightning Rod and Storm Drain already match. These still work as in Gen 4:
+Sturdy, Stench, Lightning Rod and Storm Drain already matched. These six were built and now work as in Gen 5:
 
-| Ability | Now | In Gen 5 |
+| Ability | Before | Now |
 |---|---|---|
 | Plus, Minus | Need the other one as a partner | Also work with a partner that has the same one |
 | Synchronize | Bad poison is passed on as normal poison | Passed on as bad poison |
-| Pickup | Finds items after battle | Also picks up an item used in battle that turn |
+| Pickup | Finds items after battle | Also picks up an item another Pokémon used up that turn, if it holds none. Items knocked off or eaten by Pluck or Bug Bite don't count |
 | Flash Fire | Doesn't work while frozen | Always works |
 | Soundproof | Blocks a partner's Heal Bell | Lets Heal Bell through |
-| Wonder Guard | Fire Fang gets through by mistake | Fire Fang is blocked like any other move |
+| Wonder Guard | Fire Fang gets through by mistake | Fire Fang is blocked like any other move, and Shadow Force can always start its first turn |
 
 **Not worth matching:** Simple works out almost the same. Leaf Guard, Anger Point and Magic Guard only got slightly weaker.
+
+**Later:** a trainer rebalance in the next minor version gives trainers' Pokémon some of the new Abilities.
 
 **Different on purpose, and staying:** Normalize, Color Change, Plus and Minus (double instead of 1.5x), Toxic Boost (double instead of 1.5x) and
 Flower Gift.

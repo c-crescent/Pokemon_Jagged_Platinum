@@ -325,6 +325,7 @@ struct BattleContext {
     u8 permanentEffectAnnounced;
 
     u8 recycleItemOwner[MAX_BATTLERS]; // party slot of the Pokemon that used up recycleItem
+    u8 itemUsedThisTurnMask; // battlers that used up their item this turn, for Pickup
 };
 
 #endif // POKEPLATINUM_BATTLE_BATTLE_CONTEXT_H
