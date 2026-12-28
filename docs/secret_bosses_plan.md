@@ -90,8 +90,8 @@ Trick Room.
 | Deoxys (Defense) | Pressure | Leftovers | Spikes, Recover, Toxic, Taunt | Relaxed | 27 |
 | Bronzong | Levitate | Occa Berry | Stealth Rock, Gyro Ball, Explosion, Earthquake | Brave | 29 |
 | Groudon | Drought | Leftovers | Swords Dance, Fire Punch, Earthquake, Stone Edge | Brave | 30 |
-| Cresselia | Levitate | Leftovers | Ice Beam, Moonlight, Thunder Wave, Lunar Dance | Relaxed | 29 |
-| Wobbuffet | Shadow Tag | Custap Berry | Encore, Counter, Mirror Coat, Destiny Bond | Sassy | 29 |
+| Cresselia | Levitate | Leftovers | Ice Beam, Moonlight, Toxic, Light Screen | Relaxed | 29 |
+| Metagross | Clear Body | Shuca Berry | Meteor Mash, Explosion, Ice Punch, Earthquake | Brave | 29 |
 | Mawile | Huge Power | Life Orb | Swords Dance, Iron Head, Sucker Punch, Brick Break | Brave | 28 |
 
 ## What a team can have
@@ -121,6 +121,4 @@ Trick Room.
 
 ## Still open
 
-- **Cresselia's Lunar Dance and Thunder Wave:** the AI scores Lunar Dance so low that it never uses it. Thunder Wave lowers Speed, which helps
-  the player move first in Trick Room.
 - **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.
