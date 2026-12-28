@@ -1555,4 +1555,41 @@ int BattleAI_SwitchedSlot(BattleSystem *battleSys, int battler);
  */
 int Move_CalcVariableType(BattleSystem *battleSys, BattleContext *battleCtx, Pokemon *mon, int move);
 
+/**
+ * @brief Get the priority of a battler's move, including Prankster.
+ */
+int Battler_MovePriority(BattleContext *battleCtx, int battler, int move);
+
+/**
+ * @brief Check if a foe with Unnerve stops the battler from eating Berries.
+ */
+BOOL Battler_IsUnnerved(BattleContext *battleCtx, int battler);
+
+/**
+ * @brief Give a battler with Harvest its eaten Berry back: always in sun, half of the time otherwise.
+ *
+ * @return TRUE if the Berry was restored and must be announced.
+ */
+BOOL BattleSystem_TriggerHarvest(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
+
+/**
+ * @brief Heal a battler with Regenerator that is about to leave the field by a third of its HP.
+ */
+void BattleSystem_TriggerRegenerator(BattleSystem *battleSys, BattleContext *battleCtx, int battler);
+
+/**
+ * @brief Check if a battler's side has no Pokemon left that can fight.
+ */
+BOOL BattleSystem_IsSideDefeated(BattleSystem *battleSys, int battler);
+
+/**
+ * @brief Check if the attacker's Poison Touch poisons the defender, and prepare the effect.
+ */
+BOOL BattleSystem_TriggerPoisonTouch(BattleSystem *battleSys, BattleContext *battleCtx);
+
+/**
+ * @brief Check if the defender's Pickpocket takes the attacker's item.
+ */
+BOOL BattleSystem_TriggerPickpocket(BattleSystem *battleSys, BattleContext *battleCtx);
+
 #endif // POKEPLATINUM_BATTLE_BATTLE_LIB_H

@@ -540,6 +540,74 @@
     {
       "id": "pl_msg_00000610_00134",
       "en_US": "Light Metal"
+    },
+    {
+      "id": "pl_msg_00000610_00135",
+      "en_US": "Moxie"
+    },
+    {
+      "id": "pl_msg_00000610_00136",
+      "en_US": "Weak Armor"
+    },
+    {
+      "id": "pl_msg_00000610_00137",
+      "en_US": "Sap Sipper"
+    },
+    {
+      "id": "pl_msg_00000610_00138",
+      "en_US": "Poison Touch"
+    },
+    {
+      "id": "pl_msg_00000610_00139",
+      "en_US": "Cursed Body"
+    },
+    {
+      "id": "pl_msg_00000610_00140",
+      "en_US": "Pickpocket"
+    },
+    {
+      "id": "pl_msg_00000610_00141",
+      "en_US": "Rattled"
+    },
+    {
+      "id": "pl_msg_00000610_00142",
+      "en_US": "Defiant"
+    },
+    {
+      "id": "pl_msg_00000610_00143",
+      "en_US": "Competitive"
+    },
+    {
+      "id": "pl_msg_00000610_00144",
+      "en_US": "Contrary"
+    },
+    {
+      "id": "pl_msg_00000610_00145",
+      "en_US": "Prankster"
+    },
+    {
+      "id": "pl_msg_00000610_00146",
+      "en_US": "Magic Bounce"
+    },
+    {
+      "id": "pl_msg_00000610_00147",
+      "en_US": "Regenerator"
+    },
+    {
+      "id": "pl_msg_00000610_00148",
+      "en_US": "Harvest"
+    },
+    {
+      "id": "pl_msg_00000610_00149",
+      "en_US": "Healer"
+    },
+    {
+      "id": "pl_msg_00000610_00150",
+      "en_US": "Unnerve"
+    },
+    {
+      "id": "pl_msg_00000610_00151",
+      "en_US": "Imposter"
     }
   ]
 }

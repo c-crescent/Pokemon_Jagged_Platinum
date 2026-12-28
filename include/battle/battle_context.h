@@ -87,7 +87,8 @@ typedef struct SelfTurnFlags {
     u32 trickRoomActivated : 1;
     u32 focusItemActivated : 1;
     u32 repeatedMoveCount : 3;
-    u32 padding00_09 : 23;
+    u32 moxiePending : 1;
+    u32 padding00_0A : 22;
 
     int physicalDamageTaken;
     int physicalDamageLastAttacker;
@@ -322,6 +323,8 @@ struct BattleContext {
     u8 permanentEffect; // enum PermanentEffect, from the enemy trainer's data
     u8 permanentEffectTurns; // turns until a permanent Trick Room or Gravity that was turned off returns
     u8 permanentEffectAnnounced;
+
+    u8 recycleItemOwner[MAX_BATTLERS]; // party slot of the Pokemon that used up recycleItem
 };
 
 #endif // POKEPLATINUM_BATTLE_BATTLE_CONTEXT_H

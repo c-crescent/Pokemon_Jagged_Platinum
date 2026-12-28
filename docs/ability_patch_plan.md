@@ -1,6 +1,6 @@
 # Ability patch: plan for 0.11
 
-**Status:** Part 1 is built. Part 2 is curated and waiting for your OK. Each part gets its own plan and your OK before it is built.
+**Status:** Parts 1 and 2 are built. Part 3 still needs its own plan and your OK.
 
 **Goal:** bring Abilities up to Generation 5, plus Competitive from Gen 6, and use later games to decide who gets them. That covers which Pokémon have which Ability, the
 new Abilities, and the old ones that changed.
@@ -130,7 +130,7 @@ Each of a Pokémon's two Abilities is on half of the wild ones. Pokémon already
 
 Ledian, Quagsire and Clefable had been left alone in the balance pass, and Technician for Breloom was dropped there. You approved all four here.
 
-### Would need a third slot: no change (30)
+### Would need a third slot: no change (29)
 
 | Pokémon | Keeps | Doesn't get |
 |---|---|---|
@@ -151,7 +151,6 @@ Ledian, Quagsire and Clefable had been left alone in the balance pass, and Techn
 | Linoone | Pickup, Gluttony | Quick Feet |
 | Beautifly | Tinted Lens, Swarm | Rivalry |
 | Ludicolo | Swift Swim, Rain Dish | Own Tempo |
-| Manectric | Lightning Rod, Static | Minus |
 | Swalot | Liquid Ooze, Sticky Hold | Gluttony |
 | Torkoal | Drought, White Smoke | Shell Armor |
 | Grumpig | Thick Fat, Own Tempo | Gluttony |
@@ -165,9 +164,9 @@ Ledian, Quagsire and Clefable had been left alone in the balance pass, and Techn
 | Wailord | Water Veil, Oblivious | Pressure |
 | Yanmega | Speed Boost, Tinted Lens | Frisk |
 
-### Changes after looking at later generations (proposal)
+### Changes after looking at later generations (built)
 
-Gen 6 to 9 gave some Pokémon a better Ability that is in our pool, either on the Pokémon itself or on its Mega or regional form. These seven need
+Gen 6 to 9 gave some Pokémon a better Ability that is in our pool, either on the Pokémon itself or on its Mega or regional form. These eight need
 no new code. The ones that need a new Ability are in Part 2.
 
 | Pokémon | Now | Would become | From |
@@ -179,23 +178,23 @@ no new code. The ones that need a new Ability are in Part 2.
 | Houndoom | Flash Fire, Early Bird | Flash Fire, **Solar Power** | Mega Houndoom |
 | Mewtwo | Pressure | Pressure, **Insomnia** | Mega Mewtwo Y |
 | Gallade | Steadfast | Steadfast, **Inner Focus** | Mega Gallade |
+| Manectric | Lightning Rod, Static | Lightning Rod, **Intimidate** | Mega Manectric |
 
 **Looked at and left alone:**
 
 - Raikou, Entei and Suicune (Inner Focus) and Zapdos (Static): what they got in Part 1 is better.
-- Banette (Prankster) and Manectric (Intimidate): you turned these down in the balance pass.
-- Charizard (Drought), Venusaur (Thick Fat), Starmie (Huge Power), Clefable (Magic Bounce), Aggron (Filter), Garchomp (Sand Force), Staraptor
+- Charizard (Drought), Venusaur (Thick Fat), Starmie (Huge Power), Clefable (Magic Bounce), Aggron (Filter), Staraptor
   (Contrary), Sceptile (Lightning Rod), Alakazam (Trace), Raichu (No Guard), Heracross (Skill Link) and Gyarados (Mold Breaker): they are already
   strong with what they have, or their planned Ability fits better.
 - Forms with a different type, such as Alolan Ninetales, mostly don't fit our version.
 
 ## Part 2: new Abilities
 
-**Proposal, not confirmed.** Curated the same way as Part 1, also looking at Gen 6 to 9: build 26 of the 32 Abilities, for 29 Pokémon with a free slot and 44 swaps.
+**Built.** Curated the same way as Part 1, also looking at Gen 6 to 9: 26 of the 32 Abilities, for 29 Pokémon with a free slot and 45 swaps.
 A free slot is always filled, even when the new Ability is the weaker one. Earlier stages follow wherever they officially have the same
 Ability, and get their own where they differ, such as Rattled for Magikarp and Clamperl or Overcoat for Shelgon.
 
-### Abilities to build (26)
+### New Abilities (26)
 
 | Ability | Effect | Fills a free slot | Swap |
 |---|---|---|---|
@@ -215,10 +214,10 @@ Ability, and get their own where they differ, such as Rattled for Magikarp and C
 | Overcoat | No damage from sandstorm or hail | Forretress | Wormadam |
 | Pickpocket | Steals the item of a foe that touches it, if it has none | Weavile | Shiftry |
 | Poison Touch | 30% chance to poison on contact |  | Muk, Toxicroak |
-| Prankster | Status moves go first |  | Sableye, Volbeat, Illumise |
+| Prankster | Status moves go first |  | Sableye, Volbeat, Illumise, Banette |
 | Rattled | Speed rises when hit by Bug, Dark or Ghost |  | Dunsparce |
 | Regenerator | Heals a third of its HP when switching out | Ho-Oh | Slowbro, Slowking, Tangrowth, Corsola |
-| Sand Force | Ground, Rock and Steel moves 30% stronger in sand | Hippowdon | Gastrodon, Dugtrio, Steelix |
+| Sand Force | Ground, Rock and Steel moves 30% stronger in sand | Hippowdon | Gastrodon, Dugtrio, Steelix, Garchomp |
 | Sand Rush | Double Speed in sand |  | Sandslash |
 | Sap Sipper | Immune to Grass, which raises its Attack |  | Stantler, Girafarig |
 | Sheer Force | Moves with an added effect lose it and hit 30% harder | Feraligatr, Rampardos | Nidoking, Nidoqueen, Tauros, Kingler, Camerupt |
@@ -226,7 +225,7 @@ Ability, and get their own where they differ, such as Rattled for Magikarp and C
 | Unnerve | Foes can't eat Berries | Tyranitar, Masquerain |  |
 | Weak Armor | Physical hits lower Defense and raise Speed |  | Omastar, Kabutops |
 
-### Swaps (44)
+### Swaps (45)
 
 | Pokémon | Loses | Gains | Why |
 |---|---|---|---|
@@ -267,16 +266,27 @@ Ability, and get their own where they differ, such as Rattled for Magikarp and C
 | Toxicroak | Anticipation | Poison Touch | Poisons with its own contact moves |
 | Shiftry | Early Bird | Pickpocket | Steals an item after using its own |
 | Tropius | Solar Power | Harvest | Keeps regrowing its Berry in sun |
-| Banette | Frisk | Cursed Body | Can disable the move that hits it |
+| Banette | Insomnia, Frisk | Cursed Body, Prankster | Disables moves that hit it, or its status moves go first (Mega Banette) |
+| Garchomp | Sand Veil | Sand Force | Stronger in sand instead of harder to hit (Mega Garchomp) |
 | Froslass | Snow Cloak | Cursed Body | Can disable the move that hits it |
 | Spinda | Own Tempo | Contrary | Superpower and Psycho Boost raise its stats instead |
 | Gardevoir | Synchronize | Telepathy | For double battles: its partner can use Earthquake or Discharge |
-| Ditto | Limber | Imposter | Transforms at once, without spending a turn |
+| Ditto | Shadow Tag | Imposter | Transforms at once, without spending a turn |
 | Wormadam | Anticipation | Overcoat | No sandstorm or hail damage |
 | Dunsparce | Run Away | Rattled | Slow, so the Speed helps |
 
-**Slots:** new Abilities go in slot 2, so trainers don't get them. Slowbro and Slowking move their other Ability to slot 1. Ditto's
-Imposter and Sableye's Magic Bounce go in slot 1, so the few trainers with them would get those.
+**Slots:** new Abilities go in slot 2, so trainers don't get them. The exceptions, where trainers' Pokémon change too: Garchomp (Sand Force),
+Banette and Shuppet (Cursed Body), Sableye (Magic Bounce), the Slowpoke line (Own Tempo), and Lucario and Riolu (Inner Focus).
+
+**How they work here:**
+
+- Everything follows the Gen 5 rules, with Weak Armor raising Speed by one stage and Prankster working on Dark types.
+- Sheer Force doesn't stop the flinch from King's Rock, only the move's own effect. Boosted moves take no Life Orb recoil; all others still do.
+- Pickpocket follows the rule for Thief: a trainer's or wild Pokémon can't steal your item, except in the Battle Frontier.
+- A move that hits both foes, such as Growl, is sent back at its user only, like Magic Coat here.
+- 16 moves that Gen 5 made reflectable are reflectable now, by Magic Bounce and Magic Coat: Spikes, Toxic Spikes, Stealth Rock, Roar, Whirlwind,
+  Taunt, Torment, Disable, Encore, Embargo, Heal Block, Defog, Spite, Foresight, Odor Sleuth and Miracle Eye.
+- Trainers don't know your Pokémon's Ability until it shows. After that they stop using moves it absorbs, sends back or profits from.
 
 ### No change (32)
 
@@ -315,7 +325,7 @@ Imposter and Sableye's Magic Bounce go in slot 1, so the few trainers with them 
 | Venomoth | Tinted Lens, Shield Dust | Wonder Skin |
 | Delcatty | Normalize, Cute Charm | Wonder Skin |
 
-### Abilities not to build (6)
+### Abilities left out (6)
 
 - **Big Pecks:** almost never matters.
 - **Flare Boost:** only Drifblim, whose Unburden and Aftermath are better.

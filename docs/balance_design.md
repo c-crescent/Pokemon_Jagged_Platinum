@@ -567,3 +567,7 @@ Order, Defend Order, Growth, Toxic Boost, Extreme Speed, Sturdy and the retyped 
   player miss.
 - **Gen 5 Abilities:** 72 final evolutions and 79 earlier stages got Abilities from Gen 5 or later, which replaces the Abilities noted in some entries
   above (such as Dewgong, Breloom and Cacturne). The list and the reasons are in the [ability patch plan](ability_patch_plan.md).
+- **New Abilities:** 26 were added, 25 from Gen 5 plus Competitive. They replace the Abilities noted in some entries above (such as Froslass,
+  Garchomp and Ditto). Who gets them, and how they work here, is in the same plan.
+- **Memory:** the game has about 10 KB of main memory left before it no longer starts. Battle code counts towards it, so check this after
+  adding much more.

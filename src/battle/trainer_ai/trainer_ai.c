@@ -319,6 +319,7 @@ static u8 TrainerAI_MainSingles(BattleSystem *battleSys, BattleContext *battleCt
 
     AIStrategy_ScoreSafety(battleSys, battleCtx);
     AIStrategy_ScoreSetup(battleSys, battleCtx);
+    AIStrategy_ScoreAbilities(battleSys, battleCtx);
 
     if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_ESCAPE) {
         action = AI_ENEMY_ESCAPE;
@@ -407,6 +408,7 @@ static u8 TrainerAI_MainDoubles(BattleSystem *battleSys, BattleContext *battleCt
 
         AIStrategy_ScoreSafety(battleSys, battleCtx);
         AIStrategy_ScoreSetup(battleSys, battleCtx);
+        AIStrategy_ScoreAbilities(battleSys, battleCtx);
 
         if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_ESCAPE) {
             actionForBattler[battler] = AI_ENEMY_ESCAPE;
@@ -3706,6 +3708,9 @@ static BOOL AI_HasAbsorbAbilityInParty(BattleSystem *battleSys, BattleContext *b
     } else if (moveType == TYPE_ELECTRIC) {
         checkAbility = ABILITY_VOLT_ABSORB;
         checkAbility2 = ABILITY_LIGHTNING_ROD;
+    } else if (moveType == TYPE_GRASS) {
+        checkAbility = ABILITY_SAP_SIPPER;
+        checkAbility2 = ABILITY_SAP_SIPPER;
     } else {
         return ABILITY_NONE;
     }

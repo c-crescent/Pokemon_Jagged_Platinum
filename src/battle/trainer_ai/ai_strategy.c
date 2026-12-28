@@ -1195,3 +1195,93 @@ void AIStrategy_RecordChoice(BattleSystem *battleSys, BattleContext *battleCtx, 
         AI_CONTEXT.plannedKOTarget[battler] = target;
     }
 }
+
+static BOOL LowersTargetStat(int effect)
+{
+    switch (effect) {
+    case BATTLE_EFFECT_ATK_DOWN:
+    case BATTLE_EFFECT_DEF_DOWN:
+    case BATTLE_EFFECT_SPEED_DOWN:
+    case BATTLE_EFFECT_SP_ATK_DOWN:
+    case BATTLE_EFFECT_SP_DEF_DOWN:
+    case BATTLE_EFFECT_ACC_DOWN:
+    case BATTLE_EFFECT_EVA_DOWN:
+    case BATTLE_EFFECT_ATK_DOWN_2:
+    case BATTLE_EFFECT_DEF_DOWN_2:
+    case BATTLE_EFFECT_SPEED_DOWN_2:
+    case BATTLE_EFFECT_SP_ATK_DOWN_2:
+    case BATTLE_EFFECT_SP_DEF_DOWN_2:
+    case BATTLE_EFFECT_ACC_DOWN_2:
+    case BATTLE_EFFECT_EVA_DOWN_2:
+    case BATTLE_EFFECT_ATK_DEF_DOWN:
+        return TRUE;
+
+    default:
+        return FALSE;
+    }
+}
+
+static BOOL AbilityFoilsStatusMove(BattleContext *battleCtx, u16 move, int defender)
+{
+    if (battleCtx->battleMons[defender].curHP == 0) {
+        return FALSE;
+    }
+
+    switch (Battler_Ability(battleCtx, defender)) {
+    case ABILITY_SAP_SIPPER:
+        return MOVE_DATA(move).type == TYPE_GRASS && MOVE_DATA(move).range != RANGE_OPPONENT_SIDE;
+
+    case ABILITY_MAGIC_BOUNCE:
+        return (MOVE_DATA(move).flags & MOVE_FLAG_CAN_MAGIC_COAT) != 0;
+
+    case ABILITY_CONTRARY:
+    case ABILITY_DEFIANT:
+    case ABILITY_COMPETITIVE:
+        return LowersTargetStat(MOVE_DATA(move).effect);
+
+    default:
+        return FALSE;
+    }
+}
+
+void AIStrategy_ScoreAbilities(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    int attacker = AI_CONTEXT.attacker;
+    int defender = AI_CONTEXT.defender;
+
+    if ((attacker & 1) == (defender & 1) || Battler_Ability(battleCtx, attacker) == ABILITY_MOLD_BREAKER) {
+        return;
+    }
+
+    for (int i = 0; i < LEARNED_MOVES_MAX; i++) {
+        u16 move = battleCtx->battleMons[attacker].moves[i];
+
+        if (move == MOVE_NONE || MOVE_DATA(move).class != CLASS_STATUS || AI_CONTEXT.moveScore[i] <= 1) {
+            continue;
+        }
+
+        BOOL foiled;
+
+        switch (MOVE_DATA(move).range) {
+        case RANGE_SINGLE_TARGET:
+        case RANGE_ADJACENT_OPPONENTS:
+        case RANGE_ALL_ADJACENT:
+            foiled = AbilityFoilsStatusMove(battleCtx, move, defender);
+            break;
+
+        case RANGE_OPPONENT_SIDE:
+            foiled = AbilityFoilsStatusMove(battleCtx, move, defender)
+                || ((BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_DOUBLES)
+                    && AbilityFoilsStatusMove(battleCtx, move, BattleSystem_GetPartner(battleSys, defender)));
+            break;
+
+        default:
+            foiled = FALSE;
+            break;
+        }
+
+        if (foiled) {
+            AI_CONTEXT.moveScore[i] = 1;
+        }
+    }
+}

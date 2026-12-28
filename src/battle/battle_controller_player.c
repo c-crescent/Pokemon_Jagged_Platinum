@@ -5,6 +5,7 @@
 #include <string.h>
 
 #include "constants/battle.h"
+#include "constants/battle/battle_script.h"
 #include "constants/game_options.h"
 #include "constants/heap.h"
 #include "constants/items.h"
@@ -1368,6 +1369,7 @@ enum MonCondCheckState {
     MON_COND_CHECK_STATE_HEAL_BLOCK,
     MON_COND_CHECK_STATE_EMBARGO,
     MON_COND_CHECK_STATE_YAWN,
+    MON_COND_CHECK_STATE_HARVEST,
     MON_COND_CHECK_STATE_ITEM_CONDITION,
     MON_COND_CHECK_STATE_ITEM_DETRIMENTAL_EFFECT,
 
@@ -1779,6 +1781,15 @@ static void BattleControllerPlayer_CheckMonConditions(BattleSystem *battleSys, B
                     PrepareSubroutineSequence(battleCtx, subscript_fall_asleep);
                     state = STATE_BREAK_OUT;
                 }
+            }
+
+            battleCtx->monConditionCheckState++;
+            break;
+
+        case MON_COND_CHECK_STATE_HARVEST:
+            if (BattleSystem_TriggerHarvest(battleSys, battleCtx, battler) == TRUE) {
+                PrepareSubroutineSequence(battleCtx, subscript_harvest);
+                state = STATE_BREAK_OUT;
             }
 
             battleCtx->monConditionCheckState++;
@@ -3161,6 +3172,50 @@ static int BattleControllerPlayer_CheckMoveHitOverrides(BattleSystem *battleSys,
  * @return TRUE if the move should be stolen and its targets updated, FALSE
  * otherwise.
  */
+/**
+ * @brief Find the battler whose Magic Bounce sends the current move back.
+ *
+ * @return The battler, or BATTLER_NONE.
+ */
+static int BattleControllerPlayer_FindMagicBounce(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    int defender = battleCtx->defender;
+
+    // A move only bounces once.
+    if ((CURRENT_MOVE_DATA.flags & MOVE_FLAG_CAN_MAGIC_COAT) == FALSE
+        || (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS)
+        || (battleCtx->battleStatusMask2 & SYSCTL_MAGIC_COAT_REFLECTED)
+        || defender == battleCtx->attacker) {
+        return BATTLER_NONE;
+    }
+
+    if (CURRENT_MOVE_DATA.range == RANGE_OPPONENT_SIDE) {
+        // Entry hazards are sent back by either of the two foes.
+        if (Battler_IgnorableAbility(battleCtx, battleCtx->attacker, defender, ABILITY_MAGIC_BOUNCE) == TRUE) {
+            return defender;
+        }
+
+        if (BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_DOUBLES) {
+            defender = BattleSystem_GetPartner(battleSys, defender);
+
+            if (battleCtx->battleMons[defender].curHP
+                && Battler_IgnorableAbility(battleCtx, battleCtx->attacker, defender, ABILITY_MAGIC_BOUNCE) == TRUE) {
+                return defender;
+            }
+        }
+
+        return BATTLER_NONE;
+    }
+
+    if ((DEFENDER_TURN_FLAGS.protecting && (CURRENT_MOVE_DATA.flags & MOVE_FLAG_CAN_PROTECT))
+        || (DEFENDING_MON.moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE)
+        || Battler_IgnorableAbility(battleCtx, battleCtx->attacker, defender, ABILITY_MAGIC_BOUNCE) == FALSE) {
+        return BATTLER_NONE;
+    }
+
+    return defender;
+}
+
 static BOOL BattleControllerPlayer_MoveStolen(BattleSystem *battleSys, BattleContext *battleCtx)
 {
     int i, battler; // must declare up here to match
@@ -3170,10 +3225,17 @@ static BOOL BattleControllerPlayer_MoveStolen(BattleSystem *battleSys, BattleCon
         return FALSE;
     }
 
-    if ((battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
+    BOOL magicCoat = (battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE
         && DEFENDER_TURN_FLAGS.magicCoat
-        && (CURRENT_MOVE_DATA.flags & MOVE_FLAG_CAN_MAGIC_COAT)) {
-        DEFENDER_TURN_FLAGS.magicCoat = FALSE;
+        && (CURRENT_MOVE_DATA.flags & MOVE_FLAG_CAN_MAGIC_COAT);
+    int bouncer = magicCoat ? BATTLER_NONE : BattleControllerPlayer_FindMagicBounce(battleSys, battleCtx);
+
+    if (magicCoat || bouncer != BATTLER_NONE) {
+        if (magicCoat) {
+            DEFENDER_TURN_FLAGS.magicCoat = FALSE;
+        } else {
+            battleCtx->defender = bouncer;
+        }
 
         battleCtx->moveProtect[battleCtx->attacker] = FALSE;
         battleCtx->movePrevByBattler[battleCtx->attacker] = battleCtx->moveTemp;
@@ -3181,7 +3243,12 @@ static BOOL BattleControllerPlayer_MoveStolen(BattleSystem *battleSys, BattleCon
 
         battleCtx->battleStatusMask |= SYSCTL_REUSE_LAST_MOVE;
 
-        LOAD_SUBSEQ(subscript_magic_coat);
+        if (magicCoat) {
+            LOAD_SUBSEQ(subscript_magic_coat);
+        } else {
+            LOAD_SUBSEQ(subscript_magic_bounce);
+        }
+
         battleCtx->commandNext = battleCtx->command;
         battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
 
@@ -3569,6 +3636,7 @@ enum AfterMoveMessageState {
     ONE_HIT_FORM_CHANGE,
     ONE_HIT_RAGE,
     ONE_HIT_TRIGGER_ABILITY,
+    ONE_HIT_POISON_TOUCH,
     ONE_HIT_EXTRA_FLINCH,
 
     MULTI_HIT_CRITICAL = 0,
@@ -3576,6 +3644,7 @@ enum AfterMoveMessageState {
     MULTI_HIT_FORM_CHANGE,
     MULTI_HIT_RAGE,
     MULTI_HIT_TRIGGER_ABILITY,
+    MULTI_HIT_POISON_TOUCH,
     MULTI_HIT_STATUS,
     MULTI_HIT_EXTRA_FLINCH,
 };
@@ -3632,6 +3701,16 @@ static void BattleControllerPlayer_AfterMoveMessage(BattleSystem *battleSys, Bat
             battleCtx->afterMoveMessageState++;
             if (BattleSystem_TriggerAbilityOnHit(battleSys, battleCtx, &abilitySeq) == TRUE) {
                 LOAD_SUBSEQ(abilitySeq);
+                battleCtx->commandNext = battleCtx->command;
+                battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+
+                return;
+            }
+
+        case ONE_HIT_POISON_TOUCH:
+            battleCtx->afterMoveMessageState++;
+            if (BattleSystem_TriggerPoisonTouch(battleSys, battleCtx) == TRUE) {
+                LOAD_SUBSEQ(subscript_poison);
                 battleCtx->commandNext = battleCtx->command;
                 battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
 
@@ -3698,6 +3777,16 @@ static void BattleControllerPlayer_AfterMoveMessage(BattleSystem *battleSys, Bat
                 return;
             }
 
+        case MULTI_HIT_POISON_TOUCH:
+            battleCtx->afterMoveMessageState++;
+            if (BattleSystem_TriggerPoisonTouch(battleSys, battleCtx) == TRUE) {
+                LOAD_SUBSEQ(subscript_poison);
+                battleCtx->commandNext = battleCtx->command;
+                battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+
+                return;
+            }
+
         case MULTI_HIT_STATUS:
             battleCtx->afterMoveMessageState++;
             if (BattleControllerPlayer_FollowupMessage(battleSys, battleCtx) == TRUE) {
@@ -3747,6 +3836,7 @@ enum AfterMoveEffectState {
     AFTER_MOVE_EFFECT_ATTACKER_ITEM,
     AFTER_MOVE_EFFECT_DEFENDER_ITEM,
     AFTER_MOVE_EFFECT_TRIGGER_ITEMS_ON_HIT,
+    AFTER_MOVE_EFFECT_PICKPOCKET,
     AFTER_MOVE_EFFECT_THAW_DEFENDER,
     AFTER_MOVE_EFFECT_HELD_ITEM_STATUS,
 
@@ -3819,6 +3909,17 @@ static void BattleControllerPlayer_AfterMoveEffects(BattleSystem *battleSys, Bat
         int itemSeq;
         if (BattleSystem_TriggerHeldItemOnHit(battleSys, battleCtx, &itemSeq) == TRUE) {
             LOAD_SUBSEQ(itemSeq);
+            battleCtx->commandNext = battleCtx->command;
+            battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+
+            return;
+        }
+
+    case AFTER_MOVE_EFFECT_PICKPOCKET:
+        battleCtx->afterMoveEffectState++;
+
+        if (BattleSystem_TriggerPickpocket(battleSys, battleCtx) == TRUE) {
+            LOAD_SUBSEQ(subscript_pickpocket);
             battleCtx->commandNext = battleCtx->command;
             battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
 
@@ -3939,6 +4040,29 @@ static void BattleControllerPlayer_LoopWhileFainted(BattleSystem *battleSys, Bat
 {
     if (battleCtx->battleStatusMask & SYSCTL_MON_FAINTED) {
         BattleControllerPlayer_AnyFainted(battleCtx, BATTLE_CONTROL_LOOP_FAINTED, BATTLE_CONTROL_LOOP_FAINTED, FALSE);
+
+        // Moxie raises Attack once the message about the knockout has been shown.
+        if (battleCtx->faintedMon != battleCtx->attacker
+            && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE
+            && (battleCtx->selfTurnFlags[battleCtx->faintedMon].physicalDamageTaken
+                || battleCtx->selfTurnFlags[battleCtx->faintedMon].specialDamageTaken)) {
+            ATTACKER_SELF_TURN_FLAGS.moxiePending = TRUE;
+        }
+    } else if (ATTACKER_SELF_TURN_FLAGS.moxiePending) {
+        ATTACKER_SELF_TURN_FLAGS.moxiePending = FALSE;
+
+        if (ATTACKING_MON.curHP
+            && Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_MOXIE
+            && ATTACKING_MON.statBoosts[BATTLE_STAT_ATTACK] < MAX_STAT_STAGE
+            && BattleSystem_IsSideDefeated(battleSys, battleCtx->attacker ^ 1) == FALSE) {
+            battleCtx->sideEffectParam = MOVE_SUBSCRIPT_PTR_ATTACK_UP_1_STAGE;
+            battleCtx->sideEffectType = SIDE_EFFECT_TYPE_ABILITY;
+            battleCtx->sideEffectMon = battleCtx->attacker;
+
+            LOAD_SUBSEQ(subscript_update_stat_stage);
+            battleCtx->commandNext = BATTLE_CONTROL_LOOP_FAINTED;
+            battleCtx->command = BATTLE_CONTROL_EXEC_SCRIPT;
+        }
     } else {
         battleCtx->command = BATTLE_CONTROL_LOOP_SPREAD_MOVES;
     }
@@ -4043,6 +4167,9 @@ static void BattleControllerPlayer_UpdateMoveBuffers(BattleSystem *battleSys, Ba
             || itemEffect == HOLD_EFFECT_CHOICE_SPATK) {
             if (battleCtx->moveTemp != MOVE_STRUGGLE
                 && (battleCtx->moveTemp != MOVE_U_TURN || (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE)
+                // The attacker may have been forced out by its own move.
+                && (MOVE_DATA(battleCtx->moveTemp).effect != BATTLE_EFFECT_FORCE_SWITCH
+                    || Battler_SlotForMove(&ATTACKING_MON, battleCtx->moveTemp) != LEARNED_MOVES_MAX)
                 && (battleCtx->moveTemp != MOVE_BATON_PASS || (battleCtx->battleStatusMask2 & SYSCTL_MOVE_SUCCEEDED) == FALSE)) {
                 ATTACKING_MON.moveEffectsData.choiceLockedMove = battleCtx->moveTemp;
             }

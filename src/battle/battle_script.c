@@ -2576,6 +2576,8 @@ static BOOL BtlCmd_SwitchAndUpdateMon(BattleSystem *battleSys, BattleContext *ba
         break;
     }
 
+    BattleSystem_TriggerRegenerator(battleSys, battleCtx, battler);
+
     battleCtx->battlerStatusFlags[battler] &= ~BATTLER_STATUS_SWITCHING;
     battleCtx->battlersSwitchingMask &= FLAG_NEGATE(FlagIndex(battler));
     battleCtx->selectedPartySlot[battler] = battleCtx->switchedPartySlot[battler];
@@ -2887,6 +2889,7 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
     result = 0;
 
     battleCtx->battleStatusMask &= ~SYSCTL_FAIL_STAT_STAGE_CHANGE;
+    battleCtx->battleStatusMask2 &= ~SYSCTL_STAT_LOWERED_BY_FOE;
 
     if (battleCtx->sideEffectParam >= MOVE_SUBSCRIPT_PTR_ATTACK_DOWN_2_STAGES) {
         statOffset = battleCtx->sideEffectParam - MOVE_SUBSCRIPT_PTR_ATTACK_DOWN_2_STAGES;
@@ -2918,6 +2921,22 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
             && battleCtx->sideEffectType == SIDE_EFFECT_TYPE_DIRECT) {
             stageChange = 2;
         }
+    }
+
+    // Contrary swaps stat rises and drops. A Substitute still stops a foe's stat drop from having any effect.
+    if (battleCtx->sideEffectType == SIDE_EFFECT_TYPE_HELD_ITEM
+            ? Battler_Ability(battleCtx, battleCtx->sideEffectMon) == ABILITY_CONTRARY
+            : Battler_IgnorableAbility(battleCtx, battleCtx->attacker, battleCtx->sideEffectMon, ABILITY_CONTRARY) == TRUE) {
+        if (stageChange < 0
+            && battleCtx->attacker != battleCtx->sideEffectMon
+            && (battleCtx->sideEffectFlags & MOVE_SIDE_EFFECT_CANNOT_PREVENT) == FALSE
+            && (mon->statusVolatile & VOLATILE_CONDITION_SUBSTITUTE)) {
+            BattleScript_Iter(battleCtx, battleCtx->sideEffectType == SIDE_EFFECT_TYPE_DIRECT ? jumpBlockedBySubstitute : jumpBlocked);
+            return FALSE;
+        }
+
+        stageChange = -stageChange;
+        battleCtx->scriptTemp = stageChange > 0 ? BATTLE_ANIMATION_STAT_BOOST : BATTLE_ANIMATION_STAT_DROP;
     }
 
     if (stageChange > 0) {
@@ -2954,7 +2973,8 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
             }
         }
     } else {
-        if ((battleCtx->sideEffectFlags & MOVE_SIDE_EFFECT_CANNOT_PREVENT) == FALSE) {
+        if ((battleCtx->sideEffectFlags & MOVE_SIDE_EFFECT_CANNOT_PREVENT) == FALSE
+            && battleCtx->sideEffectType != SIDE_EFFECT_TYPE_HELD_ITEM) { // only with Contrary
             if (battleCtx->attacker != battleCtx->sideEffectMon) {
                 if (battleCtx->sideConditions[BattleSystem_GetBattlerSide(battleSys, battleCtx->sideEffectMon)].mistTurns
                     && Battler_IgnoresSideProtection(battleSys, battleCtx, battleCtx->attacker, battleCtx->sideEffectMon) == FALSE) {
@@ -3053,6 +3073,14 @@ static BOOL BtlCmd_ChangeStatStage(BattleSystem *battleSys, BattleContext *battl
 
         if (mon->statBoosts[BATTLE_STAT_ATTACK + statOffset] < MIN_STAT_STAGE) {
             mon->statBoosts[BATTLE_STAT_ATTACK + statOffset] = MIN_STAT_STAGE;
+        }
+
+        if (battleCtx->sideEffectType != SIDE_EFFECT_TYPE_HELD_ITEM
+            && BattleSystem_GetBattlerSide(battleSys, battleCtx->attacker) != BattleSystem_GetBattlerSide(battleSys, battleCtx->sideEffectMon)
+            && mon->curHP
+            && (Battler_Ability(battleCtx, battleCtx->sideEffectMon) == ABILITY_DEFIANT
+                || Battler_Ability(battleCtx, battleCtx->sideEffectMon) == ABILITY_COMPETITIVE)) {
+            battleCtx->battleStatusMask2 |= SYSCTL_STAT_LOWERED_BY_FOE;
         }
     }
 
@@ -5440,6 +5468,7 @@ static BOOL BtlCmd_Transform(BattleSystem *battleSys, BattleContext *battleCtx)
     ATTACKING_MON.friskAnnounced = FALSE;
     ATTACKING_MON.moldBreakerAnnounced = FALSE;
     ATTACKING_MON.pressureAnnounced = FALSE;
+    ATTACKING_MON.unnerveAnnounced = FALSE;
     ATTACKING_MON.moveEffectsData.truant = battleCtx->totalTurns & 1;
     ATTACKING_MON.moveEffectsData.slowStartTurnNumber = battleCtx->totalTurns + 1;
     ATTACKING_MON.slowStartAnnounced = FALSE;
@@ -8026,9 +8055,8 @@ static BOOL BtlCmd_GetItemHoldEffect(BattleSystem *battleSys, BattleContext *bat
 
     int *var = BattleScript_VarAddress(battleSys, battleCtx, dstVar);
     int battler = BattleScript_Battler(battleSys, battleCtx, inBattler);
-    u16 item = Battler_HeldItem(battleCtx, battler);
 
-    *var = BattleSystem_GetItemData(battleCtx, item, ITEM_PARAM_HOLD_EFFECT);
+    *var = Battler_HeldItemEffect(battleCtx, battler);
 
     return FALSE;
 }
@@ -9056,6 +9084,7 @@ static BOOL BtlCmd_RemoveItem(BattleSystem *battleSys, BattleContext *battleCtx)
 
     int battler = BattleScript_Battler(battleSys, battleCtx, inBattler);
     battleCtx->recycleItem[battler] = battleCtx->battleMons[battler].heldItem;
+    battleCtx->recycleItemOwner[battler] = battleCtx->selectedPartySlot[battler];
     battleCtx->battleMons[battler].heldItem = ITEM_NONE;
 
     BattleMon_CopyToParty(battleSys, battleCtx, battler);

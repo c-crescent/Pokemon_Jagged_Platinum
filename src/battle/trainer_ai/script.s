@@ -76,6 +76,7 @@ Basic_CheckForImmunity:
     IfLoadedEqualTo ABILITY_WATER_ABSORB, Basic_CheckWaterAbsorption
     IfLoadedEqualTo ABILITY_STORM_DRAIN, Basic_CheckWaterAbsorption
     IfLoadedEqualTo ABILITY_FLASH_FIRE, Basic_CheckFireAbsorption
+    IfLoadedEqualTo ABILITY_SAP_SIPPER, Basic_CheckGrassAbsorption
     IfLoadedEqualTo ABILITY_WONDER_GUARD, Basic_CheckWonderGuard
     IfLoadedEqualTo ABILITY_LEVITATE, Basic_CheckGroundAbsorption
     IfLoadedEqualTo ABILITY_DRY_SKIN, Basic_CheckWaterAbsorption
@@ -94,6 +95,11 @@ Basic_CheckWaterAbsorption:
 Basic_CheckFireAbsorption:
     LoadTypeFrom LOAD_MOVE_TYPE
     IfTempEqualTo TYPE_FIRE, ScoreMinus12
+    GoTo Basic_NoImmunityAbility
+
+Basic_CheckGrassAbsorption:
+    LoadTypeFrom LOAD_MOVE_TYPE
+    IfTempEqualTo TYPE_GRASS, ScoreMinus12
     GoTo Basic_NoImmunityAbility
 
 Basic_CheckWonderGuard:
@@ -4435,6 +4441,11 @@ Expert_ChangeUserAbility_DesirableAbilities:
     TableEntry ABILITY_SOLID_ROCK
     TableEntry ABILITY_RECKLESS
     TableEntry ABILITY_SHEER_FORCE
+    TableEntry ABILITY_MOXIE
+    TableEntry ABILITY_SAP_SIPPER
+    TableEntry ABILITY_PRANKSTER
+    TableEntry ABILITY_MAGIC_BOUNCE
+    TableEntry ABILITY_REGENERATOR
     TableEntry ABILITY_MULTISCALE
     TableEntry ABILITY_SAND_FORCE
     TableEntry ABILITY_SAND_RUSH

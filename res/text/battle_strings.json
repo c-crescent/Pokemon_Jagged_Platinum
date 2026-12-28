@@ -8560,6 +8560,92 @@
         "Gravity here never stays normal\n",
         "for long!"
       ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsMoveWasBouncedBackByMagicBounce_Ally",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 6, 1, 0}\n",
+        "was bounced back by Magic Bounce!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsMoveWasBouncedBackByMagicBounce_Wild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 6, 1, 0} was bounced back by\f",
+        "Magic Bounce!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsMoveWasBouncedBackByMagicBounce_Foe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 6, 1, 0} was bounced back by\f",
+        "Magic Bounce!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonHarvestedOneItem_Ally",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0} harvested\n",
+        "one {STRVAR_1 8, 1, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonHarvestedOneItem_Wild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0} harvested\n",
+        "one {STRVAR_1 8, 1, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonHarvestedOneItem_Foe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0} harvested\n",
+        "one {STRVAR_1 8, 1, 0}!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityCuredItsPartner_Ally",
+      "en_US": [
+        "{STRVAR_1 1, 0, 0}’s {STRVAR_1 5, 1, 0}\n",
+        "cured its partner!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityCuredItsPartner_Wild",
+      "en_US": [
+        "The wild {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 5, 1, 0} cured its partner!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_PokemonsAbilityCuredItsPartner_Foe",
+      "en_US": [
+        "The foe’s {STRVAR_1 1, 0, 0}’s\n",
+        "{STRVAR_1 5, 1, 0} cured its partner!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_TeamIsTooNervousToEatBerries_Ally",
+      "en_US": [
+        "The foe’s team is too nervous\n",
+        "to eat Berries!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_TeamIsTooNervousToEatBerries_Wild",
+      "en_US": [
+        "Your team is too nervous\n",
+        "to eat Berries!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_TeamIsTooNervousToEatBerries_Foe",
+      "en_US": [
+        "Your team is too nervous\n",
+        "to eat Berries!"
+      ]
     }
   ]
 }

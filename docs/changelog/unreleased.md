@@ -4,7 +4,7 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
 
 ## Added
 
-- New Abilities from Gen 5, for Pokémon that had a free slot or a weaker second Ability:
+- 26 new Abilities, 25 from Gen 5 and Competitive from Gen 6, for Pokémon that had a free slot or a weaker second Ability:
   - **Sheer Force** (Feraligatr, Rampardos, Nidoking, Nidoqueen, Tauros, Kingler, Camerupt, Bagon): moves with an added effect are 30% stronger but lose the effect. Those moves also take no Life Orb recoil.
   - **Multiscale** (Dragonite, Lugia): half damage at full HP.
   - **Analytic** (Starmie): moves are 30% stronger when it moves last.
@@ -14,6 +14,23 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
   - **Overcoat** (Forretress, Wormadam, Shelgon, Burmy): no damage from weather.
   - **Infiltrator** (Crobat, Spiritomb, Seviper, Ninjask, Jumpluff): ignores Reflect, Light Screen, Safeguard and Mist.
   - **Light Metal** (Metagross, Registeel): half weight.
+  - **Moxie** (Gyarados, Salamence, Pinsir, Heracross, Honchkrow, Mightyena): Attack rises after a knockout.
+  - **Regenerator** (Ho-Oh, Slowbro, Slowking, Tangrowth, Corsola): heals a third of its HP when switching out.
+  - **Magic Bounce** (Espeon, Xatu, Absol, Sableye): sends status moves back, including Stealth Rock and Spikes.
+  - **Prankster** (Sableye, Banette, Volbeat, Illumise, Murkrow, Riolu): status moves go first.
+  - **Defiant** (Primeape, Purugly, Farfetch'd): Attack rises by 2 when a foe lowers a stat.
+  - **Competitive** (Milotic, Empoleon, Wigglytuff, Articuno): Sp. Atk rises by 2 when a foe lowers a stat.
+  - **Contrary** (Spinda): stat rises and drops are swapped.
+  - **Cursed Body** (Gengar, Banette, Froslass): 30% chance to disable a move that hits it.
+  - **Weak Armor** (Omastar, Kabutops, Onix): physical hits lower Defense and raise Speed.
+  - **Sap Sipper** (Stantler, Girafarig): immune to Grass, which raises its Attack.
+  - **Poison Touch** (Muk, Toxicroak): 30% chance to poison on contact.
+  - **Pickpocket** (Weavile, Shiftry): takes the item of a foe that touches it, if it has none.
+  - **Rattled** (Dunsparce, Magikarp, Clamperl, Poochyena): Speed rises when hit by Bug, Dark or Ghost.
+  - **Harvest** (Exeggutor, Tropius): 50% chance each turn to regrow its Berry, always in sun.
+  - **Unnerve** (Tyranitar, Masquerain): foes can't eat Berries.
+  - **Healer** (Bellossom): 30% chance each turn to cure its partner's status.
+  - **Imposter** (Ditto): transforms into the foe on entering.
 
 ## Updated
 
@@ -23,3 +40,6 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
   - 24 swapped a weaker Ability, such as Alakazam (Magic Guard), Gliscor (Poison Heal), Breloom and Roserade (Technician), Quagsire and Clefable (Unaware) and Dewgong (Ice Body).
   - Trainers' Pokémon keep their Abilities, except Psyduck and Golduck (Damp → Swift Swim) and Cacnea and Cacturne (Sand Veil → Water Absorb).
   - Jynx, Abomasnow, Furret, Zangoose, Donphan and Bastiodon now have a second Ability, so half of the wild ones no longer bring hail or have Adaptability, Toxic Boost or Sturdy.
+- Eight Pokémon have an Ability from their Mega form: Swampert (Swift Swim), Ampharos (Mold Breaker), Beedrill and Lucario (Adaptability), Houndoom (Solar Power), Mewtwo (Insomnia), Gallade (Inner Focus) and Manectric (Intimidate).
+- Trainers' Garchomp (Sand Force), Banette and Shuppet (Cursed Body), Sableye (Magic Bounce), Slowpoke, Slowbro and Slowking (Own Tempo), and Lucario and Riolu (Inner Focus) changed too.
+- Magic Coat sends back 16 more moves, as in Gen 5: Spikes, Toxic Spikes, Stealth Rock, Roar, Whirlwind, Taunt, Torment, Disable, Encore, Embargo, Heal Block, Defog, Spite, Foresight, Odor Sleuth and Miracle Eye.

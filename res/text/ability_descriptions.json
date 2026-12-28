@@ -942,6 +942,125 @@
         "Halves the Pokémon’s\n",
         "weight."
       ]
+    },
+    {
+      "id": "pl_msg_00000612_00135",
+      "en_US": [
+        "Boosts Attack after\n",
+        "knocking out a foe."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00136",
+      "en_US": [
+        "Physical hits lower\n",
+        "Defense, raise Speed."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00137",
+      "en_US": [
+        "Grass-type moves raise\n",
+        "Attack instead of hurting."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00138",
+      "en_US": [
+        "May poison a target when\n",
+        "making contact."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00139",
+      "en_US": [
+        "May disable a move that\n",
+        "hits the Pokémon."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00140",
+      "en_US": [
+        "Steals an attacker’s item\n",
+        "when it makes contact."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00141",
+      "en_US": [
+        "Bug, Ghost and Dark moves\n",
+        "scare it, raising Speed."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00142",
+      "en_US": [
+        "Sharply raises Attack\n",
+        "when a foe lowers a stat."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00143",
+      "en_US": [
+        "Sharply ups Sp. Atk when\n",
+        "a foe lowers a stat."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00144",
+      "en_US": [
+        "Makes stat changes have\n",
+        "the opposite effect."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00145",
+      "en_US": [
+        "Gives priority to status\n",
+        "moves."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00146",
+      "en_US": [
+        "Sends status moves back\n",
+        "to the attacker."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00147",
+      "en_US": [
+        "Restores some HP when\n",
+        "switched out."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00148",
+      "en_US": [
+        "May create another Berry\n",
+        "after one is used."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00149",
+      "en_US": [
+        "May cure the status of an\n",
+        "ally each turn."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00150",
+      "en_US": [
+        "Makes foes too nervous to\n",
+        "eat Berries."
+      ]
+    },
+    {
+      "id": "pl_msg_00000612_00151",
+      "en_US": [
+        "Transforms into the foe\n",
+        "upon entering battle."
+      ]
     }
   ]
 }

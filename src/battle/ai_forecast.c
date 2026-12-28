@@ -534,6 +534,10 @@ static BOOL AbilityBlocksAttack(BattleContext *battleCtx, u16 move, int moveType
         return moveType == TYPE_WATER
             && Battler_IgnorableAbility(battleCtx, attacker, defender, Battler_Ability(battleCtx, defender));
 
+    case ABILITY_SAP_SIPPER:
+        return moveType == TYPE_GRASS
+            && Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_SAP_SIPPER);
+
     case ABILITY_FLASH_FIRE:
         return moveType == TYPE_FIRE
             && (battleCtx->battleMons[defender].status & MON_CONDITION_FREEZE) == FALSE

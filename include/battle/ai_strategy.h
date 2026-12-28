@@ -26,6 +26,12 @@ void AIStrategy_ScoreSafety(BattleSystem *battleSys, BattleContext *battleCtx);
 void AIStrategy_ScoreSetup(BattleSystem *battleSys, BattleContext *battleCtx);
 
 /**
+ * @brief Never pick status moves which the target's Ability absorbs, sends back or turns into a
+ * benefit, unless there is nothing else. Must come after all other scoring.
+ */
+void AIStrategy_ScoreAbilities(BattleSystem *battleSys, BattleContext *battleCtx);
+
+/**
  * @brief Check if a move is fully scored by the functions above, so that the expert script must not
  * score it a second time.
  */

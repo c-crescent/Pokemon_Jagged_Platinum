@@ -114,6 +114,8 @@ void BattleSystem_InitBattleMon(BattleSystem *battleSys, BattleContext *battleCt
     battleCtx->battleMons[battler].friskAnnounced = FALSE;
     battleCtx->battleMons[battler].moldBreakerAnnounced = FALSE;
     battleCtx->battleMons[battler].pressureAnnounced = FALSE;
+    battleCtx->battleMons[battler].unnerveAnnounced = FALSE;
+    battleCtx->battleMons[battler].imposterChecked = FALSE;
     battleCtx->battleMons[battler].type1 = Pokemon_GetValue(mon, MON_DATA_TYPE_1, NULL);
     battleCtx->battleMons[battler].type2 = Pokemon_GetValue(mon, MON_DATA_TYPE_2, NULL);
     battleCtx->battleMons[battler].gender = Pokemon_GetGender(mon);
@@ -1457,8 +1459,8 @@ u8 BattleSystem_CompareBattlerSpeed(BattleSystem *battleSys, BattleContext *batt
             }
         }
 
-        battler1Priority = MOVE_DATA(battler1Move).priority;
-        battler2Priority = MOVE_DATA(battler2Move).priority;
+        battler1Priority = Battler_MovePriority(battleCtx, battler1, battler1Move);
+        battler2Priority = Battler_MovePriority(battleCtx, battler2, battler2Move);
     }
 
     if (battler1Priority == battler2Priority) {
@@ -1514,6 +1516,17 @@ u8 BattleSystem_CompareBattlerSpeed(BattleSystem *battleSys, BattleContext *batt
     }
 
     return result;
+}
+
+int Battler_MovePriority(BattleContext *battleCtx, int battler, int move)
+{
+    int priority = MOVE_DATA(move).priority;
+
+    if (MOVE_DATA(move).class == CLASS_STATUS && Battler_Ability(battleCtx, battler) == ABILITY_PRANKSTER) {
+        priority++;
+    }
+
+    return priority;
 }
 
 void BattleSystem_ClearSideExpGain(BattleContext *battleCtx, int battler)
@@ -3679,6 +3692,13 @@ int BattleSystem_TriggerImmunityAbility(BattleContext *battleCtx, int attacker, 
         subscript = subscript_absorb_and_speed_up_1_stage;
     }
 
+    if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_SAP_SIPPER) == TRUE
+        && moveType == TYPE_GRASS
+        && (battleCtx->battleStatusMask & SYSCTL_FIRST_OF_MULTI_TURN) == FALSE // do not proc on first turn of Solar Beam
+        && attacker != defender) {
+        subscript = subscript_absorb_and_attack_up_1_stage;
+    }
+
     // Lightning Rod and Storm Drain also make the holder immune and raise its Sp. Atk.
     if (Battler_IgnorableAbility(battleCtx, attacker, defender, ABILITY_LIGHTNING_ROD) == TRUE
         && moveType == TYPE_ELECTRIC
@@ -3743,6 +3763,21 @@ BOOL BattleSystem_TriggerTurnEndAbility(BattleSystem *battleSys, BattleContext *
             result = TRUE;
         }
         break;
+
+    case ABILITY_HEALER:
+        if (battleCtx->battleMons[battler].curHP && (BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_DOUBLES)) {
+            int partner = BattleSystem_GetPartner(battleSys, battler);
+
+            if (battleCtx->battleMons[partner].curHP
+                && (battleCtx->battleMons[partner].status & MON_CONDITION_ANY)
+                && BattleSystem_RandNext(battleSys) % 10 < 3) {
+                battleCtx->msgBattlerTemp = battler;
+                battleCtx->sideEffectMon = partner;
+                subscript = subscript_healer;
+                result = TRUE;
+            }
+        }
+        break;
     }
 
     if (result == TRUE) {
@@ -3752,6 +3787,73 @@ BOOL BattleSystem_TriggerTurnEndAbility(BattleSystem *battleSys, BattleContext *
     }
 
     return result;
+}
+
+BOOL BattleSystem_TriggerHarvest(BattleSystem *battleSys, BattleContext *battleCtx, int battler)
+{
+    int side = BattleSystem_GetBattlerSide(battleSys, battler);
+
+    if (Battler_Ability(battleCtx, battler) != ABILITY_HARVEST
+        || battleCtx->battleMons[battler].curHP == 0
+        || battleCtx->battleMons[battler].heldItem != ITEM_NONE
+        || battleCtx->recycleItem[battler] == ITEM_NONE
+        || Item_IsBerry(battleCtx->recycleItem[battler]) == FALSE
+        || battleCtx->recycleItemOwner[battler] != battleCtx->selectedPartySlot[battler]
+        || (battleCtx->sideConditions[side].knockedOffItemsMask & FlagIndex(battleCtx->selectedPartySlot[battler]))) {
+        return FALSE;
+    }
+
+    if ((NO_CLOUD_NINE && WEATHER_IS_SUN) == FALSE && (BattleSystem_RandNext(battleSys) & 1)) {
+        return FALSE;
+    }
+
+    battleCtx->battleMons[battler].heldItem = battleCtx->recycleItem[battler];
+    battleCtx->recycleItem[battler] = ITEM_NONE;
+    battleCtx->msgBattlerTemp = battler;
+    battleCtx->msgItemTemp = battleCtx->battleMons[battler].heldItem;
+    BattleMon_CopyToParty(battleSys, battleCtx, battler);
+
+    return TRUE;
+}
+
+void BattleSystem_TriggerRegenerator(BattleSystem *battleSys, BattleContext *battleCtx, int battler)
+{
+    if (battleCtx->battleMons[battler].curHP == 0
+        || battleCtx->selectedPartySlot[battler] >= MAX_PARTY_SIZE
+        || Battler_Ability(battleCtx, battler) != ABILITY_REGENERATOR) {
+        return;
+    }
+
+    Pokemon *mon = BattleSystem_GetPartyPokemon(battleSys, battler, battleCtx->selectedPartySlot[battler]);
+    u32 maxHP = Pokemon_GetValue(mon, MON_DATA_MAX_HP, NULL);
+    u16 newHP = battleCtx->battleMons[battler].curHP + BattleSystem_Divide(maxHP, 3);
+
+    if (newHP > maxHP) {
+        newHP = maxHP;
+    }
+
+    Pokemon_SetValue(mon, MON_DATA_HP, &newHP);
+}
+
+BOOL BattleSystem_IsSideDefeated(BattleSystem *battleSys, int battler)
+{
+    int maxBattlers = BattleSystem_GetMaxBattlers(battleSys);
+
+    for (int i = battler & 1; i < maxBattlers; i += 2) {
+        Party *party = BattleSystem_GetParty(battleSys, i);
+
+        for (int slot = 0; slot < Party_GetCurrentCount(party); slot++) {
+            Pokemon *mon = Party_GetPokemonBySlotIndex(party, slot);
+
+            if (Pokemon_GetValue(mon, MON_DATA_SPECIES_OR_EGG, NULL) != SPECIES_NONE
+                && Pokemon_GetValue(mon, MON_DATA_SPECIES_OR_EGG, NULL) != SPECIES_EGG
+                && Pokemon_GetValue(mon, MON_DATA_HP, NULL)) {
+                return FALSE;
+            }
+        }
+    }
+
+    return TRUE;
 }
 
 int BattleSystem_Divide(int dividend, int divisor)
@@ -3780,6 +3882,7 @@ enum SwitchInCheckState {
     SWITCH_IN_CHECK_STATE_START = 0,
 
     SWITCH_IN_CHECK_STATE_FIELD_WEATHER = SWITCH_IN_CHECK_STATE_START,
+    SWITCH_IN_CHECK_STATE_IMPOSTER,
     SWITCH_IN_CHECK_STATE_TRACE,
     SWITCH_IN_CHECK_STATE_WEATHER_ABILITIES,
     SWITCH_IN_CHECK_STATE_INTIMIDATE,
@@ -3790,6 +3893,7 @@ enum SwitchInCheckState {
     SWITCH_IN_CHECK_STATE_SLOW_START,
     SWITCH_IN_CHECK_STATE_MOLD_BREAKER,
     SWITCH_IN_CHECK_STATE_PRESSURE,
+    SWITCH_IN_CHECK_STATE_UNNERVE,
     SWITCH_IN_CHECK_STATE_FORM_CHANGE,
     SWITCH_IN_CHECK_STATE_AMULET_COIN,
     SWITCH_IN_CHECK_STATE_FORBIDDEN_STATUS,
@@ -3952,6 +4056,39 @@ int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *b
             }
 
             battleCtx->switchInCheckState++;
+            break;
+
+        case SWITCH_IN_CHECK_STATE_IMPOSTER:
+            for (i = 0; i < maxBattlers; i++) {
+                battler = battleCtx->monSpeedOrder[i];
+
+                if (battleCtx->battleMons[battler].imposterChecked || battleCtx->battleMons[battler].curHP == 0) {
+                    continue;
+                }
+
+                // Imposter only works upon entering, not when it is gained later.
+                battleCtx->battleMons[battler].imposterChecked = TRUE;
+
+                if (Battler_Ability(battleCtx, battler) == ABILITY_IMPOSTER) {
+                    // Copies the foe standing directly across.
+                    int target = (BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_DOUBLES) ? battler ^ 3 : battler ^ 1;
+
+                    if (battleCtx->battleMons[target].curHP
+                        && (battleCtx->battlersSwitchingMask & FlagIndex(target)) == FALSE
+                        && (battleCtx->battleMons[target].statusVolatile & (VOLATILE_CONDITION_SUBSTITUTE | VOLATILE_CONDITION_TRANSFORM)) == FALSE
+                        && (battleCtx->battleMons[target].moveEffectsMask & MOVE_EFFECT_SEMI_INVULNERABLE) == FALSE) {
+                        battleCtx->msgBattlerTemp = battler;
+                        battleCtx->sideEffectMon = target;
+                        subscript = subscript_imposter;
+                        result = SWITCH_IN_CHECK_RESULT_BREAK;
+                        break;
+                    }
+                }
+            }
+
+            if (i == maxBattlers) {
+                battleCtx->switchInCheckState++;
+            }
             break;
 
         case SWITCH_IN_CHECK_STATE_TRACE:
@@ -4357,6 +4494,26 @@ int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *b
             }
             break;
 
+        case SWITCH_IN_CHECK_STATE_UNNERVE:
+            for (i = 0; i < maxBattlers; i++) {
+                battler = battleCtx->monSpeedOrder[i];
+
+                if (battleCtx->battleMons[battler].unnerveAnnounced == FALSE
+                    && battleCtx->battleMons[battler].curHP
+                    && Battler_Ability(battleCtx, battler) == ABILITY_UNNERVE) {
+                    battleCtx->battleMons[battler].unnerveAnnounced = TRUE;
+                    battleCtx->msgBattlerTemp = battler;
+                    subscript = subscript_unnerve;
+                    result = SWITCH_IN_CHECK_RESULT_BREAK;
+                    break;
+                }
+            }
+
+            if (i == maxBattlers) {
+                battleCtx->switchInCheckState++;
+            }
+            break;
+
         case SWITCH_IN_CHECK_STATE_FORM_CHANGE:
             if (BattleSystem_TriggerFormChange(battleSys, battleCtx, &subscript) == TRUE) {
                 result = SWITCH_IN_CHECK_RESULT_BREAK;
@@ -4440,6 +4597,82 @@ int BattleSystem_RandomOpponent(BattleSystem *battleSys, BattleContext *battleCt
     }
 
     return chosen;
+}
+
+// Whether the current move dealt damage to the defender itself. For Abilities that react to a hit.
+#define MOVE_HIT_DEFENDER                                                          \
+    ((battleCtx->moveStatusFlags & MOVE_STATUS_NO_EFFECTS) == FALSE                \
+        && (battleCtx->battleStatusMask & SYSCTL_FIRST_OF_MULTI_TURN) == FALSE     \
+        && (battleCtx->battleStatusMask2 & SYSCTL_UTURN_ACTIVE) == FALSE           \
+        && (DEFENDER_SELF_TURN_FLAGS.physicalDamageTaken || DEFENDER_SELF_TURN_FLAGS.specialDamageTaken))
+
+static int CalcHitType(BattleContext *battleCtx)
+{
+    int attackerAbility = Battler_Ability(battleCtx, battleCtx->attacker);
+
+    if (attackerAbility == ABILITY_NORMALIZE) {
+        return TYPE_NORMAL;
+    } else if (Move_IsRefrigerated(battleCtx, attackerAbility, battleCtx->moveCur)) {
+        return TYPE_ICE;
+    } else if (battleCtx->moveType) {
+        return battleCtx->moveType;
+    }
+
+    return CURRENT_MOVE_DATA.type;
+}
+
+BOOL BattleSystem_TriggerPoisonTouch(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    if (battleCtx->defender == BATTLER_NONE
+        || Battler_Ability(battleCtx, battleCtx->attacker) != ABILITY_POISON_TOUCH
+        || Battler_Ability(battleCtx, battleCtx->defender) == ABILITY_SHIELD_DUST
+        || DEFENDING_MON.curHP == 0
+        || DEFENDING_MON.status != MON_CONDITION_NONE
+        || Battler_SubstituteWasHit(battleCtx, battleCtx->defender) == TRUE
+        || !MOVE_HIT_DEFENDER
+        || (CURRENT_MOVE_DATA.flags & MOVE_FLAG_MAKES_CONTACT) == FALSE
+        || BattleSystem_RandNext(battleSys) % 10 >= 3) {
+        return FALSE;
+    }
+
+    battleCtx->sideEffectType = SIDE_EFFECT_TYPE_ABILITY;
+    battleCtx->sideEffectMon = battleCtx->defender;
+    battleCtx->msgBattlerTemp = battleCtx->attacker;
+
+    return TRUE;
+}
+
+BOOL BattleSystem_TriggerPickpocket(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    if (battleCtx->defender == BATTLER_NONE
+        || battleCtx->defender == battleCtx->attacker
+        || Battler_Ability(battleCtx, battleCtx->defender) != ABILITY_PICKPOCKET
+        || DEFENDING_MON.curHP == 0
+        || DEFENDING_MON.heldItem != ITEM_NONE
+        || Battler_SubstituteWasHit(battleCtx, battleCtx->defender) == TRUE
+        || !MOVE_HIT_DEFENDER
+        || (CURRENT_MOVE_DATA.flags & MOVE_FLAG_MAKES_CONTACT) == FALSE
+        || Move_IsBoostedBySheerForce(battleCtx, Battler_Ability(battleCtx, battleCtx->attacker), battleCtx->moveCur)
+        // The item is taken after the last hit.
+        || (battleCtx->multiHitNumHits && battleCtx->multiHitCounter > 1)) {
+        return FALSE;
+    }
+
+    // Same limits as Thief: wild Pokemon and trainers cannot keep the player's items.
+    int side = BattleSystem_GetBattlerSide(battleSys, battleCtx->defender);
+
+    if ((side && (BattleSystem_GetBattleType(battleSys) & BATTLE_TYPE_FRONTIER_LINK) == FALSE)
+        || (battleCtx->sideConditions[side].knockedOffItemsMask & FlagIndex(battleCtx->selectedPartySlot[battleCtx->defender]))
+        || Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_MULTITYPE
+        || Battler_Ability(battleCtx, battleCtx->attacker) == ABILITY_STICKY_HOLD
+        || ATTACKING_MON.heldItem == ITEM_GRISEOUS_ORB
+        || ATTACKING_MON.moveEffectsData.custapBerry
+        || ATTACKING_MON.moveEffectsData.quickClaw
+        || BattleSystem_CanStealItem(battleSys, battleCtx, battleCtx->attacker) == FALSE) {
+        return FALSE;
+    }
+
+    return TRUE;
 }
 
 BOOL BattleSystem_TriggerAbilityOnHit(BattleSystem *battleSys, BattleContext *battleCtx, int *subscript)
@@ -4590,6 +4823,54 @@ BOOL BattleSystem_TriggerAbilityOnHit(BattleSystem *battleSys, BattleContext *ba
             result = TRUE;
         }
         break;
+
+    case ABILITY_CURSED_BODY: {
+        int moveSlot = Battler_SlotForMove(&ATTACKING_MON, battleCtx->moveCur);
+
+        if (ATTACKING_MON.curHP
+            && battleCtx->attacker != battleCtx->defender
+            && ATTACKING_MON.moveEffectsData.disabledMove == MOVE_NONE
+            && battleCtx->moveCur != MOVE_STRUGGLE
+            && moveSlot != LEARNED_MOVES_MAX
+            && ATTACKING_MON.ppCur[moveSlot]
+            && MOVE_HIT_DEFENDER
+            && BattleSystem_RandNext(battleSys) % 10 < 3) {
+            ATTACKING_MON.moveEffectsData.disabledMove = battleCtx->moveCur;
+            ATTACKING_MON.moveEffectsData.disabledTurns = 3;
+
+            *subscript = subscript_cursed_body;
+            result = TRUE;
+        }
+        break;
+    }
+
+    case ABILITY_WEAK_ARMOR:
+        if (DEFENDING_MON.curHP
+            && MOVE_HIT_DEFENDER
+            && CURRENT_MOVE_DATA.class == CLASS_PHYSICAL
+            && (DEFENDING_MON.statBoosts[BATTLE_STAT_DEFENSE] > MIN_STAT_STAGE
+                || DEFENDING_MON.statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE)) {
+            *subscript = subscript_weak_armor;
+            result = TRUE;
+        }
+        break;
+
+    case ABILITY_RATTLED: {
+        int moveType = CalcHitType(battleCtx);
+
+        if (DEFENDING_MON.curHP
+            && MOVE_HIT_DEFENDER
+            && (moveType == TYPE_BUG || moveType == TYPE_DARK || moveType == TYPE_GHOST)
+            && DEFENDING_MON.statBoosts[BATTLE_STAT_SPEED] < MAX_STAT_STAGE) {
+            battleCtx->sideEffectParam = MOVE_SUBSCRIPT_PTR_SPEED_UP_1_STAGE;
+            battleCtx->sideEffectType = SIDE_EFFECT_TYPE_ABILITY;
+            battleCtx->sideEffectMon = battleCtx->defender;
+
+            *subscript = subscript_update_stat_stage;
+            result = TRUE;
+        }
+        break;
+    }
     }
 
     return result;
@@ -5655,9 +5936,25 @@ BOOL BattleSystem_TriggerHeldItemOnHit(BattleSystem *battleSys, BattleContext *b
     return result;
 }
 
+BOOL Battler_IsUnnerved(BattleContext *battleCtx, int battler)
+{
+    for (int foe = (battler & 1) ^ 1; foe < MAX_BATTLERS; foe += 2) {
+        if (battleCtx->battleMons[foe].curHP && Battler_Ability(battleCtx, foe) == ABILITY_UNNERVE) {
+            return TRUE;
+        }
+    }
+
+    return FALSE;
+}
+
 s32 Battler_HeldItemEffect(BattleContext *battleCtx, int battler)
 {
     u16 item = Battler_HeldItem(battleCtx, battler);
+
+    if (item != ITEM_NONE && Item_IsBerry(item) && Battler_IsUnnerved(battleCtx, battler)) {
+        return HOLD_EFFECT_NONE;
+    }
+
     return BattleSystem_GetItemData(battleCtx, item, ITEM_PARAM_HOLD_EFFECT);
 }
 
@@ -8023,11 +8320,13 @@ static int ChooseTraceTarget(BattleSystem *battleSys, BattleContext *battleCtx, 
 
     if (battleCtx->battleMons[defender1].ability != ABILITY_FORECAST
         && battleCtx->battleMons[defender1].ability != ABILITY_TRACE
+        && battleCtx->battleMons[defender1].ability != ABILITY_IMPOSTER
         && battleCtx->battleMons[defender1].ability != ABILITY_MULTITYPE
         && battleCtx->battleMons[defender1].curHP
         && battleCtx->battleMons[defender2].curHP
         && battleCtx->battleMons[defender2].ability != ABILITY_FORECAST
         && battleCtx->battleMons[defender2].ability != ABILITY_TRACE
+        && battleCtx->battleMons[defender2].ability != ABILITY_IMPOSTER
         && battleCtx->battleMons[defender2].ability != ABILITY_MULTITYPE) {
         // Both targets are eligible; choose randomly
         if (BattleSystem_RandNext(battleSys) & 1) {
@@ -8037,11 +8336,13 @@ static int ChooseTraceTarget(BattleSystem *battleSys, BattleContext *battleCtx, 
         }
     } else if (battleCtx->battleMons[defender1].ability != ABILITY_FORECAST
         && battleCtx->battleMons[defender1].ability != ABILITY_TRACE
+        && battleCtx->battleMons[defender1].ability != ABILITY_IMPOSTER
         && battleCtx->battleMons[defender1].curHP
         && battleCtx->battleMons[defender1].ability != ABILITY_MULTITYPE) {
         trace = defender1;
     } else if (battleCtx->battleMons[defender2].ability != ABILITY_FORECAST
         && battleCtx->battleMons[defender2].ability != ABILITY_TRACE
+        && battleCtx->battleMons[defender2].ability != ABILITY_IMPOSTER
         && battleCtx->battleMons[defender2].curHP
         && battleCtx->battleMons[defender2].ability != ABILITY_MULTITYPE) {
         trace = defender2;

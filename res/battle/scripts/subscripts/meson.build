@@ -301,4 +301,13 @@ subscript_files = files(
     'subscript_absorb_and_sp_attack_up_1_stage.s',
     'subscript_user_atk_and_spatk_up_more_in_sun.s',
     'subscript_overworld_gravity.s',
+    'subscript_absorb_and_attack_up_1_stage.s',
+    'subscript_weak_armor.s',
+    'subscript_cursed_body.s',
+    'subscript_pickpocket.s',
+    'subscript_magic_bounce.s',
+    'subscript_harvest.s',
+    'subscript_healer.s',
+    'subscript_unnerve.s',
+    'subscript_imposter.s',
 )
