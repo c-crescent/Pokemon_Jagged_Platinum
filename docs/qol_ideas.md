@@ -21,12 +21,12 @@ Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't su
 - **Won't do:** ~~Bottle Caps to max IVs.~~
 - **Won't do:** ~~Nickname from the party menu.~~
 - [ ] Better breeding items: Everstone always passes on the nature (currently half the time), and Destiny Knot passes on
-  5 IVs (currently does nothing for breeding).
+  5 IVs (currently does nothing for breeding). See the [0.13 plan](stat_viewer_and_breeding_plan.md).
 
 ## Battle
 
 - [x] Quick-throw the last Ball with Y on the action menu (wild battles only).
-- [ ] Stat stage viewer for both sides.
+- [ ] Stat stage viewer for both sides. See the [0.13 plan](stat_viewer_and_breeding_plan.md).
 - **Won't do:** ~~Type effectiveness of each move in the fight menu.~~
 - [x] EXP for catching a Pokémon (Gen 6).
 - [x] Modern battle numbers: critical hits do 1.5x damage (was 2x) at Gen 7 odds, and burn takes 1/16 HP per turn (was 1/8).
