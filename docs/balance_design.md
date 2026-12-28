@@ -23,6 +23,7 @@ changing any base stats or abilities. The current ranking is in `docs/balance_pa
 - **Keep a move listed at the evolution level.** A move at the level a Pokémon evolves at (for
   example Beedrill's Fury Attack at 10) is what it learns on evolving. It isn't a duplicate, so
   don't remove it.
+- **Always fill the second Ability slot** when a Pokémon officially has one from our pool, even if it is weaker than the first (user's rule).
 - **Judge strength by eBST, not raw BST.** Abilities are part of a Pokémon's power.
 - Buffs should reinforce the Pokémon's existing role. For example, push a weak attacker's main
   attacking stat past 90, or add speed or bulk. Keep each to roughly +60–80 BST, so nothing jumps more than one tier at once.
@@ -564,5 +565,5 @@ Order, Defend Order, Growth, Toxic Boost, Extreme Speed, Sturdy and the retyped 
   player miss.
 - **Froslass:** Snow Cloak/Snow Cloak → **Snow Warning**/Snow Cloak, so trainers' Froslass bring hail instead of making the
   player miss.
-- **Gen 5 Abilities:** 58 final evolutions and 48 earlier stages got Gen 5 Abilities, which replaces the Abilities noted in some entries
+- **Gen 5 Abilities:** 72 final evolutions and 79 earlier stages got Abilities from Gen 5 or later, which replaces the Abilities noted in some entries
   above (such as Dewgong, Breloom and Cacturne). The list and the reasons are in the [ability patch plan](ability_patch_plan.md).

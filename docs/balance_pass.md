@@ -41,12 +41,12 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 474 | 460 | +14 Tinted Lens | Noctowl | Psychic/Flying | Special |  | Special | Tinted Lens, Insomnia |
 | 475 | 460 | +15 Intimidate | Ariados | Bug/Poison | Physical |  | Frail | Intimidate, Insomnia |
 | 475 | 475 | +0 Shell Armor | Kingler | Water | Physical |  | Physical | Hyper Cutter, Shell Armor |
-| 475 | 475 | +0 Minus | Minun | Electric | Special | Y | Special | Minus |
-| 475 | 475 | +0 Plus | Plusle | Electric | Special | Y | Frail | Plus |
-| 477 | 450 | +27 Adaptability | Furret | Normal | Weak offense | Y | Physical | Adaptability |
+| 477 | 450 | +27 Adaptability | Furret | Normal | Weak offense | Y | Physical | Adaptability, Frisk |
 | 480 | 465 | +15 Sturdy | Forretress | Bug/Steel | Physical |  | Physical | Sturdy |
 | 480 | 475 | +5 Storm Drain | Gastrodon | Water/Ground | Special |  | Mixed | Storm Drain, Sticky Hold |
 | 480 | 455 | +25 Technician | Kricketune | Bug | Physical |  | Frail | Technician, Swarm |
+| 480 | 475 | +5 Volt Absorb | Minun | Electric | Special | Y | Special | Minus, Volt Absorb |
+| 480 | 475 | +5 Lightning Rod | Plusle | Electric | Special | Y | Frail | Plus, Lightning Rod |
 | 480 | 465 | +15 Sturdy | Skarmory | Steel/Flying | Weak offense |  | Physical | Sturdy, Keen Eye |
 | 480 | 465 | +15 Sturdy | Sudowoodo | Rock | Physical |  | Mixed | Sturdy, Rock Head |
 | 481 | 476 | +5 Super Luck | Fearow | Normal/Flying | Physical | Y | Frail | Super Luck, Sniper |
@@ -138,8 +138,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 509 | 504 | +5 | Lanturn | Water/Electric | 125/58/68/100/86/67 | Special |  | Mixed | B | Volt Absorb, Water Absorb |
 | 500 | 500 | +0 | Ampharos | Electric | 90/75/75/115/90/55 | Special |  | Mixed | B | Static, Plus |
 | 500 | 500 | +0 | Electrode | Electric | 60/50/70/100/80/140 | Special | Y | Frail | B | Soundproof, Aftermath |
-| 475 | 475 | +0 | Minun | Electric | 75/40/70/90/105/95 | Special | Y | Special | C | Minus |
-| 475 | 475 | +0 | Plusle | Electric | 60/50/60/110/80/115 | Special | Y | Frail | C | Plus |
+| 480 | 475 | +5 | Minun | Electric | 75/40/70/90/105/95 | Special | Y | Special | C | Minus, Volt Absorb |
+| 480 | 475 | +5 | Plusle | Electric | 60/50/60/110/80/115 | Special | Y | Frail | C | Plus, Lightning Rod |
 | 465 | 460 | +5 | Pachirisu | Electric | 80/45/90/45/105/95 | Weak offense | Y | Mixed | C | Volt Absorb, Pickup |
 | 450 | 440 | +10 | Rotom | Electric/Ghost | 50/50/77/95/77/91 | Special | Y | Frail | C | Levitate |
 | 420 | 415 | +5 | Raichu | Electric/Psychic | 50/80/45/80/70/90 | Weak offense | Y | Frail | D | Static, Lightning Rod |
@@ -229,7 +229,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 530 | 520 | +10 | Froslass | Ice/Ghost | 70/80/70/110/80/110 | Special | Y | Frail | B | Snow Warning, Snow Cloak |
 | 527 | 527 | +0 | Spiritomb | Ghost/Dark | 92/92/108/92/108/35 | Mixed |  | Mixed | B | Pressure |
 | 525 | 525 | +0 | Banette | Ghost | 64/145/75/93/73/75 | Mixed |  | Frail | B | Insomnia, Frisk |
-| 525 | 525 | +0 | Dusknoir | Ghost | 45/100/135/65/135/45 | Physical |  | Mixed | B | Pressure |
+| 525 | 525 | +0 | Dusknoir | Ghost | 45/100/135/65/135/45 | Physical |  | Mixed | B | Pressure, Frisk |
 | 517 | 498 | +19 | Drifblim | Ghost/Flying | 150/80/44/90/54/80 | Special |  | Mixed | B | Unburden, Aftermath |
 | 510 | 500 | +10 | Gengar | Ghost/Poison | 60/65/60/130/75/110 | Special | Y | Frail | B | Levitate |
 | 505 | 495 | +10 | Mismagius | Ghost | 60/60/60/105/105/105 | Special | Y | Special | B | Levitate |
@@ -251,17 +251,17 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 555 | 530 | +25 | Sceptile | Grass | 70/85/65/105/85/120 | Special | Y | Special | A | Overgrow, Unburden |
 | 545 | 480 | +65 | Shiftry | Grass/Dark | 90/100/60/90/60/80 | Mixed |  | Frail | A | Chlorophyll, Early Bird |
 | 540 | 480 | +60 | Ludicolo | Water/Grass | 80/70/70/90/100/70 | Special |  | Special | A | Swift Swim, Rain Dish |
-| 540 | 480 | +60 | Victreebel | Grass/Poison | 80/105/65/100/60/70 | Mixed |  | Frail | A | Chlorophyll |
+| 540 | 480 | +60 | Victreebel | Grass/Poison | 80/105/65/100/60/70 | Mixed |  | Frail | A | Chlorophyll, Gluttony |
 | 535 | 510 | +25 | Cacturne | Grass/Dark | 70/115/70/115/70/70 | Mixed |  | Frail | A | Water Absorb, Technician |
 | 535 | 480 | +55 | Cherrim | Grass | 70/60/70/107/83/90 | Special | Y | Special | A | Flower Gift |
 | 531 | 505 | +26 | Roserade | Grass/Poison | 60/70/55/125/105/90 | Special | Y | Special | B | Natural Cure, Technician |
 | 530 | 480 | +50 | Bellossom | Grass | 75/80/85/90/100/50 | Special |  | Mixed | B | Chlorophyll |
 | 530 | 450 | +80 | Jumpluff | Grass/Flying | 75/55/70/55/85/110 | Weak offense | Y | Special | B | Chlorophyll, Leaf Guard |
+| 530 | 525 | +5 | Meganium | Grass | 80/82/100/83/100/80 | Weak offense |  | Mixed | B | Overgrow, Leaf Guard |
 | 530 | 480 | +50 | Vileplume | Grass/Poison | 75/80/85/100/90/50 | Special |  | Mixed | B | Chlorophyll, Effect Spore |
-| 525 | 525 | +0 | Meganium | Grass | 80/82/100/83/100/80 | Weak offense |  | Mixed | B | Overgrow |
 | 525 | 525 | +0 | Torterra | Grass/Ground | 95/109/105/75/85/56 | Physical |  | Mixed | B | Overgrow, Shell Armor |
 | 510 | 460 | +50 | Tropius | Grass/Flying | 99/68/83/72/87/51 | Weak offense |  | Mixed | B | Chlorophyll, Solar Power |
-| 504 | 494 | +10 | Abomasnow | Grass/Ice | 90/92/75/92/85/60 | Mixed |  | Mixed | B | Snow Warning |
+| 504 | 494 | +10 | Abomasnow | Grass/Ice | 90/92/75/92/85/60 | Mixed |  | Mixed | B | Snow Warning, Soundproof |
 | 500 | 495 | +5 | Cradily | Rock/Grass | 86/81/97/81/107/43 | Weak offense |  | Mixed | B | Suction Cups, Storm Drain |
 | 500 | 490 | +10 | Wormadam | Bug/Grass | 80/59/95/105/115/36 | Special |  | Mixed | B | Filter, Anticipation |
 | 487 | 460 | +27 | Breloom | Grass/Fighting | 60/130/80/60/60/70 | Physical |  | Frail | C | Poison Heal, Technician |
@@ -282,7 +282,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 525 | 510 | +15 | Steelix | Steel/Ground | 75/85/200/55/65/30 | Weak offense |  | Physical | B | Sturdy, Rock Head |
 | 525 | 525 | +0 | Torterra | Grass/Ground | 95/109/105/75/85/56 | Physical |  | Mixed | B | Overgrow, Shell Armor |
 | 525 | 515 | +10 | Whiscash | Water/Ground | 110/100/78/76/76/75 | Physical |  | Mixed | B | Hydration, Anticipation |
-| 515 | 500 | +15 | Donphan | Ground | 90/120/120/60/60/50 | Physical |  | Physical | B | Sturdy |
+| 515 | 500 | +15 | Donphan | Ground | 90/120/120/60/60/50 | Physical |  | Physical | B | Sturdy, Sand Veil |
 | 510 | 500 | +10 | Camerupt | Fire/Ground | 70/100/90/125/95/20 | Mixed |  | Mixed | B | Solid Rock, Magma Armor |
 | 510 | 500 | +10 | Claydol | Ground/Psychic | 60/70/105/70/120/75 | Weak offense |  | Mixed | B | Levitate |
 | 500 | 485 | +15 | Golem | Rock/Ground | 80/110/130/55/65/45 | Physical |  | Physical | B | Sturdy, Rock Head |
@@ -307,8 +307,8 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 525 | 525 | +0 | Glaceon | Ice | 65/60/110/130/95/65 | Special |  | Mixed | B | Ice Body, Snow Cloak |
 | 510 | 510 | +0 | Weavile | Dark/Ice | 70/120/65/45/85/125 | Physical | Y | Special | B | Pressure |
 | 505 | 495 | +10 | Dewgong | Water/Ice | 90/80/80/80/95/70 | Weak offense |  | Mixed | B | Thick Fat, Ice Body |
-| 505 | 495 | +10 | Jynx | Ice/Psychic | 75/50/55/120/95/100 | Special | Y | Special | B | Snow Warning |
-| 504 | 494 | +10 | Abomasnow | Grass/Ice | 90/92/75/92/85/60 | Mixed |  | Mixed | B | Snow Warning |
+| 505 | 495 | +10 | Jynx | Ice/Psychic | 75/50/55/120/95/100 | Special | Y | Special | B | Snow Warning, Dry Skin |
+| 504 | 494 | +10 | Abomasnow | Grass/Ice | 90/92/75/92/85/60 | Mixed |  | Mixed | B | Snow Warning, Soundproof |
 | 405 | 405 | +0 | Delibird | Ice/Water | 45/55/45/105/45/110 | Special | Y | Frail | D | Vital Spirit, Insomnia |
 
 ### Normal (38)
@@ -316,7 +316,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 572 | 535 | +37 | Porygon Z | Normal | 85/80/70/135/75/90 | Special | Y | Mixed | A | Adaptability, Download |
-| 562 | 480 | +82 | Zangoose | Normal | 75/115/65/60/65/100 | Physical | Y | Frail | A | Toxic Boost |
+| 562 | 480 | +82 | Zangoose | Normal | 75/115/65/60/65/100 | Physical | Y | Frail | A | Toxic Boost, Immunity |
 | 555 | 545 | +10 | Togekiss | Normal/Flying | 85/50/95/120/115/80 | Special |  | Mixed | A | Serene Grace, Super Luck |
 | 550 | 540 | +10 | Blissey | Normal | 255/10/10/75/135/55 | Weak offense |  | Mixed | A | Natural Cure, Serene Grace |
 | 550 | 540 | +10 | Snorlax | Normal | 160/110/65/65/110/30 | Physical |  | Mixed | A | Thick Fat, Immunity |
@@ -346,7 +346,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 492 | 475 | +17 | Staraptor | Normal/Flying | 85/120/70/50/50/100 | Physical | Y | Physical | B | Intimidate, Reckless |
 | 488 | 473 | +15 | Clefable | Normal | 95/70/73/85/90/60 | Weak offense |  | Mixed | C | Magic Guard, Unaware |
 | 481 | 476 | +5 | Fearow | Normal/Flying | 70/105/70/61/65/105 | Physical | Y | Frail | C | Super Luck, Sniper |
-| 477 | 450 | +27 | Furret | Normal | 95/85/65/45/55/105 | Weak offense | Y | Physical | C | Adaptability |
+| 477 | 450 | +27 | Furret | Normal | 95/85/65/45/55/105 | Weak offense | Y | Physical | C | Adaptability, Frisk |
 | 470 | 450 | +20 | Bibarel | Normal/Water | 94/100/65/55/65/71 | Physical |  | Mixed | C | Simple, Unaware |
 | 462 | 450 | +12 | Spinda | Normal | 75/75/75/75/75/75 | Weak offense |  | Frail | C | Iron Fist, Own Tempo |
 | 452 | 452 | +0 | Linoone | Normal | 85/85/61/50/61/110 | Weak offense | Y | Frail | C | Pickup, Gluttony |
@@ -359,7 +359,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | eBST | BST | Adj | Pokémon | Types | HP/Atk/Def/SpA/SpD/Spe | Offense | Fast | Bulk | Tier | Abilities |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 590 | 525 | +65 | Venusaur | Grass/Poison | 80/82/83/100/100/80 | Special |  | Mixed | A | Overgrow, Chlorophyll |
-| 540 | 480 | +60 | Victreebel | Grass/Poison | 80/105/65/100/60/70 | Mixed |  | Frail | A | Chlorophyll |
+| 540 | 480 | +60 | Victreebel | Grass/Poison | 80/105/65/100/60/70 | Mixed |  | Frail | A | Chlorophyll, Gluttony |
 | 535 | 535 | +0 | Crobat | Poison/Flying | 85/90/80/70/80/130 | Physical | Y | Mixed | A | Inner Focus |
 | 531 | 505 | +26 | Roserade | Grass/Poison | 60/70/55/125/105/90 | Special | Y | Special | B | Natural Cure, Technician |
 | 530 | 480 | +50 | Vileplume | Grass/Poison | 75/80/85/100/90/50 | Special |  | Mixed | B | Chlorophyll, Effect Spore |
@@ -372,7 +372,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 500 | 495 | +5 | Seviper | Poison/Dragon | 80/105/65/105/65/75 | Mixed |  | Frail | B | Shed Skin |
 | 500 | 495 | +5 | Skuntank | Poison/Dark | 115/95/70/70/60/85 | Physical | Y | Mixed | B | Aftermath, Stench |
 | 500 | 490 | +10 | Toxicroak | Poison/Fighting | 83/106/65/86/65/85 | Physical | Y | Frail | B | Dry Skin, Anticipation |
-| 500 | 490 | +10 | Weezing | Poison | 65/90/120/85/70/60 | Physical |  | Physical | B | Levitate |
+| 500 | 490 | +10 | Weezing | Poison | 65/90/120/85/70/60 | Physical |  | Physical | B | Levitate, Stench |
 | 497 | 430 | +67 | Qwilfish | Water/Poison | 65/95/75/55/55/85 | Physical | Y | Frail | B | Swift Swim, Intimidate |
 | 495 | 495 | +0 | Nidoking | Poison/Ground | 81/92/77/85/75/85 | Physical | Y | Mixed | B | Poison Point, Rivalry |
 | 495 | 495 | +0 | Nidoqueen | Poison/Ground | 90/82/87/75/85/76 | Weak offense |  | Mixed | B | Poison Point, Rivalry |
@@ -400,7 +400,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 510 | 500 | +10 | Claydol | Ground/Psychic | 60/70/105/70/120/75 | Weak offense |  | Mixed | B | Levitate |
 | 508 | 508 | +0 | Hypno | Psychic | 85/73/70/98/115/67 | Special |  | Mixed | B | Insomnia, Bad Dreams |
 | 505 | 490 | +15 | Alakazam | Psychic | 55/50/45/135/85/120 | Special | Y | Frail | B | Synchronize, Magic Guard |
-| 505 | 495 | +10 | Jynx | Ice/Psychic | 75/50/55/120/95/100 | Special | Y | Special | B | Snow Warning |
+| 505 | 495 | +10 | Jynx | Ice/Psychic | 75/50/55/120/95/100 | Special | Y | Special | B | Snow Warning, Dry Skin |
 | 500 | 490 | +10 | Grumpig | Psychic | 80/45/75/100/110/80 | Special |  | Mixed | B | Thick Fat, Own Tempo |
 | 499 | 475 | +24 | Mr Mime | Psychic | 40/45/65/110/120/95 | Special | Y | Special | B | Filter, Technician |
 | 490 | 480 | +10 | Lunatone | Rock/Psychic | 90/55/70/105/90/70 | Special |  | Mixed | B | Levitate |
@@ -425,7 +425,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 540 | 525 | +15 | Probopass | Rock/Steel | 60/55/145/75/150/40 | Weak offense |  | Mixed | A | Sturdy, Magnet Pull |
 | 520 | 505 | +15 | Shuckle | Bug/Rock | 20/10/230/10/230/5 | Weak offense |  | Mixed | B | Sturdy, Gluttony |
 | 515 | 515 | +0 | Aerodactyl | Rock/Flying | 80/105/65/60/75/130 | Physical | Y | Special | B | Rock Head, Pressure |
-| 510 | 495 | +15 | Bastiodon | Rock/Steel | 60/52/168/47/138/30 | Weak offense |  | Mixed | B | Sturdy |
+| 510 | 495 | +15 | Bastiodon | Rock/Steel | 60/52/168/47/138/30 | Weak offense |  | Mixed | B | Sturdy, Soundproof |
 | 510 | 500 | +10 | Magcargo | Fire/Rock | 60/50/150/110/100/30 | Special |  | Mixed | B | Solid Rock, Flame Body |
 | 500 | 495 | +5 | Cradily | Rock/Grass | 86/81/97/81/107/43 | Weak offense |  | Mixed | B | Suction Cups, Storm Drain |
 | 500 | 485 | +15 | Golem | Rock/Ground | 80/110/130/55/65/45 | Physical |  | Physical | B | Sturdy, Rock Head |
@@ -449,7 +449,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 527 | 500 | +27 | Scizor | Bug/Steel | 70/130/100/55/80/65 | Physical |  | Physical | B | Technician, Swarm |
 | 525 | 525 | +0 | Lucario | Fighting/Steel | 70/110/70/115/70/90 | Mixed | Y | Frail | B | Steadfast, Inner Focus |
 | 525 | 510 | +15 | Steelix | Steel/Ground | 75/85/200/55/65/30 | Weak offense |  | Physical | B | Sturdy, Rock Head |
-| 510 | 495 | +15 | Bastiodon | Rock/Steel | 60/52/168/47/138/30 | Weak offense |  | Mixed | B | Sturdy |
+| 510 | 495 | +15 | Bastiodon | Rock/Steel | 60/52/168/47/138/30 | Weak offense |  | Mixed | B | Sturdy, Soundproof |
 | 510 | 500 | +10 | Bronzong | Steel/Psychic | 67/89/116/79/116/33 | Weak offense |  | Mixed | B | Levitate, Heatproof |
 | 510 | 500 | +10 | Chimecho | Psychic/Steel | 75/50/95/115/100/65 | Special |  | Mixed | B | Levitate |
 | 480 | 465 | +15 | Forretress | Bug/Steel | 75/90/140/60/60/40 | Physical |  | Physical | C | Sturdy |
@@ -461,7 +461,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 |---|---|---|---|---|---|---|---|---|---|---|
 | 607 | 540 | +67 | Kingdra | Water/Dragon | 75/95/95/95/95/85 | Mixed | Y | Mixed | A | Swift Swim, Sniper |
 | 595 | 500 | +95 | Politoed | Water | 90/75/75/90/100/70 | Special |  | Mixed | A | Drizzle, Water Absorb |
-| 577 | 495 | +82 | Floatzel | Water | 85/105/55/85/50/115 | Physical | Y | Frail | A | Swift Swim |
+| 577 | 495 | +82 | Floatzel | Water | 85/105/55/85/50/115 | Physical | Y | Frail | A | Swift Swim, Water Veil |
 | 567 | 500 | +67 | Golduck | Water | 80/82/78/95/80/85 | Special | Y | Mixed | A | Swift Swim, Cloud Nine |
 | 566 | 540 | +26 | Milotic | Water | 95/60/79/100/125/81 | Special |  | Mixed | A | Marvel Scale |
 | 560 | 495 | +65 | Kabutops | Rock/Water | 60/115/105/65/70/80 | Physical |  | Physical | A | Swift Swim, Battle Armor |
@@ -475,7 +475,7 @@ Dual types are listed under both types. ⚑ = special case (Shedinja, Smeargle, 
 | 540 | 480 | +60 | Ludicolo | Water/Grass | 80/70/70/90/100/70 | Special |  | Special | A | Swift Swim, Rain Dish |
 | 540 | 530 | +10 | Walrein | Ice/Water | 110/80/90/95/90/65 | Special |  | Mixed | A | Thick Fat, Ice Body |
 | 536 | 485 | +51 | Gorebyss | Water | 55/84/105/114/75/52 | Special |  | Physical | A | Swift Swim, Hydration |
-| 536 | 485 | +51 | Huntail | Water | 55/104/105/94/75/52 | Mixed |  | Physical | A | Swift Swim |
+| 536 | 485 | +51 | Huntail | Water | 55/104/105/94/75/52 | Mixed |  | Physical | A | Swift Swim, Water Veil |
 | 535 | 535 | +0 | Swampert | Water/Ground | 100/110/90/85/90/60 | Physical |  | Mixed | A | Torrent, Damp |
 | 535 | 525 | +10 | Vaporeon | Water | 130/65/60/110/95/65 | Special |  | Mixed | A | Water Absorb, Hydration |
 | 530 | 530 | +0 | Empoleon | Water/Steel | 84/86/88/111/101/60 | Special |  | Mixed | B | Torrent |
