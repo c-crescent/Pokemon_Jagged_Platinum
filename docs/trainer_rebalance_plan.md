@@ -1,6 +1,6 @@
 # 0.12: trainer rebalance plan
 
-**Status:** built and tested in an emulator, not played through yet. It changed 202 trainer files.
+**Status:** released in 0.12.0. Tested in an emulator, not played through yet. It changed 202 trainer files.
 
 Goal: trainers use the Abilities added in 0.11. Levels, level caps and most teams stay as they are.
 
@@ -157,4 +157,4 @@ All in an emulator, on test builds:
 2. Regular trainers broadly: all of the Gym trainers', Ace Trainers' and Veterans', about half of the rest.
 3. The Regenerator switching rule: yes.
 4. Cynthia's Garchomp and Milotic change in her secret boss fight too.
-5. Fights that feel too easy or too hard can still change in this pass. The user hasn't named any yet.
+5. No specific fights needed to get easier or harder.

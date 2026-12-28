@@ -41,7 +41,8 @@ Only changes made on top of [pret/pokeplatinum](https://github.com/pret/pokeplat
 
 | Version | Summary |
 |---|---|
-| [Unreleased](docs/changelog/unreleased.md) | Changes since 0.11.0 |
+| [Unreleased](docs/changelog/unreleased.md) | Changes since 0.12.0 |
+| [0.12](docs/changelog/0.12.md) | Trainers use the new Abilities, battle messages for four silent Abilities, bosses switch out to heal with Regenerator |
 | [0.11](docs/changelog/0.11.md) | 26 new Abilities from Gen 5 and 6, a new Ability for most Pokémon, older Abilities and Magic Coat updated to Gen 5 rules |
 | [0.10](docs/changelog/0.10.md) | Three secret bosses, Shiny Charm, higher wild levels, earlier Super Rod, hazards and Leech Seed used early |
 | [0.9](docs/changelog/0.9.md) | Smarter trainer AI, modern battle numbers, move relearner, list of wild Pokémon on the map |
