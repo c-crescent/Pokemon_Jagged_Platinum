@@ -107,5 +107,6 @@ Drafted by the user, in this order. Tentacruel leads. Natures are a suggestion a
 ## Still open
 
 - **Caitlin's team.**
-- **Toxic Spikes and the AI:** Dahlia's Tentacruel often attacks instead. No AI flag favours the move on the first turn.
+- **Ludicolo's fourth move:** Substitute goes (decided), and its replacement is open.
+- **Toxic Spikes and Leech Seed:** see [the AI plan](ai_setup_plan.md).
 - **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.
