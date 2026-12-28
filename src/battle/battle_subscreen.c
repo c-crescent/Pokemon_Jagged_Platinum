@@ -1,8 +1,11 @@
 #include "battle/battle_subscreen.h"
 
 #include <nitro.h>
+#include <stdlib.h>
 
+#include "constants/charcode.h"
 #include "constants/moves.h"
+#include "generated/battle_mon_params.h"
 #include "generated/genders.h"
 #include "generated/moves.h"
 #include "generated/pokemon_types.h"
@@ -14,6 +17,7 @@
 
 #include "battle/battle_controller_player.h"
 #include "battle/battle_display.h"
+#include "battle/battle_lib.h"
 #include "battle/battle_system.h"
 #include "battle/cursor_renderer.h"
 #include "battle/indicator.h"
@@ -137,10 +141,59 @@ static void PrepareTextWindow(BattleSubscreen *btlSubscreen, const String *str, 
 static void BattleSubscreen_DrawTargetSelectBg(BattleSubscreen *btlSubscreen);
 static int BattleSystem_Cursor_PalPark(BattleSubscreen *btlSubscreen, BOOL isCursorHidden);
 static void SysTask_UpdateSpeedUpPalette(SysTask *unused, void *subscreen);
+static BOOL CanShowStatStages(BattleSubscreen *btlSubscreen);
+static void DrawStatsButton(BattleSubscreen *btlSubscreen);
+static void OpenStatStages(BattleSubscreen *btlSubscreen, BOOL isKeyInput);
+static void CloseStatStages(BattleSubscreen *btlSubscreen, BOOL isKeyInput);
+static void BattleSubscreen_DrawStatStages(BattleSubscreen *btlSubscreen, int unused1, int unused2);
 static int GetCatchTutorialInput(BattleSubscreen *btlSubscreen);
 static int GetCatchTutorialInputStep0(BattleSubscreen *btlSubscreen);
 static int GetCatchTutorialInputStep1(BattleSubscreen *btlSubscreen);
 static int GetCatchTutorialLowHPInput(BattleSubscreen *btlSubscreen);
+
+// The stat stage viewer and the button that opens it draw on the layer no other menu uses.
+#define STATS_BG_LAYER BG_LAYER_SUB_3
+#define STATS_PLTT     15
+
+#define STATS_BUTTON_TILE_X 15
+#define STATS_BUTTON_WIDTH  6
+#define STATS_BUTTON_HEIGHT 2
+
+// The touch screen has no spare tile memory. While the viewer is open it borrows the tiles
+// of the menus' button press animations, and puts them back when it closes.
+#define STAT_STAGES_FIRST_TILE    197
+#define STAT_STAGES_NUM_TILES     384
+#define STAT_STAGES_PANEL_WIDTH   16
+#define STAT_STAGES_TEXT_X        2
+#define STAT_STAGES_TEXT_WIDTH    12
+#define STAT_STAGES_NUM_STATS     7
+#define STAT_STAGES_MAX_STAGE     6
+#define STAT_STAGES_NEUTRAL_STAGE 6
+
+enum {
+    STATS_COLOR_DARK = 1,
+    STATS_COLOR_SHADOW,
+    STATS_COLOR_GREY,
+    STATS_COLOR_GREY_SHADOW,
+    STATS_COLOR_UP,
+    STATS_COLOR_UP_SHADOW,
+    STATS_COLOR_DOWN,
+    STATS_COLOR_DOWN_SHADOW,
+    STATS_COLOR_DOT,
+    STATS_COLOR_BUTTON,
+    STATS_COLOR_BUTTON_LIGHT,
+    STATS_COLOR_BUTTON_BORDER,
+    STATS_COLOR_WHITE,
+    STATS_COLOR_NAVY,
+};
+
+typedef struct StatStagesPanel {
+    u8 x;
+    u8 y;
+    u8 height;
+    u8 textY;
+    u8 textHeight;
+} StatStagesPanel;
 
 enum {
     UI_INDEX_LOGO_POKE_BALL,
@@ -405,6 +458,16 @@ static const int sStopMenuButtonResults[NELEMS(sStopMenuTouchRects) - 1] = {
 
 __attribute__((aligned(4))) static const u8 sStopMenuButtonSlots[NELEMS(sStopMenuTouchRects) - 1] = {
     0x4
+};
+
+static const TouchScreenRect sStatsButtonTouchRects[] = {
+    { 0x0, 0x10, 0x74, 0xAC },
+    { 0xFF, 0x0, 0x0, 0x0 }
+};
+
+static const TouchScreenRect sStatStagesTouchRects[] = {
+    { 0x98, 0xC0, 0x8, 0xF8 },
+    { 0xFF, 0x0, 0x0, 0x0 }
 };
 
 static const BattleMenuConfig sBattleMenuConfigs[] = {
@@ -749,6 +812,25 @@ static const BattleMenuConfig sBattleMenuConfigs[] = {
         .saveCursorPos = NULL,
         .drawMenu = BattleSubscreen_DrawStopMenu,
         .processInput = BattleSubscreen_ProcessStopInput,
+    },
+    // Handles its own input, and returns to the menu it was opened from.
+    [BATTLE_MENU_CONFIG_STAT_STAGES] = {
+        .unused_00 = 0x1C,
+        .unused_02 = 0xF2,
+        .bgTilemapBufIndices = {
+            UI_INDEX_BUTTON_MOVES_CANCEL,
+            UI_INDEX_NONE,
+            UI_INDEX_LOGO_POKE_BALL,
+            UI_INDEX_NONE,
+        },
+        .bgPriorities = { 2, 1, 3, 0 },
+        .touchScreenRects = NULL,
+        .buttonResults = NULL,
+        .buttonSlots = NULL,
+        .handleCursorInput = NULL,
+        .saveCursorPos = NULL,
+        .drawMenu = BattleSubscreen_DrawStatStages,
+        .processInput = NULL,
     },
 };
 
@@ -1149,6 +1231,10 @@ void BattleSubscreen_Free(BattleSubscreen *btlSubscreen)
         *btlSubscreen->suppressActivationSfxPtr = btlSubscreen->suppressActivationSfx;
     }
 
+    if (btlSubscreen->statStagesSavedTiles) {
+        Heap_Free(btlSubscreen->statStagesSavedTiles);
+    }
+
     BattleSubscreen_FreeAllSprites(btlSubscreen);
     BattleSubscreen_FreeSprites(btlSubscreen);
     BattleSubscreen_FreeGraphics(btlSubscreen);
@@ -1220,6 +1306,7 @@ void BattleSubscreen_SetupBackground(NARC *unused, NARC *spriteNarc, BattleSubsc
     }
 
     btlSubscreen->isPanelSliding = 0;
+    btlSubscreen->showStatsLayer = FALSE;
 
     BgConfig *bgConfig = BattleSystem_GetBgConfig(btlSubscreen->battleSys);
     SpriteSystem *spriteSys = BattleSystem_GetSpriteSystem(btlSubscreen->battleSys);
@@ -1457,6 +1544,16 @@ int BattleSystem_MenuInput(BattleSubscreen *btlSubscreen)
     int isKeyInput = 0;
     GF_ASSERT(btlSubscreen->activeMenuConfigIndex != -1);
 
+    if (btlSubscreen->activeMenuConfigIndex == BATTLE_MENU_CONFIG_STAT_STAGES) {
+        if (gSystem.pressedKeys & (PAD_BUTTON_A | PAD_BUTTON_B | PAD_BUTTON_X)) {
+            CloseStatStages(btlSubscreen, TRUE);
+        } else if (TouchScreen_CheckRectanglePressed(sStatStagesTouchRects) != TOUCHSCREEN_INPUT_NONE) {
+            CloseStatStages(btlSubscreen, FALSE);
+        }
+
+        return 0xffffffff;
+    }
+
     const BattleMenuConfig *battleMenuConfig = &sBattleMenuConfigs[btlSubscreen->activeMenuConfigIndex];
 
     if (!battleMenuConfig->touchScreenRects || btlSubscreen->isPanelSliding == TRUE) {
@@ -1466,6 +1563,16 @@ int BattleSystem_MenuInput(BattleSubscreen *btlSubscreen)
     GF_ASSERT(battleMenuConfig->buttonResults);
 
     int buttonResult, buttonIndex, buttonSlot;
+
+    // X, or the button at the top, shows every Pokemon's stat stages.
+    if (CanShowStatStages(btlSubscreen) && btlSubscreen->menuTransitionTask == NULL) {
+        BOOL isStatsKeyPressed = (gSystem.pressedKeys & PAD_BUTTON_X) != 0;
+
+        if (isStatsKeyPressed || TouchScreen_CheckRectanglePressed(sStatsButtonTouchRects) != TOUCHSCREEN_INPUT_NONE) {
+            OpenStatStages(btlSubscreen, isStatsKeyPressed);
+            return 0xffffffff;
+        }
+    }
 
     if (BattleSystem_GetBattleType(btlSubscreen->battleSys) & BATTLE_TYPE_CATCH_TUTORIAL) {
         buttonIndex = GetCatchTutorialInput(btlSubscreen);
@@ -1692,6 +1799,10 @@ static void BattleSubscreen_DrawActionMenu(BattleSubscreen *btlSubscreen, int un
     String_Free(pokemonOrMudText);
     String_Free(runOrCancelText);
 
+    if (CanShowStatStages(btlSubscreen)) {
+        DrawStatsButton(btlSubscreen);
+    }
+
     if (!(BattleSystem_GetBattleType(btlSubscreen->battleSys) & (BATTLE_TYPE_SAFARI | BATTLE_TYPE_PAL_PARK))) {
         Pokemon *partyMon = BattleSystem_GetPartyPokemon(btlSubscreen->battleSys, actionData->battler, actionData->partySlot);
         BattleSubscreen_LoadPokeIconResources(btlSubscreen);
@@ -1770,6 +1881,10 @@ static void BattleSubscreen_DrawMoveSelectMenu(BattleSubscreen *btlSubscreen, in
     MoveDisplayData *moveDisplayData = GetMoveDisplayData(btlSubscreen, moveData->battlerType);
 
     DrawMoveTypeIcons(btlSubscreen);
+
+    if (CanShowStatStages(btlSubscreen)) {
+        DrawStatsButton(btlSubscreen);
+    }
 
     BattleSubscreen_NewFontOAM(btlSubscreen, &btlSubscreen->fontOAMEntry[0], NULL, FONT_SUBSCREEN, TEXT_COLOR(7, 8, 9), 3, 20023, 64, 46, 1, &moveDisplayData->moveNameWindows[0]);
     BattleSubscreen_NewFontOAM(btlSubscreen, &btlSubscreen->fontOAMEntry[1], NULL, FONT_SUBSCREEN, TEXT_COLOR(7, 8, 9), 3, 20023, 192, 46, 1, &moveDisplayData->moveNameWindows[1]);
@@ -1924,6 +2039,312 @@ static void AppendMoveStat(String *dst, MessageLoader *msgLoader, int value)
 
     String_Concat(dst, text);
     String_Free(text);
+}
+
+static BOOL CanShowStatStages(BattleSubscreen *btlSubscreen)
+{
+    // In link battles only one console has every Pokemon's stats.
+    if (BattleSystem_GetBattleType(btlSubscreen->battleSys) & (BATTLE_TYPE_LINK | BATTLE_TYPE_SAFARI | BATTLE_TYPE_PAL_PARK | BATTLE_TYPE_CATCH_TUTORIAL)) {
+        return FALSE;
+    }
+
+    switch (btlSubscreen->activeMenuConfigIndex) {
+    case BATTLE_MENU_CONFIG_PLAYER_SLOT_1:
+    case BATTLE_MENU_CONFIG_PLAYER_SLOT_2:
+    case BATTLE_MENU_CONFIG_PLAYER_SLOT_1_SLIDE_IN:
+    case BATTLE_MENU_CONFIG_PLAYER_SLOT_2_SLIDE_IN:
+    case BATTLE_MENU_CONFIG_SELECT_MOVE:
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
+static void PrepareStatsLayer(BattleSubscreen *btlSubscreen)
+{
+    static const u16 palette[16] = {
+        [STATS_COLOR_DARK] = GX_RGB(4, 4, 3),
+        [STATS_COLOR_SHADOW] = GX_RGB(18, 18, 16),
+        [STATS_COLOR_GREY] = GX_RGB(17, 16, 12),
+        [STATS_COLOR_GREY_SHADOW] = GX_RGB(26, 25, 18),
+        [STATS_COLOR_UP] = GX_RGB(26, 5, 4),
+        [STATS_COLOR_UP_SHADOW] = GX_RGB(29, 21, 15),
+        [STATS_COLOR_DOWN] = GX_RGB(4, 10, 25),
+        [STATS_COLOR_DOWN_SHADOW] = GX_RGB(19, 22, 25),
+        [STATS_COLOR_DOT] = GX_RGB(25, 24, 17),
+        [STATS_COLOR_BUTTON] = GX_RGB(15, 12, 20),
+        [STATS_COLOR_BUTTON_LIGHT] = GX_RGB(25, 24, 28),
+        [STATS_COLOR_BUTTON_BORDER] = GX_RGB(6, 6, 6),
+        [STATS_COLOR_WHITE] = GX_RGB(31, 31, 31),
+        [STATS_COLOR_NAVY] = GX_RGB(2, 4, 11),
+    };
+
+    PaletteData_LoadBuffer(BattleSystem_GetPaletteData(btlSubscreen->battleSys), palette, PLTTBUF_SUB_BG, PLTT_DEST(STATS_PLTT), PALETTE_SIZE_BYTES);
+    Bg_FillTilemap(BattleSystem_GetBgConfig(btlSubscreen->battleSys), STATS_BG_LAYER, 0x6000 / 0x20 - 1);
+    btlSubscreen->showStatsLayer = TRUE;
+}
+
+static void PrintStatsText(Window *window, enum Font font, const String *str, int x, int y, TextColor textColor)
+{
+    Text_AddPrinterWithParamsColorAndSpacing(window, font, str, x, y, TEXT_SPEED_NO_TRANSFER, textColor, 0, 0, NULL);
+}
+
+static void DrawStatsButton(BattleSubscreen *btlSubscreen)
+{
+    // Tiles that no menu uses, in both the normal and the Battle Frontier graphics.
+    static const u16 tiles[STATS_BUTTON_WIDTH * STATS_BUTTON_HEIGHT] = { 3, 189, 190, 191, 381, 382, 383, 573, 574, 575, 581, 611 };
+    BgConfig *bgConfig = BattleSystem_GetBgConfig(btlSubscreen->battleSys);
+    int width = STATS_BUTTON_WIDTH * 8, height = STATS_BUTTON_HEIGHT * 8;
+    Window window;
+
+    PrepareStatsLayer(btlSubscreen);
+
+    Window_Init(&window);
+    Window_AddToTopLeftCorner(bgConfig, &window, STATS_BUTTON_WIDTH, STATS_BUTTON_HEIGHT, 0, 0);
+    window.bgLayer = STATS_BG_LAYER; // filling rectangles looks up the layer's color mode
+    Window_FillRectWithColor(&window, STATS_COLOR_BUTTON_BORDER, 2, 0, width - 4, height);
+    Window_FillRectWithColor(&window, STATS_COLOR_BUTTON_BORDER, 0, 2, width, height - 4);
+    Window_FillRectWithColor(&window, STATS_COLOR_BUTTON_BORDER, 1, 1, width - 2, height - 2);
+    Window_FillRectWithColor(&window, STATS_COLOR_BUTTON, 2, 1, width - 4, height - 2);
+    Window_FillRectWithColor(&window, STATS_COLOR_BUTTON, 1, 2, width - 2, height - 4);
+    Window_FillRectWithColor(&window, STATS_COLOR_BUTTON_LIGHT, 2, 1, width - 4, 2);
+
+    String *text = MessageLoader_GetNewString(BattleSystem_GetMessageLoader(btlSubscreen->battleSys), BattleStrings_Text_StatsButton);
+    PrintStatsText(&window, FONT_SUBSCREEN, text, (width - Font_CalcStringWidth(FONT_SUBSCREEN, text, 0)) / 2, 1, TEXT_COLOR(STATS_COLOR_WHITE, STATS_COLOR_BUTTON_LIGHT, STATS_COLOR_NAVY));
+    String_Free(text);
+
+    for (int i = 0; i < SNELEMS(tiles); i++) {
+        Bg_LoadTiles(bgConfig, STATS_BG_LAYER, (u8 *)window.pixels + i * TILE_SIZE_4BPP, TILE_SIZE_4BPP, tiles[i]);
+        Bg_FillTilemapRect(bgConfig, STATS_BG_LAYER, tiles[i], STATS_BUTTON_TILE_X + i % STATS_BUTTON_WIDTH, i / STATS_BUTTON_WIDTH, 1, 1, STATS_PLTT);
+    }
+
+    Bg_ScheduleTilemapTransfer(bgConfig, STATS_BG_LAYER);
+    Window_Remove(&window);
+}
+
+static void SwitchToMenuConfig(BattleSubscreen *btlSubscreen, int menuConfigIndex, BOOL isKeyInput)
+{
+    NARC *bgNarc = NARC_ctor(NARC_INDEX_BATTLE__GRAPHIC__PL_BATT_BG, HEAP_ID_BATTLE);
+    NARC *objNarc = NARC_ctor(NARC_INDEX_BATTLE__GRAPHIC__PL_BATT_OBJ, HEAP_ID_BATTLE);
+
+    MI_CpuClear8(&btlSubscreen->cursor, sizeof(BattleMenuCursor));
+    CursorRenderer_HideAllSprites(btlSubscreen->cursorRenderer);
+    btlSubscreen->suppressActivationSfx = isKeyInput;
+
+    // Without new data, the menu keeps the data it was opened with.
+    BattleSubscreen_SetupBackground(bgNarc, objNarc, btlSubscreen, menuConfigIndex, TRUE, NULL);
+
+    NARC_dtor(bgNarc);
+    NARC_dtor(objNarc);
+}
+
+static void OpenStatStages(BattleSubscreen *btlSubscreen, BOOL isKeyInput)
+{
+    switch (btlSubscreen->activeMenuConfigIndex) {
+    case BATTLE_MENU_CONFIG_PLAYER_SLOT_1:
+        btlSubscreen->statStagesReturnConfig = BATTLE_MENU_CONFIG_PLAYER_SLOT_1_SLIDE_IN; // despite the name, this one appears at once
+        break;
+    case BATTLE_MENU_CONFIG_PLAYER_SLOT_2:
+        btlSubscreen->statStagesReturnConfig = BATTLE_MENU_CONFIG_PLAYER_SLOT_2_SLIDE_IN;
+        break;
+    default:
+        btlSubscreen->statStagesReturnConfig = btlSubscreen->activeMenuConfigIndex;
+        break;
+    }
+
+    int size = STAT_STAGES_NUM_TILES * TILE_SIZE_4BPP;
+    btlSubscreen->statStagesSavedTiles = Heap_Alloc(HEAP_ID_BATTLE, size);
+    MI_CpuCopy32((u8 *)G2S_GetBG3CharPtr() + STAT_STAGES_FIRST_TILE * TILE_SIZE_4BPP, btlSubscreen->statStagesSavedTiles, size);
+
+    if (btlSubscreen->statStagesReturnConfig != BATTLE_MENU_CONFIG_SELECT_MOVE) {
+        BattleSubscreen_HideBallSprites(btlSubscreen);
+    }
+
+    SwitchToMenuConfig(btlSubscreen, BATTLE_MENU_CONFIG_STAT_STAGES, isKeyInput);
+    Sound_PlayEffect(SEQ_SE_DP_DECIDE_sseq);
+}
+
+static void CloseStatStages(BattleSubscreen *btlSubscreen, BOOL isKeyInput)
+{
+    BOOL showMoveInfo = btlSubscreen->showMoveInfo;
+
+    Bg_LoadTiles(BattleSystem_GetBgConfig(btlSubscreen->battleSys), STATS_BG_LAYER, btlSubscreen->statStagesSavedTiles, STAT_STAGES_NUM_TILES * TILE_SIZE_4BPP, STAT_STAGES_FIRST_TILE);
+    Heap_Free(btlSubscreen->statStagesSavedTiles);
+    btlSubscreen->statStagesSavedTiles = NULL;
+
+    SwitchToMenuConfig(btlSubscreen, btlSubscreen->statStagesReturnConfig, isKeyInput);
+
+    if (btlSubscreen->statStagesReturnConfig != BATTLE_MENU_CONFIG_SELECT_MOVE) {
+        BattleSubscreen_ShowBallSprites(btlSubscreen);
+    } else if (showMoveInfo) {
+        BattleSubscreen_ToggleMoveInfo(btlSubscreen);
+    }
+
+    Sound_PlayEffect(SEQ_SE_DP_DECIDE_sseq);
+}
+
+// Stretches a move button to the panel's height by repeating its middle row.
+static void DrawStatStagesPanel(BattleSubscreen *btlSubscreen, const StatStagesPanel *panel)
+{
+    u16 *dest = Bg_GetTilemapBuffer(BattleSystem_GetBgConfig(btlSubscreen->battleSys), BG_LAYER_SUB_0);
+    const u16 *src = btlSubscreen->tilemapBuffers[UI_INDEX_BUTTON_MOVES_CANCEL];
+    const int firstRow = 3, middleRow = 5, lastRow = 9;
+
+    for (int row = 0; row < panel->height; row++) {
+        int srcRow = middleRow;
+
+        if (row < middleRow - firstRow) {
+            srcRow = firstRow + row;
+        } else if (row >= panel->height - (lastRow - middleRow) / 2) {
+            srcRow = lastRow - (panel->height - 1 - row);
+        }
+
+        for (int column = 0; column < STAT_STAGES_PANEL_WIDTH; column++) {
+            dest[(panel->y + row) * 32 + panel->x + column] = src[srcRow * 32 + column];
+        }
+    }
+}
+
+static void DrawStageArrows(Window *window, int stage, int x, int y)
+{
+    for (int i = 0; i < STAT_STAGES_MAX_STAGE; i++, x += 8) {
+        if (i >= abs(stage)) {
+            Window_FillRectWithColor(window, STATS_COLOR_DOT, x + 2, y + 2, 3, 2);
+            continue;
+        }
+
+        for (int row = 0; row < 5; row++) {
+            int halfWidth = row < 3 ? row : 3;
+            Window_FillRectWithColor(window, stage > 0 ? STATS_COLOR_UP : STATS_COLOR_DOWN, x + 3 - halfWidth, y + (stage > 0 ? row : 4 - row), halfWidth * 2 + 1, 1);
+        }
+    }
+}
+
+static void DrawStatStagesText(BattleSubscreen *btlSubscreen, Window *window, int battler, BOOL useArrows)
+{
+    static const struct {
+        u8 param;
+        u16 longText;
+        u16 shortText;
+    } stats[STAT_STAGES_NUM_STATS] = {
+        { BATTLEMON_ATTACK_STAGE, BattleStrings_Text_StatLongAttack, BattleStrings_Text_StatShortAttack },
+        { BATTLEMON_DEFENSE_STAGE, BattleStrings_Text_StatLongDefense, BattleStrings_Text_StatShortDefense },
+        { BATTLEMON_SP_ATTACK_STAGE, BattleStrings_Text_StatLongSpAtk, BattleStrings_Text_StatShortSpAtk },
+        { BATTLEMON_SP_DEFENSE_STAGE, BattleStrings_Text_StatLongSpDef, BattleStrings_Text_StatShortSpDef },
+        { BATTLEMON_SPEED_STAGE, BattleStrings_Text_StatLongSpeed, BattleStrings_Text_StatShortSpeed },
+        { BATTLEMON_ACCURACY_STAGE, BattleStrings_Text_StatLongAccuracy, BattleStrings_Text_StatShortAccuracy },
+        { BATTLEMON_EVASION_STAGE, BattleStrings_Text_StatLongEvasion, BattleStrings_Text_StatShortEvasion },
+    };
+    BattleContext *battleCtx = BattleSystem_GetBattleContext(btlSubscreen->battleSys);
+    MessageLoader *msgLoader = BattleSystem_GetMessageLoader(btlSubscreen->battleSys);
+    int width = STAT_STAGES_TEXT_WIDTH * 8;
+
+    String *str = String_Init(MON_NAME_LEN + 1, HEAP_ID_BATTLE);
+    BattleMon_Get(battleCtx, battler, BATTLEMON_NICKNAME_STRING, str);
+
+    int nameWidth = Font_CalcStringWidth(FONT_SUBSCREEN, str, 0);
+
+    if (nameWidth <= width) {
+        PrintStatsText(window, FONT_SUBSCREEN, str, (width - nameWidth) / 2, 0, TEXT_COLOR(STATS_COLOR_WHITE, STATS_COLOR_SHADOW, STATS_COLOR_DARK));
+    } else {
+        PrintStatsText(window, FONT_SYSTEM, str, (width - Font_CalcStringWidth(FONT_SYSTEM, str, 0)) / 2, 0, TEXT_COLOR(STATS_COLOR_DARK, STATS_COLOR_SHADOW, 0));
+    }
+
+    for (int i = 0; i < STAT_STAGES_NUM_STATS; i++) {
+        int stage = BattleMon_Get(battleCtx, battler, stats[i].param, NULL) - STAT_STAGES_NEUTRAL_STAGE;
+        TextColor labelColor = stage ? TEXT_COLOR(STATS_COLOR_DARK, STATS_COLOR_SHADOW, 0) : TEXT_COLOR(STATS_COLOR_GREY, STATS_COLOR_GREY_SHADOW, 0);
+        String *label = MessageLoader_GetNewString(msgLoader, useArrows ? stats[i].longText : stats[i].shortText);
+
+        if (useArrows) {
+            int y = 17 + i * 15;
+
+            PrintStatsText(window, FONT_SYSTEM, label, 0, y, labelColor);
+            DrawStageArrows(window, stage, 48, y + 4);
+        } else {
+            int x = i / 4 * 49, y = 12 + i % 4 * 11;
+            TextColor stageColor = labelColor;
+
+            if (stage > 0) {
+                stageColor = TEXT_COLOR(STATS_COLOR_UP, STATS_COLOR_UP_SHADOW, 0);
+            } else if (stage < 0) {
+                stageColor = TEXT_COLOR(STATS_COLOR_DOWN, STATS_COLOR_DOWN_SHADOW, 0);
+            }
+
+            PrintStatsText(window, FONT_SYSTEM, label, x, y, labelColor);
+            String_FormatInt(label, abs(stage), 1, PADDING_MODE_NONE, CHARSET_MODE_EN);
+            String_Clear(str);
+
+            if (stage) {
+                String_AppendChar(str, stage > 0 ? CHAR_PLUS : CHAR_MINUS);
+            }
+
+            String_Concat(str, label);
+            PrintStatsText(window, FONT_SYSTEM, str, x + 44 - Font_CalcStringWidth(FONT_SYSTEM, str, 0), y, stageColor);
+        }
+
+        String_Free(label);
+    }
+
+    String_Free(str);
+}
+
+static void BattleSubscreen_DrawStatStages(BattleSubscreen *btlSubscreen, int unused1, int unused2)
+{
+    static const StatStagesPanel singlesPanels[] = {
+        { .x = 0, .y = 0, .height = 19, .textY = 2, .textHeight = 15 },
+        { .x = 16, .y = 0, .height = 19, .textY = 2, .textHeight = 15 },
+    };
+    // In the order of the battler types. Foes are on top, placed as on the target menu.
+    static const StatStagesPanel doublesPanels[] = {
+        { .x = 0, .y = 9, .height = 9, .textY = 1, .textHeight = 8 },
+        { .x = 16, .y = 0, .height = 9, .textY = 1, .textHeight = 8 },
+        { .x = 16, .y = 9, .height = 9, .textY = 1, .textHeight = 8 },
+        { .x = 0, .y = 0, .height = 9, .textY = 1, .textHeight = 8 },
+    };
+    BgConfig *bgConfig = BattleSystem_GetBgConfig(btlSubscreen->battleSys);
+    BattleContext *battleCtx = BattleSystem_GetBattleContext(btlSubscreen->battleSys);
+    BOOL isDoubles = (BattleSystem_GetBattleType(btlSubscreen->battleSys) & BATTLE_TYPE_DOUBLES) != 0;
+    u8 battlersByType[6];
+    int tile = STAT_STAGES_FIRST_TILE;
+
+    BattleSystem_SetBattlersByType(btlSubscreen->battleSys, battlersByType);
+    PrepareStatsLayer(btlSubscreen);
+    LoadMoveSelectPlttSlot(btlSubscreen, TYPE_NORMAL, 0);
+
+    // Keeps the Cancel button, which starts on row 18.
+    Bg_FillTilemapRect(bgConfig, BG_LAYER_SUB_0, 0x6000 / 0x20 - 1, 0, 0, 32, 18, 0);
+
+    for (int i = 0; i < (isDoubles ? 4 : 2); i++) {
+        const StatStagesPanel *panel = isDoubles ? &doublesPanels[i] : &singlesPanels[i];
+        int battler = battlersByType[isDoubles ? BATTLER_TYPE_PLAYER_SIDE_SLOT_1 + i : i];
+
+        if (BattleMon_Get(battleCtx, battler, BATTLEMON_CUR_HP, NULL) == 0) {
+            continue;
+        }
+
+        DrawStatStagesPanel(btlSubscreen, panel);
+
+        Window window;
+        Window_Init(&window);
+        Window_AddToTopLeftCorner(bgConfig, &window, STAT_STAGES_TEXT_WIDTH, panel->textHeight, 0, 0);
+        window.bgLayer = STATS_BG_LAYER;
+        DrawStatStagesText(btlSubscreen, &window, battler, !isDoubles);
+
+        for (int j = 0; j < STAT_STAGES_TEXT_WIDTH * panel->textHeight; j++, tile++) {
+            Bg_FillTilemapRect(bgConfig, STATS_BG_LAYER, tile, panel->x + STAT_STAGES_TEXT_X + j % STAT_STAGES_TEXT_WIDTH, panel->y + panel->textY + j / STAT_STAGES_TEXT_WIDTH, 1, 1, STATS_PLTT);
+        }
+
+        int numTiles = STAT_STAGES_TEXT_WIDTH * panel->textHeight;
+        Bg_LoadTiles(bgConfig, STATS_BG_LAYER, window.pixels, numTiles * TILE_SIZE_4BPP, tile - numTiles);
+        Window_Remove(&window);
+    }
+
+    Bg_ScheduleTilemapTransfer(bgConfig, BG_LAYER_SUB_0);
+    Bg_ScheduleTilemapTransfer(bgConfig, STATS_BG_LAYER);
+
+    String *cancelMsg = MessageLoader_GetNewString(BattleSystem_GetMessageLoader(btlSubscreen->battleSys), BattleStrings_Text_Cancel2);
+    BattleSubscreen_NewFontOAM(btlSubscreen, &btlSubscreen->fontOAMEntry[4], cancelMsg, FONT_SUBSCREEN, TEXT_COLOR(10, 11, 12), 2, 20023, 128, 178, 1, NULL);
+    String_Free(cancelMsg);
 }
 
 static void BattleSubscreen_DrawYesNoMenu(BattleSubscreen *btlSubscreen, int unused1, int unused2)
@@ -3362,7 +3783,7 @@ static void SysTask_ConfigureBgLayers(SysTask *task, void *subscreen)
     int i;
 
     for (i = 0; i < SNELEMS(battleMenuConfig->bgTilemapBufIndices); i++) {
-        if (battleMenuConfig->bgTilemapBufIndices[i] == 0xffff) {
+        if (battleMenuConfig->bgTilemapBufIndices[i] == 0xffff && !(BG_LAYER_SUB_0 + i == STATS_BG_LAYER && btlSubscreen->showStatsLayer)) {
             Bg_ToggleLayer(BG_LAYER_SUB_0 + i, 0);
         } else {
             Bg_ToggleLayer(BG_LAYER_SUB_0 + i, 1);

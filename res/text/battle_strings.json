@@ -8723,6 +8723,66 @@
         "The foe’s {STRVAR_1 1, 0, 0}’s\n",
         "{STRVAR_1 5, 1, 0} weakened the attack!"
       ]
+    },
+    {
+      "id": "BattleStrings_Text_StatsButton",
+      "en_US": "STATS"
+    },
+    {
+      "id": "BattleStrings_Text_StatLongAttack",
+      "en_US": "Attack"
+    },
+    {
+      "id": "BattleStrings_Text_StatLongDefense",
+      "en_US": "Defense"
+    },
+    {
+      "id": "BattleStrings_Text_StatLongSpAtk",
+      "en_US": "Sp. Atk"
+    },
+    {
+      "id": "BattleStrings_Text_StatLongSpDef",
+      "en_US": "Sp. Def"
+    },
+    {
+      "id": "BattleStrings_Text_StatLongSpeed",
+      "en_US": "Speed"
+    },
+    {
+      "id": "BattleStrings_Text_StatLongAccuracy",
+      "en_US": "Accur."
+    },
+    {
+      "id": "BattleStrings_Text_StatLongEvasion",
+      "en_US": "Evasion"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortAttack",
+      "en_US": "Atk"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortDefense",
+      "en_US": "Def"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortSpAtk",
+      "en_US": "SpA"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortSpDef",
+      "en_US": "SpD"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortSpeed",
+      "en_US": "Spe"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortAccuracy",
+      "en_US": "Acc"
+    },
+    {
+      "id": "BattleStrings_Text_StatShortEvasion",
+      "en_US": "Eva"
     }
   ]
 }

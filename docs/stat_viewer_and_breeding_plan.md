@@ -1,6 +1,6 @@
 # 0.13: stat stage viewer and breeding items
 
-**Status:** draft, waiting for the user's decisions. Nothing is built.
+**Status:** steps 1 and 2 are built and tested. Step 3 is waiting for playtest notes.
 
 A small version: two saved ideas, and fixes for whatever playing 0.12 turns up.
 
@@ -41,7 +41,9 @@ A screen that shows how far each Pokémon's stats are raised or lowered.
 
 - A new battle menu beside the existing ones in `src/battle/battle_subscreen.c`, with the same button and frame graphics. The panels need new layouts, and the arrows
   and STATS button need new tiles.
-- To check first: that the touch screen has video memory left for the text, and that battle code still fits. About 10 KB is free, and I expect this to need 2 to 3 KB.
+- The touch screen's video memory is full. The STATS button uses 12 tiles that no other menu needs. The viewer borrows the tiles of the button press animations while it is
+  open, and puts them back when it closes.
+- It takes about 2.5 KB of main memory, which leaves about 7.6 KB free.
 
 ## Step 2: breeding items
 
@@ -62,14 +64,14 @@ Room for anything that feels off in 0.12: fights that are too easy or too hard, 
 
 ## Testing
 
-- **Viewer:** opened and closed from both menus, by button and by touch, in single and double battles, with stats from -6 to +6, a fainted partner, and in wild and
-  trainer battles. Then a full turn, to check that the menu still works afterwards.
-- **Eggs:** a few thousand made with each item on each parent, counting natures and IVs.
-- Memory measured before and after.
+- **Viewer:** opened and closed from both menus with X, B, the STATS button and CANCEL. Checked in single, double and wild battles, with stats from -6 to +6 and a fainted
+  partner. Afterwards the menus, press animations, target screen, move info and quick ball still worked, and a full turn played.
+- **Eggs:** 300 for each of 8 item setups, 2,400 in all. An Everstone on either parent always passed on that parent's nature, and two split 161 to 139. A Destiny Knot always
+  gave 5 parent IVs, and 3 without one.
 
-## Decisions for the user
+## Decisions
 
-1. The viewer as in the mockup: any changes?
-2. Single battles: arrows, or numbers as in double battles?
-3. Should it also show turns left for weather, Trick Room, Reflect and similar? It would take a second page. I'd leave it out for now.
-4. The breeding items as in the table?
+1. The viewer looks as in the mockup.
+2. Single battles use arrows, double battles use numbers.
+3. No turn counter for weather, Trick Room and similar.
+4. The breeding items work as in the table.

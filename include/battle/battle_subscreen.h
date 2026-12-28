@@ -40,6 +40,7 @@ enum {
     BATTLE_MENU_CONFIG_YES_NO_NEXT_MON,
     BATTLE_MENU_CONFIG_YES_NO_CHANGE_MON,
     BATTLE_MENU_CONFIG_STOP,
+    BATTLE_MENU_CONFIG_STAT_STAGES,
 };
 
 typedef struct SubscreenTilemapRect {
@@ -245,6 +246,9 @@ typedef struct BattleSubscreen {
     u8 suppressActivationSfx;
     u8 isWaitingForPartner;
     u8 showMoveInfo;
+    u8 showStatsLayer;
+    u8 statStagesReturnConfig;
+    u8 *statStagesSavedTiles;
     struct {
         Indicator *indicator;
         u8 step;
