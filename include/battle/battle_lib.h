@@ -870,6 +870,8 @@ int BattleSystem_Divide(int dividend, int divisor);
  * @param battleCtx
  * @return A subscript which should be loaded as a triggered effect, if any.
  */
+u32 BattleContext_PermanentWeather(BattleContext *battleCtx);
+int BattleContext_StartPermanentEffect(BattleContext *battleCtx);
 int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *battleCtx);
 
 /**

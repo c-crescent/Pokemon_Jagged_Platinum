@@ -76,6 +76,7 @@ metang_generators = {
     'object_events_gfx': { 'type': 'enum', 'tag': 'ObjectEventGfx' },
     'pal_park_land_area': { 'type': 'enum', 'tag': 'PalParkLandArea' },
     'pal_park_water_area': { 'type': 'enum', 'tag': 'PalParkWaterArea' },
+    'permanent_effects': { 'type': 'enum', 'tag': 'PermanentEffect' },
     'player_transitions': { 'type': 'mask', 'tag': 'PlayerTransition' },
     'pokemon_anim_constants': { 'type': 'enum', 'tag': 'PokemonAnimConstants' },
     'pokemon_body_shapes': { 'type': 'enum', 'tag': 'PokemonBodyShape' },

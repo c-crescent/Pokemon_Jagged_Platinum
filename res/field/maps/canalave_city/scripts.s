@@ -402,7 +402,12 @@ CanalaveCity_ImpatientBoyAtLibrary:
     GoTo CanalaveCity_NPCEnd
     End
 
+CanalaveCity_AceTrainerFHint:
+    NPCMessage CanalaveCity_Text_LadyInEastHouse
+    End
+
 CanalaveCity_AceTrainerF:
+    GoToIfSet FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA_REMATCH, CanalaveCity_AceTrainerFHint
     PlaySE SE_CONFIRM_sseq_3
     LockAll
     FacePlayer

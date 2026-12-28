@@ -39,6 +39,19 @@
 
 #define NO_ATTACK (-1000)
 
+// Scores that setup moves are raised to. An ordinary best attack has 100, up to 103 if it may KO, and
+// 106 if it is a priority move that gets in before the user faints. A sure KO has at least 130.
+#define SETUP_SLEEP_SCORE       110
+#define SETUP_HAZARD_SCORE      108
+#define SETUP_LEECH_SEED_SCORE  105
+#define SETUP_SUBSTITUTE_SCORE  104
+#define SETUP_EXTRA_LAYER_SCORE 102
+
+// Below this, something has already ruled the move out
+#define RULED_OUT_SCORE 95
+
+#define BAD_SUBSTITUTE_SCORE -4
+
 enum MoveCost {
     MOVE_COST_NONE = 0,
     MOVE_COST_RECOIL,
@@ -692,7 +705,6 @@ static BOOL NeedsUserToSurvive(int effect)
     case BATTLE_EFFECT_CONVERSION2:
     case BATTLE_EFFECT_CAMOUFLAGE:
     case BATTLE_EFFECT_SWAP_ATK_DEF:
-    case BATTLE_EFFECT_STATUS_LEECH_SEED:
     case BATTLE_EFFECT_HEAL_STATUS:
     case BATTLE_EFFECT_STATUS_SLEEP_NEXT_TURN:
         return TRUE;
@@ -794,6 +806,194 @@ void AIStrategy_ScoreSafety(BattleSystem *battleSys, BattleContext *battleCtx)
         } else if (effect == BATTLE_EFFECT_STATUS_SLEEP && AI_CONTEXT.defender == source) {
             // Putting the opponent to sleep first saves the user
             AddScore(battleCtx, i, 4);
+        }
+    }
+}
+
+static void RaiseScore(BattleContext *battleCtx, int slot, int score)
+{
+    // A score of 0 marks a move that cannot be selected
+    if (AI_CONTEXT.moveScore[slot] != 0 && AI_CONTEXT.moveScore[slot] < score) {
+        AI_CONTEXT.moveScore[slot] = score;
+    }
+}
+
+/**
+ * @brief Get the score for laying an entry hazard, or 0 if there is no need to prefer it.
+ */
+static int HazardScore(BattleSystem *battleSys, BattleContext *battleCtx, int effect, int defender)
+{
+    int side = BattleSystem_GetBattlerSide(battleSys, defender);
+    int layers = 0;
+
+    switch (effect) {
+    case BATTLE_EFFECT_STEALTH_ROCK:
+        break;
+
+    case BATTLE_EFFECT_SET_SPIKES:
+        layers = battleCtx->sideConditions[side].spikesLayers;
+        break;
+
+    case BATTLE_EFFECT_TOXIC_SPIKES:
+        layers = battleCtx->sideConditions[side].toxicSpikesLayers;
+        break;
+
+    default:
+        return 0;
+    }
+
+    if (layers == 0) {
+        return SETUP_HAZARD_SCORE;
+    }
+
+    // Laying every layer in a row would give away too many turns
+    return (BattleSystem_RandNext(battleSys) & 1) ? SETUP_EXTRA_LAYER_SCORE : 0;
+}
+
+static BOOL CanBeSeeded(BattleContext *battleCtx, int battler)
+{
+    int ability = Battler_Ability(battleCtx, battler);
+
+    return (battleCtx->battleMons[battler].moveEffectsMask & MOVE_EFFECT_LEECH_SEED) == FALSE
+        && (battleCtx->battleMons[battler].statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) == FALSE
+        && BattleMon_Get(battleCtx, battler, BATTLEMON_TYPE_1, NULL) != TYPE_GRASS
+        && BattleMon_Get(battleCtx, battler, BATTLEMON_TYPE_2, NULL) != TYPE_GRASS
+        && ability != ABILITY_MAGIC_GUARD
+        && ability != ABILITY_LIQUID_OOZE;
+}
+
+/**
+ * @brief Score Substitute for an expert trainer by whether the turn and the HP it costs pay off.
+ */
+static void ScoreSubstitute(BattleContext *battleCtx, int slot, int attacker, int defender, s32 threatDamage)
+{
+    const BattleMon *mon = &battleCtx->battleMons[attacker];
+    const BattleMon *target = &battleCtx->battleMons[defender];
+    s32 cost = mon->maxHP / 4;
+
+    if ((mon->statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) || mon->curHP <= cost) {
+        return;
+    }
+
+    BOOL lasts = threatDamage < cost;
+    BOOL freeTurn = (target->status & MON_CONDITION_SLEEP) != FALSE;
+    BOOL draining = (target->moveEffectsMask & MOVE_EFFECT_LEECH_SEED) || (target->status & MON_CONDITION_TOXIC);
+
+    if (lasts || freeTurn || (draining && mon->curHP > mon->maxHP / 2)) {
+        RaiseScore(battleCtx, slot, SETUP_SUBSTITUTE_SCORE);
+    } else {
+        AddScore(battleCtx, slot, BAD_SUBSTITUTE_SCORE);
+    }
+}
+
+void AIStrategy_ScoreSetup(BattleSystem *battleSys, BattleContext *battleCtx)
+{
+    int attacker = AI_CONTEXT.attacker;
+    int defender = AI_CONTEXT.defender;
+    const BattleMon *mon = &battleCtx->battleMons[attacker];
+    const BattleMon *target = &battleCtx->battleMons[defender];
+    ScoredAttack attacks[LEARNED_MOVES_MAX];
+    BOOL fainting = FALSE;
+    BOOL wantsSetup = FALSE;
+    s32 threatDamage = 0;
+    s32 bestDamage = 0;
+    int i;
+
+    if (!AIForecast_TrainerHasFlag(battleSys, attacker, AI_FLAG_BASIC)
+        || !IsOpposing(battleSys, attacker, defender)
+        || target->curHP == 0
+        || HasChoiceItem(battleCtx, attacker)) {
+        return;
+    }
+
+    BOOL isExpert = AIForecast_TrainerHasFlag(battleSys, attacker, AI_FLAG_EXPERT);
+    BOOL hasSetup = FALSE;
+
+    for (i = 0; i < LEARNED_MOVES_MAX; i++) {
+        switch (MOVE_DATA(mon->moves[i]).effect) {
+        case BATTLE_EFFECT_STEALTH_ROCK:
+        case BATTLE_EFFECT_SET_SPIKES:
+        case BATTLE_EFFECT_TOXIC_SPIKES:
+        case BATTLE_EFFECT_STATUS_LEECH_SEED:
+        case BATTLE_EFFECT_SET_SUBSTITUTE:
+            hasSetup = TRUE;
+            break;
+        }
+    }
+
+    // Forecasting is slow, so leave early if there is nothing to score
+    if (!hasSetup) {
+        return;
+    }
+
+    ForecastAttacks(battleSys, battleCtx, attacker, defender, BattleSystem_CheckInvalidMoves(battleSys, battleCtx, attacker, 0, CHECK_INVALID_ALL), attacks);
+
+    for (i = 0; i < LEARNED_MOVES_MAX; i++) {
+        if (!attacks[i].isAttack || !attacks[i].usable) {
+            continue;
+        }
+
+        if (attacks[i].surelyKills && MoveCost(MOVE_DATA(mon->moves[i]).effect) != MOVE_COST_FAINTS) {
+            return;
+        }
+
+        if (attacks[i].average > bestDamage) {
+            bestDamage = attacks[i].average;
+        }
+    }
+
+    BOOL hasReserves = CountReserves(battleSys, battleCtx, attacker) != 0;
+
+    if (isExpert) {
+        AIThreat threat;
+        int source;
+
+        WorstThreat(battleSys, battleCtx, attacker, &threat, &source);
+        threatDamage = threat.damage;
+        fainting = threatDamage >= mon->curHP;
+    }
+
+    for (i = 0; i < LEARNED_MOVES_MAX; i++) {
+        int effect = MOVE_DATA(mon->moves[i]).effect;
+
+        if (mon->moves[i] == MOVE_NONE) {
+            continue;
+        }
+
+        if (effect == BATTLE_EFFECT_SET_SUBSTITUTE) {
+            if (isExpert && !fainting) {
+                ScoreSubstitute(battleCtx, i, attacker, defender, threatDamage);
+            }
+        } else if (effect == BATTLE_EFFECT_STATUS_LEECH_SEED) {
+            // The seed keeps healing whoever replaces its user, so it beats a weak last attack
+            BOOL worthIt = fainting ? hasReserves && bestDamage < target->curHP / 2 : target->curHP > target->maxHP / 2;
+
+            if (worthIt && CanBeSeeded(battleCtx, defender)) {
+                RaiseScore(battleCtx, i, SETUP_LEECH_SEED_SCORE);
+                wantsSetup |= !fainting;
+            }
+        } else if (AI_CONTEXT.moveScore[i] >= RULED_OUT_SCORE && hasReserves) {
+            int score = HazardScore(battleSys, battleCtx, effect, defender);
+
+            if (score != 0) {
+                RaiseScore(battleCtx, i, score);
+                wantsSetup |= score == SETUP_HAZARD_SCORE;
+            }
+        }
+    }
+
+    if (!wantsSetup || (target->moveEffectsMask & MOVE_EFFECT_YAWN)) {
+        return;
+    }
+
+    // Setting up is free while the target sleeps
+    for (i = 0; i < LEARNED_MOVES_MAX; i++) {
+        int effect = MOVE_DATA(mon->moves[i]).effect;
+
+        if ((effect == BATTLE_EFFECT_STATUS_SLEEP || effect == BATTLE_EFFECT_STATUS_SLEEP_NEXT_TURN)
+            && AI_CONTEXT.moveScore[i] >= RULED_OUT_SCORE
+            && (target->statusVolatile & VOLATILE_CONDITION_SUBSTITUTE) == FALSE) {
+            RaiseScore(battleCtx, i, SETUP_SLEEP_SCORE);
         }
     }
 }

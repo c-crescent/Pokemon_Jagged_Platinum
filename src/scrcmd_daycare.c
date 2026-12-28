@@ -3,11 +3,15 @@
 #include <nitro.h>
 #include <string.h>
 
+#include "constants/heap.h"
+#include "constants/items.h"
+
 #include "struct_defs/daycare.h"
 
 #include "field/field_system.h"
 #include "overlay005/daycare.h"
 
+#include "bag.h"
 #include "daycare_save.h"
 #include "field_script_context.h"
 #include "field_system.h"
@@ -61,7 +65,9 @@ BOOL ScrCmd_GiveEggFromDaycare(ScriptContext *ctx)
     Party *party = SaveData_GetParty(fieldSystem->saveData);
     TrainerInfo *trainerInfo = SaveData_GetTrainerInfo(FieldSystem_GetSaveData(ctx->fieldSystem));
 
-    Daycare_GiveEggFromDaycare(daycare, party, trainerInfo);
+    BOOL hasShinyCharm = Bag_GetItemQuantity(SaveData_GetBag(saveData), ITEM_SHINY_CHARM, HEAP_ID_FIELD2) != 0;
+
+    Daycare_GiveEggFromDaycare(daycare, party, trainerInfo, hasShinyCharm);
     return FALSE;
 }
 

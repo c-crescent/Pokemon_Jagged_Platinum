@@ -103,9 +103,11 @@ static u8 sTrainerClassPrizeMul[] = {
     [TRAINER_CLASS_MAID]                    = 10,
     [TRAINER_CLASS_HALL_MATRON]             = 0,
     [TRAINER_CLASS_FACTORY_HEAD]            = 0,
-    [TRAINER_CLASS_ARCADE_STAR]             = 0,
+    [TRAINER_CLASS_ARCADE_STAR]             = 50,
     [TRAINER_CLASS_CASTLE_VALET]            = 0,
     [TRAINER_CLASS_DP_PLAYER_MALE_2]        = 0,
     [TRAINER_CLASS_DP_PLAYER_FEMALE_2]      = 0,
+    [TRAINER_CLASS_CYNTHIA_BW2]             = 50,
+    [TRAINER_CLASS_CAITLIN_BW2]             = 50,
 };
 // clang-format on

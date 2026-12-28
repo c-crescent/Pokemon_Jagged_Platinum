@@ -10,6 +10,7 @@
 #include "constants/battle.h"
 #include "constants/moves.h"
 #include "constants/pokemon.h"
+#include "generated/permanent_effects.h"
 #include "generated/trainers.h"
 #include "generated/trainer_classes.h"
 #include "generated/vars_flags.h"
@@ -32,6 +33,7 @@ enum { T_TRAINER_MESSAGES, T_TRAINER_NAMES };
 #define L_AI_FLAG       "enum AIFlag"
 #define L_ITEM          "enum Item"
 #define L_MOVE          "enum Move"
+#define L_PERM_EFFECT   "enum PermanentEffect"
 #define L_SPECIES       "enum Species"
 #define L_TRAINER_CLASS "enum TrainerClass"
 #define L_MESSAGE_TYPE  "enum TrainerMessageType"
@@ -49,6 +51,7 @@ static Driver driver = {
         LOOKUP_ENUM("generated/ai_flags.h",              L_AI_FLAG),
         LOOKUP_ENUM("generated/items.h",                 L_ITEM),
         LOOKUP_ENUM("generated/moves.h",                 L_MOVE),
+        LOOKUP_ENUM("generated/permanent_effects.h",     L_PERM_EFFECT),
         LOOKUP_ENUM("generated/species.h",               L_SPECIES),
         LOOKUP_ENUM("generated/trainer_classes.h",       L_TRAINER_CLASS),
         LOOKUP_ENUM("generated/trainer_message_types.h", L_MESSAGE_TYPE),
@@ -135,6 +138,9 @@ static void PackParty(dp_node party, size_t size, bool hasItems, bool hasMoves)
             .cbSeal  = dp_u16_at(member, ".ball_seal"),
         };
 
+        // Optional; most party members leave it out.
+        if (dp_bool(dp_try(member, ".second_ability"))) mon.ivScale |= TRAINER_MON_SECOND_ABILITY;
+
         if (hasItems) mon.item = dp_u16(dp_lookup_at(member, ".item", L_ITEM));
         if (hasMoves) {
             const dp_node moves = dp_at(member, ".moves");
@@ -191,6 +197,11 @@ static TrainerHeader ProcTrainer(dp_node root, size_t index)
         .partySize   = (u8)size,
         .battleType  = dp_bool_at(root, ".double_battle") ? BATTLE_TYPE_DOUBLES : 0,
     };
+
+    // Optional; most trainers leave it out.
+    if (dp_type_of(dp_try(root, ".permanent_effect")) == DP_STRING) {
+        header.permanentEffect = dp_u16(dp_lookup_at(root, ".permanent_effect", L_PERM_EFFECT));
+    }
 
     for (dp_each(flag, i, dp_at(root, ".ai_flags"))) {
         header.aiMask |= dp_u32(dp_lookup(flag, L_AI_FLAG));
@@ -1205,7 +1216,7 @@ static const u16 trtblOrder[MAX_TRAINERS] = {
     [TRAINER_MAID_CLARE]                                        = 798,
     [TRAINER_HALL_MATRON_ARGENTA_DUMMY]                         = 818,
     [TRAINER_FACTORY_HEAD_THORTON_DUMMY]                        = 819,
-    [TRAINER_ARCADE_STAR_DAHLIA_DUMMY]                          = 820,
+    [TRAINER_DAHLIA_SECRET_BOSS]                                = 820,
     [TRAINER_CASTLE_VALET_DARACH_DUMMY]                         = 821,
     [TRAINER_CAMERAMAN_TEVIN_REMATCH_3]                         = 773,
     [TRAINER_GUITARIST_ARTURO_REMATCH_3]                        = 777,

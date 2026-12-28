@@ -710,7 +710,21 @@ void Egg_CreateEgg(Pokemon *egg, u16 species, u8 param2, TrainerInfo *trainerInf
     UpdateMonStatusAndTrainerInfo(egg, trainerInfo, param4, metLocation, HEAP_ID_SYSTEM);
 }
 
-static void Egg_SetInitialData(Pokemon *mon, u16 species, Daycare *daycare, u32 monOTID, u8 form)
+// The nature stays the same, because an Everstone may have decided it.
+static u32 RerollPersonalityForShinyCharm(u32 personality, u32 monOTID)
+{
+    u8 nature = Pokemon_GetNatureOf(personality);
+
+    for (int i = 0; i < SHINY_CHARM_EXTRA_ROLLS && !Pokemon_IsPersonalityShiny(monOTID, personality); i++) {
+        do {
+            personality = ARNG_Next(personality);
+        } while (Pokemon_GetNatureOf(personality) != nature);
+    }
+
+    return personality;
+}
+
+static void Egg_SetInitialData(Pokemon *mon, u16 species, Daycare *daycare, u32 monOTID, BOOL hasShinyCharm, u8 form)
 {
     u8 level;
     u16 ball;
@@ -736,6 +750,10 @@ static void Egg_SetInitialData(Pokemon *mon, u16 species, Daycare *daycare, u32 
         }
     }
 
+    if (hasShinyCharm) {
+        personality = RerollPersonalityForShinyCharm(personality, monOTID);
+    }
+
     Pokemon_InitWith(mon, species, EGG_POKEMON_LEVEL, INIT_IVS_RANDOM, TRUE, personality, OTID_NOT_SET, 0);
 
     level = 0;
@@ -752,7 +770,7 @@ static void Egg_SetInitialData(Pokemon *mon, u16 species, Daycare *daycare, u32 
     String_Free(string);
 }
 
-void Daycare_GiveEggFromDaycare(Daycare *daycare, Party *party, TrainerInfo *trainerInfo)
+void Daycare_GiveEggFromDaycare(Daycare *daycare, Party *party, TrainerInfo *trainerInfo, BOOL hasShinyCharm)
 {
     u16 species;
     u8 parentSlots[NUM_DAYCARE_MONS], isEgg;
@@ -765,7 +783,7 @@ void Daycare_GiveEggFromDaycare(Daycare *daycare, Party *party, TrainerInfo *tra
     BoxPokemon *boxMon = Daycare_GetBoxMon(daycare, parentSlots[0]);
     u8 form = BoxPokemon_GetValue(boxMon, MON_DATA_FORM, NULL);
 
-    Egg_SetInitialData(mon, species, daycare, monOTID, form);
+    Egg_SetInitialData(mon, species, daycare, monOTID, hasShinyCharm, form);
 
     Egg_InheritIVs(mon, daycare);
     Egg_BuildMoveset(mon, Daycare_GetBoxMon(daycare, parentSlots[1]), Daycare_GetBoxMon(daycare, parentSlots[0]));

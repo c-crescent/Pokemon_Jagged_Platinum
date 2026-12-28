@@ -111,6 +111,68 @@
         "The last page says, “Moved to\n",
         "Snowpoint City.”"
       ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaIntro",
+      "en_US": [
+        "Cynthia: So you’ve found me.\n",
+        "I came here to train in peace.\r",
+        "I have been raising a new team, with\n",
+        "Pokémon out of Sinnoh’s oldest myths.\r",
+        "Will you be the first to face them?"
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaAgain",
+      "en_US": [
+        "Cynthia: Back again? I’m glad.\n",
+        "Shall we have another battle?"
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaStart",
+      "en_US": [
+        "Cynthia: No titles this time.\n",
+        "Just you, me, and everything we have!\r"
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaAfterBattle",
+      "en_US": [
+        "Cynthia: Thank you. I’ll keep training,\n",
+        "so come and see me any time."
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaDeclined",
+      "en_US": [
+        "Cynthia: Take your time. Come back\n",
+        "when you and your team are ready."
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_ChampionRentsRoom",
+      "en_US": [
+        "The Champion herself rents this room!\n",
+        "So much for avoiding people..."
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaGiveFlute",
+      "en_US": [
+        "Cynthia: You beat even this team...\n",
+        "I know who should have this now.\r",
+        "It’s a flute from my hometown’s shrine.\n",
+        "It has waited there for ages.\r"
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaPlayAtSpearPillar",
+      "en_US": [
+        "Cynthia: Climb Mt. Coronet, and play\n",
+        "it as you step onto the Spear Pillar.\r",
+        "I want to know what will answer you.\r"
+      ]
     }
   ]
 }

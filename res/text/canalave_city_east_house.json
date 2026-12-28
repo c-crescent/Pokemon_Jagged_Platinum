@@ -60,6 +60,64 @@
         "It worked perfectly! The move\n",
         "{STRVAR_1 6, 0, 0} is forgotten."
       ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinIntro",
+      "en_US": [
+        "Caitlin: ...You came. I hoped someone\n",
+        "strong would.\r",
+        "For years, Darach battled in my place.\n",
+        "My power was too dangerous to use.\r",
+        "I have learned to control it now.\n",
+        "Will you let me show you?"
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinAgain",
+      "en_US": [
+        "Caitlin: ...You are here again.\n",
+        "May I battle you once more?"
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinStart",
+      "en_US": [
+        "Caitlin: Thank you.\n",
+        "Please, do not hold back. I won’t.\r"
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinAfterBattle",
+      "en_US": [
+        "Caitlin: Darach will be surprised to\n",
+        "hear of this. Please visit me again."
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinDeclined",
+      "en_US": [
+        "Caitlin: ...I understand.\n",
+        "I will be waiting."
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinSensedMew",
+      "en_US": [
+        "Caitlin: When we battled, my power\n",
+        "reached far beyond this room.\r",
+        "It touched a playful mind that wears\n",
+        "the shapes of other Pokémon.\r",
+        "It is hiding in the northwest corner of\n",
+        "Route 203. Look for a Shroomish.\r"
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinAgainMew",
+      "en_US": [
+        "Caitlin: That playful mind is still\n",
+        "on Route 203, as a Shroomish.\r",
+        "May I battle you once more?"
+      ]
     }
   ]
 }

@@ -15,6 +15,7 @@ defined in `include/struct_defs/trainer_data.h`.
 | `items`         | `enum Item[]`                 | Items usable by the trainer in battle (up to 4). May be empty.   |
 | `ai_flags`      | `enum AIFlag[]`               | AI behavior flags for battle scripts. May be empty.              |
 | `double_battle` | `bool`                        | Whether this is a double battle.                                 |
+| `permanent_effect` | `enum PermanentEffect`     | Optional. Weather, Trick Room or Gravity that starts with the battle and always comes back. |
 | `party`         | `object[]`                    | The trainer's party of Pokémon. See below for the member schema. |
 | `messages`      | `object[]`                    | Dialogue messages. See the Messages section below.               |
 
@@ -30,6 +31,7 @@ Each element of the `party` array represents a Pokémon owned by the trainer.
 | `item`       | `enum Item` or `null`   | The held item, or `null` for none.                                |
 | `moves`      | `enum Move[]` or `null` | Known moves (up to 4), or `null` for default level-up moves.      |
 | `iv_scale`   | `u16`                   | IV scaling factor (0–255).                                        |
+| `second_ability` | `bool`              | Optional. `true` gives the species' second ability instead of its first. |
 | `ball_seal`  | `u16`                   | Ball seal / capsule decoration index.                             |
 
 The presence of the `item` and `moves` fields determines the exact structure of

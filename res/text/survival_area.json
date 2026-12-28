@@ -101,6 +101,13 @@
         "Survival Area\n",
         "Staging Point"
       ]
+    },
+    {
+      "id": "SurvivalArea_Text_ChampionMovedIn",
+      "en_US": [
+        "I saw the Champion go into the house up\n",
+        "north. Is she training here?"
+      ]
     }
   ]
 }

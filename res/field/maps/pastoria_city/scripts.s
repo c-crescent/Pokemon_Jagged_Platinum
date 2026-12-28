@@ -136,7 +136,12 @@ PastoriaCity_AceTrainerM2:
     End
 
 PastoriaCity_AceTrainerM1:
+    GoToIfSet FLAG_DEFEATED_TRAINER_CHAMPION_CYNTHIA_REMATCH, PastoriaCity_AceTrainerM1Hint
     NPCMessage PastoriaCity_Text_GreatMarshKeepsWeatherCool
+    End
+
+PastoriaCity_AceTrainerM1Hint:
+    NPCMessage PastoriaCity_Text_ArcadeStarInTown
     End
 
 PastoriaCity_Clefairy:

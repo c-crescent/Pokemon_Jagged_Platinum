@@ -8518,6 +8518,48 @@
     {
       "id": "BattleStrings_Text_NoRoomLeftInPC",
       "en_US": "There is no room left in the PC!\r"
+    },
+    {
+      "id": "BattleStrings_Text_RainNeverStopsForLong",
+      "en_US": [
+        "The rain here never stops\n",
+        "for long!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_SandstormNeverStopsForLong",
+      "en_US": [
+        "The sandstorm here never dies down\n",
+        "for long!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_SunlightNeverFadesForLong",
+      "en_US": [
+        "The harsh sunlight here never fades\n",
+        "for long!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_HailNeverStopsForLong",
+      "en_US": [
+        "The hail here never stops\n",
+        "for long!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_DimensionsNeverStayStraightForLong",
+      "en_US": [
+        "The dimensions here never stay\n",
+        "normal for long!"
+      ]
+    },
+    {
+      "id": "BattleStrings_Text_GravityNeverStaysNormalForLong",
+      "en_US": [
+        "Gravity here never stays normal\n",
+        "for long!"
+      ]
     }
   ]
 }

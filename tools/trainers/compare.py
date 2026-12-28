@@ -90,7 +90,7 @@ def party_text(stem):
 def our_sets(stem):
     data = c.trainers()[stem]
     for m in data['party']:
-        ability = c.species(m['species'])['abilities'][0]
+        ability = c.species(m['species'])['abilities'][bool(m.get('second_ability'))]
         nature = c.nature_of(stem, data['class'], m['species'], m['level'], m['iv_scale'])
         moves = ', '.join(map(c.pretty, m['moves'])) if m.get('moves') else 'level-up moves'
         yield (f"{c.pretty(m['species'])} (Lv. {m['level']}, IV {c.scale_to_iv(m['iv_scale'])}) @ "

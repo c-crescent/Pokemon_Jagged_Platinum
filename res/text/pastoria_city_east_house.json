@@ -87,6 +87,81 @@
         "I run errands for the newspaper in\n",
         "Solaceon Town. Heart Scales sell well!"
       ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaIntro",
+      "en_US": [
+        "Dahlia: Oh! You, I know your face!\n",
+        "You are the one who beat the Champion!\r",
+        "Me, I am Dahlia, the Arcade Star.\n",
+        "But today, no roulette. No rules!\r",
+        "My very best Pokémon, will you dance\n",
+        "with them?"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaAgain",
+      "en_US": [
+        "Dahlia: You, you came back!\n",
+        "One more dance, yes?"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaStart",
+      "en_US": [
+        "Dahlia: Then let us see who Lady Luck,\n",
+        "she smiles on today!\r"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaAfterBattle",
+      "en_US": [
+        "Dahlia: Ah, that was fun!\n",
+        "Come again, you. We will dance more!"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaDeclined",
+      "en_US": [
+        "Dahlia: No? That is sad.\n",
+        "Me, I will wait right here."
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_UncleOnVacation",
+      "en_US": [
+        "The Move Tutor went on vacation.\n",
+        "He let Dahlia stay here. THE Dahlia!"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaGiveEgg",
+      "en_US": [
+        "Dahlia: You, you beat me! For that,\n",
+        "Lady Luck has a prize!\r",
+        "An Egg! It came to me from the sea,\n",
+        "very far away.\r"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_ReceivedEgg",
+      "en_US": "{STRVAR_1 3, 0, 0} received an Egg!"
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaKeepEgg",
+      "en_US": [
+        "Dahlia: Keep it with you, yes?\n",
+        "It will dance on the waves one day!\r"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaPartyFull",
+      "en_US": [
+        "Dahlia: I have a prize for you, but you\n",
+        "have no room for it!\r",
+        "Make space in your party, then come\n",
+        "back to me."
+      ]
     }
   ]
 }

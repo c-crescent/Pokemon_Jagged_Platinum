@@ -2,8 +2,17 @@
 
 
 Gravity:
+    CompareVarToValue OPCODE_FLAG_SET, BTLVAR_FIELD_CONDITIONS, FIELD_CONDITION_GRAVITY_PERM, TurnOffGravity
     CompareVarToValue OPCODE_FLAG_SET, BTLVAR_FIELD_CONDITIONS, FIELD_CONDITION_GRAVITY, MoveFailed
     UpdateVar OPCODE_SET, BTLVAR_SIDE_EFFECT_FLAGS_INDIRECT, MOVE_SIDE_EFFECT_ON_HIT|MOVE_SUBSCRIPT_PTR_GRAVITY_START
+    End 
+
+// Only a permanent Gravity can be turned off by using the move again. It comes back after a few turns.
+TurnOffGravity:
+    UpdateVar OPCODE_FLAG_OFF, BTLVAR_FIELD_CONDITIONS, FIELD_CONDITION_GRAVITY|FIELD_CONDITION_GRAVITY_PERM
+    // Gravity returned to normal!
+    BufferMessage BattleStrings_Text_GravityReturnedToNormal, TAG_NONE
+    UpdateVar OPCODE_SET, BTLVAR_SIDE_EFFECT_FLAGS_INDIRECT, MOVE_SIDE_EFFECT_ON_HIT|MOVE_SUBSCRIPT_PTR_PRINT_MESSAGE_AND_PLAY_ANIMATION
     End 
 
 MoveFailed:

@@ -606,7 +606,25 @@ SandgemTownLab_VisitThePalParkFemale:
     Return
 
 SandgemTownLab_ManyMorePokemon:
+    CheckItem ITEM_SHINY_CHARM, 1, VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, SandgemTownLab_ShinyCharmInfo
+    CheckNationalDexSeen VAR_RESULT
+    GoToIfEq VAR_RESULT, TRUE, SandgemTownLab_GiveShinyCharm
     Message SandgemTownLab_Text_ManyMorePokemon
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
+SandgemTownLab_GiveShinyCharm:
+    Message SandgemTownLab_Text_SeenEveryPokemon
+    SetVar VAR_0x8004, ITEM_SHINY_CHARM
+    SetVar VAR_0x8005, 1
+    CallCommonScript CommonScript_AddItemQuantity
+    GoTo SandgemTownLab_ShinyCharmInfo
+
+SandgemTownLab_ShinyCharmInfo:
+    Message SandgemTownLab_Text_ShinyCharmInfo
     WaitButton
     CloseMessage
     ReleaseAll

@@ -30,6 +30,11 @@ A lot (about 80%) of the code in this project was written by Claude (Anthropic's
 - [Pokémon balance rules](docs/balance_design.md)
 - [Building the ROM](INSTALL.md)
 
+## Credits
+
+- [pret/pokeplatinum](https://github.com/pret/pokeplatinum): the decompilation this hack is built on.
+- [fuddlesworth/pokebw2](https://github.com/fuddlesworth/pokebw2): the Black 2 and White 2 sprites and battle music of Cynthia and Caitlin come from this decompilation.
+
 ## Changelog
 
 Only changes made on top of [pret/pokeplatinum](https://github.com/pret/pokeplatinum) are listed. Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).

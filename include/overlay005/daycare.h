@@ -20,7 +20,7 @@ int Daycare_BufferDaycarePriceBySlot(Daycare *daycare, u8 slot, StringTemplate *
 u8 Daycare_BufferGainedLevelsInSlot(Daycare *daycare, int slot, StringTemplate *template);
 void Daycare_ResetPersonalityAndStepCounter(Daycare *daycare);
 void Egg_CreateEgg(Pokemon *mon, u16 species, u8 param2, TrainerInfo *trainerInfo, int param4, int metLocation);
-void Daycare_GiveEggFromDaycare(Daycare *daycare, Party *party, TrainerInfo *trainerInfo);
+void Daycare_GiveEggFromDaycare(Daycare *daycare, Party *party, TrainerInfo *trainerInfo, BOOL hasShinyCharm);
 BOOL Daycare_Update(Daycare *daycare, Party *party, FieldSystem *fieldSystem);
 Pokemon *Party_GetFirstEgg(Party *party);
 void ov5_021E72BC(Daycare *daycare, StringTemplate *param1);

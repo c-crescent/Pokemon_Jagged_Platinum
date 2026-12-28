@@ -85,32 +85,6 @@
         "intelligence. Another’s, emotions.\r",
         "“Another’s, willpower...”"
       ]
-    },
-    {
-      "id": "CelesticTownNorthHouse_Text_BookSpeaksOfPlates",
-      "en_US": [
-        "The book also speaks of sixteen Plates\n",
-        "across Sinnoh.\r",
-        "If you gather all sixteen, bring them\n",
-        "here."
-      ]
-    },
-    {
-      "id": "CelesticTownNorthHouse_Text_AllSixteenPlates",
-      "en_US": [
-        "You have gathered all sixteen Plates!\r",
-        "They hold the power of the one that\n",
-        "shaped this world.\r",
-        "Take this flute from our shrine. It was\n",
-        "waiting for you.\r"
-      ]
-    },
-    {
-      "id": "CelesticTownNorthHouse_Text_PlayAtSpearPillar",
-      "en_US": [
-        "Climb Mt. Coronet, and play it as you\n",
-        "step out onto the Spear Pillar."
-      ]
     }
   ]
 }

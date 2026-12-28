@@ -20,6 +20,12 @@ void AIStrategy_ScoreAttacks(BattleSystem *battleSys, BattleContext *battleCtx);
 void AIStrategy_ScoreSafety(BattleSystem *battleSys, BattleContext *battleCtx);
 
 /**
+ * @brief Prefer entry hazards and Leech Seed over any attack that is not sure to KO, after a sleep
+ * move if the user has one, and decide if Substitute pays off. Must come after all other scoring.
+ */
+void AIStrategy_ScoreSetup(BattleSystem *battleSys, BattleContext *battleCtx);
+
+/**
  * @brief Check if a move is fully scored by the functions above, so that the expert script must not
  * score it a second time.
  */

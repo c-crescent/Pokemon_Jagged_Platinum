@@ -78,7 +78,7 @@ def team_weather(party):
     """Weather the team can set up itself: a subset of {'hail', 'rain'}"""
     out = set()
     for mon in party:
-        ability = c.species(mon['species'])['abilities'][0]
+        ability = c.species(mon['species'])['abilities'][bool(mon.get('second_ability'))]
         moves = mon.get('moves') or []
         if ability == 'ABILITY_SNOW_WARNING' or 'MOVE_HAIL' in moves:
             out.add('hail')
@@ -201,8 +201,16 @@ def machine_moves():
 
 # The move each Rotom form learns when it changes form (rotomFormMoves in src/pokemon.c), by form number.
 ROTOM_FORM_MOVES = (None, 'MOVE_OVERHEAT', 'MOVE_HYDRO_PUMP', 'MOVE_BLIZZARD', 'MOVE_AIR_SLASH', 'MOVE_LEAF_STORM')
-# Wormadam's Sandy and Trash cloaks have their own learnsets, by form number.
-WORMADAM_FORMS = (None, 'sandy', 'trash')
+# Forms with their own learnsets, by form number.
+FORM_LEARNSETS = {
+    'SPECIES_WORMADAM': (None, 'sandy', 'trash'),
+}
+# Forms the player can change at will. Moves carry over, so these add to the base form's.
+CHANGEABLE_FORMS = {
+    'SPECIES_SHAYMIN': (None, 'sky'),
+    'SPECIES_GIRATINA': (None, 'origin'),
+    'SPECIES_DEOXYS': (None, 'attack', 'defense', 'speed'),
+}
 
 
 @functools.lru_cache(None)
@@ -211,10 +219,15 @@ def all_moves(const, form=0):
     out = {}
     if const == 'SPECIES_ROTOM' and form:
         out[ROTOM_FORM_MOVES[form]] = 1
+    learnsets = []
     for s in line(const):
         learnset = c.species(s)['learnset']
-        if s == 'SPECIES_WORMADAM' and form:
-            learnset = c.load('res/pokemon/wormadam/forms', WORMADAM_FORMS[form], 'data.json')['learnset']
+        if s in FORM_LEARNSETS and form:
+            learnset = c.load('res/pokemon', s[len('SPECIES_'):].lower(), 'forms', FORM_LEARNSETS[s][form], 'data.json')['learnset']
+        learnsets.append(learnset)
+    if const in CHANGEABLE_FORMS and form:
+        learnsets.append(c.load('res/pokemon', const[len('SPECIES_'):].lower(), 'forms', CHANGEABLE_FORMS[const][form], 'data.json')['learnset'])
+    for learnset in learnsets:
         for level, move in learnset['by_level']:
             out[move] = min(level, out.get(move, 101))
         for tm in learnset.get('by_tm', []):
@@ -271,6 +284,8 @@ def check(stem):
             continue
         if cap is not None and level > cap:
             errors.append(f'{who}: above the level cap of {cap}')
+        if mon.get('second_ability') and c.species(const)['abilities'][1] == 'ABILITY_NONE':
+            errors.append(f'{who}: has no second ability')
         need = min_level(const)
         if level < need and (stem, const) not in EARLY_EVOLUTIONS:
             errors.append(f'{who}: cannot be evolved before Lv{need}')

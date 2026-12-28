@@ -610,6 +610,7 @@ static BOOL ScrCmd_GetSetNationalDexEnabled(ScriptContext *ctx);
 static BOOL ScrCmd_GetPartyMonEVTotal(ScriptContext *ctx);
 static BOOL ScrCmd_GetDayOfWeek(ScriptContext *ctx);
 static BOOL ScrCmd_AdvanceClock(ScriptContext *ctx);
+static BOOL ScrCmd_CheckNationalDexSeen(ScriptContext *ctx);
 static BOOL ScrCmd_OpenBattleRegulationMenu(ScriptContext *ctx);
 static BOOL ScrCmd_GetPartyMonFootprintType(ScriptContext *ctx);
 static BOOL ScrCmd_PlayPokecenterHealingAnimation(ScriptContext *ctx);
@@ -5172,6 +5173,16 @@ static BOOL ScrCmd_CheckNationalDexCompleted(ScriptContext *ctx)
     if (Pokedex_NationalDexCompleted(pokedex) == TRUE) {
         *destVar = TRUE;
     }
+
+    return FALSE;
+}
+
+static BOOL ScrCmd_CheckNationalDexSeen(ScriptContext *ctx)
+{
+    const Pokedex *pokedex = SaveData_GetPokedex(ctx->fieldSystem->saveData);
+    u16 *destVar = ScriptContext_GetVarPointer(ctx);
+
+    *destVar = Pokedex_NationalDexSeen(pokedex);
 
     return FALSE;
 }

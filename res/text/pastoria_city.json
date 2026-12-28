@@ -318,6 +318,13 @@
         "Mew flew away to the west,\n",
         "toward Twinleaf Town..."
       ]
+    },
+    {
+      "id": "PastoriaCity_Text_ArcadeStarInTown",
+      "en_US": [
+        "The Arcade Star is staying in a house\n",
+        "on the east side of town!"
+      ]
     }
   ]
 }

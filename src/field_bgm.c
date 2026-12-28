@@ -101,7 +101,10 @@ const static u16 sTrainerEncounterBGMs[][2] = {
     { TRAINER_CLASS_ELITE_FOUR_FLINT,        SEQ_EYE_TENNO_sseq },
     { TRAINER_CLASS_ELITE_FOUR_LUCIAN,       SEQ_EYE_TENNO_sseq },
     { TRAINER_CLASS_CHAMPION_CYNTHIA,        SEQ_EYE_CHAMP_sseq },
-    { TRAINER_CLASS_MAID,                    SEQ_EYE_FUN_sseq }
+    { TRAINER_CLASS_MAID,                    SEQ_EYE_FUN_sseq },
+    { TRAINER_CLASS_ARCADE_STAR,             SEQ_EYE_TENNO_sseq },
+    { TRAINER_CLASS_CYNTHIA_BW2,             SEQ_EYE_CHAMP_sseq },
+    { TRAINER_CLASS_CAITLIN_BW2,             SEQ_EYE_TENNO_sseq }
 };
 // clang-format on
 

@@ -9,7 +9,7 @@ TrickRoom:
     GoTo TrickRoomAnimation
 
 TurnOffTrickRoom:
-    UpdateVar OPCODE_FLAG_OFF, BTLVAR_FIELD_CONDITIONS, FIELD_CONDITION_TRICK_ROOM
+    UpdateVar OPCODE_FLAG_OFF, BTLVAR_FIELD_CONDITIONS, FIELD_CONDITION_TRICK_ROOM|FIELD_CONDITION_TRICK_ROOM_PERM
     // {0} restored the twisted dimensions!
     BufferMessage BattleStrings_Text_PokemonRestoredTheTwistedDimensions_Ally, TAG_NICKNAME, BTLSCR_ATTACKER
 TrickRoomAnimation:

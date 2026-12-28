@@ -16,9 +16,9 @@ area by area in story order, next to RP's.
 | IVs | One value for all six stats | `iv_scale` 0–255 maps to 0–31 |
 | Nature | Indirectly | Follows from trainer ID, species, level, IVs and class, so changing any of them rerolls it |
 | EVs | No | Always 0 |
-| Ability | Slot 1 only | The personality value is always even |
+| Ability | Slot 1, or slot 2 with `"second_ability": true` | The personality value is always even, so slot 1 is the default |
 
-**Decision: no new engine support.** Put the ability trainers should have in slot 1, and pick the `iv_scale` that produces the
+**Decision: no new engine support**, apart from `second_ability`, added for Dahlia's Ludicolo. Put the ability trainers should have in slot 1, and pick the `iv_scale` that produces the
 nature you want. With IVs of 28 or more, a boss Pokémon can reach about 14 of the 25 natures on average, and never fewer than 9.
 Set natures last, because a later level or species change rerolls them.
 
@@ -56,7 +56,7 @@ Set natures last, because a later level or species change rerolls them.
 6. **Natures** are chosen for bosses, rivals, commanders and gym trainers, through `iv_scale`. Everyone
    else keeps whatever they get. Pick the nature first, then the highest IV that gives it. Naive, Hasty and Mild are only
    for sets that use both physical and special moves.
-7. **Abilities are per species.** A set can only use the slot 1 ability, so adapt RP sets that rely on another.
+7. **Abilities are per species.** A set uses the slot 1 ability, so adapt RP sets that rely on another. `second_ability` is for sets the user asks for.
 8. **IVs:** 0–10 for early routes, rising to 20 late; gym trainers 20; bosses 28–31. Go a little lower when
    that is the only way to get a clearly better nature.
 9. **AI flags:** all trainers get `BASIC` + `EVAL_ATTACK`. Gym trainers and bosses also get `EXPERT`.
@@ -128,7 +128,7 @@ follow RP's boss levels.
   below the cap so it evolves the moment the cap rises. The same goes for the rematches.
 - **Cynthia is the exception and sits above the cap (decided).** Her rematch is the ultimate battle at Lv100. Her first fight is at 76
   (RP uses 78).
-- **Secret bosses, planned for later, are all Lv100 (decided).** Beating Cynthia's rematch removes the cap, so any the
+- **Secret bosses, planned in [their own draft](secret_bosses_plan.md), are all Lv100 (decided).** Beating Cynthia's rematch removes the cap, so any the
   player can reach before that are fought at 95 or lower.
 - 84 and 90 are easy to change in `sLevelCapRules`.
 

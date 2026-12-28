@@ -318,6 +318,10 @@ struct BattleContext {
 
     u32 battleProgressFlag : 1;
     u32 padding3154_01 : 31;
+
+    u8 permanentEffect; // enum PermanentEffect, from the enemy trainer's data
+    u8 permanentEffectTurns; // turns until a permanent Trick Room or Gravity that was turned off returns
+    u8 permanentEffectAnnounced;
 };
 
 #endif // POKEPLATINUM_BATTLE_BATTLE_CONTEXT_H

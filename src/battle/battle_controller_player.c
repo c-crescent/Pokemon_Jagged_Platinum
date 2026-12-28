@@ -14,6 +14,7 @@
 #include "constants/species.h"
 #include "generated/abilities.h"
 #include "generated/game_records.h"
+#include "generated/permanent_effects.h"
 #include "generated/trainer_classes.h"
 
 #include "struct_decls/battle_system.h"
@@ -935,6 +936,7 @@ enum FieldCondCheckState {
     FIELD_COND_CHECK_STATE_HAILING,
     FIELD_COND_CHECK_STATE_DEEP_FOG,
     FIELD_COND_CHECK_STATE_GRAVITY,
+    FIELD_COND_CHECK_STATE_PERMANENT_WEATHER,
 
     FIELD_COND_CHECK_END
 };
@@ -952,6 +954,50 @@ static inline void StepFieldConditionCheck(BattleContext *battleCtx, int state)
         battleCtx->fieldConditionCheckState++;
         battleCtx->fieldConditionCheckTemp = 0;
     }
+}
+
+// Turns that a player can hold off a permanent effect, counting the turn they do it. Weather moves use their own
+// duration, so the rocks that extend it still work.
+#define PERMANENT_EFFECT_PAUSE_TURNS 5
+
+// Keeps other weather from replacing a trainer's permanent weather for good. Weather from an ability lasts as long as
+// weather from a move would. The trainer's own weather stays permanent, whatever set it again.
+static void LimitWeatherOverPermanentEffect(BattleContext *battleCtx)
+{
+    u32 weather = BattleContext_PermanentWeather(battleCtx);
+
+    if (weather == 0) {
+        return;
+    }
+
+    // Each _TEMP flag is the bit below its _PERM flag
+    if (battleCtx->fieldConditionsMask & (weather | (weather >> 1))) {
+        battleCtx->fieldConditionsMask &= ~FIELD_CONDITION_WEATHER;
+        battleCtx->fieldConditionsMask |= weather;
+    } else if (battleCtx->fieldConditionsMask & FIELD_CONDITION_WEATHER_PERM) {
+        u32 other = battleCtx->fieldConditionsMask & FIELD_CONDITION_WEATHER_PERM;
+
+        battleCtx->fieldConditionsMask &= ~other;
+        battleCtx->fieldConditionsMask |= other >> 1;
+        battleCtx->fieldConditions.weatherTurns = PERMANENT_EFFECT_PAUSE_TURNS;
+    }
+}
+
+// Whether a permanent Trick Room or Gravity that was turned off comes back at the end of this turn.
+static BOOL PermanentEffectReturns(BattleContext *battleCtx, u32 activeMask, u32 permanentMask)
+{
+    if (battleCtx->fieldConditionsMask & activeMask) {
+        // Also covers a move that turned it back on early
+        battleCtx->fieldConditionsMask |= permanentMask;
+        battleCtx->permanentEffectTurns = 0;
+        return FALSE;
+    }
+
+    if (battleCtx->permanentEffectTurns == 0) {
+        battleCtx->permanentEffectTurns = PERMANENT_EFFECT_PAUSE_TURNS;
+    }
+
+    return --battleCtx->permanentEffectTurns == 0;
 }
 
 static void BattleControllerPlayer_CheckFieldConditions(BattleSystem *battleSys, BattleContext *battleCtx)
@@ -1136,6 +1182,8 @@ static void BattleControllerPlayer_CheckFieldConditions(BattleSystem *battleSys,
             break;
 
         case FIELD_COND_CHECK_STATE_RAINING:
+            LimitWeatherOverPermanentEffect(battleCtx);
+
             if (battleCtx->fieldConditionsMask & FIELD_CONDITION_RAINING) {
                 if (battleCtx->fieldConditionsMask & FIELD_CONDITION_RAINING_PERM) {
                     battleCtx->msgBuffer.id = 801; // "Rain continues to fall."
@@ -1250,13 +1298,28 @@ static void BattleControllerPlayer_CheckFieldConditions(BattleSystem *battleSys,
             break;
 
         case FIELD_COND_CHECK_STATE_GRAVITY:
-            if (battleCtx->fieldConditionsMask & FIELD_CONDITION_GRAVITY) {
+            if (battleCtx->permanentEffect == PERMANENT_EFFECT_GRAVITY) {
+                if (PermanentEffectReturns(battleCtx, FIELD_CONDITION_GRAVITY, FIELD_CONDITION_GRAVITY_PERM)) {
+                    PrepareSubroutineSequence(battleCtx, BattleContext_StartPermanentEffect(battleCtx));
+                    state = STATE_BREAK_OUT;
+                }
+            } else if (battleCtx->fieldConditionsMask & FIELD_CONDITION_GRAVITY) {
                 battleCtx->fieldConditionsMask -= (1 << FIELD_CONDITION_GRAVITY_SHIFT);
 
                 if ((battleCtx->fieldConditionsMask & FIELD_CONDITION_GRAVITY) == 0) {
                     PrepareSubroutineSequence(battleCtx, subscript_gravity_end);
                     state = STATE_BREAK_OUT;
                 }
+            }
+
+            battleCtx->fieldConditionCheckState++;
+            break;
+
+        case FIELD_COND_CHECK_STATE_PERMANENT_WEATHER:
+            if (BattleContext_PermanentWeather(battleCtx)
+                && (battleCtx->fieldConditionsMask & FIELD_CONDITION_WEATHER) == FALSE) {
+                PrepareSubroutineSequence(battleCtx, BattleContext_StartPermanentEffect(battleCtx));
+                state = STATE_BREAK_OUT;
             }
 
             battleCtx->fieldConditionCheckState++;
@@ -1845,7 +1908,12 @@ static void BattleControllerPlayer_CheckSideConditions(BattleSystem *battleSys, 
         // fall-through
 
     case SIDE_COND_CHECK_STATE_TRICK_ROOM:
-        if (battleCtx->fieldConditionsMask & FIELD_CONDITION_TRICK_ROOM) {
+        if (battleCtx->permanentEffect == PERMANENT_EFFECT_TRICK_ROOM) {
+            if (PermanentEffectReturns(battleCtx, FIELD_CONDITION_TRICK_ROOM, FIELD_CONDITION_TRICK_ROOM_PERM)) {
+                PrepareSubroutineSequence(battleCtx, BattleContext_StartPermanentEffect(battleCtx));
+                return;
+            }
+        } else if (battleCtx->fieldConditionsMask & FIELD_CONDITION_TRICK_ROOM) {
             battleCtx->fieldConditionsMask -= (1 << FIELD_CONDITION_TRICK_ROOM_SHIFT);
             if ((battleCtx->fieldConditionsMask & FIELD_CONDITION_TRICK_ROOM) == FALSE) {
                 PrepareSubroutineSequence(battleCtx, subscript_trick_room_end);
@@ -4340,6 +4408,15 @@ static BOOL BattleControllerPlayer_CheckBattleOver(BattleSystem *battleSys, Batt
 
         case TRAINER_CLASS_CHAMPION_CYNTHIA:
             Sound_PlayBGM(VICTORY_CHAMPION_sseq);
+            break;
+
+        // The victory themes that these two have in Black 2 and White 2
+        case TRAINER_CLASS_CYNTHIA_BW2:
+            Sound_PlayBGM(VICTORY_TRAINER_BW2_sseq);
+            break;
+
+        case TRAINER_CLASS_CAITLIN_BW2:
+            Sound_PlayBGM(VICTORY_ELITE_FOUR_BW2_sseq);
             break;
 
         case TRAINER_CLASS_COMMANDER_MARS:

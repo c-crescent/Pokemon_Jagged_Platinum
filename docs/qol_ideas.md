@@ -39,7 +39,7 @@ Struck-through ideas marked **Won't do** were turned down (2026-12-25). Don't su
 - [x] Register several key items (up to four; Y opens a list).
 - [x] No poison damage while walking (Gen 5).
 - [x] Faster egg hatching and production (Eggs hatch within 255 steps, and the Day Care has one ready on the next step).
-- [ ] Shiny Charm as a dex completion reward.
+- [x] Shiny Charm from Prof. Rowan for seeing every Pokémon (about 3 times the shiny chance).
 
 ## Suggested first batch
 

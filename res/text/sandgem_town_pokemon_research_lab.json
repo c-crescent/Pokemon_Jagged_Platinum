@@ -305,7 +305,9 @@
       "id": "SandgemTownLab_Text_ManyMorePokemon",
       "en_US": [
         "Rowan: There are many more Pokémon\n",
-        "for you to seek and enjoy!"
+        "for you to seek and enjoy!\r",
+        "Come and see me once you have seen\n",
+        "them all. I’ll have a reward for you."
       ]
     },
     {
@@ -416,6 +418,23 @@
         "We can now clone the first Pokémon in\n",
         "your party.\r",
         "Would you like to encounter it?"
+      ]
+    },
+    {
+      "id": "SandgemTownLab_Text_SeenEveryPokemon",
+      "en_US": [
+        "Rowan: Let me see your Pokédex...\r",
+        "Remarkable! You have seen every\n",
+        "Pokémon there is to see!\r",
+        "I’ve been keeping this for someone\n",
+        "like you. Take it!\r"
+      ]
+    },
+    {
+      "id": "SandgemTownLab_Text_ShinyCharmInfo",
+      "en_US": [
+        "Rowan: With that charm in your Bag,\n",
+        "rare Shiny Pokémon turn up more often."
       ]
     }
   ]
