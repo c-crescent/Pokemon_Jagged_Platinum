@@ -35,6 +35,7 @@ Accuracy follows these rules:
 | Clamp |  | 75 → 90 | 10 → 15 |  |
 | Comet Punch | 18 → 25 | 85 → 100 | 15 → 20 |  |
 | Cotton Spore |  | 85 → 100 |  |  |
+| Covet | 40 → 60 |  |  |  |
 | Crabhammer | 90 → 120 | 85 → 90 |  | A viable signature move. |
 | Cross Chop |  | 80 → 100 |  |  |
 | Crush Claw |  | 95 → 100 |  |  |
@@ -62,6 +63,7 @@ Accuracy follows these rules:
 | Fury Cutter | 10 → 40 | 95 → 100 |  |  |
 | Fury Swipes | 18 → 15 | 80 → 100 | 15 → 20 | Now hits 3 times with rising power, like Triple Kick, for up to 90 in total. |
 | Future Sight | 80 → 120 | 90 → 100 | 15 → 10 |  |
+| Giga Drain | 60 → 75 |  |  |  |
 | Giga Impact |  | 90 → 100 |  |  |
 | Glare |  | 75 → 100 |  |  |
 | Growth |  |  |  | Raises Attack as well as Sp. Atk, by 2 stages each in sun. |
@@ -83,6 +85,7 @@ Accuracy follows these rules:
 | Iron Tail |  | 75 → 95 |  |  |
 | Jump Kick | 85 → 100 | 95 → 100 | 25 → 10 |  |
 | Knock Off | 20 → 65 |  | 20 → 10 | Does 50% more damage when the target holds an item, like in later generations. |
+| Last Resort | 130 → 140 |  |  |  |
 | Leaf Storm | 140 → 130 | 90 → 100 |  |  |
 | Leech Life | 20 → 40 |  |  | Now special. An early-game Bug move. |
 | Magma Storm | 120 → 100 | 70 → 90 |  |  |
@@ -98,6 +101,7 @@ Accuracy follows these rules:
 | Muddy Water | 95 → 90 | 85 → 100 |  |  |
 | Octazooka | 65 → 100 | 85 → 100 |  |  |
 | Overheat | 140 → 130 | 90 → 100 |  |  |
+| Petal Dance | 90 → 120 |  |  |  |
 | Pin Missile | 14 → 25 | 85 → 100 |  |  |
 | Poison Fang | 50 → 70 |  |  | Badly poisons 10% of the time (was 30%). Similar to the other Fang moves. |
 | Poison Gas |  | 55 → 100 |  |  |
@@ -146,11 +150,13 @@ Accuracy follows these rules:
 | Tackle | 35 → 40 | 95 → 100 |  |  |
 | Tail Glow |  |  |  | Raises Sp. Atk by 3 stages (was 2). |
 | Take Down |  | 85 → 100 |  |  |
+| Thrash | 90 → 120 |  |  |  |
 | Thunder | 120 → 110 | 70 → 80 |  |  |
 | Thunder Fang | 65 → 70 | 95 → 100 |  |  |
 | Toxic |  | 85 → 90 |  |  |
 | Triple Kick | 10 → 20 | 90 → 100 |  | Up to 120 power in total. |
 | Twineedle | 25 → 45 |  |  | Worth using now. |
+| Uproar | 50 → 90 |  |  |  |
 | Whirlpool | 15 → 35 | 70 → 90 |  |  |
 | Will-O-Wisp |  | 75 → 85 |  |  |
 | Wrap |  | 85 → 90 |  |  |
