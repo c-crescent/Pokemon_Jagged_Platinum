@@ -78,7 +78,7 @@ def team_weather(party):
     """Weather the team can set up itself: a subset of {'hail', 'rain'}"""
     out = set()
     for mon in party:
-        ability = c.species(mon['species'])['abilities'][0]
+        ability = c.species(mon['species'])['abilities'][bool(mon.get('second_ability'))]
         moves = mon.get('moves') or []
         if ability == 'ABILITY_SNOW_WARNING' or 'MOVE_HAIL' in moves:
             out.add('hail')
@@ -283,6 +283,8 @@ def check(stem):
             continue
         if cap is not None and level > cap:
             errors.append(f'{who}: above the level cap of {cap}')
+        if mon.get('second_ability') and c.species(const)['abilities'][1] == 'ABILITY_NONE':
+            errors.append(f'{who}: has no second ability')
         need = min_level(const)
         if level < need and (stem, const) not in EARLY_EVOLUTIONS:
             errors.append(f'{who}: cannot be evolved before Lv{need}')

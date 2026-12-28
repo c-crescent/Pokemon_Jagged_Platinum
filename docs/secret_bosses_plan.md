@@ -1,6 +1,6 @@
 # Secret bosses plan
 
-**Status:** built. Cynthia has the user's team; Dahlia and Caitlin have **placeholder teams** until theirs are in. Tested in an emulator from a start in each house, not yet in a
+**Status:** built. Cynthia and Dahlia have the user's teams; Caitlin has a **placeholder team** until hers is in. Tested in an emulator from a start in each house, not yet in a
 normal playthrough.
 
 Three optional fights at Lv100, for players who have beaten everything else.
@@ -63,10 +63,26 @@ suggestion.
 
 Her Gravity helps Dark Void, Focus Blast, Thunder, Toxic and Stone Edge land.
 
+## Dahlia's team
+
+Drafted by the user, in this order. Tentacruel leads. Natures are a suggestion again.
+
+| Pokémon | Ability | Item | Moves | Nature | IVs |
+|---|---|---|---|---|---|
+| Tentacruel | Clear Body | Lum Berry | Toxic Spikes, Rapid Spin, Icy Wind, Hydro Pump | Timid | 30 |
+| Kyogre | Drizzle | Choice Scarf | Water Spout, Surf, Ice Beam, Thunder | Timid | 27 |
+| Palkia | Pressure | Choice Specs | Spacial Rend, Thunder, Surf, Draco Meteor | Timid | 28 |
+| Kingdra | Swift Swim | Life Orb | Surf, Draco Meteor, Outrage, Waterfall | Rash | 30 |
+| Ludicolo | Rain Dish | Leftovers | Leech Seed, Substitute, Protect, Surf | Bold | 28 |
+| Scizor | Technician | Choice Band | U-turn, Bullet Punch, Superpower, Pursuit | Adamant | 25 |
+
+- Ludicolo's Rain Dish is its second ability, set with `second_ability`. Other trainers' Ludicolo keep Swift Swim.
+- Kyogre's Drizzle brings the rain back at once if the player has replaced it.
+
 ## What a team can have
 
 - Six Pokémon at Lv100, each with a species, form, held item and four moves.
-- **Ability:** always the first one of the species, or of the form if it has its own (Serene Grace for Sky Shaymin, Levitate for Origin Giratina).
+- **Ability:** the second one with `"second_ability": true`, otherwise the first one of the species, or of the form if it has its own (Serene Grace for Sky Shaymin, Levitate for Origin Giratina).
 - **Nature:** give the one you want. It comes from the IV value, so a few may not be possible with high IVs.
 - **IVs:** one value for all six stats. **EVs:** always 0.
 - Held items work, but trainers never use items from a bag.
@@ -90,5 +106,6 @@ Her Gravity helps Dark Void, Focus Blast, Thunder, Toxic and Stone Edge land.
 
 ## Still open
 
-- **Dahlia's and Caitlin's teams.**
+- **Caitlin's team.**
+- **Toxic Spikes and the AI:** Dahlia's Tentacruel often attacks instead. No AI flag favours the move on the first turn.
 - **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.

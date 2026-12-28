@@ -31,6 +31,7 @@ Each element of the `party` array represents a Pokémon owned by the trainer.
 | `item`       | `enum Item` or `null`   | The held item, or `null` for none.                                |
 | `moves`      | `enum Move[]` or `null` | Known moves (up to 4), or `null` for default level-up moves.      |
 | `iv_scale`   | `u16`                   | IV scaling factor (0–255).                                        |
+| `second_ability` | `bool`              | Optional. `true` gives the species' second ability instead of its first. |
 | `ball_seal`  | `u16`                   | Ball seal / capsule decoration index.                             |
 
 The presence of the `item` and `moves` fields determines the exact structure of

@@ -2,6 +2,7 @@
 
 #include "constants/battle.h"
 #include "constants/pokemon.h"
+#include "generated/abilities.h"
 #include "generated/moves.h"
 #include "generated/trainer_message_types.h"
 
@@ -196,6 +197,22 @@ static void TrainerMon_SetFriendship(Pokemon *mon)
  * @param battler       Which battler's party is to be loaded.
  * @param heapID        Heap on which to perform any allocations.
  */
+// Trainer Pokemon have the first ability of their form, unless their data asks for the second.
+static void TrainerMon_SetAbility(Pokemon *mon, BOOL secondAbility)
+{
+    Pokemon_CalcAbility(mon); // InitWith used the base form's ability
+
+    if (secondAbility) {
+        int species = Pokemon_GetValue(mon, MON_DATA_SPECIES, NULL);
+        int form = Pokemon_GetValue(mon, MON_DATA_FORM, NULL);
+        int ability = SpeciesData_GetFormValue(species, form, SPECIES_DATA_ABILITY_2);
+
+        if (ability != ABILITY_NONE) {
+            Pokemon_SetValue(mon, MON_DATA_ABILITY, &ability);
+        }
+    }
+}
+
 static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID heapID)
 {
     // must make declarations C89-style to match
@@ -225,6 +242,8 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
         for (i = 0; i < dto->trainer[battler].header.partySize; i++) {
             u16 species = trmon[i].species & 0x3FF;
             u8 form = (trmon[i].species & 0xFC00) >> TRAINER_MON_FORM_SHIFT;
+            BOOL secondAbility = trmon[i].ivScale & TRAINER_MON_SECOND_ABILITY;
+            trmon[i].ivScale &= MAX_IV_SCALE;
 
             rnd = trmon[i].ivScale + trmon[i].level + species + dto->trainerIDs[battler];
             LCRNG_SetSeed(rnd);
@@ -239,7 +258,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
             Pokemon_InitWith(mon, species, trmon[i].level, ivs, TRUE, rnd, OTID_NOT_SHINY, 0);
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
-            Pokemon_CalcAbility(mon); // InitWith used the base form's ability
+            TrainerMon_SetAbility(mon, secondAbility);
             TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
@@ -253,6 +272,8 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
         for (i = 0; i < dto->trainer[battler].header.partySize; i++) {
             u16 species = trmon[i].species & 0x3FF;
             u8 form = (trmon[i].species & 0xFC00) >> TRAINER_MON_FORM_SHIFT;
+            BOOL secondAbility = trmon[i].ivScale & TRAINER_MON_SECOND_ABILITY;
+            trmon[i].ivScale &= MAX_IV_SCALE;
 
             rnd = trmon[i].ivScale + trmon[i].level + species + dto->trainerIDs[battler];
             LCRNG_SetSeed(rnd);
@@ -272,7 +293,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
 
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
-            Pokemon_CalcAbility(mon); // InitWith used the base form's ability
+            TrainerMon_SetAbility(mon, secondAbility);
             TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
@@ -286,6 +307,8 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
         for (i = 0; i < dto->trainer[battler].header.partySize; i++) {
             u16 species = trmon[i].species & 0x3FF;
             u8 form = (trmon[i].species & 0xFC00) >> TRAINER_MON_FORM_SHIFT;
+            BOOL secondAbility = trmon[i].ivScale & TRAINER_MON_SECOND_ABILITY;
+            trmon[i].ivScale &= MAX_IV_SCALE;
 
             rnd = trmon[i].ivScale + trmon[i].level + species + dto->trainerIDs[battler];
             LCRNG_SetSeed(rnd);
@@ -301,7 +324,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
             Pokemon_SetValue(mon, MON_DATA_HELD_ITEM, &trmon[i].item);
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
-            Pokemon_CalcAbility(mon); // InitWith used the base form's ability
+            TrainerMon_SetAbility(mon, secondAbility);
             TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);
@@ -315,6 +338,8 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
         for (i = 0; i < dto->trainer[battler].header.partySize; i++) {
             u16 species = trmon[i].species & 0x3FF;
             u8 form = (trmon[i].species & 0xFC00) >> TRAINER_MON_FORM_SHIFT;
+            BOOL secondAbility = trmon[i].ivScale & TRAINER_MON_SECOND_ABILITY;
+            trmon[i].ivScale &= MAX_IV_SCALE;
 
             rnd = trmon[i].ivScale + trmon[i].level + species + dto->trainerIDs[battler];
             LCRNG_SetSeed(rnd);
@@ -335,7 +360,7 @@ static void TrainerData_BuildParty(FieldBattleDTO *dto, int battler, enum HeapID
 
             Pokemon_SetBallSeal(trmon[i].cbSeal, mon, heapID);
             Pokemon_SetValue(mon, MON_DATA_FORM, &form);
-            Pokemon_CalcAbility(mon); // InitWith used the base form's ability
+            TrainerMon_SetAbility(mon, secondAbility);
             TrainerMon_SetFriendship(mon);
             Pokemon_CalcStats(mon); // InitWith used the base form's stats
             Party_AddPokemon(dto->parties[battler], mon);

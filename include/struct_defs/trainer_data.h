@@ -14,6 +14,8 @@
 #define MAX_TRAINER_ITEMS 4
 #define MAX_IV_SCALE      255
 
+#define TRAINER_MON_SECOND_ABILITY (1 << 8) // in ivScale, which itself only goes up to MAX_IV_SCALE
+
 enum TrainerDataType {
     TRDATATYPE_BASE = 0,
     TRDATATYPE_WITH_MOVES,

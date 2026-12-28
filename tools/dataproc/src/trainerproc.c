@@ -138,6 +138,9 @@ static void PackParty(dp_node party, size_t size, bool hasItems, bool hasMoves)
             .cbSeal  = dp_u16_at(member, ".ball_seal"),
         };
 
+        // Optional; most party members leave it out.
+        if (dp_bool(dp_try(member, ".second_ability"))) mon.ivScale |= TRAINER_MON_SECOND_ABILITY;
+
         if (hasItems) mon.item = dp_u16(dp_lookup_at(member, ".item", L_ITEM));
         if (hasMoves) {
             const dp_node moves = dp_at(member, ".moves");

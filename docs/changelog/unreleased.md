@@ -4,7 +4,7 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
 
 ## Added
 
-- Three secret bosses at Lv100, the only trainers who use Legendary Pokémon. They appear once you beat Cynthia's rematch, and you can fight them again each time you visit. **Dahlia's and Caitlin's teams are placeholders for now.**
+- Three secret bosses at Lv100, the only trainers who use Legendary Pokémon. They appear once you beat Cynthia's rematch, and you can fight them again each time you visit. **Caitlin's team is a placeholder for now.**
   - Cynthia, with her Black 2 and White 2 look and battle music, in the north house of the Survival Area.
   - Dahlia, in the east house of Pastoria City. She replaces the Move Maniac. Relearning moves is still in the party menu.
   - Caitlin, with her Black 2 and White 2 look and battle music, in the east house of Canalave City. She replaces the Move Deleter.
