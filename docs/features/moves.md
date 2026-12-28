@@ -101,7 +101,7 @@ Accuracy follows these rules:
 | Muddy Water | 95 → 90 | 85 → 100 |  |  |
 | Octazooka | 65 → 100 | 85 → 100 |  |  |
 | Overheat | 140 → 130 | 90 → 100 |  |  |
-| Petal Dance | 90 → 120 |  |  |  |
+| Petal Dance | 90 → 120 |  | 20 → 10 |  |
 | Pin Missile | 14 → 25 | 85 → 100 |  |  |
 | Poison Fang | 50 → 70 |  |  | Badly poisons 10% of the time (was 30%). Similar to the other Fang moves. |
 | Poison Gas |  | 55 → 100 |  |  |
@@ -150,7 +150,7 @@ Accuracy follows these rules:
 | Tackle | 35 → 40 | 95 → 100 |  |  |
 | Tail Glow |  |  |  | Raises Sp. Atk by 3 stages (was 2). |
 | Take Down |  | 85 → 100 |  |  |
-| Thrash | 90 → 120 |  |  |  |
+| Thrash | 90 → 120 |  | 20 → 10 |  |
 | Thunder | 120 → 110 | 70 → 80 |  |  |
 | Thunder Fang | 65 → 70 | 95 → 100 |  |  |
 | Toxic |  | 85 → 90 |  |  |

@@ -1,6 +1,6 @@
 # Ability patch: plan for 0.11
 
-**Status:** Part 1 is built. Part 2 is next. Each part gets its own plan and your OK before it is built.
+**Status:** Part 1 is built. Part 2 is curated and waiting for your OK. Each part gets its own plan and your OK before it is built.
 
 **Goal:** match Generation 5 (Black and White, Black 2 and White 2), plus Competitive from Gen 6. That covers which Pokémon have which Ability, the
 new Abilities, and the old ones that changed.
@@ -151,49 +151,155 @@ Ledian, Quagsire and Clefable had been left alone in the balance pass, and Techn
 
 ## Part 2: new Abilities
 
-32 Abilities, added a few at a time and tested in the emulator. Each needs code, a description, and a check of what the trainer AI should know.
+**Proposal, not confirmed.** Curated the same way as Part 1: build 24 of the 32 Abilities, for 20 Pokémon with a free slot and 42 swaps.
+Earlier stages follow wherever Gen 5 gives them the same Ability.
 
-| Ability | Effect | Pokémon |
+### Abilities to build (24)
+
+| Ability | Effect | Fills a free slot | Swap |
+|---|---|---|---|
+| Analytic | 30% stronger when moving last |  | Starmie |
+| Competitive | Sp. Atk rises by 2 when a foe lowers a stat | Milotic | Wigglytuff |
+| Contrary | Stat rises and drops are swapped |  | Spinda |
+| Cursed Body | 30% chance to disable a move that hits it |  | Banette, Froslass |
+| Defiant | Attack rises by 2 when a foe lowers a stat | Empoleon | Primeape, Purugly, Farfetch'd |
+| Harvest | 50% chance each turn to regrow its Berry, always in sun | Exeggutor | Tropius |
+| Imposter | Transforms into the foe on entering |  | Ditto |
+| Infiltrator | Ignores Reflect, Light Screen and Safeguard | Crobat, Spiritomb, Seviper | Jumpluff |
+| Justified | Attack rises when hit by a Dark move | Gallade | Lucario, Absol |
+| Magic Bounce | Sends status moves back | Espeon | Xatu |
+| Moxie | Attack rises after a knockout | Gyarados, Salamence | Pinsir, Heracross, Honchkrow, Mightyena |
+| Multiscale | Half damage at full HP | Dragonite, Lugia |  |
+| Overcoat | No damage from sandstorm or hail |  | Wormadam |
+| Pickpocket | Steals the item of a foe that touches it, if it has none | Weavile | Shiftry |
+| Poison Touch | 30% chance to poison on contact |  | Muk, Toxicroak |
+| Prankster | Status moves go first |  | Sableye, Volbeat, Illumise |
+| Regenerator | Heals a third of its HP when switching out | Ho-Oh | Slowbro, Slowking, Tangrowth, Corsola |
+| Sand Force | Ground, Rock and Steel moves 30% stronger in sand |  | Gastrodon, Dugtrio |
+| Sand Rush | Double Speed in sand |  | Sandslash |
+| Sap Sipper | Immune to Grass, which raises its Attack |  | Stantler, Girafarig |
+| Sheer Force | Moves with an added effect lose it and hit 30% harder | Feraligatr, Rampardos | Nidoking, Nidoqueen, Tauros, Kingler |
+| Telepathy | Not hurt by its partner's moves | Dialga, Palkia, Giratina | Gardevoir |
+| Unnerve | Foes can't eat Berries | Mewtwo | Houndoom |
+| Weak Armor | Physical hits lower Defense and raise Speed |  | Omastar, Kabutops |
+
+### Swaps (42)
+
+| Pokémon | Loses | Gains | Why |
+|---|---|---|---|
+| Slowbro | Oblivious | Regenerator | Heals when switching out |
+| Slowking | Oblivious | Regenerator | Heals when switching out |
+| Tangrowth | Leaf Guard | Regenerator | Heals when switching out |
+| Corsola | Natural Cure | Regenerator | Heals when switching out |
+| Pinsir | Hyper Cutter | Moxie | Snowballs after a knockout |
+| Heracross | Swarm | Moxie | Snowballs after a knockout |
+| Honchkrow | Insomnia | Moxie | Snowballs after a knockout |
+| Mightyena | Quick Feet | Moxie | Snowballs after a knockout |
+| Nidoking | Rivalry | Sheer Force | Stronger Earth Power, Poison Jab and TM moves |
+| Nidoqueen | Rivalry | Sheer Force | Stronger Earth Power, Body Slam and Crunch |
+| Tauros | Anger Point | Sheer Force | Stronger Zen Headbutt and Rock Slide |
+| Kingler | Shell Armor | Sheer Force | A small gain, on moves such as Stomp |
+| Xatu | Early Bird | Magic Bounce | Bounces entry hazards, Toxic and Leech Seed |
+| Sableye | Stall | Prankster | Recover and Will-O-Wisp go first. Settles the balance pass question |
+| Volbeat | Illuminate | Prankster | Thunder Wave, Encore and Tail Glow go first |
+| Illumise | Oblivious | Prankster | Wish and Thunder Wave go first |
+| Primeape | Anger Point | Defiant | Punishes Intimidate |
+| Purugly | Own Tempo | Defiant | Punishes Intimidate |
+| Farfetch'd | Inner Focus | Defiant | Punishes Intimidate |
+| Wigglytuff | Cute Charm | Competitive | Punishes stat drops with its better attacking stat |
+| Stantler | Frisk | Sap Sipper | A Grass immunity that raises Attack |
+| Girafarig | Inner Focus | Sap Sipper | A Grass immunity |
+| Jumpluff | Leaf Guard | Infiltrator | Gets past screens and Safeguard |
+| Starmie | Illuminate | Analytic | A small gain, because it is fast |
+| Gastrodon | Sticky Hold | Sand Force | For sand teams |
+| Dugtrio | Sand Veil | Sand Force | For sand teams |
+| Sandslash | Sand Veil | Sand Rush | For sand teams |
+| Omastar | Shell Armor | Weak Armor | Faster after a physical hit |
+| Kabutops | Battle Armor | Weak Armor | Faster after a physical hit |
+| Houndoom | Early Bird | Unnerve | Stops the foe's Berries |
+| Lucario | Steadfast | Justified | A Dark move, which it resists, raises Attack |
+| Absol | Pressure | Justified | A Dark move, which it resists, raises Attack |
+| Muk | Sticky Hold | Poison Touch | Poisons with its own contact moves |
+| Toxicroak | Anticipation | Poison Touch | Poisons with its own contact moves |
+| Shiftry | Early Bird | Pickpocket | Steals an item after using its own |
+| Tropius | Solar Power | Harvest | Keeps regrowing its Berry in sun |
+| Banette | Frisk | Cursed Body | Can disable the move that hits it |
+| Froslass | Snow Cloak | Cursed Body | Can disable the move that hits it |
+| Spinda | Own Tempo | Contrary | Superpower and Psycho Boost raise its stats instead |
+| Gardevoir | Synchronize | Telepathy | For double battles: its partner can use Earthquake or Discharge |
+| Ditto | Limber | Imposter | Transforms at once, without spending a turn |
+| Wormadam | Anticipation | Overcoat | No sandstorm or hail damage |
+
+**Slots:** new Abilities go in slot 2, so trainers don't get them. Slowbro, Slowking and Lucario move their other Ability to slot 1. Ditto's
+Imposter goes in slot 1, so the few trainers' Ditto would get it.
+
+### Free slot, but left out (10)
+
+- Tyranitar and Hippowdon always bring sand now. Medicham always has Pure Power, Ninjask Speed Boost, Wobbuffet Shadow Tag, Masquerain Intimidate
+  and Forretress Sturdy.
+- Bellossom, Metagross and Registeel: their Ability isn't being built.
+
+### No change (34)
+
+| Pokémon | Keeps | Doesn't get |
 |---|---|---|
-| Analytic | 30% stronger when moving last | Starmie, Magnezone, Porygon-Z |
-| Big Pecks | Defense can't be lowered | Pidgeot, Chatot |
-| Competitive | Sp. Atk rises by 2 when a foe lowers a stat | Milotic, Wigglytuff (replaces Cute Charm) |
-| Contrary | Stat rises and drops are swapped | Shuckle, Spinda |
-| Cursed Body | 30% chance to disable a move that hits it | Banette, Froslass |
-| Defiant | Attack rises by 2 when a foe lowers a stat | Primeape, Farfetch'd, Empoleon, Purugly |
-| Flare Boost | Special moves 50% stronger while burned | Drifblim |
-| Harvest | 50% chance each turn to regrow its Berry, always in sun | Exeggutor, Tropius |
-| Healer | 30% chance each turn to cure its partner | Bellossom, Blissey |
-| Heavy Metal | Weighs double | Aggron, Bronzong |
-| Imposter | Transforms into the foe on entering | Ditto |
-| Infiltrator | Ignores Reflect, Light Screen and Safeguard | Crobat, Jumpluff, Ninjask, Seviper, Spiritomb |
-| Justified | Attack rises when hit by a Dark move | Arcanine, Absol, Lucario, Gallade |
-| Light Metal | Weighs half | Scizor, Metagross, Registeel |
-| Magic Bounce | Sends status moves back | Xatu, Espeon |
-| Moody | Each turn, one stat rises by 2 and another drops by 1 | Octillery, Smeargle, Glalie, Bibarel |
-| Moxie | Attack rises after a knockout | Pinsir, Gyarados, Heracross, Mightyena, Salamence, Honchkrow |
-| Multiscale | Half damage at full HP | Dragonite, Lugia |
-| Overcoat | No damage from sandstorm or hail | Cloyster, Forretress, Wormadam |
-| Pickpocket | Steals the item of a foe that touches it, if it has none | Shiftry, Weavile |
-| Poison Touch | 30% chance to poison on contact | Muk, Toxicroak |
-| Prankster | Status moves go first | Sableye, Volbeat, Illumise |
-| Rattled | Speed rises when hit by Bug, Dark or Ghost | Sudowoodo, Dunsparce, Granbull |
-| Regenerator | Heals a third of its HP when switching out | Slowbro, Slowking, Corsola, Ho-Oh, Tangrowth |
-| Sand Force | Ground, Rock and Steel moves 30% stronger in sand | Dugtrio, Gastrodon, Hippowdon, Probopass |
-| Sand Rush | Double Speed in sand | Sandslash |
-| Sap Sipper | Immune to Grass, which raises its Attack | Azumarill, Girafarig, Stantler, Miltank |
-| Sheer Force | Moves with an added effect lose it and hit 30% harder | Nidoqueen, Nidoking, Kingler, Tauros, Feraligatr, Steelix, Hariyama, Mawile, Rampardos |
-| Telepathy | Not hurt by its partner's moves | Wobbuffet, Gardevoir, Medicham, Dialga, Palkia, Giratina |
-| Unnerve | Foes can't eat Berries | Arbok, Persian, Aerodactyl, Mewtwo, Ursaring, Houndoom, Tyranitar, Masquerain, Vespiquen |
-| Weak Armor | Physical hits lower Defense and raise Speed | Omastar, Kabutops, Magcargo, Skarmory |
-| Wonder Skin | Status moves hit it only half the time | Venomoth, Delcatty |
+| Magnezone | Sturdy, Magnet Pull | Analytic |
+| Porygon-Z | Adaptability, Download | Analytic |
+| Pidgeot | No Guard, Tangled Feet | Big Pecks |
+| Chatot | Scrappy, Tangled Feet | Big Pecks |
+| Shuckle | Sturdy, Gluttony | Contrary |
+| Drifblim | Unburden, Aftermath | Flare Boost |
+| Blissey | Natural Cure, Serene Grace | Healer |
+| Aggron | Sturdy, Rock Head | Heavy Metal |
+| Bronzong | Levitate, Heatproof | Heavy Metal |
+| Arcanine | Intimidate, Flash Fire | Justified |
+| Scizor | Technician, Swarm | Light Metal |
+| Octillery | Sniper, Suction Cups | Moody |
+| Smeargle | Technician, Own Tempo | Moody |
+| Glalie | Refrigerate, Ice Body | Moody |
+| Bibarel | Simple, Unaware | Moody |
+| Cloyster | Skill Link, Shell Armor | Overcoat |
+| Sudowoodo | Sturdy, Rock Head | Rattled |
+| Dunsparce | Serene Grace, Run Away | Rattled |
+| Granbull | Intimidate, Quick Feet | Rattled |
+| Probopass | Sturdy, Magnet Pull | Sand Force |
+| Azumarill | Huge Power, Thick Fat | Sap Sipper |
+| Miltank | Thick Fat, Scrappy | Sap Sipper |
+| Steelix | Sturdy, Rock Head | Sheer Force |
+| Hariyama | Thick Fat, Guts | Sheer Force |
+| Mawile | Huge Power, Intimidate | Sheer Force |
+| Arbok | Intimidate, Shed Skin | Unnerve |
+| Persian | Technician, Limber | Unnerve |
+| Aerodactyl | Rock Head, Pressure | Unnerve |
+| Ursaring | Guts, Quick Feet | Unnerve |
+| Vespiquen | Intimidate, Pressure | Unnerve |
+| Magcargo | Solid Rock, Flame Body | Weak Armor |
+| Skarmory | Sturdy, Keen Eye | Weak Armor |
+| Venomoth | Tinted Lens, Shield Dust | Wonder Skin |
+| Delcatty | Normalize, Cute Charm | Wonder Skin |
 
-- **Still to curate:** 75 of these Pokémon already have two Abilities. Part 2's own plan decides each swap.
-- **Likely to skip:** Heavy Metal and Light Metal, because weight only matters for Low Kick and Grass Knot.
-- **Your earlier choices to look at again:** Ditto's Imposter was turned down for Shadow Tag.
-- **Sableye** gets Prankster in Gen 5, which would close the open question in the balance pass.
-- **Left out:** eight belong only to newer Pokémon (Mummy, Teravolt, Turboblaze, Iron Barbs, Zen Mode, Defeatist, Illusion, Victory Star).
-  Friend Guard is only on Pokémon that still evolve, such as Clefairy.
+### Abilities not to build (8)
+
+- **Big Pecks:** almost never matters.
+- **Flare Boost:** only Drifblim, whose Unburden and Aftermath are better.
+- **Healer:** random, and only Bellossom could take it.
+- **Heavy Metal:** weight rarely matters.
+- **Light Metal:** weight rarely matters.
+- **Moody:** random stat rises, widely seen as unfair.
+- **Rattled:** only useful on slow Pokémon that would lose a better one.
+- **Wonder Skin:** random, and no better than what Venomoth and Delcatty have.
+
+Eight more belong only to newer Pokémon (Mummy, Teravolt, Turboblaze, Iron Barbs, Zen Mode, Defeatist, Illusion, Victory Star). Friend Guard is
+only on Pokémon that still evolve, such as Clefairy.
+
+### Build order
+
+Each group is built, given its descriptions and trainer AI checks, and tested in the emulator before the next one.
+
+1. **Damage, Speed and immunity:** Sheer Force, Multiscale, Analytic, Sand Force, Sand Rush, Telepathy, Overcoat, Infiltrator.
+2. **After a hit:** Moxie, Justified, Weak Armor, Sap Sipper, Poison Touch, Cursed Body, Pickpocket.
+3. **Stats and status moves:** Defiant, Competitive, Contrary, Prankster, Magic Bounce.
+4. **Switching, items and turns:** Regenerator, Harvest, Unnerve, Imposter.
 
 ## Part 3: old Abilities that changed in Gen 5
 
