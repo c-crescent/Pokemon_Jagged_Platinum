@@ -110,10 +110,27 @@ Skipped, because they do almost nothing for a trainer: Light Metal, Overcoat, Ra
 - **`check.py`:** its move strength warnings always assume slot 1. Make them follow the Ability in use, and warn about a sand, sun or rain Ability on a team without
   that weather.
 
+## Step 5: messages for silent Abilities (decided)
+
+Ten of the new Abilities show nothing when they work. These get a short message, for the player's Pokémon and the foe's:
+
+| Ability | When | Message |
+|---|---|---|
+| Multiscale | It halves a hit | "X's Multiscale weakened the attack!" |
+| Regenerator | The Pokémon comes back in after healing | "X restored HP using its Regenerator!" (the text already exists) |
+| Sheer Force, Solar Power | The Pokémon enters, like Mold Breaker | "X has Sheer Force!" (the text already exists) |
+
+- Solar Power isn't new, but Flint's Houndoom gets it in step 1.
+- Regenerator heals when the Pokémon leaves, so the game has to remember it until the Pokémon returns. Nothing shows if it left at full HP or fainted.
+- Multiscale shows once per move, even if the move hits several times.
+- The other silent ones (Analytic, Sand Force, Sand Rush, Infiltrator, Light Metal, Overcoat and Contrary) stay silent, because every extra message slows battles down.
+- Battle code has about 10 KB of memory left, so measure it again afterwards.
+
 ## Testing
 
 - `check.py` with 0 errors, then every changed boss Pokémon's Ability read back from the built ROM.
 - Emulator checks for the new sets that depend on timing: Poison Heal with Protect, Guts with a Toxic Orb, Speed Boost, and the Regenerator switch.
+- Each new message viewed in the emulator, for both sides.
 - How hard the fights feel can only be judged by playing.
 
 ## Decisions for the user
