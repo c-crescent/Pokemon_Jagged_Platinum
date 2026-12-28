@@ -99,6 +99,25 @@
         "Caitlin: ...I understand.\n",
         "I will be waiting."
       ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinSensedMew",
+      "en_US": [
+        "Caitlin: When we battled, my power\n",
+        "reached far beyond this room.\r",
+        "It touched a playful mind that wears\n",
+        "the shapes of other Pokémon.\r",
+        "It is hiding in the northwest corner of\n",
+        "Route 203. Look for a Shroomish.\r"
+      ]
+    },
+    {
+      "id": "CanalaveCityEastHouse_Text_CaitlinAgainMew",
+      "en_US": [
+        "Caitlin: That playful mind is still\n",
+        "on Route 203, as a Shroomish.\r",
+        "May I battle you once more?"
+      ]
     }
   ]
 }

@@ -27,6 +27,7 @@
 #include "overlay006/swarm.h"
 #include "overlay006/wild_encounters.h"
 
+#include "bag.h"
 #include "encounter.h"
 #include "field_battle_data_transfer.h"
 #include "field_overworld_state.h"
@@ -83,6 +84,7 @@ typedef struct WildEncounters_FieldParams {
     u8 firstMonAbility;
     u8 encounterRatesForms[2]; // from encounterData. Only used for Shellos/Gastrodon
     u8 unownTableID;
+    u8 extraShinyRolls;
 } WildEncounters_FieldParams;
 
 typedef struct UnownFormsGroup {
@@ -974,6 +976,11 @@ static void CreateWildMonShinyWithGenderOrNature(const u16 species, const u8 lev
     Heap_Free(newEncounter);
 }
 
+static BOOL IsWildMonShiny(Pokemon *mon, const WildEncounters_FieldParams *encounterFieldParams)
+{
+    return Pokemon_IsPersonalityShiny(encounterFieldParams->trainerID, Pokemon_GetValue(mon, MON_DATA_PERSONALITY, NULL));
+}
+
 static void CreateWildMon(u16 species, u8 level, const int partyDest, const WildEncounters_FieldParams *encounterFieldParams, Pokemon *firstPartyMon, FieldBattleDTO *battleParams)
 {
     Pokemon *newEncounter = Pokemon_New(HEAP_ID_FIELD2);
@@ -1001,7 +1008,13 @@ static void CreateWildMon(u16 species, u8 level, const int partyDest, const Wild
             GF_ASSERT(FALSE);
         }
 
-        sub_02074088(newEncounter, species, level, 32, gender, GetNatureForWildMon(firstPartyMon, encounterFieldParams), 0);
+        u8 nature = GetNatureForWildMon(firstPartyMon, encounterFieldParams);
+        int extraRolls = encounterFieldParams->extraShinyRolls;
+
+        do {
+            sub_02074088(newEncounter, species, level, 32, gender, nature, 0);
+        } while (!IsWildMonShiny(newEncounter, encounterFieldParams) && extraRolls-- > 0);
+
         Pokemon_SetValue(newEncounter, MON_DATA_OT_ID, &encounterFieldParams->trainerID);
 
         GF_ASSERT(AddWildMonToParty(partyDest, encounterFieldParams, newEncounter, battleParams));
@@ -1009,7 +1022,13 @@ static void CreateWildMon(u16 species, u8 level, const int partyDest, const Wild
         return;
     }
 
-    sub_02074044(newEncounter, species, level, 32, GetNatureForWildMon(firstPartyMon, encounterFieldParams));
+    u8 nature = GetNatureForWildMon(firstPartyMon, encounterFieldParams);
+    int extraRolls = encounterFieldParams->extraShinyRolls;
+
+    do {
+        sub_02074044(newEncounter, species, level, 32, nature);
+    } while (!IsWildMonShiny(newEncounter, encounterFieldParams) && extraRolls-- > 0);
+
     Pokemon_SetValue(newEncounter, MON_DATA_OT_ID, &encounterFieldParams->trainerID);
 
     GF_ASSERT(AddWildMonToParty(partyDest, encounterFieldParams, newEncounter, battleParams));
@@ -1428,4 +1447,9 @@ static void InitEncounterFieldParams(FieldSystem *fieldSystem, Pokemon *firstPar
     }
 
     encounterFieldParams->trainerID = TrainerInfo_ID(SaveData_GetTrainerInfo(fieldSystem->saveData));
+    encounterFieldParams->extraShinyRolls = 0;
+
+    if (Bag_GetItemQuantity(SaveData_GetBag(fieldSystem->saveData), ITEM_SHINY_CHARM, HEAP_ID_FIELD2) != 0) {
+        encounterFieldParams->extraShinyRolls = SHINY_CHARM_EXTRA_ROLLS;
+    }
 }

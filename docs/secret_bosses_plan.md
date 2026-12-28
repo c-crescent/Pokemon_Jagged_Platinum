@@ -47,6 +47,19 @@ Each boss has one effect that starts with the battle and always comes back.
 - **Any trainer can have one:** set `"permanent_effect"` in the trainer file to a name from `generated/permanent_effects.txt` (rain,
   sandstorm, sun, hail, Trick Room or Gravity). Leave it out for none.
 
+## Rewards
+
+Each boss gives a reward once, after the first win (decided).
+
+| Boss | Reward |
+|---|---|
+| Cynthia | The Azure Flute, for Arceus. It used to come from the elder in Celestic Town for all 16 Plates. |
+| Dahlia | A Phione Egg. She keeps it if the party is full, until there is room. |
+| Caitlin | She senses Mew on Route 203, which starts the search for it. It used to start after the credits. |
+
+- A save that beat Cynthia or Dahlia before the rewards were added gets them by talking to her again.
+- A save that is already past the first step of the Mew search can go on without beating Caitlin.
+
 ## Cynthia's team
 
 Drafted by the user, in this order. Darkrai leads, and the AI picks who comes next. Natures weren't part of the draft, so they are a
@@ -118,7 +131,3 @@ Trick Room.
 - **Refights:** a beaten boss can be fought again once the player has left the house and come back.
 - **Hints:** after the unlock, one NPC outside in each of the three towns, and the housemates in the Survival Area and Pastoria City.
 - **Prize money:** 20,000 each before any bonus, the same rate as Cynthia. Dahlia's class used to pay nothing.
-
-## Still open
-
-- **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.

@@ -847,6 +847,7 @@ ScriptCommand(SCRCMD_CAPITALIZEFIRSTLETTER,                                ScrCm
 ScriptCommand(SCRCMD_BUFFERFLOORNUMBER,                                    ScrCmd_BufferFloorNumber)
 ScriptCommand(SCRCMD_USEREPEL,                                             ScrCmd_UseRepel)
 ScriptCommand(SCRCMD_ADVANCECLOCK,                                          ScrCmd_AdvanceClock)
+ScriptCommand(SCRCMD_CHECKNATIONALDEXSEEN,                                 ScrCmd_CheckNationalDexSeen)
 
 // clang-format on
 

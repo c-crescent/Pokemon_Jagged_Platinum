@@ -1,5 +1,6 @@
 #include "macros/scrcmd.inc"
 #include "res/text/bank/pastoria_city_east_house.h"
+#include "res/text/bank/special_met_location_names.h"
 
 #define LOCAL_FLAG_HIDE_MOVE_MANIAC FLAG_MAP_LOCAL_0x02
 #define LOCAL_FLAG_HIDE_DAHLIA FLAG_MAP_LOCAL_0x03
@@ -103,6 +104,8 @@ PastoriaCityEastHouse_Dahlia:
     GoTo PastoriaCityEastHouse_AskDahliaBattle
 
 PastoriaCityEastHouse_DahliaAgain:
+    // The Egg is still waiting if the party was full after the battle.
+    GoToIfUnset FLAG_RECEIVED_PHIONE_EGG, PastoriaCityEastHouse_DahliaTryGiveEgg
     Message PastoriaCityEastHouse_Text_DahliaAgain
     GoTo PastoriaCityEastHouse_AskDahliaBattle
 
@@ -119,7 +122,28 @@ PastoriaCityEastHouse_AskDahliaBattle:
     SetFlag LOCAL_FLAG_BEAT_DAHLIA
     GoTo PastoriaCityEastHouse_DahliaAfterBattle
 
+PastoriaCityEastHouse_DahliaTryGiveEgg:
+    GetPartyCount VAR_RESULT
+    GoToIfEq VAR_RESULT, MAX_PARTY_SIZE, PastoriaCityEastHouse_DahliaPartyFull
+    Message PastoriaCityEastHouse_Text_DahliaGiveEgg
+    BufferPlayerName 0
+    Message PastoriaCityEastHouse_Text_ReceivedEgg
+    PlayFanfare SEQ_FANFA4_sseq
+    WaitFanfare
+    GiveEgg SPECIES_PHIONE, SPECIAL_METLOC_NAME_DAHLIA
+    SetFlag FLAG_RECEIVED_PHIONE_EGG
+    Message PastoriaCityEastHouse_Text_DahliaKeepEgg
+    GoTo PastoriaCityEastHouse_DahliaAfterBattle
+
+PastoriaCityEastHouse_DahliaPartyFull:
+    Message PastoriaCityEastHouse_Text_DahliaPartyFull
+    WaitButton
+    CloseMessage
+    ReleaseAll
+    End
+
 PastoriaCityEastHouse_DahliaAfterBattle:
+    GoToIfUnset FLAG_RECEIVED_PHIONE_EGG, PastoriaCityEastHouse_DahliaTryGiveEgg
     Message PastoriaCityEastHouse_Text_DahliaAfterBattle
     WaitButton
     CloseMessage

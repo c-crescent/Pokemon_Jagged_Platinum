@@ -798,6 +798,18 @@ BOOL Pokedex_NationalDexCompleted(const Pokedex *pokedexData)
     return FALSE;
 }
 
+// Like Pokedex_NationalDexCompleted, but the species only have to be seen.
+BOOL Pokedex_NationalDexSeen(const Pokedex *pokedex)
+{
+    for (int species = 1; species <= NATIONAL_DEX_COUNT; species++) {
+        if (CountsForDexCompletion_National(species) && !Pokedex_HasSeenSpecies(pokedex, species)) {
+            return FALSE;
+        }
+    }
+
+    return TRUE;
+}
+
 BOOL Pokedex_LocalDexCompleted(const Pokedex *pokedexData)
 {
     u16 numSeen = Pokedex_NumSeen_Local(pokedexData);

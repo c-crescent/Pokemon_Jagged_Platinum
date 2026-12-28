@@ -56,6 +56,10 @@
     {
       "id": "SPECIAL_METLOC_NAME_MR_BACKLOT",
       "en_US": "Mr. Backlot"
+    },
+    {
+      "id": "SPECIAL_METLOC_NAME_DAHLIA",
+      "en_US": "Dahlia"
     }
   ]
 }

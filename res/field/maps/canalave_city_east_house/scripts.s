@@ -109,7 +109,12 @@ CanalaveCityEastHouse_Caitlin:
     GoTo CanalaveCityEastHouse_AskCaitlinBattle
 
 CanalaveCityEastHouse_CaitlinAgain:
+    GoToIfUnset FLAG_FOUND_ROUTE_203_MEW, CanalaveCityEastHouse_CaitlinAgainMew
     Message CanalaveCityEastHouse_Text_CaitlinAgain
+    GoTo CanalaveCityEastHouse_AskCaitlinBattle
+
+CanalaveCityEastHouse_CaitlinAgainMew:
+    Message CanalaveCityEastHouse_Text_CaitlinAgainMew
     GoTo CanalaveCityEastHouse_AskCaitlinBattle
 
 CanalaveCityEastHouse_AskCaitlinBattle:
@@ -126,11 +131,17 @@ CanalaveCityEastHouse_AskCaitlinBattle:
     GoTo CanalaveCityEastHouse_CaitlinAfterBattle
 
 CanalaveCityEastHouse_CaitlinAfterBattle:
+    // Beating her is what makes Mew appear on Route 203.
+    CallIfUnset FLAG_FOUND_ROUTE_203_MEW, CanalaveCityEastHouse_SensedMew
     Message CanalaveCityEastHouse_Text_CaitlinAfterBattle
     WaitButton
     CloseMessage
     ReleaseAll
     End
+
+CanalaveCityEastHouse_SensedMew:
+    Message CanalaveCityEastHouse_Text_CaitlinSensedMew
+    Return
 
 CanalaveCityEastHouse_CaitlinDeclined:
     Message CanalaveCityEastHouse_Text_CaitlinDeclined

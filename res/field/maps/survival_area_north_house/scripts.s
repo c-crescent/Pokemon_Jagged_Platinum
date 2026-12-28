@@ -51,6 +51,9 @@ SurvivalAreaNorthHouse_Cynthia:
     GoTo SurvivalAreaNorthHouse_AskCynthiaBattle
 
 SurvivalAreaNorthHouse_CynthiaAgain:
+    // A save that beat her before the flute was her reward gets it without another battle.
+    CheckItem ITEM_AZURE_FLUTE, 1, VAR_RESULT
+    GoToIfEq VAR_RESULT, FALSE, SurvivalAreaNorthHouse_CynthiaAfterBattle
     Message SurvivalAreaNorthHouse_Text_CynthiaAgain
     GoTo SurvivalAreaNorthHouse_AskCynthiaBattle
 
@@ -68,11 +71,21 @@ SurvivalAreaNorthHouse_AskCynthiaBattle:
     GoTo SurvivalAreaNorthHouse_CynthiaAfterBattle
 
 SurvivalAreaNorthHouse_CynthiaAfterBattle:
+    CheckItem ITEM_AZURE_FLUTE, 1, VAR_RESULT
+    CallIfEq VAR_RESULT, FALSE, SurvivalAreaNorthHouse_GiveAzureFlute
     Message SurvivalAreaNorthHouse_Text_CynthiaAfterBattle
     WaitButton
     CloseMessage
     ReleaseAll
     End
+
+SurvivalAreaNorthHouse_GiveAzureFlute:
+    Message SurvivalAreaNorthHouse_Text_CynthiaGiveFlute
+    SetVar VAR_0x8004, ITEM_AZURE_FLUTE
+    SetVar VAR_0x8005, 1
+    CallCommonScript CommonScript_AddItemQuantity
+    Message SurvivalAreaNorthHouse_Text_CynthiaPlayAtSpearPillar
+    Return
 
 SurvivalAreaNorthHouse_CynthiaDeclined:
     Message SurvivalAreaNorthHouse_Text_CynthiaDeclined

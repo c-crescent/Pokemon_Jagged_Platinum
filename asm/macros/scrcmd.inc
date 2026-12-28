@@ -5253,3 +5253,12 @@ _start:
     .short \dayOfWeek
     .short \hour
     .endm
+
+    /*
+     * Checks if every species that counts for the National Dex has been
+     * seen.
+     */
+    .macro CheckNationalDexSeen destVar
+    .short SCRCMD_CHECKNATIONALDEXSEEN
+    .short \destVar
+    .endm

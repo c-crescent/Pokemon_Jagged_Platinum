@@ -8,7 +8,9 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
   - Cynthia, with her Black 2 and White 2 look and battle music, in the north house of the Survival Area.
   - Dahlia, in the east house of Pastoria City. She replaces the Move Maniac. Relearning moves is still in the party menu.
   - Caitlin, with her Black 2 and White 2 look and battle music, in the east house of Canalave City. She replaces the Move Deleter.
+  - Each boss gives a reward once: the Azure Flute from Cynthia, a Phione Egg from Dahlia, and a hint that starts the search for Mew from Caitlin.
   - Each fight has an effect that always comes back: Gravity for Cynthia, rain for Dahlia and Trick Room for Caitlin. You can replace it or turn it off for a few turns.
+- The Shiny Charm, from Prof. Rowan in Sandgem Town once you have seen every Pokémon in the National Pokédex. Wild Pokémon and Day Care Eggs are then about 3 times likelier to be shiny. These don't count: Mew, Lugia, Ho-Oh, Celebi, Jirachi, Deoxys, Phione, Manaphy, Darkrai, Shaymin and Arceus.
 
 ## Updated
 
@@ -20,3 +22,4 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
 - Giratina is now Lv60 (was 47), and Heatran is Lv75 (was 50).
 - Merged the latest pret/pokeplatinum changes (`fe02bc64b`). Nothing in the game changes.
 - Trainers now lay entry hazards and use Leech Seed early instead of choosing at random between them and an attack. A sure knockout still comes first, and so does a sleep move.
+- Mew's search now starts when you beat the secret boss Caitlin (was after the credits), and the Azure Flute comes from the secret boss Cynthia. The elder in Celestic Town no longer asks for the 16 Plates.

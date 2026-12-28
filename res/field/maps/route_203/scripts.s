@@ -18,7 +18,7 @@ Route203_OnTransition:
     End
 
 Route203_SetMewVisibility:
-    GoToIfUnset FLAG_GAME_COMPLETED, Route203_HideMew
+    GoToIfUnset FLAG_DEFEATED_TRAINER_CAITLIN_SECRET_BOSS, Route203_HideMew
     GoToIfSet FLAG_FOUND_ROUTE_203_MEW, Route203_HideMew
     SetVar VAR_OBJ_GFX_ID_5, OBJ_EVENT_GFX_SHROOMISH
     ClearFlag FLAG_HIDE_ROUTE_203_MEW

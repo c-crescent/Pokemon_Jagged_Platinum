@@ -23,7 +23,7 @@ Some have a shared requirement:
 | Registeel | 60 | Iron Ruins, Iron Island | Same as Regirock |
 | Regigigas | 70 | Snowpoint Temple B5F | Pokédex upgrade, with Regirock, Regice and Registeel in the party |
 | Mewtwo | 70 | Far western room of Oreburgh Gate B1F, using Surf, Rock Smash and Strength | Credits |
-| Mew | 60 | Route 201 | Credits. First find it disguised as a Shroomish (northwest corner of Route 203), a Buneary (above the muddy slope on Route 209) and a Torchic (across the water in Pastoria City), in that order. |
+| Mew | 60 | Route 201 | Beat the secret boss Caitlin in Canalave City. Then find it disguised as a Shroomish (northwest corner of Route 203), a Buneary (above the muddy slope on Route 209) and a Torchic (across the water in Pastoria City), in that order. |
 | Lugia | 70 | Southern island of Route 220 | Credits. Catch Articuno, Zapdos and Moltres, then tell Prof. Oak in Eterna City. |
 | Ho-Oh | 70 | Top floor of the Lost Tower | Credits. Catch Raikou, Entei and Suicune, then tell Prof. Oak in Eterna City. |
 | Celebi | 60 | Moss Rock in Eterna Forest | Credits. Take the GS Ball from the shrine in Celestic Town, then touch the rock. |
@@ -35,6 +35,6 @@ Some have a shared requirement:
 | Deoxys | 70 | Either meteorite in the southeastern pit of Veilstone City | Credits. With Deoxys in the party, the meteorites change its form. |
 | Darkrai | 68 | Newmoon Island | Pokédex upgrade. Wake the sick boy in Canalave City with the Lunar Wing, then sleep at the Harbor Inn. |
 | Shaymin | 30 | Flower Paradise | Pokédex upgrade. Write on the stone tablet on Route 224 with Prof. Oak, then follow Seabreak Path. |
-| Arceus | 80 | Hall of Origin | Pokédex upgrade. Show all 16 Plates to the elder in Celestic Town for the Azure Flute, then play it as you enter the Spear Pillar. One of each Plate is hidden in Stark Mountain. |
+| Arceus | 80 | Hall of Origin | Pokédex upgrade. Beat the secret boss Cynthia in the Survival Area for the Azure Flute, then play it as you enter the Spear Pillar. |
 | Manaphy | Egg | Pokémon Mansion | Pokédex upgrade. Listen to Mr. Backlot boast about his Trophy Garden, then accept his Egg. |
-| Phione | Egg | Day Care | Breed Manaphy with Ditto |
+| Phione | Egg | Pastoria City, or Day Care | Beat the secret boss Dahlia, or breed Manaphy with Ditto |

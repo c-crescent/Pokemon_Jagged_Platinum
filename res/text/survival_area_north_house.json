@@ -156,6 +156,23 @@
         "The Champion herself rents this room!\n",
         "So much for avoiding people..."
       ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaGiveFlute",
+      "en_US": [
+        "Cynthia: You beat even this team...\n",
+        "I know who should have this now.\r",
+        "It’s a flute from my hometown’s shrine.\n",
+        "It has waited there for ages.\r"
+      ]
+    },
+    {
+      "id": "SurvivalAreaNorthHouse_Text_CynthiaPlayAtSpearPillar",
+      "en_US": [
+        "Cynthia: Climb Mt. Coronet, and play\n",
+        "it as you step onto the Spear Pillar.\r",
+        "I want to know what will answer you.\r"
+      ]
     }
   ]
 }

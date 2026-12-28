@@ -49,6 +49,7 @@ u16 Pokedex_CountSeen(const Pokedex *pokedex);
 u16 Pokedex_CountCaught_Local(const Pokedex *pokedex);
 u16 Pokedex_CountSeen_Local(const Pokedex *pokedex);
 BOOL Pokedex_NationalDexCompleted(const Pokedex *pokedex);
+BOOL Pokedex_NationalDexSeen(const Pokedex *pokedex);
 BOOL Pokedex_LocalDexCompleted(const Pokedex *pokedex);
 u16 Pokedex_NumCaught_National(const Pokedex *pokedex);
 u16 Pokedex_NumSeen_Local(const Pokedex *pokedex);

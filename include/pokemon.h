@@ -30,6 +30,9 @@
 // A Pokemon is shiny if its shiny value (0-65535) is below this: 64 / 65536 = 1 in 1024.
 #define SHINY_THRESHOLD 64
 
+// How many more times a personality is rolled with the Shiny Charm, until one is shiny.
+#define SHINY_CHARM_EXTRA_ROLLS 2
+
 #define FACE_BACK  0
 #define FACE_FRONT 2
 

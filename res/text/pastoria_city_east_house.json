@@ -133,6 +133,35 @@
         "The Move Tutor went on vacation.\n",
         "He let Dahlia stay here. THE Dahlia!"
       ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaGiveEgg",
+      "en_US": [
+        "Dahlia: You, you beat me! For that,\n",
+        "Lady Luck has a prize!\r",
+        "An Egg! It came to me from the sea,\n",
+        "very far away.\r"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_ReceivedEgg",
+      "en_US": "{STRVAR_1 3, 0, 0} received an Egg!"
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaKeepEgg",
+      "en_US": [
+        "Dahlia: Keep it with you, yes?\n",
+        "It will dance on the waves one day!\r"
+      ]
+    },
+    {
+      "id": "PastoriaCityEastHouse_Text_DahliaPartyFull",
+      "en_US": [
+        "Dahlia: I have a prize for you, but you\n",
+        "have no room for it!\r",
+        "Make space in your party, then come\n",
+        "back to me."
+      ]
     }
   ]
 }
