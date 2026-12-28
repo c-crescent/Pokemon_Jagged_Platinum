@@ -318,6 +318,7 @@ static u8 TrainerAI_MainSingles(BattleSystem *battleSys, BattleContext *battleCt
     }
 
     AIStrategy_ScoreSafety(battleSys, battleCtx);
+    AIStrategy_ScoreSetup(battleSys, battleCtx);
 
     if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_ESCAPE) {
         action = AI_ENEMY_ESCAPE;
@@ -405,6 +406,7 @@ static u8 TrainerAI_MainDoubles(BattleSystem *battleSys, BattleContext *battleCt
         }
 
         AIStrategy_ScoreSafety(battleSys, battleCtx);
+        AIStrategy_ScoreSetup(battleSys, battleCtx);
 
         if (AI_CONTEXT.stateFlags & AI_STATUS_FLAG_ESCAPE) {
             actionForBattler[battler] = AI_ENEMY_ESCAPE;

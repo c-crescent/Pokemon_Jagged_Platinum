@@ -19,3 +19,4 @@ Changes since the last release. Add new entries under Added, Updated or Removed.
 - You can now get the Super Rod before the post-game: once you have the Fen Badge, talk to the fisherman who gave you the Old Rod, in the gate between Jubilife City and Route 218. The Fight Area fisherman still gives it if you missed it. Carvanha and Relicanth can now be caught before the first Elite 4.
 - Giratina is now Lv60 (was 47), and Heatran is Lv75 (was 50).
 - Merged the latest pret/pokeplatinum changes (`fe02bc64b`). Nothing in the game changes.
+- Trainers now lay entry hazards and use Leech Seed early instead of choosing at random between them and an attack. A sure knockout still comes first, and so does a sleep move.

@@ -77,6 +77,7 @@ Drafted by the user, in this order. Tentacruel leads. Natures are a suggestion a
 | Scizor | Technician | Choice Band | U-turn, Bullet Punch, Superpower, Pursuit | Adamant | 25 |
 
 - Ludicolo's Rain Dish is its second ability, set with `second_ability`. Other trainers' Ludicolo keep Swift Swim.
+- Tentacruel opens with Toxic Spikes, and Ludicolo with Leech Seed and then Substitute. See [how the AI uses them](ai_setup_plan.md).
 - Kyogre's Drizzle brings the rain back at once if the player has replaced it.
 
 ## What a team can have
@@ -107,6 +108,4 @@ Drafted by the user, in this order. Tentacruel leads. Natures are a suggestion a
 ## Still open
 
 - **Caitlin's team.**
-- **Ludicolo's fourth move:** Substitute goes (decided), and its replacement is open.
-- **Toxic Spikes and Leech Seed:** see [the AI plan](ai_setup_plan.md).
 - **Reward** for beating all three: nothing yet. A Shiny Charm is one idea.

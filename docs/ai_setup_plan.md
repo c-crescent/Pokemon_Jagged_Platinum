@@ -1,10 +1,10 @@
-# Entry hazards and Leech Seed: AI plan
+# Entry hazards and Leech Seed: how the AI uses them
 
-**Status:** planned, nothing changed yet. The open questions are at the end.
+**Status:** built.
 
 **Goal (decided):** trainers favour entry hazards (Spikes, Toxic Spikes, Stealth Rock) as a general rule, and use Leech Seed early.
 
-## Today
+## Before
 
 The AI gives every move a score and picks the highest, at random between ties. An ordinary best attack scores 100, and one that surely
 knocks the target out scores 130 or more.
@@ -14,7 +14,7 @@ knocks the target out scores 130 or more.
 | Hazard | 101 half of the time, otherwise 100 | 100 |
 | Leech Seed | 102 three times out of four if it also knows Protect, otherwise 100 | 100 |
 
-So these moves mostly tie with the best attack, and whether they come out is close to a coin flip.
+So these moves mostly tied with the best attack, and whether they came out was close to a coin flip.
 
 - **Already right, and kept:** no hazards when every layer is down or the player has one Pokémon left. No Leech Seed on Grass types,
   Magic Guard or a target that already has it. Expert AI also skips a move it would not live to use, and Leech Seed if it is about to faint.
@@ -29,24 +29,31 @@ So these moves mostly tie with the best attack, and whether they come out is clo
 | Leech Seed | 47 | 57, of which 16 lead | 28 |
 
 They include Roark, Byron, Wake, Candice, three of the Elite Four, Cynthia, Jupiter and Saturn. Battle Frontier trainers use the same
-AI, so they would change too.
+AI, so they change too.
 
 ## Rules
 
-One new scoring step in `src/battle/trainer_ai/ai_strategy.c`, for every trainer with an AI. No trainer file changes.
+One scoring step for every trainer with an AI: `AIStrategy_ScoreSetup` in `src/battle/trainer_ai/ai_strategy.c`. It runs after all other
+scoring and raises a move to a fixed score, so nothing is counted twice.
 
-1. **First layer of a hazard: +8**, always. That beats any attack that isn't a sure knockout.
-2. **Further layers of Spikes or Toxic Spikes: +2**, half of the time. Laying three layers in a row would waste too many turns.
-3. **Leech Seed: +5**, always, if the target has more than half of its HP. It is used again on the next Pokémon the player sends in.
-4. **Order when a Pokémon has several:** hazard, then Leech Seed, then attacks. Sleep moves: see question 2.
-5. **No bonus when:**
-   - it can knock the target out this turn
-   - it is an expert and would faint before moving, or before Leech Seed pays off
-   - it is the trainer's last Pokémon (hazards only)
-   - it holds a Choice item, because it would be locked into the move
-   - the target is behind a Substitute, or is known to have Liquid Ooze (Leech Seed only)
+| Move | Score | When |
+|---|---|---|
+| Sure knockout | 130+ | Always first (decided) |
+| Sleep move | 110 | Only if a hazard or Leech Seed is worth using next (decided) |
+| Hazard, first layer | 108 | The trainer has another Pokémon left |
+| Leech Seed | 105 | The target has more than half of its HP |
+| Substitute | 104 | Expert AI, see below |
+| Another layer of Spikes or Toxic Spikes | 102 | Half of the time, so that turns aren't wasted in a row |
+| Best attack | 100–106 | 106 is a priority move that gets in before the user faints |
 
-Switching stays as it is: a Pokémon in a bad matchup may still leave before it sets anything up.
+- **A Pokémon that is about to faint (decided):** it uses Leech Seed instead of a weak attack, one that takes less than half of the target's
+  remaining HP. Only if it has teammates, because the seed then heals whoever comes in next. Only the expert AI can tell.
+- **Hazards:** the expert AI doesn't lay one if it would faint before moving.
+- **Leech Seed** isn't favoured against a Substitute or a known Liquid Ooze, on top of the cases above.
+- **Substitute:** used if the opponent's strongest expected hit can't break it, the target is asleep, or the target is losing HP to Leech
+  Seed or Toxic while the user has more than half of its HP. In any other case it gets 4 points less. Seven trainer Pokémon have it.
+- **Choice items:** no preference, because the holder would be locked into the move.
+- **Switching** is unchanged: a Pokémon in a bad matchup may still leave before it sets anything up.
 
 ## Effect on difficulty
 
@@ -56,12 +63,8 @@ Switching stays as it is: a Pokémon in a bad matchup may still leave before it 
 
 ## Testing
 
-- **Measuring:** a logging build, with a normal party of three. Compare first moves before and after for a hazard lead, a Leech Seed user,
-  a trainer without the expert AI and a double battle.
-- **Exceptions:** a sure knockout, the player's last Pokémon, all layers down, and a target that already has Leech Seed.
+Tested in an emulator with a logging build that shows every move's score, against a normal party of three Lv100 Pokémon, two fights for
+each case: hazard lead, sleep and hazard, Leech Seed, Substitute, a Pokémon about to faint with and without teammates, a sure
+knockout, a Choice item, a trainer's last Pokémon, a trainer without the expert AI, and double battles.
 
-## Open questions
-
-1. **Sure knockouts:** should a Pokémon still take one instead of laying a hazard? Recommended: yes.
-2. **Sleep moves:** about 30 of these Pokémon also know one, such as Cynthia's Roserade. Hazard first or sleep first? Recommended: sleep
-   first, because the hazard then comes for free.
+Not tested: real trainer fights from start to end, their difficulty, and the Battle Frontier.
