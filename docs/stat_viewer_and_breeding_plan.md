@@ -1,6 +1,6 @@
 # 0.13: stat stage viewer and breeding items
 
-**Status:** steps 1 and 2 are built and tested. Step 3 is waiting for playtest notes.
+**Status:** released in 0.13.0. Fixes from playing go in a later version.
 
 A small version: two saved ideas, and fixes for whatever playing 0.12 turns up.
 
@@ -60,7 +60,7 @@ A screen that shows how far each Pokémon's stats are raised or lowered.
 
 ## Step 3: fixes from playing
 
-Room for anything that feels off in 0.12: fights that are too easy or too hard, level caps, wild levels, or bugs. Empty until something is found.
+Room for anything that feels off in 0.12: fights that are too easy or too hard, level caps, wild levels, or bugs. Nothing was reported before the release.
 
 ## Testing
 
